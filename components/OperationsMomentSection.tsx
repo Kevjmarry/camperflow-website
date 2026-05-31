@@ -1,25 +1,15 @@
+import { useTranslations } from 'next-intl';
 import ScreenshotFrame from '@/components/ScreenshotFrame';
 
-const FEATURES = [
-  {
-    label: 'Live fleet readiness',
-    desc: 'See which vehicles are ready, in prep, or have open issues before the next pickup.',
-  },
-  {
-    label: 'Upcoming handovers',
-    desc: "Today's pickups and returns with time-to-handover visible for every active booking.",
-  },
-  {
-    label: 'Compliance deadlines',
-    desc: 'MOTs, service dates, insurance renewals — surfaced before they become problems.',
-  },
-  {
-    label: 'Open issues and reminders',
-    desc: 'Nothing falls through. Every outstanding item tracked and assigned.',
-  },
-];
-
 export default function OperationsMomentSection() {
+  const t = useTranslations('homeMid');
+  const features = [
+    { label: t('opsFeature0Label'), desc: t('opsFeature0Desc') },
+    { label: t('opsFeature1Label'), desc: t('opsFeature1Desc') },
+    { label: t('opsFeature2Label'), desc: t('opsFeature2Desc') },
+    { label: t('opsFeature3Label'), desc: t('opsFeature3Desc') },
+  ];
+
   return (
     <section id="operations-moment" className="py-16 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -31,22 +21,22 @@ export default function OperationsMomentSection() {
               className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
               style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)' }}
             >
-              Operations Dashboard
+              {t('opsBadge')}
             </div>
             <h2
               className="text-[28px] sm:text-[36px] font-bold tracking-tight leading-tight mb-4"
               style={{ color: 'var(--on-light-primary)' }}
             >
-              Your command center for every active rental.
+              {t('opsHeadline')}
             </h2>
             <p
               className="text-[16px] leading-relaxed mb-8"
               style={{ color: 'var(--on-light-secondary)' }}
             >
-              Fleet status, upcoming handovers, compliance deadlines, and open tasks — in one view. Everything your team needs to see before problems surface, not after.
+              {t('opsBody')}
             </p>
             <div className="space-y-5">
-              {FEATURES.map((f) => (
+              {features.map((f) => (
                 <div key={f.label} className="flex gap-3">
                   <div
                     className="mt-0.5 w-5 h-5 rounded flex-shrink-0 flex items-center justify-center"
@@ -69,11 +59,23 @@ export default function OperationsMomentSection() {
                 className="inline-flex items-center gap-1.5 text-[14px] font-semibold"
                 style={{ color: 'var(--blue-brand)' }}
               >
-                Learn more about Operations
+                {t('opsLink')}
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>
               </a>
+            </div>
+            <div className="mt-5 flex items-center gap-2 text-[12px]" style={{ color: 'var(--on-light-muted)' }}>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style={{ flexShrink: 0 }}>
+                <rect x="1" y="2" width="12" height="10" rx="1.5" stroke="currentColor" strokeWidth="1.2" />
+                <path d="M1 5h12" stroke="currentColor" strokeWidth="1.2" />
+                <path d="M4.5 1.5v1M9.5 1.5v1" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+              </svg>
+              <span>
+                {t('opsCalendarPrefix')}{' '}
+                <span style={{ color: 'var(--on-light-secondary)', fontWeight: 500 }}>{t('opsCalendarName')}</span>
+                {' '}{t('opsCalendarSuffix')}
+              </span>
             </div>
           </div>
 

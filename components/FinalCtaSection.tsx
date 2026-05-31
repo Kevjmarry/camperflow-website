@@ -36,7 +36,7 @@ export default function FinalCtaSection() {
 
           <div className="flex flex-wrap justify-center gap-4 mb-6">
             <a
-              href="mailto:info@camperflow.io"
+              href="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
               Book a demo

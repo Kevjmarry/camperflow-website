@@ -35,7 +35,7 @@ export default function CtaSection() {
           </h2>
 
           <a
-            href="mailto:info@camperflow.io"
+            href="/contact"
             className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[16px] font-semibold text-white transition-colors mb-7 bg-[#2563eb] hover:bg-[#1d4ed8]"
           >
             Book a demo

@@ -171,12 +171,12 @@ export default function Navbar() {
               ))}
             </div>
 
-            <a
-              href="#cta"
+            <Link
+              href="/contact"
               className="hidden sm:inline-flex items-center text-[13px] font-medium px-4 py-2 rounded-lg bg-[#2563eb] hover:bg-[#1d4ed8] text-white transition-colors"
             >
               {t('bookDemo')}
-            </a>
+            </Link>
 
             {/* Hamburger */}
             <button
@@ -271,14 +271,14 @@ export default function Navbar() {
                 </button>
               ))}
             </div>
-            <a
-              href="#cta"
+            <Link
+              href="/contact"
               onClick={() => setMobileOpen(false)}
               className="text-sm font-medium px-4 py-2 rounded-lg"
               style={{backgroundColor: 'var(--blue-brand)', color: 'white'}}
             >
               {t('bookDemo')}
-            </a>
+            </Link>
           </div>
         </div>
       )}

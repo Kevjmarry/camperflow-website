@@ -1,25 +1,15 @@
+import { useTranslations } from 'next-intl';
 import ScreenshotFrame from '@/components/ScreenshotFrame';
 
-const FEATURES = [
-  {
-    label: 'Branded booking portal',
-    desc: 'Every guest gets a dedicated portal with their booking details, vehicle guide, and pickup instructions.',
-  },
-  {
-    label: 'Pickup and return instructions',
-    desc: 'Guests know exactly what to bring, where to go, and what to expect — before they arrive.',
-  },
-  {
-    label: 'Vehicle-specific guides',
-    desc: "How to use the van, key features, tips — specific to their vehicle, attached to their booking.",
-  },
-  {
-    label: 'Automated reminders',
-    desc: 'Guests receive timely reminders before pickup and return so nothing is forgotten on either side.',
-  },
-];
-
 export default function GuestExperienceMomentSection() {
+  const t = useTranslations('homeMid');
+  const features = [
+    { label: t('guestFeature0Label'), desc: t('guestFeature0Desc') },
+    { label: t('guestFeature1Label'), desc: t('guestFeature1Desc') },
+    { label: t('guestFeature2Label'), desc: t('guestFeature2Desc') },
+    { label: t('guestFeature3Label'), desc: t('guestFeature3Desc') },
+  ];
+
   return (
     <section id="guest-experience-moment" className="py-16 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -31,22 +21,22 @@ export default function GuestExperienceMomentSection() {
               className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
               style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)' }}
             >
-              Guest Experience
+              {t('guestBadge')}
             </div>
             <h2
               className="text-[28px] sm:text-[36px] font-bold tracking-tight leading-tight mb-4"
               style={{ color: 'var(--on-light-primary)' }}
             >
-              Informed guests. Smoother handovers. Fewer calls.
+              {t('guestHeadline')}
             </h2>
             <p
               className="text-[16px] leading-relaxed mb-8"
               style={{ color: 'var(--on-light-secondary)' }}
             >
-              A branded guest portal for every booking — pickup instructions, vehicle guide, return requirements. Guests arrive prepared. Your team spends less time explaining and more time running the operation.
+              {t('guestBody')}
             </p>
             <div className="space-y-5">
-              {FEATURES.map((f) => (
+              {features.map((f) => (
                 <div key={f.label} className="flex gap-3">
                   <div
                     className="mt-0.5 w-5 h-5 rounded flex-shrink-0 flex items-center justify-center"
@@ -69,7 +59,7 @@ export default function GuestExperienceMomentSection() {
                 className="inline-flex items-center gap-1.5 text-[14px] font-semibold"
                 style={{ color: 'var(--blue-brand)' }}
               >
-                Learn more about Guest Experience
+                {t('guestLink')}
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>

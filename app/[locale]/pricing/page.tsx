@@ -1,5 +1,6 @@
 import {getTranslations} from 'next-intl/server';
 import Image from 'next/image';
+import {Link} from '@/navigation';
 import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
@@ -452,6 +453,9 @@ export default async function PricingPage() {
             <p className="mt-6 text-[13px] text-center" style={{color: 'var(--on-light-muted)'}}>
               {t('plansFootnote')}
             </p>
+            <p className="mt-2 text-[13px] text-center font-medium" style={{color: 'var(--on-light-secondary)'}}>
+              {t('earlyAccessNote')}
+            </p>
 
           </div>
         </section>
@@ -729,15 +733,15 @@ export default async function PricingPage() {
               </p>
 
               <div className="flex flex-wrap justify-center gap-4 mb-6">
-                <a
-                  href="mailto:info@camperflow.io"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
                 >
                   {t('bookDemo')}
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                     <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
-                </a>
+                </Link>
                 <a
                   href="#plans"
                   className="inline-flex items-center px-8 py-4 rounded-xl text-[15px] font-semibold border transition-colors"

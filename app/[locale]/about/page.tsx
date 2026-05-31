@@ -1,4 +1,5 @@
 import {getTranslations} from 'next-intl/server';
+import {Link} from '@/navigation';
 import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
@@ -122,15 +123,15 @@ export default async function AboutPage() {
               </p>
 
               <div className="flex flex-wrap gap-3">
-                <a
-                  href="mailto:info@camperflow.io"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
                 >
                   {t('heroCta')}
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                     <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
-                </a>
+                </Link>
                 <a
                   href="#story"
                   className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
@@ -450,15 +451,15 @@ export default async function AboutPage() {
               </p>
 
               <div className="flex flex-wrap justify-center gap-3 mb-5">
-                <a
-                  href="mailto:info@camperflow.io"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
                 >
                   {t('ctaPrimary')}
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                     <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
-                </a>
+                </Link>
                 <a
                   href="/pricing"
                   className="inline-flex items-center px-7 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"

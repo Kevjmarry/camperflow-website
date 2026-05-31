@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import {getTranslations} from 'next-intl/server';
+import {Link} from '@/navigation';
 import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
@@ -155,6 +156,36 @@ export default async function FeaturesPage() {
         },
       ],
     },
+    {
+      badge: t('group4Badge'),
+      headline: t('group4Headline'),
+      cols: 2 as const,
+      caps: [
+        {
+          title: t('cap10Title'),
+          desc: t('cap10Desc'),
+          icon: (
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M9 2.5l1.5 3 3.3.5-2.4 2.3.5 3.3L9 10l-2.9 1.6.5-3.3L4.2 6l3.3-.5L9 2.5z" stroke="#2563eb" strokeWidth="1.4" strokeLinejoin="round" />
+              <path d="M11.5 14.5l1.3 1.3 2.7-2.7" stroke="#2563eb" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" opacity=".65" />
+            </svg>
+          ),
+        },
+        {
+          title: t('cap11Title'),
+          desc: t('cap11Desc'),
+          icon: (
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <rect x="2" y="3" width="14" height="12" rx="2" stroke="#2563eb" strokeWidth="1.5" />
+              <path d="M2 7h14" stroke="#2563eb" strokeWidth="1.5" />
+              <path d="M6 2v2M12 2v2" stroke="#2563eb" strokeWidth="1.5" strokeLinecap="round" />
+              <rect x="9.5" y="9.5" width="4" height="3" rx=".5" fill="rgba(37,99,235,0.12)" stroke="#2563eb" strokeWidth="1" opacity=".7" />
+              <path d="M5 10.5h2M5 13h1.5" stroke="#2563eb" strokeWidth="1.1" strokeLinecap="round" opacity=".5" />
+            </svg>
+          ),
+        },
+      ],
+    },
   ];
 
   const evidenceItems = [
@@ -226,15 +257,15 @@ export default async function FeaturesPage() {
               </p>
 
               <div className="flex flex-wrap gap-3 mb-6">
-                <a
-                  href="mailto:info@camperflow.io"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
                 >
                   {t('heroCta')}
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                     <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
-                </a>
+                </Link>
                 <a
                   href="#capabilities"
                   className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"

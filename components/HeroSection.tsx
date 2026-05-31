@@ -1,7 +1,9 @@
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import ScreenshotFrame from '@/components/ScreenshotFrame';
 
 export default function HeroSection() {
+  const t = useTranslations('hero');
   return (
     <section className="pt-20 pb-0 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -101,7 +103,7 @@ export default function HeroSection() {
 
           <div className="flex flex-wrap gap-3 mb-6">
             <a
-              href="mailto:info@camperflow.io"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
               Book a demo
@@ -119,7 +121,7 @@ export default function HeroSection() {
           </div>
 
           <p className="text-[13px]" style={{ color: 'var(--on-light-muted)' }}>
-            No need to replace your booking system · Works on any device
+            {t('bookingNote')}
           </p>
         </div>
 

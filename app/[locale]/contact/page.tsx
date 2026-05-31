@@ -3,17 +3,7 @@ import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
-
-const EMAIL = 'info@camperflow.io';
-
-const MAILTO_DEMO =
-  'mailto:' + EMAIL +
-  '?subject=' + encodeURIComponent('CamperFlow walkthrough') +
-  '&body=' + encodeURIComponent('Hi,\n\nPlease show me CamperFlow in action.\n\nFleet size: \nCurrent setup: \nMain question: ');
-
-const MAILTO_QUESTION =
-  'mailto:' + EMAIL +
-  '?subject=' + encodeURIComponent('CamperFlow question');
+import DemoRequestForm from '@/components/DemoRequestForm';
 
 export default async function ContactPage() {
   const t = await getTranslations('contactPage');
@@ -73,16 +63,16 @@ export default async function ContactPage() {
 
               <div className="flex flex-wrap gap-3 mb-5">
                 <a
-                  href={MAILTO_DEMO}
+                  href="#form"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
                 >
                   {t('heroCta')}
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
-                    <path d="M2 4l6 5 6-5M2 4h12v9H2V4z" />
+                    <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
                 </a>
                 <a
-                  href="#options"
+                  href="#next"
                   className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
                   style={{borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)'}}
                 >
@@ -98,8 +88,8 @@ export default async function ContactPage() {
           </div>
         </section>
 
-        {/* ── 2. Contact Options ─────────────────────────────────────── */}
-        <section id="options" className="py-16 lg:py-24">
+        {/* ── 2. Contact Form ────────────────────────────────────────── */}
+        <section id="form" className="py-16 lg:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <div data-reveal="" className="max-w-2xl mb-8">
@@ -114,100 +104,19 @@ export default async function ContactPage() {
                 {t('optionsBadge')}
               </div>
               <h2
-                className="text-[24px] sm:text-[30px] font-bold tracking-tight leading-tight"
+                className="text-[24px] sm:text-[30px] font-bold tracking-tight leading-tight mb-3"
                 style={{color: 'var(--on-light-primary)'}}
               >
                 {t('optionsHeadline')}
               </h2>
+              <p className="text-[15px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
+                {t('optionsReply')}
+              </p>
             </div>
 
-            <div className="grid sm:grid-cols-2 gap-4 max-w-3xl">
-
-              {/* Option 1: Book a walkthrough */}
-              <div
-                data-reveal=""
-                data-reveal-delay="1"
-                className="rounded-2xl border p-6 flex flex-col"
-                style={{
-                  borderColor: 'var(--border-blue-light)',
-                  backgroundColor: 'var(--surface-white)',
-                  boxShadow: '0 2px 12px rgba(15,23,42,0.06)',
-                }}
-              >
-                <div
-                  className="w-10 h-10 rounded-xl flex items-center justify-center mb-4"
-                  style={{backgroundColor: 'rgba(37,99,235,0.08)'}}
-                >
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <rect x="2" y="5" width="16" height="12" rx="2" stroke="#2563eb" strokeWidth="1.5" />
-                    <path d="M2 9l8 5 8-5" stroke="#2563eb" strokeWidth="1.4" strokeOpacity=".6" />
-                    <path d="M7 2v3M13 2v3" stroke="#2563eb" strokeWidth="1.4" strokeLinecap="round" />
-                  </svg>
-                </div>
-                <div className="text-[15px] font-semibold mb-2" style={{color: 'var(--on-light-primary)'}}>
-                  {t('option0Title')}
-                </div>
-                <p className="text-[13px] leading-relaxed mb-5 flex-1" style={{color: 'var(--on-light-muted)'}}>
-                  {t('option0Desc')}
-                </p>
-                <a
-                  href={MAILTO_DEMO}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-[14px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors self-start"
-                >
-                  {t('option0Cta')}
-                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
-                    <path d="M3 8h10M8 3l5 5-5 5" />
-                  </svg>
-                </a>
-                <p className="mt-3 text-[12px]" style={{color: 'var(--on-light-muted)'}}>
-                  {t('option0Note')}
-                </p>
-              </div>
-
-              {/* Option 2: Ask a question */}
-              <div
-                data-reveal=""
-                data-reveal-delay="2"
-                className="rounded-2xl border p-6 flex flex-col"
-                style={{
-                  borderColor: 'var(--border-light)',
-                  backgroundColor: 'var(--surface-white)',
-                  boxShadow: '0 2px 12px rgba(15,23,42,0.04)',
-                }}
-              >
-                <div
-                  className="w-10 h-10 rounded-xl flex items-center justify-center mb-4"
-                  style={{backgroundColor: 'rgba(37,99,235,0.06)'}}
-                >
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <circle cx="10" cy="10" r="7.5" stroke="#2563eb" strokeWidth="1.5" />
-                    <path d="M7.8 8c0-1.2 1-2.2 2.2-2.2s2.2 1 2.2 2.2c0 1.4-1.5 1.8-2.2 2.8" stroke="#2563eb" strokeWidth="1.5" strokeLinecap="round" />
-                    <circle cx="10" cy="14.5" r=".9" fill="#2563eb" />
-                  </svg>
-                </div>
-                <div className="text-[15px] font-semibold mb-2" style={{color: 'var(--on-light-primary)'}}>
-                  {t('option1Title')}
-                </div>
-                <p className="text-[13px] leading-relaxed mb-5 flex-1" style={{color: 'var(--on-light-muted)'}}>
-                  {t('option1Desc')}
-                </p>
-                <a
-                  href={MAILTO_QUESTION}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-[14px] font-semibold border transition-colors self-start"
-                  style={{borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)'}}
-                >
-                  {t('option1Cta')}
-                </a>
-                <p className="mt-3 text-[12px] font-mono" style={{color: 'var(--on-light-muted)'}}>
-                  {t('option1Email')}
-                </p>
-              </div>
-
+            <div data-reveal="" className="max-w-xl">
+              <DemoRequestForm />
             </div>
-
-            <p className="mt-5 text-[13px]" style={{color: 'var(--on-light-muted)'}}>
-              {t('optionsReply')}
-            </p>
 
           </div>
         </section>

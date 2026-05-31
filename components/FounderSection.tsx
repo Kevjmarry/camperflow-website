@@ -1,4 +1,7 @@
+import { useTranslations } from 'next-intl';
+
 export default function FounderSection() {
+  const t = useTranslations('founder');
   return (
     <section
       id="founder"
@@ -18,10 +21,22 @@ export default function FounderSection() {
         >
 
           <div
-            className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-8 border"
+            className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-6 border"
             style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)' }}
           >
             Built from inside the industry
+          </div>
+
+          <div
+            className="mb-8 px-4 py-3 rounded-xl border"
+            style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)' }}
+          >
+            <p className="text-[14px] font-semibold" style={{ color: 'var(--on-light-primary)' }}>
+              {t('proof')}
+            </p>
+            <p className="text-[13px] mt-1 leading-relaxed" style={{ color: 'var(--on-light-secondary)' }}>
+              {t('proofSupporting')}
+            </p>
           </div>
 
           <h2

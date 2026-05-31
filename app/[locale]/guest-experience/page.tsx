@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import {getTranslations} from 'next-intl/server';
+import {Link} from '@/navigation';
 import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
@@ -89,15 +90,15 @@ export default async function GuestExperiencePage() {
               </p>
 
               <div className="flex flex-wrap gap-3 mb-6">
-                <a
-                  href="mailto:info@camperflow.io"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
                 >
                   {t('heroCta')}
                   <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                     <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
-                </a>
+                </Link>
                 <a
                   href="#what-guests-receive"
                   className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
@@ -508,6 +509,91 @@ export default async function GuestExperiencePage() {
           </div>
         </section>
 
+        {/* ── 5.5. Review Funnel ────────────────────────────────────── */}
+        <section className="py-16 lg:py-24">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div data-reveal="" className="max-w-2xl mb-8">
+              <div
+                className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
+                style={{
+                  backgroundColor: 'var(--surface-blue-pale)',
+                  borderColor: 'var(--border-blue-light)',
+                  color: 'var(--blue-brand)',
+                }}
+              >
+                {t('reviewBadge')}
+              </div>
+              <h2
+                className="text-[28px] sm:text-[36px] font-bold tracking-tight leading-tight mb-4"
+                style={{color: 'var(--on-light-primary)'}}
+              >
+                {t('reviewHeadline')}
+              </h2>
+              <p className="text-[17px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
+                {t('reviewBody')}
+              </p>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-5">
+              <div
+                data-reveal=""
+                data-reveal-delay="1"
+                className="rounded-2xl border p-6"
+                style={{
+                  borderColor: 'var(--border-light)',
+                  backgroundColor: 'var(--surface-white)',
+                  boxShadow: '0 2px 12px rgba(15,23,42,0.04)',
+                }}
+              >
+                <div
+                  className="w-9 h-9 rounded-xl flex items-center justify-center mb-4"
+                  style={{backgroundColor: 'rgba(37,99,235,0.08)'}}
+                >
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path d="M9 2.5l1.5 3 3.3.5-2.4 2.3.5 3.3L9 10l-2.9 1.6.5-3.3L4.2 6l3.3-.5L9 2.5z" stroke="#2563eb" strokeWidth="1.4" strokeLinejoin="round" />
+                    <path d="M11.5 14.5l1.3 1.3 2.7-2.7" stroke="#2563eb" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" opacity=".65" />
+                  </svg>
+                </div>
+                <div className="text-[15px] font-semibold mb-2" style={{color: 'var(--on-light-primary)'}}>
+                  {t('review0Title')}
+                </div>
+                <div className="text-[13px] leading-relaxed" style={{color: 'var(--on-light-muted)'}}>
+                  {t('review0Desc')}
+                </div>
+              </div>
+
+              <div
+                data-reveal=""
+                data-reveal-delay="2"
+                className="rounded-2xl border p-6"
+                style={{
+                  borderColor: 'var(--border-light)',
+                  backgroundColor: 'var(--surface-white)',
+                  boxShadow: '0 2px 12px rgba(15,23,42,0.04)',
+                }}
+              >
+                <div
+                  className="w-9 h-9 rounded-xl flex items-center justify-center mb-4"
+                  style={{backgroundColor: 'rgba(37,99,235,0.08)'}}
+                >
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path d="M9 2L3.5 4.5v5.5c0 3.5 2.5 5.5 5.5 6 3-.5 5.5-2.5 5.5-6V4.5L9 2z" stroke="#2563eb" strokeWidth="1.4" strokeLinejoin="round" />
+                    <path d="M9 7v3M9 12v.2" stroke="#2563eb" strokeWidth="1.5" strokeLinecap="round" />
+                  </svg>
+                </div>
+                <div className="text-[15px] font-semibold mb-2" style={{color: 'var(--on-light-primary)'}}>
+                  {t('review1Title')}
+                </div>
+                <div className="text-[13px] leading-relaxed" style={{color: 'var(--on-light-muted)'}}>
+                  {t('review1Desc')}
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
         {/* ── 6. Outcome Cards ──────────────────────────────────────── */}
         <section className="py-14 lg:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -618,15 +704,15 @@ export default async function GuestExperiencePage() {
                 {t('finalCtaBody')}
               </p>
 
-              <a
-                href="mailto:info@camperflow.io"
+              <Link
+                href="/contact"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[16px] font-semibold text-white transition-colors mb-6 bg-[#2563eb] hover:bg-[#1d4ed8]"
               >
                 {t('heroCta')}
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>
-              </a>
+              </Link>
 
               <p className="text-[13px]" style={{color: 'var(--on-light-muted)'}}>
                 {t('finalCtaNote')}

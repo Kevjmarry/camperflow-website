@@ -7,7 +7,7 @@ const FEATURES = [
   },
   {
     title: 'Multilingual guest info',
-    body: 'The guest portal serves content in the guest\'s language. Need another language? Contact us.',
+    body: 'The guest portal serves content in the guest\'s language — available in English, German, Slovak, Polish, and Czech.',
   },
   {
     title: 'Return instructions and responsibilities',
