@@ -186,6 +186,45 @@ export default async function FeaturesPage() {
         },
       ],
     },
+    {
+      badge: t('group5Badge'),
+      headline: t('group5Headline'),
+      cols: 3 as const,
+      caps: [
+        {
+          title: t('cap12Title'),
+          desc: t('cap12Desc'),
+          icon: (
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <rect x="2" y="2" width="10" height="13" rx="1.5" stroke="#2563eb" strokeWidth="1.4" />
+              <path d="M4.5 6.5h5M4.5 9h5M4.5 11.5h3" stroke="#2563eb" strokeWidth="1.1" strokeLinecap="round" opacity=".5" />
+              <path d="M14 2l.6 1.8 1.8.6-1.8.6L14 7l-.6-1.8L11.6 4.4l1.8-.6L14 2z" fill="#2563eb" />
+            </svg>
+          ),
+        },
+        {
+          title: t('cap13Title'),
+          desc: t('cap13Desc'),
+          icon: (
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <circle cx="9" cy="9" r="6.5" stroke="#2563eb" strokeWidth="1.4" />
+              <path d="M9 2.5c-2 1.5-2 11 0 13M9 2.5c2 1.5 2 11 0 13" stroke="#2563eb" strokeWidth="1.2" strokeLinecap="round" opacity=".55" />
+              <path d="M2.5 9h13" stroke="#2563eb" strokeWidth="1.2" strokeLinecap="round" opacity=".55" />
+              <path d="M3.5 6h11M3.5 12h11" stroke="#2563eb" strokeWidth="1" strokeLinecap="round" opacity=".35" />
+            </svg>
+          ),
+        },
+        {
+          title: t('cap14Title'),
+          desc: t('cap14Desc'),
+          icon: (
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M10 2L4 10.5h5L7.5 16l6.5-8.5H9L10 2z" stroke="#2563eb" strokeWidth="1.5" strokeLinejoin="round" />
+            </svg>
+          ),
+        },
+      ],
+    },
   ];
 
   const evidenceItems = [
