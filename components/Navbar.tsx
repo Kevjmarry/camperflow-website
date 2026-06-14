@@ -1,12 +1,20 @@
 'use client';
 
-import {useState} from 'react';
+import {useState, useTransition, useRef, useEffect} from 'react';
 import Image from 'next/image';
 import {useTranslations} from 'next-intl';
 import {useLocale} from 'next-intl';
 import {usePathname, useRouter} from '@/navigation';
 import {Link} from '@/navigation';
 import {routing} from '@/i18n/routing';
+
+const localeNames: Record<string, string> = {
+  en: 'English',
+  de: 'Deutsch',
+  sk: 'Slovenčina',
+  pl: 'Polski',
+  cs: 'Čeština',
+};
 
 const productPages = [
   {key: 'features', href: '/features'},
@@ -29,10 +37,28 @@ export default function Navbar() {
   const router = useRouter();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [productOpen, setProductOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
+  const [isPending, startTransition] = useTransition();
+  const langRef = useRef<HTMLDivElement>(null);
 
   function switchLocale(next: string) {
-    router.replace(pathname, {locale: next});
+    if (next === locale) return;
+    setLangOpen(false);
+    startTransition(() => {
+      router.replace(pathname, {locale: next});
+    });
   }
+
+  useEffect(() => {
+    if (!langOpen) return;
+    function handle(e: MouseEvent) {
+      if (langRef.current && !langRef.current.contains(e.target as Node)) {
+        setLangOpen(false);
+      }
+    }
+    document.addEventListener('mousedown', handle);
+    return () => document.removeEventListener('mousedown', handle);
+  }, [langOpen]);
 
   return (
     <header
@@ -153,22 +179,86 @@ export default function Navbar() {
 
           {/* Right: language switcher + CTA */}
           <div className="flex items-center gap-3">
-            <div className="hidden sm:flex items-center gap-0.5">
-              {routing.locales.map((loc) => (
-                <button
-                  key={loc}
-                  onClick={() => switchLocale(loc)}
-                  disabled={loc === locale}
-                  className="px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider rounded transition-colors"
+            <div ref={langRef} className="hidden sm:block" style={{position: 'relative'}}>
+              <button
+                onClick={() => setLangOpen((v) => !v)}
+                disabled={isPending}
+                style={{
+                  padding: '3px 8px',
+                  borderRadius: '6px',
+                  border: '1px solid',
+                  borderColor: langOpen ? '#2563eb' : 'rgba(14,30,54,0.15)',
+                  background: langOpen ? 'rgba(37,99,235,0.08)' : 'transparent',
+                  color: langOpen ? '#2563eb' : '#64748b',
+                  fontSize: '12px',
+                  fontWeight: 600,
+                  cursor: isPending ? 'default' : 'pointer',
+                  letterSpacing: '0.05em',
+                  textTransform: 'uppercase',
+                  opacity: isPending ? 0.6 : 1,
+                  lineHeight: '1.4',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                }}
+              >
+                {locale}
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style={{flexShrink: 0}}>
+                  <path
+                    d={langOpen ? 'M2 7l3-4 3 4' : 'M2 3l3 4 3-4'}
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+              {langOpen && (
+                <div
                   style={{
-                    color: loc === locale ? '#0f172a' : '#64748b',
-                    backgroundColor: loc === locale ? 'rgba(0,0,0,0.06)' : 'transparent',
-                    cursor: loc === locale ? 'default' : 'pointer',
+                    position: 'absolute',
+                    right: 0,
+                    top: 'calc(100% + 4px)',
+                    background: 'rgba(255,255,255,0.97)',
+                    border: '1px solid rgba(14,30,54,0.09)',
+                    borderRadius: '8px',
+                    boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
+                    backdropFilter: 'blur(12px)',
+                    WebkitBackdropFilter: 'blur(12px)',
+                    zIndex: 50,
+                    minWidth: '140px',
+                    padding: '4px',
                   }}
                 >
-                  {loc}
-                </button>
-              ))}
+                  {routing.locales.map((loc) => (
+                    <button
+                      key={loc}
+                      onClick={() => switchLocale(loc)}
+                      disabled={isPending}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: '8px',
+                        width: '100%',
+                        padding: '6px 8px',
+                        borderRadius: '4px',
+                        border: 'none',
+                        background: locale === loc ? 'rgba(37,99,235,0.08)' : 'transparent',
+                        color: locale === loc ? '#2563eb' : '#0f172a',
+                        fontSize: '13px',
+                        fontWeight: locale === loc ? 600 : 400,
+                        cursor: locale === loc ? 'default' : 'pointer',
+                        textAlign: 'left',
+                      }}
+                    >
+                      <span style={{fontSize: '11px', fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#64748b', minWidth: '22px'}}>
+                        {loc}
+                      </span>
+                      {localeNames[loc]}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
 
             <Link
@@ -255,21 +345,82 @@ export default function Navbar() {
           </div>
 
           <div className="pt-3 mt-2 border-t flex items-center justify-between" style={{borderColor: 'rgba(14,30,54,0.08)'}}>
-            <div className="flex gap-1">
-              {routing.locales.map((loc) => (
-                <button
-                  key={loc}
-                  onClick={() => switchLocale(loc)}
-                  disabled={loc === locale}
-                  className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider rounded"
+            <div style={{position: 'relative'}}>
+              <button
+                onClick={() => setLangOpen((v) => !v)}
+                disabled={isPending}
+                style={{
+                  padding: '3px 8px',
+                  borderRadius: '6px',
+                  border: '1px solid',
+                  borderColor: langOpen ? '#2563eb' : 'rgba(14,30,54,0.15)',
+                  background: langOpen ? 'rgba(37,99,235,0.08)' : 'transparent',
+                  color: langOpen ? '#2563eb' : '#64748b',
+                  fontSize: '12px',
+                  fontWeight: 600,
+                  cursor: isPending ? 'default' : 'pointer',
+                  letterSpacing: '0.05em',
+                  textTransform: 'uppercase',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                }}
+              >
+                {locale}
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style={{flexShrink: 0}}>
+                  <path
+                    d={langOpen ? 'M2 7l3-4 3 4' : 'M2 3l3 4 3-4'}
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+              {langOpen && (
+                <div
                   style={{
-                    color: loc === locale ? '#0f172a' : '#64748b',
-                    backgroundColor: loc === locale ? 'rgba(0,0,0,0.06)' : 'transparent',
+                    position: 'absolute',
+                    left: 0,
+                    bottom: 'calc(100% + 4px)',
+                    background: 'rgba(255,255,255,0.97)',
+                    border: '1px solid rgba(14,30,54,0.09)',
+                    borderRadius: '8px',
+                    boxShadow: '0 4px 12px rgba(0,0,0,0.08)',
+                    zIndex: 50,
+                    minWidth: '140px',
+                    padding: '4px',
                   }}
                 >
-                  {loc}
-                </button>
-              ))}
+                  {routing.locales.map((loc) => (
+                    <button
+                      key={loc}
+                      onClick={() => { switchLocale(loc); setMobileOpen(false); }}
+                      disabled={isPending}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: '8px',
+                        width: '100%',
+                        padding: '6px 8px',
+                        borderRadius: '4px',
+                        border: 'none',
+                        background: locale === loc ? 'rgba(37,99,235,0.08)' : 'transparent',
+                        color: locale === loc ? '#2563eb' : '#0f172a',
+                        fontSize: '13px',
+                        fontWeight: locale === loc ? 600 : 400,
+                        cursor: locale === loc ? 'default' : 'pointer',
+                        textAlign: 'left',
+                      }}
+                    >
+                      <span style={{fontSize: '11px', fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#64748b', minWidth: '22px'}}>
+                        {loc}
+                      </span>
+                      {localeNames[loc]}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
             <Link
               href="/contact"
