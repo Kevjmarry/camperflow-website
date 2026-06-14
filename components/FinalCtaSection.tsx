@@ -1,4 +1,7 @@
+import { useTranslations } from 'next-intl';
+
 export default function FinalCtaSection() {
+  const t = useTranslations('cta');
   return (
     <section className="py-14 lg:py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -17,21 +20,21 @@ export default function FinalCtaSection() {
             className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-6 border"
             style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)' }}
           >
-            Ready to get started?
+            {t('homeBadge')}
           </div>
 
           <h2
             className="text-[28px] sm:text-[40px] font-bold tracking-tight leading-tight mb-4 max-w-2xl mx-auto"
             style={{ color: 'var(--on-light-primary)' }}
           >
-            Run a tighter operation. Starting now.
+            {t('homeHeadline')}
           </h2>
 
           <p
             className="text-[17px] leading-relaxed mb-10 max-w-xl mx-auto"
             style={{ color: 'var(--on-light-secondary)' }}
           >
-            See CamperFlow working with your fleet, your team, your workflow. No need to replace your existing booking system.
+            {t('homeBody')}
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 mb-6">
@@ -39,7 +42,7 @@ export default function FinalCtaSection() {
               href="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
-              Book a demo
+              {t('button')}
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                 <path d="M3 8h10M8 3l5 5-5 5" />
               </svg>
@@ -49,12 +52,12 @@ export default function FinalCtaSection() {
               className="inline-flex items-center px-8 py-4 rounded-xl text-[15px] font-semibold border transition-colors"
               style={{ borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)' }}
             >
-              View pricing
+              {t('viewPricing')}
             </a>
           </div>
 
           <p className="text-[13px]" style={{ color: 'var(--on-light-muted)' }}>
-            Works on any device · No long-term contract
+            {t('homeNote')}
           </p>
         </div>
       </div>

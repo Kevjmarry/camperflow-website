@@ -140,7 +140,7 @@ export default async function OperationsPage() {
               >
                 <div className="sc-callout" style={{top: '17%', right: '3.5%'}}>
                   <div className="sc-dot sc-dot--pulse" />
-                  <span className="sc-label">Time until pickup</span>
+                  <span className="sc-label">{t('heroCallout')}</span>
                 </div>
               </ScreenshotFrame>
             </div>
@@ -224,11 +224,11 @@ export default async function OperationsPage() {
                   />
                   <div className="sc-callout" style={{top: '12%', left: '4%'}}>
                     <div className="sc-dot" />
-                    <span className="sc-label">Vehicle readiness</span>
+                    <span className="sc-label">{t('dashboardCallout0')}</span>
                   </div>
                   <div className="sc-callout" style={{top: '28%', right: '4%'}}>
                     <div className="sc-dot sc-dot--pulse" />
-                    <span className="sc-label">Pickup in 2h</span>
+                    <span className="sc-label">{t('dashboardCallout1')}</span>
                   </div>
                 </div>
               </div>
@@ -385,7 +385,7 @@ export default async function OperationsPage() {
                   />
                   <div className="sc-callout" style={{bottom: '18%', left: '4%'}}>
                     <div className="sc-dot sc-dot--pulse" />
-                    <span className="sc-label">Sent automatically</span>
+                    <span className="sc-label">{t('remindersCallout')}</span>
                   </div>
                 </div>
                 <div
@@ -481,7 +481,7 @@ export default async function OperationsPage() {
                   />
                   <div className="sc-callout" style={{top: '18%', right: '4%'}}>
                     <div className="sc-dot sc-dot--danger" />
-                    <span className="sc-label">Action needed</span>
+                    <span className="sc-label">{t('readinessCallout')}</span>
                   </div>
                 </div>
                 <div

@@ -24,7 +24,7 @@ export default function FounderSection() {
             className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-6 border"
             style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)' }}
           >
-            Built from inside the industry
+            {t('homeBadge')}
           </div>
 
           <div
@@ -43,7 +43,7 @@ export default function FounderSection() {
             className="text-[28px] sm:text-[36px] font-bold tracking-tight leading-tight mb-10"
             style={{ color: 'var(--on-light-primary)' }}
           >
-            Built by a commercial pilot who also runs a rental company.
+            {t('homeHeadline')}
           </h2>
 
           <div
@@ -51,32 +51,25 @@ export default function FounderSection() {
             style={{ borderColor: 'var(--blue-brand)' }}
           >
             <p className="text-[17px] leading-relaxed" style={{ color: 'var(--on-light-secondary)' }}>
-              Aviation runs on checklists, readiness states, documented handovers, and accountability at every step — not because pilots are forgetful, but because the cost of a missed step is too high to leave to memory. That discipline exists because it was engineered in. It doesn&apos;t happen by accident.
+              {t('homeBody1')}
             </p>
             <p className="text-[17px] leading-relaxed" style={{ color: 'var(--on-light-secondary)' }}>
-              Running Epic Vans, I kept hitting the same wall: the booking system handled reservations, and nothing handled the rest. Vehicle readiness, compliance tracking, staff checklists, guest handovers, photo documentation — it all fell back on whoever knew the most that day. That&apos;s not a process. That&apos;s a liability.
+              {t('homeBody2')}
             </p>
             <p className="text-[17px] leading-relaxed" style={{ color: 'var(--on-light-secondary)' }}>
-              CamperFlow is what I built to close that gap — applying the same operational thinking I use in aviation to a rental context: repeatable processes, clear readiness states, documented handovers, and no step left to memory. Built for this industry specifically, while still actively running a rental company in it.
+              {t('homeBody3')}
             </p>
           </div>
 
           {/* Aviation influence tags */}
           <div className="flex flex-wrap gap-2 mb-10">
-            {[
-              'Checklist discipline',
-              'Readiness states',
-              'Documented handovers',
-              'Staff accountability',
-              'Repeatable processes',
-              'Reducing human error',
-            ].map((tag) => (
+            {[0, 1, 2, 3, 4, 5].map((i) => (
               <span
-                key={tag}
+                key={i}
                 className="px-3 py-1 rounded-full text-[12px] font-medium border"
                 style={{ backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)' }}
               >
-                {tag}
+                {t(`tag${i}`)}
               </span>
             ))}
           </div>
@@ -90,10 +83,10 @@ export default function FounderSection() {
             </div>
             <div>
               <div className="text-[15px] font-semibold" style={{ color: 'var(--on-light-primary)' }}>
-                Kevin Marry
+                {t('name')}
               </div>
               <div className="text-[13px]" style={{ color: 'var(--on-light-muted)' }}>
-                Founder, CamperFlow — commercial pilot and active operator of Epic Vans
+                {t('homeRole')}
               </div>
             </div>
           </div>

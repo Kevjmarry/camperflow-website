@@ -1,20 +1,11 @@
-const BEFORE = [
-  { icon: '📋', label: 'Vehicle readiness tracked in a spreadsheet — or someone\'s head' },
-  { icon: '💬', label: 'Staff coordination by WhatsApp message and guesswork' },
-  { icon: '📸', label: 'No photo evidence when a guest disputes damage' },
-  { icon: '📅', label: 'Compliance deadlines missed because no one was tracking them' },
-  { icon: '🚐', label: 'Guests arrive at pickup with no idea what to expect' },
-];
+import { useTranslations } from 'next-intl';
 
-const AFTER = [
-  { label: 'Live fleet status — every vehicle\'s readiness at a glance' },
-  { label: 'Structured workflows guiding every staff member, every shift' },
-  { label: 'Photo-documented condition at pickup and return' },
-  { label: 'Compliance alerts before deadlines are missed' },
-  { label: 'Guests arrive informed — portal, instructions, return info sent ahead' },
-];
+const BEFORE_ICONS = ['📋', '💬', '📸', '📅', '🚐'];
 
 export default function ProblemSection() {
+  const t = useTranslations('problem');
+  const BEFORE = BEFORE_ICONS.map((icon, i) => ({ icon, label: t(`before${i}`) }));
+  const AFTER = [0, 1, 2, 3, 4].map((i) => ({ label: t(`after${i}`) }));
   return (
     <section
       id="problem"
@@ -27,16 +18,16 @@ export default function ProblemSection() {
             className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
             style={{ backgroundColor: 'var(--surface-white)', borderColor: 'var(--border-light)', color: 'var(--on-light-muted)' }}
           >
-            The Problem
+            {t('homeBadge')}
           </div>
           <h2
             className="text-[30px] sm:text-[38px] font-bold tracking-tight leading-tight mb-4"
             style={{ color: 'var(--on-light-primary)' }}
           >
-            A booking confirmed is just the start. What happens after is where most operations break down.
+            {t('homeHeadline')}
           </h2>
           <p className="text-[17px] leading-relaxed" style={{ color: 'var(--on-light-secondary)' }}>
-            Most booking systems stop at the reservation. Everything after — vehicle prep, compliance checks, staff coordination, guest handovers, photo evidence — falls to spreadsheets, memory, and whoever happens to know the most on shift. That&apos;s not a system. That&apos;s a liability.
+            {t('homeIntro')}
           </p>
         </div>
 
@@ -57,7 +48,7 @@ export default function ProblemSection() {
                 </svg>
               </div>
               <span className="text-[14px] font-bold uppercase tracking-widest" style={{ color: '#ef4444' }}>
-                Without CamperFlow
+                {t('withoutLabel')}
               </span>
             </div>
             <div className="space-y-3">
@@ -91,7 +82,7 @@ export default function ProblemSection() {
                 </svg>
               </div>
               <span className="text-[14px] font-bold uppercase tracking-widest" style={{ color: '#16a34a' }}>
-                With CamperFlow
+                {t('withLabel')}
               </span>
             </div>
             <div className="space-y-3">

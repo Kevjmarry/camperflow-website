@@ -492,7 +492,7 @@ export default async function GuestExperiencePage() {
                   />
                   <div className="sc-callout" style={{bottom: '18%', left: '4%'}}>
                     <div className="sc-dot sc-dot--pulse" />
-                    <span className="sc-label">Sent automatically</span>
+                    <span className="sc-label">{t('fewerCallsCallout')}</span>
                   </div>
                 </div>
                 <div

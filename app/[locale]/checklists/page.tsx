@@ -150,7 +150,7 @@ export default async function ChecklistsPage() {
               >
                 <div className="sc-callout" style={{top: '18%', right: '3.5%'}}>
                   <div className="sc-dot sc-dot--pulse" />
-                  <span className="sc-label">Pickup checklist</span>
+                  <span className="sc-label">{t('heroCallout')}</span>
                 </div>
               </ScreenshotFrame>
             </div>

@@ -1,7 +1,9 @@
 {
   "common": {
     "siteName": "CamperFlow",
-    "viewFullScreenshot": "Zobacz pełny zrzut ekranu"
+    "viewFullScreenshot": "Zobacz pełny zrzut ekranu",
+    "footerTagline": "Operacyjna warstwa kontrolna dla firm wynajmujących kampery.",
+    "copyright": "© {year} CamperFlow. Wszelkie prawa zastrzeżone."
   },
   "nav": {
     "product": "Produkt",
@@ -12,6 +14,7 @@
     "pricing": "Cennik",
     "faq": "FAQ",
     "about": "O nas",
+    "company": "Firma",
     "contact": "Kontakt",
     "bookDemo": "Zarezerwuj demo"
   },
@@ -22,7 +25,13 @@
     "ctaDemo": "Zarezerwuj demo",
     "ctaHow": "Zobacz, jak to działa",
     "trust": "Stworzone przez Kevina Marry'ego — byłego operatora Epic Vans",
-    "bookingNote": "Działa obok Twojego systemu rezerwacji — lub bez niego. Przyjmuj zapytania i zarządzaj operacjami od pierwszego dnia."
+    "bookingNote": "Działa obok Twojego systemu rezerwacji — lub bez niego. Przyjmuj zapytania i zarządzaj operacjami od pierwszego dnia.",
+    "heroBadge": "Platforma operacyjna do wynajmu kamperów",
+    "heroHeadline": "Twój system rezerwacji przyjmuje rezerwację. CamperFlow prowadzi operacje.",
+    "heroBody": "Warstwa operacyjna stworzona dla wynajmu kamperów i przyczep kempingowych. Wszystko po rezerwacji — gotowość pojazdu, cyfrowe listy kontrolne, śledzenie zgodności i portale dla gości — w jednym miejscu. Stworzone dla tej branży przez aktywnego operatora.",
+    "ctaSecondary": "Zobacz problem, który rozwiązujemy",
+    "mobileCaption": "Mobilne listy kontrolne",
+    "pickupCountdown": "Czas do odbioru"
   },
   "problem": {
     "badge": "Problem",
@@ -35,7 +44,22 @@
     "item2Title": "Ryzyko niezgodności",
     "item2Desc": "Bez ustrukturyzowanego systemu ważne kontrole są pomijane. Warunki gwarancji, sprawność techniczna i wymogi regulacyjne umykają przez szczeliny.",
     "item3Title": "Powolne przekazania",
-    "item3Desc": "Procesy przekazania są ręczne, niespójne i czasochłonne — tworząc tarcia dla gości i presję na personel."
+    "item3Desc": "Procesy przekazania są ręczne, niespójne i czasochłonne — tworząc tarcia dla gości i presję na personel.",
+    "homeBadge": "Problem",
+    "homeHeadline": "Potwierdzona rezerwacja to tylko początek. To, co dzieje się później, decyduje, czy operacja działa.",
+    "homeIntro": "Większość systemów rezerwacji kończy się na rezerwacji. Wszystko, co dzieje się później — przygotowanie pojazdu, kontrole zgodności, koordynacja personelu, przekazania gościom, dokumentacja fotograficzna — pozostaje w arkuszach, pamięci i zależy od tego, kto na zmianie wie najwięcej. To nie jest system. To ryzyko.",
+    "withoutLabel": "Bez CamperFlow",
+    "withLabel": "Z CamperFlow",
+    "before0": "Gotowość pojazdu śledzona w arkuszu — albo tylko w czyjejś głowie",
+    "before1": "Koordynacja personelu przez WhatsApp i domysły",
+    "before2": "Brak dowodów fotograficznych, gdy gość zgłasza spór o szkodę",
+    "before3": "Terminy zgodności są przegapiane, bo nikt ich nie śledził",
+    "before4": "Goście przyjeżdżają na odbiór, nie wiedząc, czego się spodziewać",
+    "after0": "Status floty w czasie rzeczywistym — gotowość każdego pojazdu na pierwszy rzut oka",
+    "after1": "Ustrukturyzowane procesy prowadzące każdego pracownika w każdej zmianie",
+    "after2": "Stan dokumentowany fotograficznie przy odbiorze i zwrocie",
+    "after3": "Alerty zgodności, zanim terminy zostaną przekroczone",
+    "after4": "Goście przyjeżdżają poinformowani — portal, instrukcje i informacje o zwrocie wysłane z wyprzedzeniem"
   },
   "lifecycle": {
     "badge": "Pełny cykl operacyjny",
@@ -87,7 +111,19 @@
     "name": "Kevin Marry",
     "role": "Założyciel, CamperFlow — były operator Epic Vans",
     "proof": "Zbudowane i używane codziennie przez zespół Epic Vans.",
-    "proofSupporting": "Każdy przepływ pracy w CamperFlow powstał, aby rozwiązać prawdziwy problem operacyjny napotkany podczas prowadzenia wypożyczalni samochodów kempingowych."
+    "proofSupporting": "Każdy przepływ pracy w CamperFlow powstał, aby rozwiązać prawdziwy problem operacyjny napotkany podczas prowadzenia wypożyczalni samochodów kempingowych.",
+    "homeBadge": "Stworzone od wewnątrz branży",
+    "homeHeadline": "Stworzone przez pilota liniowego, który prowadzi też firmę wynajmu.",
+    "homeBody1": "Lotnictwo opiera się na listach kontrolnych, stanach gotowości, dokumentowanych przekazaniach i odpowiedzialności na każdym etapie — nie dlatego, że piloci są zapominalscy, ale dlatego, że koszt przeoczonego kroku jest za wysoki, by polegać na pamięci. Ta dyscyplina istnieje, ponieważ została celowo wbudowana. Nie powstaje przez przypadek.",
+    "homeBody2": "Prowadząc Epic Vans, wciąż napotykałem tę samą przeszkodę: system rezerwacji obsługiwał rezerwacje, a wszystkim resztą nie zajmowało się nic. Gotowość pojazdu, śledzenie zgodności, listy kontrolne dla personelu, przekazania gościom, dokumentacja fotograficzna — wszystko zależało od tego, kto danego dnia wiedział najwięcej. To nie jest proces. To ryzyko.",
+    "homeBody3": "CamperFlow to to, co stworzyłem, aby zamknąć tę przepaść — stosując to samo myślenie operacyjne, które wykorzystuję w lotnictwie, do kontekstu wynajmu: powtarzalne procesy, jasne stany gotowości, dokumentowane przekazania i żaden krok niepozostawiony pamięci. Stworzone specjalnie dla tej branży, przy jednoczesnym aktywnym prowadzeniu w niej firmy wynajmu.",
+    "tag0": "Dyscyplina list kontrolnych",
+    "tag1": "Stany gotowości",
+    "tag2": "Dokumentowane przekazania",
+    "tag3": "Odpowiedzialność personelu",
+    "tag4": "Powtarzalne procesy",
+    "tag5": "Redukcja błędów ludzkich",
+    "homeRole": "Założyciel, CamperFlow — pilot liniowy i aktywny operator Epic Vans"
   },
   "pricing": {
     "badge": "Cennik",
@@ -172,7 +208,12 @@
     "finalCtaBadge": "Zarezerwuj demo",
     "finalCtaHeadline": "Centrum dowodzenia, którego Twoja operacja potrzebuje.",
     "finalCtaBody": "Zarezerwuj 30-minutowe demo. Przejdziemy przez Twoją flotę, Twój obecny proces i pokażemy dokładnie, jak CamperFlow pasuje do Twojej operacji.",
-    "finalCtaNote": "Żadnych zobowiązań. Żadnych prezentacji. Tylko prawdziwe spojrzenie na produkt."
+    "finalCtaNote": "Żadnych zobowiązań. Żadnych prezentacji. Tylko prawdziwe spojrzenie na produkt.",
+    "heroCallout": "Czas do odbioru",
+    "dashboardCallout0": "Gotowość pojazdu",
+    "dashboardCallout1": "Odbiór za 2 godz.",
+    "remindersCallout": "Wysyłane automatycznie",
+    "readinessCallout": "Wymagana akcja"
   },
   "checklists": {
     "heroBadge": "Prowadzone przepływy pracy personelu",
@@ -232,13 +273,19 @@
     "finalCtaBadge": "Zarezerwuj demo",
     "finalCtaHeadline": "Zobacz system list kontrolnych działający na Twojej flocie.",
     "finalCtaBody": "Zarezerwuj 30-minutowe demo. Przejdziemy przez Twój obecny proces przekazania i pokażemy dokładnie, jak CamperFlow obsługuje go od odbioru do zwrotu.",
-    "finalCtaNote": "Żadnych zobowiązań. Żadnych prezentacji. Tylko prawdziwe spojrzenie na produkt."
+    "finalCtaNote": "Żadnych zobowiązań. Żadnych prezentacji. Tylko prawdziwe spojrzenie na produkt.",
+    "heroCallout": "Lista kontrolna odbioru"
   },
   "cta": {
     "headline": "Zobacz CamperFlow w akcji",
     "body": "Zarezerwuj 30-minutowe demo. Przejdziemy przez Twoją flotę, Twój obecny proces i pokażemy dokładnie, jak CamperFlow pasuje do Twojej operacji.",
     "button": "Zarezerwuj demo",
-    "note": "Żadnych zobowiązań. Żadnych prezentacji. Tylko prawdziwe spojrzenie na produkt."
+    "note": "Żadnych zobowiązań. Żadnych prezentacji. Tylko prawdziwe spojrzenie na produkt.",
+    "homeBadge": "Gotowi na start?",
+    "homeHeadline": "Prowadź sprawniejszą operację. Już teraz.",
+    "homeBody": "Zobacz, jak CamperFlow działa z Twoją flotą, Twoim zespołem i Twoim przepływem pracy. Nie musisz zastępować istniejącego systemu rezerwacji.",
+    "viewPricing": "Zobacz cennik",
+    "homeNote": "Działa na każdym urządzeniu · Brak długoterminowej umowy"
   },
   "featuresPage": {
     "heroBadge": "Pełny przegląd możliwości",
@@ -587,7 +634,8 @@
     "review0Title": "Zadowoleni goście stają się recenzjami",
     "review0Desc": "Goście, którzy mieli świetne doświadczenie, otrzymują bezpośrednią zachętę do publicznego podzielenia się nim — na Google, Trustpilot lub gdzie zbierasz recenzje.",
     "review1Title": "Niezadowolone opinie zostają prywatne",
-    "review1Desc": "Goście ze skargą trafiają najpierw do Twojej skrzynki. Masz szansę odpowiedzieć, zanim sfrustrowana recenzja pojawi się publicznie."
+    "review1Desc": "Goście ze skargą trafiają najpierw do Twojej skrzynki. Masz szansę odpowiedzieć, zanim sfrustrowana recenzja pojawi się publicznie.",
+    "fewerCallsCallout": "Wysyłane automatycznie"
   },
   "homeMid": {
     "opsBadge": "Panel operacyjny",
@@ -628,7 +676,10 @@
     "guestFeature2Desc": "Obsługa kampera, kluczowe funkcje, wskazówki — specyficzne dla ich pojazdu, przypisane do rezerwacji.",
     "guestFeature3Label": "Automatyczne przypomnienia",
     "guestFeature3Desc": "Goście otrzymują terminowe przypomnienia przed odbiorem i zwrotem, żeby po żadnej stronie nic nie umknęło.",
-    "guestLink": "Dowiedz się więcej o doświadczeniu gości"
+    "guestLink": "Dowiedz się więcej o doświadczeniu gości",
+    "calloutReadyForPickup": "Gotowe do odbioru",
+    "calloutComplianceDue": "Termin zgodności",
+    "calloutPickupConfirmed": "Odbiór potwierdzony"
   },
   "aboutPage": {
     "heroBadge": "Ludzie stojący za CamperFlow",

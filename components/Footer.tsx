@@ -1,19 +1,22 @@
+import {useTranslations} from 'next-intl';
 import {Link} from '@/navigation';
 
 const productLinks = [
-  {label: 'Operations', href: '/operations'},
-  {label: 'Checklists', href: '/checklists'},
-  {label: 'Guest Experience', href: '/guest-experience'},
-  {label: 'Pricing', href: '/pricing'},
+  {key: 'operations', href: '/operations'},
+  {key: 'checklists', href: '/checklists'},
+  {key: 'guestExperience', href: '/guest-experience'},
+  {key: 'pricing', href: '/pricing'},
 ] as const;
 
 const companyLinks = [
-  {label: 'About', href: '/about'},
-  {label: 'FAQ', href: '/faq'},
-  {label: 'Contact', href: '/contact'},
+  {key: 'about', href: '/about'},
+  {key: 'faq', href: '/faq'},
+  {key: 'contact', href: '/contact'},
 ] as const;
 
 export default function Footer() {
+  const t = useTranslations('nav');
+  const tCommon = useTranslations('common');
   return (
     <footer
       style={{
@@ -39,7 +42,7 @@ export default function Footer() {
               className="text-[13px] leading-relaxed max-w-[200px]"
               style={{color: '#64748b'}}
             >
-              Operational control layer for campervan rental companies.
+              {tCommon('footerTagline')}
             </p>
           </div>
 
@@ -49,17 +52,17 @@ export default function Footer() {
               className="text-[10px] font-semibold uppercase tracking-widest mb-3.5"
               style={{color: '#94a3b8'}}
             >
-              Product
+              {t('product')}
             </p>
             <ul className="space-y-2.5">
-              {productLinks.map(({label, href}) => (
+              {productLinks.map(({key, href}) => (
                 <li key={href}>
                   <Link
                     href={href}
                     className="text-[13px] hover:text-[#0f172a] transition-colors"
                     style={{color: '#475569'}}
                   >
-                    {label}
+                    {t(key)}
                   </Link>
                 </li>
               ))}
@@ -72,17 +75,17 @@ export default function Footer() {
               className="text-[10px] font-semibold uppercase tracking-widest mb-3.5"
               style={{color: '#94a3b8'}}
             >
-              Company
+              {t('company')}
             </p>
             <ul className="space-y-2.5">
-              {companyLinks.map(({label, href}) => (
+              {companyLinks.map(({key, href}) => (
                 <li key={href}>
                   <Link
                     href={href}
                     className="text-[13px] hover:text-[#0f172a] transition-colors"
                     style={{color: '#475569'}}
                   >
-                    {label}
+                    {t(key)}
                   </Link>
                 </li>
               ))}
@@ -100,7 +103,7 @@ export default function Footer() {
           color: '#94a3b8',
         }}
       >
-        © {new Date().getFullYear()} CamperFlow. All rights reserved.
+        {tCommon('copyright', {year: new Date().getFullYear()})}
       </div>
     </footer>
   );

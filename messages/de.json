@@ -1,7 +1,9 @@
 {
   "common": {
     "siteName": "CamperFlow",
-    "viewFullScreenshot": "Gesamten Screenshot anzeigen"
+    "viewFullScreenshot": "Gesamten Screenshot anzeigen",
+    "footerTagline": "Operative Kontrollebene für Campervermietungsunternehmen.",
+    "copyright": "© {year} CamperFlow. Alle Rechte vorbehalten."
   },
   "nav": {
     "product": "Produkt",
@@ -12,6 +14,7 @@
     "pricing": "Preise",
     "faq": "FAQ",
     "about": "Über uns",
+    "company": "Unternehmen",
     "contact": "Kontakt",
     "bookDemo": "Demo buchen"
   },
@@ -22,7 +25,13 @@
     "ctaDemo": "Demo buchen",
     "ctaHow": "So funktioniert es",
     "trust": "Entwickelt von Kevin Marry — ehemaliger Betreiber von Epic Vans",
-    "bookingNote": "Funktioniert neben Ihrem Buchungssystem — oder auch ohne eines. Anfragen entgegennehmen und den Betrieb vom ersten Tag an verwalten."
+    "bookingNote": "Funktioniert neben Ihrem Buchungssystem — oder auch ohne eines. Anfragen entgegennehmen und den Betrieb vom ersten Tag an verwalten.",
+    "heroBadge": "Betriebsplattform für Campervermietung",
+    "heroHeadline": "Ihr Buchungssystem nimmt die Reservierung an. CamperFlow führt den Betrieb.",
+    "heroBody": "Die operative Schicht für die Camper- und Wohnmobilvermietung. Alles nach der Buchung — Fahrzeugbereitschaft, digitale Checklisten, Compliance-Tracking und Gästeportale — an einem Ort. Entwickelt für diese Branche, von einem aktiven Betreiber.",
+    "ctaSecondary": "Das Problem ansehen, das es löst",
+    "mobileCaption": "Mobile Checklisten",
+    "pickupCountdown": "Zeit bis zur Abholung"
   },
   "problem": {
     "badge": "Das Problem",
@@ -35,7 +44,22 @@
     "item2Title": "Compliance-Risiken",
     "item2Desc": "Ohne ein strukturiertes System werden wichtige Prüfungen vergessen. Garantiebedingungen, Fahrtüchtigkeit und regulatorische Anforderungen fallen durchs Raster.",
     "item3Title": "Langsame Übergaben",
-    "item3Desc": "Übergabeprozesse sind manuell, inkonsistent und zeitaufwändig — sie schaffen Reibung für Gäste und Druck auf das Personal."
+    "item3Desc": "Übergabeprozesse sind manuell, inkonsistent und zeitaufwändig — sie schaffen Reibung für Gäste und Druck auf das Personal.",
+    "homeBadge": "Das Problem",
+    "homeHeadline": "Eine bestätigte Buchung ist nur der Anfang. Danach entscheidet sich, ob der Betrieb funktioniert.",
+    "homeIntro": "Die meisten Buchungssysteme enden bei der Reservierung. Alles danach — Fahrzeugvorbereitung, Compliance-Prüfungen, Personalkoordination, Gästeübergaben, Fotobeweise — bleibt an Tabellen, dem Gedächtnis und demjenigen hängen, der in der Schicht am meisten weiß. Das ist kein System. Das ist ein Risiko.",
+    "withoutLabel": "Ohne CamperFlow",
+    "withLabel": "Mit CamperFlow",
+    "before0": "Fahrzeugbereitschaft in einer Tabelle erfasst — oder nur im Kopf von jemandem",
+    "before1": "Personalkoordination per WhatsApp und Vermutungen",
+    "before2": "Keine Fotobeweise, wenn ein Gast einen Schaden bestreitet",
+    "before3": "Compliance-Fristen verpasst, weil niemand sie im Blick hatte",
+    "before4": "Gäste kommen zur Abholung, ohne zu wissen, was sie erwartet",
+    "after0": "Live-Flottenstatus — die Bereitschaft jedes Fahrzeugs auf einen Blick",
+    "after1": "Strukturierte Workflows leiten jeden Mitarbeiter, in jeder Schicht",
+    "after2": "Fotodokumentierter Zustand bei Abholung und Rückgabe",
+    "after3": "Compliance-Warnungen, bevor Fristen verstreichen",
+    "after4": "Gäste kommen informiert an — Portal, Anweisungen und Rückgabeinfos vorab gesendet"
   },
   "lifecycle": {
     "badge": "Der komplette Betriebsablauf",
@@ -87,7 +111,19 @@
     "name": "Kevin Marry",
     "role": "Gründer, CamperFlow — ehemaliger Betreiber von Epic Vans",
     "proof": "Täglich vom Team bei Epic Vans gebaut und eingesetzt.",
-    "proofSupporting": "Jeder Workflow in CamperFlow wurde entwickelt, um ein reales Betriebsproblem zu lösen, das beim Betrieb einer Campervermietung aufgetreten ist."
+    "proofSupporting": "Jeder Workflow in CamperFlow wurde entwickelt, um ein reales Betriebsproblem zu lösen, das beim Betrieb einer Campervermietung aufgetreten ist.",
+    "homeBadge": "Aus der Branche heraus entwickelt",
+    "homeHeadline": "Entwickelt von einem Verkehrspiloten, der zugleich ein Vermietunternehmen führt.",
+    "homeBody1": "In der Luftfahrt basiert alles auf Checklisten, Bereitschaftsstatus, dokumentierten Übergaben und Verantwortlichkeit bei jedem Schritt — nicht weil Piloten vergesslich sind, sondern weil die Kosten eines übersehenen Schritts zu hoch sind, um sie dem Gedächtnis zu überlassen. Diese Disziplin entsteht nicht zufällig — sie wurde bewusst eingebaut.",
+    "homeBody2": "Beim Betrieb von Epic Vans stieß ich immer wieder auf dieselbe Wand: Das Buchungssystem verwaltete Reservierungen, und für den Rest gab es nichts. Fahrzeugbereitschaft, Compliance-Tracking, Mitarbeiter-Checklisten, Gästeübergaben, Fotodokumentation — alles hing davon ab, wer an diesem Tag am meisten wusste. Das ist kein Prozess. Das ist ein Risiko.",
+    "homeBody3": "CamperFlow ist das, was ich gebaut habe, um diese Lücke zu schließen — angewandt auf die Vermietung dieselbe operative Denkweise, die ich aus der Luftfahrt kenne: wiederholbare Prozesse, klare Bereitschaftsstatus, dokumentierte Übergaben und kein Schritt, der dem Gedächtnis überlassen bleibt. Speziell für diese Branche entwickelt — von jemandem, der selbst aktiv ein Vermietunternehmen darin betreibt.",
+    "tag0": "Checklistendisziplin",
+    "tag1": "Bereitschaftsstatus",
+    "tag2": "Dokumentierte Übergaben",
+    "tag3": "Mitarbeiterverantwortung",
+    "tag4": "Wiederholbare Prozesse",
+    "tag5": "Reduzierung menschlicher Fehler",
+    "homeRole": "Gründer, CamperFlow — Verkehrspilot und aktiver Betreiber von Epic Vans"
   },
   "pricing": {
     "badge": "Preise",
@@ -176,7 +212,12 @@
     "finalCtaBadge": "Demo buchen",
     "finalCtaHeadline": "Das Kommandozentrum, das Ihr Betrieb braucht.",
     "finalCtaBody": "Buchen Sie eine 30-minütige Demo. Wir gehen Ihre Flotte und Ihren aktuellen Prozess durch und zeigen Ihnen genau, wie CamperFlow zu Ihrem Betrieb passt.",
-    "finalCtaNote": "Keine Verpflichtung. Keine Präsentation. Nur ein echter Blick auf das Produkt."
+    "finalCtaNote": "Keine Verpflichtung. Keine Präsentation. Nur ein echter Blick auf das Produkt.",
+    "heroCallout": "Zeit bis zur Abholung",
+    "dashboardCallout0": "Fahrzeugbereitschaft",
+    "dashboardCallout1": "Abholung in 2 Std.",
+    "remindersCallout": "Wird automatisch gesendet",
+    "readinessCallout": "Aktion erforderlich"
   },
   "checklists": {
     "heroBadge": "Geführte Mitarbeiter-Workflows",
@@ -236,13 +277,19 @@
     "finalCtaBadge": "Demo buchen",
     "finalCtaHeadline": "Sehen Sie das Checklisten-System auf Ihrer Flotte im Einsatz.",
     "finalCtaBody": "Buchen Sie eine 30-minütige Demo. Wir gehen Ihren aktuellen Übergabeprozess durch und zeigen Ihnen genau, wie CamperFlow ihn von der Abholung bis zur Rückgabe abwickelt.",
-    "finalCtaNote": "Keine Verpflichtung. Keine Präsentation. Nur ein echter Blick auf das Produkt."
+    "finalCtaNote": "Keine Verpflichtung. Keine Präsentation. Nur ein echter Blick auf das Produkt.",
+    "heroCallout": "Abholcheckliste"
   },
   "cta": {
     "headline": "CamperFlow in Aktion sehen",
     "body": "Buchen Sie eine 30-minütige Demo. Wir schauen uns Ihre Flotte, Ihren aktuellen Prozess an und zeigen Ihnen genau, wie CamperFlow zu Ihrem Betrieb passt.",
     "button": "Demo buchen",
-    "note": "Keine Verpflichtung. Kein Pitch Deck. Nur ein echter Blick auf das Produkt."
+    "note": "Keine Verpflichtung. Kein Pitch Deck. Nur ein echter Blick auf das Produkt.",
+    "homeBadge": "Bereit für den Einstieg?",
+    "homeHeadline": "Führen Sie einen strafferen Betrieb. Ab sofort.",
+    "homeBody": "Erleben Sie, wie CamperFlow mit Ihrer Flotte, Ihrem Team und Ihrem Workflow funktioniert. Sie müssen Ihr bestehendes Buchungssystem nicht ersetzen.",
+    "viewPricing": "Preise ansehen",
+    "homeNote": "Funktioniert auf jedem Gerät · Kein Langzeitvertrag"
   },
   "featuresPage": {
     "heroBadge": "Vollständige Funktionsübersicht",
@@ -601,7 +648,8 @@
     "review0Title": "Zufriedene Gäste werden zu Bewertungen",
     "review0Desc": "Gäste, die eine tolle Erfahrung gemacht haben, erhalten eine direkte Aufforderung, sie öffentlich zu teilen — auf Google, Trustpilot oder wo Sie Bewertungen sammeln.",
     "review1Title": "Unzufriedenes Feedback bleibt privat",
-    "review1Desc": "Gäste mit einer Beschwerde landen zuerst in Ihrem Posteingang. Sie haben die Möglichkeit zu reagieren, bevor eine frustrierte Bewertung öffentlich erscheint."
+    "review1Desc": "Gäste mit einer Beschwerde landen zuerst in Ihrem Posteingang. Sie haben die Möglichkeit zu reagieren, bevor eine frustrierte Bewertung öffentlich erscheint.",
+    "fewerCallsCallout": "Wird automatisch gesendet"
   },
   "homeMid": {
     "opsBadge": "Operations-Dashboard",
@@ -642,7 +690,10 @@
     "guestFeature2Desc": "Bedienung des Fahrzeugs, wichtige Funktionen, Tipps — spezifisch für ihr Fahrzeug, ihrer Buchung zugeordnet.",
     "guestFeature3Label": "Automatische Erinnerungen",
     "guestFeature3Desc": "Gäste erhalten rechtzeitige Erinnerungen vor Abholung und Rückgabe, damit auf beiden Seiten nichts vergessen wird.",
-    "guestLink": "Mehr über Gästeerlebnis erfahren"
+    "guestLink": "Mehr über Gästeerlebnis erfahren",
+    "calloutReadyForPickup": "Bereit zur Abholung",
+    "calloutComplianceDue": "Compliance fällig",
+    "calloutPickupConfirmed": "Abholung bestätigt"
   },
   "aboutPage": {
     "heroBadge": "Die Menschen hinter CamperFlow",

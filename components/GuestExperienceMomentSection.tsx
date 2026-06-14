@@ -3,6 +3,7 @@ import ScreenshotFrame from '@/components/ScreenshotFrame';
 
 export default function GuestExperienceMomentSection() {
   const t = useTranslations('homeMid');
+  const tCommon = useTranslations('common');
   const features = [
     { label: t('guestFeature0Label'), desc: t('guestFeature0Desc') },
     { label: t('guestFeature1Label'), desc: t('guestFeature1Desc') },
@@ -92,14 +93,14 @@ export default function GuestExperienceMomentSection() {
                 width={2561}
                 height={1264}
                 containerStyle={{ height: '340px' }}
-                viewLabel="View full screenshot"
+                viewLabel={tCommon('viewFullScreenshot')}
               >
                 <div className="sc-callout" style={{ top: '12%', right: '4%' }}>
                   <div
                     className="sc-dot"
                     style={{ backgroundColor: '#16a34a', boxShadow: '0 0 0 3px rgba(22,163,74,0.15)' }}
                   />
-                  <span className="sc-label">Pickup confirmed</span>
+                  <span className="sc-label">{t('calloutPickupConfirmed')}</span>
                 </div>
               </ScreenshotFrame>
             </div>

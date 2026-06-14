@@ -1,7 +1,9 @@
 {
   "common": {
     "siteName": "CamperFlow",
-    "viewFullScreenshot": "View full screenshot"
+    "viewFullScreenshot": "View full screenshot",
+    "footerTagline": "Operational control layer for campervan rental companies.",
+    "copyright": "© {year} CamperFlow. All rights reserved."
   },
   "nav": {
     "product": "Product",
@@ -12,6 +14,7 @@
     "pricing": "Pricing",
     "faq": "FAQ",
     "about": "About",
+    "company": "Company",
     "contact": "Contact",
     "bookDemo": "Book a demo"
   },
@@ -22,7 +25,13 @@
     "ctaDemo": "Book a demo",
     "ctaHow": "See how it works",
     "trust": "Built by Kevin Marry — former operator of Epic Vans",
-    "bookingNote": "Works alongside your booking system — or without one. Accept enquiries and manage operations from day one."
+    "bookingNote": "Works alongside your booking system — or without one. Accept enquiries and manage operations from day one.",
+    "heroBadge": "Operations platform for campervan rental",
+    "heroHeadline": "Your booking system takes the reservation. CamperFlow runs the operation.",
+    "heroBody": "The operational layer built for campervan and motorhome rental. Everything after the booking — vehicle readiness, digital checklists, compliance tracking, and guest portals — handled in one place. Built for this industry, by an active operator.",
+    "ctaSecondary": "See the problem it solves",
+    "mobileCaption": "Mobile checklists",
+    "pickupCountdown": "Time until pickup"
   },
   "problem": {
     "badge": "The problem",
@@ -35,7 +44,22 @@
     "item2Title": "Compliance risks",
     "item2Desc": "Without a structured system, important checks get missed. Warranty conditions, roadworthiness, and regulatory requirements fall through the cracks.",
     "item3Title": "Slow handovers",
-    "item3Desc": "Handover processes are manual, inconsistent, and time-consuming — creating friction for guests and pressure on staff."
+    "item3Desc": "Handover processes are manual, inconsistent, and time-consuming — creating friction for guests and pressure on staff.",
+    "homeBadge": "The Problem",
+    "homeHeadline": "A booking confirmed is just the start. What happens after is where most operations break down.",
+    "homeIntro": "Most booking systems stop at the reservation. Everything after — vehicle prep, compliance checks, staff coordination, guest handovers, photo evidence — falls to spreadsheets, memory, and whoever happens to know the most on shift. That's not a system. That's a liability.",
+    "withoutLabel": "Without CamperFlow",
+    "withLabel": "With CamperFlow",
+    "before0": "Vehicle readiness tracked in a spreadsheet — or someone's head",
+    "before1": "Staff coordination by WhatsApp message and guesswork",
+    "before2": "No photo evidence when a guest disputes damage",
+    "before3": "Compliance deadlines missed because no one was tracking them",
+    "before4": "Guests arrive at pickup with no idea what to expect",
+    "after0": "Live fleet status — every vehicle's readiness at a glance",
+    "after1": "Structured workflows guiding every staff member, every shift",
+    "after2": "Photo-documented condition at pickup and return",
+    "after3": "Compliance alerts before deadlines are missed",
+    "after4": "Guests arrive informed — portal, instructions, return info sent ahead"
   },
   "lifecycle": {
     "badge": "The complete operation cycle",
@@ -87,7 +111,19 @@
     "name": "Kevin Marry",
     "role": "Founder, CamperFlow — former operator of Epic Vans",
     "proof": "Built and used daily by the team at Epic Vans.",
-    "proofSupporting": "Every workflow in CamperFlow was created to solve a real operational problem encountered while running a campervan rental business."
+    "proofSupporting": "Every workflow in CamperFlow was created to solve a real operational problem encountered while running a campervan rental business.",
+    "homeBadge": "Built from inside the industry",
+    "homeHeadline": "Built by a commercial pilot who also runs a rental company.",
+    "homeBody1": "Aviation runs on checklists, readiness states, documented handovers, and accountability at every step — not because pilots are forgetful, but because the cost of a missed step is too high to leave to memory. That discipline exists because it was engineered in. It doesn't happen by accident.",
+    "homeBody2": "Running Epic Vans, I kept hitting the same wall: the booking system handled reservations, and nothing handled the rest. Vehicle readiness, compliance tracking, staff checklists, guest handovers, photo documentation — it all fell back on whoever knew the most that day. That's not a process. That's a liability.",
+    "homeBody3": "CamperFlow is what I built to close that gap — applying the same operational thinking I use in aviation to a rental context: repeatable processes, clear readiness states, documented handovers, and no step left to memory. Built for this industry specifically, while still actively running a rental company in it.",
+    "tag0": "Checklist discipline",
+    "tag1": "Readiness states",
+    "tag2": "Documented handovers",
+    "tag3": "Staff accountability",
+    "tag4": "Repeatable processes",
+    "tag5": "Reducing human error",
+    "homeRole": "Founder, CamperFlow — commercial pilot and active operator of Epic Vans"
   },
   "pricing": {
     "badge": "Pricing",
@@ -172,7 +208,12 @@
     "finalCtaBadge": "Book a demo",
     "finalCtaHeadline": "The command center your operation needs.",
     "finalCtaBody": "Book a 30-minute demo. We'll walk through your fleet, your current process, and show you exactly how CamperFlow fits your operation.",
-    "finalCtaNote": "No commitment. No pitch deck. Just a real look at the product."
+    "finalCtaNote": "No commitment. No pitch deck. Just a real look at the product.",
+    "heroCallout": "Time until pickup",
+    "dashboardCallout0": "Vehicle readiness",
+    "dashboardCallout1": "Pickup in 2h",
+    "remindersCallout": "Sent automatically",
+    "readinessCallout": "Action needed"
   },
   "checklists": {
     "heroBadge": "Guided staff workflows",
@@ -232,13 +273,19 @@
     "finalCtaBadge": "Book a demo",
     "finalCtaHeadline": "See the checklist system running on your fleet.",
     "finalCtaBody": "Book a 30-minute demo. We'll walk through your current handover process and show you exactly how CamperFlow runs it from pickup to return.",
-    "finalCtaNote": "No commitment. No pitch deck. Just a real look at the product."
+    "finalCtaNote": "No commitment. No pitch deck. Just a real look at the product.",
+    "heroCallout": "Pickup checklist"
   },
   "cta": {
     "headline": "See CamperFlow in action",
     "body": "Book a 30-minute demo. We'll walk through your fleet, your current process, and show you exactly how CamperFlow fits your operation.",
     "button": "Book a demo",
-    "note": "No commitment. No pitch deck. Just a real look at the product."
+    "note": "No commitment. No pitch deck. Just a real look at the product.",
+    "homeBadge": "Ready to get started?",
+    "homeHeadline": "Run a tighter operation. Starting now.",
+    "homeBody": "See CamperFlow working with your fleet, your team, your workflow. No need to replace your existing booking system.",
+    "viewPricing": "View pricing",
+    "homeNote": "Works on any device · No long-term contract"
   },
   "featuresPage": {
     "heroBadge": "Full capability overview",
@@ -593,7 +640,8 @@
     "review0Title": "Happy guests become reviews",
     "review0Desc": "Guests who had a great experience receive a direct prompt to share it publicly — on Google, Trustpilot, or wherever you collect reviews.",
     "review1Title": "Unhappy feedback stays private",
-    "review1Desc": "Guests with a complaint land in your inbox first. You get the chance to respond before a frustrated review appears in public."
+    "review1Desc": "Guests with a complaint land in your inbox first. You get the chance to respond before a frustrated review appears in public.",
+    "fewerCallsCallout": "Sent automatically"
   },
   "homeMid": {
     "opsBadge": "Operations Dashboard",
@@ -634,7 +682,10 @@
     "guestFeature2Desc": "How to use the van, key features, tips — specific to their vehicle, attached to their booking.",
     "guestFeature3Label": "Automated reminders",
     "guestFeature3Desc": "Guests receive timely reminders before pickup and return so nothing is forgotten on either side.",
-    "guestLink": "Learn more about Guest Experience"
+    "guestLink": "Learn more about Guest Experience",
+    "calloutReadyForPickup": "Ready for pickup",
+    "calloutComplianceDue": "Compliance due",
+    "calloutPickupConfirmed": "Pickup confirmed"
   },
   "aboutPage": {
     "heroBadge": "The people behind CamperFlow",

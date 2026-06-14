@@ -1,7 +1,9 @@
 {
   "common": {
     "siteName": "CamperFlow",
-    "viewFullScreenshot": "Zobrazit celý snímek obrazovky"
+    "viewFullScreenshot": "Zobrazit celý snímek obrazovky",
+    "footerTagline": "Provozní kontrolní vrstva pro společnosti pronajímající karavany.",
+    "copyright": "© {year} CamperFlow. Všechna práva vyhrazena."
   },
   "nav": {
     "product": "Produkt",
@@ -12,6 +14,7 @@
     "pricing": "Ceník",
     "faq": "FAQ",
     "about": "O nás",
+    "company": "Společnost",
     "contact": "Kontakt",
     "bookDemo": "Rezervovat demo"
   },
@@ -22,7 +25,13 @@
     "ctaDemo": "Rezervovat demo",
     "ctaHow": "Zjistit, jak to funguje",
     "trust": "Vytvořil Kevin Marry — bývalý provozovatel Epic Vans",
-    "bookingNote": "Funguje vedle vašeho rezervačního systému — nebo i bez něj. Přijímejte poptávky a spravujte provoz od prvního dne."
+    "bookingNote": "Funguje vedle vašeho rezervačního systému — nebo i bez něj. Přijímejte poptávky a spravujte provoz od prvního dne.",
+    "heroBadge": "Provozní platforma pro pronájem karavanů",
+    "heroHeadline": "Váš rezervační systém přijme rezervaci. CamperFlow řídí provoz.",
+    "heroBody": "Provozní vrstva vytvořená pro pronájem karavanů a obytných vozů. Vše po rezervaci — připravenost vozidla, digitální kontrolní seznamy, sledování souladu s předpisy a portály pro hosty — na jednom místě. Vytvořeno pro toto odvětví aktivním provozovatelem.",
+    "ctaSecondary": "Zobrazit problém, který řešíme",
+    "mobileCaption": "Mobilní kontrolní seznamy",
+    "pickupCountdown": "Čas do vyzvednutí"
   },
   "problem": {
     "badge": "Problém",
@@ -35,7 +44,22 @@
     "item2Title": "Rizika nesouladu",
     "item2Desc": "Bez strukturovaného systému jsou důležité kontroly přeskočeny. Záruční podmínky, technická způsobilost a regulační požadavky propadají mezerami.",
     "item3Title": "Pomalá předání",
-    "item3Desc": "Procesy předání jsou manuální, nekonzistentní a časově náročné — způsobují tření u hostů a tlak na personál."
+    "item3Desc": "Procesy předání jsou manuální, nekonzistentní a časově náročné — způsobují tření u hostů a tlak na personál.",
+    "homeBadge": "Problém",
+    "homeHeadline": "Potvrzená rezervace je jen začátek. To, co následuje, rozhoduje, jestli provoz funguje.",
+    "homeIntro": "Většina rezervačních systémů končí u rezervace. Vše, co následuje — příprava vozidla, kontroly souladu, koordinace personálu, předávání hostům, fotodokumentace — zůstává na tabulkách, paměti a na tom, kdo má ve službě nejvíc informací. To není systém. To je riziko.",
+    "withoutLabel": "Bez CamperFlow",
+    "withLabel": "S CamperFlow",
+    "before0": "Připravenost vozidla sledovaná v tabulce — nebo jen v hlavě někoho",
+    "before1": "Koordinace personálu přes WhatsApp a odhady",
+    "before2": "Žádné fotodůkazy, když host zpochybní škodu",
+    "before3": "Termíny souladu se nestihnou, protože je nikdo nesledoval",
+    "before4": "Hosté přijíždějí na vyzvednutí, aniž by tušili, co je čeká",
+    "after0": "Stav flotily v reálném čase — připravenost každého vozidla na jeden pohled",
+    "after1": "Strukturované pracovní postupy vedoucí každého pracovníka v každé směně",
+    "after2": "Fotodokumentovaný stav při vyzvednutí a vrácení",
+    "after3": "Upozornění na soulad před uplynutím termínů",
+    "after4": "Hosté přijíždějí informovaní — portál, instrukce a informace o vrácení odeslané předem"
   },
   "lifecycle": {
     "badge": "Úplný provozní cyklus",
@@ -87,7 +111,19 @@
     "name": "Kevin Marry",
     "role": "Zakladatel, CamperFlow — bývalý provozovatel Epic Vans",
     "proof": "Vytvořeno a denně používáno týmem Epic Vans.",
-    "proofSupporting": "Každý pracovní postup v CamperFlow byl vytvořen k řešení skutečného provozního problému, se kterým se tým setkal při provozování půjčovny obytných vozidel."
+    "proofSupporting": "Každý pracovní postup v CamperFlow byl vytvořen k řešení skutečného provozního problému, se kterým se tým setkal při provozování půjčovny obytných vozidel.",
+    "homeBadge": "Vytvořeno přímo z odvětví",
+    "homeHeadline": "Vytvořil ho dopravní pilot, který zároveň provozuje půjčovnu.",
+    "homeBody1": "Letectví je založeno na kontrolních seznamech, stavech připravenosti, dokumentovaných předáních a odpovědnosti na každém kroku — ne proto, že by piloti byli zapomnětliví, ale protože cena vynechaného kroku je příliš vysoká, aby se spoléhalo na paměť. Tato disciplína existuje, protože byla záměrně zabudována. Nevzniká náhodou.",
+    "homeBody2": "Při provozu Epic Vans jsem stále narážel na stejnou zeď: rezervační systém řešil rezervace, ale na vše ostatní nic nebylo. Připravenost vozidla, sledování souladu, kontrolní seznamy pro personál, předávání hostům, fotodokumentace — vše záviselo na tom, kdo měl ten den nejvíc informací. To není proces. To je riziko.",
+    "homeBody3": "CamperFlow je to, co jsem vytvořil, abych tuto mezeru zacelil — uplatněním stejného provozního myšlení, které používám v letectví, na prostředí pronájmu: opakovatelné procesy, jasné stavy připravenosti, dokumentovaná předání a žádný krok ponechaný na paměti. Vytvořeno speciálně pro toto odvětví, přičemž v něm stále aktivně provozuji půjčovnu.",
+    "tag0": "Disciplína kontrolních seznamů",
+    "tag1": "Stavy připravenosti",
+    "tag2": "Dokumentovaná předání",
+    "tag3": "Odpovědnost personálu",
+    "tag4": "Opakovatelné procesy",
+    "tag5": "Snížení lidských chyb",
+    "homeRole": "Zakladatel, CamperFlow — dopravní pilot a aktivní provozovatel Epic Vans"
   },
   "pricing": {
     "badge": "Ceník",
@@ -172,7 +208,12 @@
     "finalCtaBadge": "Rezervovat demo",
     "finalCtaHeadline": "Velitelské centrum, které váš provoz potřebuje.",
     "finalCtaBody": "Rezervujte 30minutové demo. Projdeme vaši flotilu, váš stávající proces a ukážeme přesně, jak CamperFlow zapadá do vašeho provozu.",
-    "finalCtaNote": "Žádné závazky. Žádné prezentace. Jen skutečný pohled na produkt."
+    "finalCtaNote": "Žádné závazky. Žádné prezentace. Jen skutečný pohled na produkt.",
+    "heroCallout": "Čas do vyzvednutí",
+    "dashboardCallout0": "Připravenost vozidla",
+    "dashboardCallout1": "Vyzvednutí za 2 h",
+    "remindersCallout": "Odesíláno automaticky",
+    "readinessCallout": "Vyžaduje akci"
   },
   "checklists": {
     "heroBadge": "Řízené pracovní postupy personálu",
@@ -232,13 +273,19 @@
     "finalCtaBadge": "Rezervovat demo",
     "finalCtaHeadline": "Podívejte se na systém kontrolních seznamů v provozu na vaší flotile.",
     "finalCtaBody": "Rezervujte 30minutové demo. Projdeme váš stávající proces předání a ukážeme přesně, jak CamperFlow provádí celý postup od převzetí po vrácení.",
-    "finalCtaNote": "Žádné závazky. Žádné prezentace. Jen skutečný pohled na produkt."
+    "finalCtaNote": "Žádné závazky. Žádné prezentace. Jen skutečný pohled na produkt.",
+    "heroCallout": "Kontrolní seznam vyzvednutí"
   },
   "cta": {
     "headline": "Podívejte se na CamperFlow v akci",
     "body": "Rezervujte 30minutové demo. Projdeme vaši flotilu, váš stávající proces a ukážeme přesně, jak CamperFlow zapadá do vašeho provozu.",
     "button": "Rezervovat demo",
-    "note": "Žádné závazky. Žádné prezentace. Jen skutečný pohled na produkt."
+    "note": "Žádné závazky. Žádné prezentace. Jen skutečný pohled na produkt.",
+    "homeBadge": "Připraveni začít?",
+    "homeHeadline": "Veďte efektivnější provoz. Od teď.",
+    "homeBody": "Podívejte se, jak CamperFlow funguje s vaší flotilou, vaším týmem a vašimi pracovními postupy. Nemusíte nahrazovat svůj stávající rezervační systém.",
+    "viewPricing": "Zobrazit ceník",
+    "homeNote": "Funguje na jakémkoli zařízení · Žádná dlouhodobá smlouva"
   },
   "featuresPage": {
     "heroBadge": "Úplný přehled možností",
@@ -587,7 +634,8 @@
     "review0Title": "Spokojení hosté se stávají recenzemi",
     "review0Desc": "Hosté, kteří měli skvělou zkušenost, dostanou přímý podnět ji veřejně sdílet — na Google, Trustpilot nebo tam, kde sbíráte recenze.",
     "review1Title": "Nespokojená zpětná vazba zůstane soukromá",
-    "review1Desc": "Hosté se stížností dopadnou nejprve do vaší schránky. Máte šanci reagovat dříve, než se frustrovaná recenze objeví veřejně."
+    "review1Desc": "Hosté se stížností dopadnou nejprve do vaší schránky. Máte šanci reagovat dříve, než se frustrovaná recenze objeví veřejně.",
+    "fewerCallsCallout": "Odesíláno automaticky"
   },
   "homeMid": {
     "opsBadge": "Provozní přehled",
@@ -628,7 +676,10 @@
     "guestFeature2Desc": "Obsluha dodávky, klíčové funkce, tipy — specifické pro jejich vozidlo, přiřazené k rezervaci.",
     "guestFeature3Label": "Automatická připomenutí",
     "guestFeature3Desc": "Hosté dostávají včasná připomenutí před převzetím a vrácením, aby se na žádné straně nic nezapomnělo.",
-    "guestLink": "Více o zážitku hosta"
+    "guestLink": "Více o zážitku hosta",
+    "calloutReadyForPickup": "Připraveno k vyzvednutí",
+    "calloutComplianceDue": "Termín souladu",
+    "calloutPickupConfirmed": "Vyzvednutí potvrzeno"
   },
   "aboutPage": {
     "heroBadge": "Lidé za CamperFlow",

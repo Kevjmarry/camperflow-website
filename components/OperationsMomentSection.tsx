@@ -3,6 +3,7 @@ import ScreenshotFrame from '@/components/ScreenshotFrame';
 
 export default function OperationsMomentSection() {
   const t = useTranslations('homeMid');
+  const tCommon = useTranslations('common');
   const features = [
     { label: t('opsFeature0Label'), desc: t('opsFeature0Desc') },
     { label: t('opsFeature1Label'), desc: t('opsFeature1Desc') },
@@ -104,15 +105,15 @@ export default function OperationsMomentSection() {
                 width={2561}
                 height={5507}
                 containerStyle={{ height: '480px' }}
-                viewLabel="View full screenshot"
+                viewLabel={tCommon('viewFullScreenshot')}
               >
                 <div className="sc-callout" style={{ top: '16%', right: '3.5%' }}>
                   <div className="sc-dot" style={{ backgroundColor: '#16a34a', boxShadow: '0 0 0 3px rgba(22,163,74,0.15)' }} />
-                  <span className="sc-label">Ready for pickup</span>
+                  <span className="sc-label">{t('calloutReadyForPickup')}</span>
                 </div>
                 <div className="sc-callout" style={{ top: '36%', left: '3.5%' }}>
                   <div className="sc-dot sc-dot--danger" />
-                  <span className="sc-label sc-label--danger">Compliance due</span>
+                  <span className="sc-label sc-label--danger">{t('calloutComplianceDue')}</span>
                 </div>
               </ScreenshotFrame>
             </div>

@@ -4,6 +4,7 @@ import ScreenshotFrame from '@/components/ScreenshotFrame';
 
 export default function HeroSection() {
   const t = useTranslations('hero');
+  const tCommon = useTranslations('common');
   return (
     <section className="pt-20 pb-0 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -68,7 +69,7 @@ export default function HeroSection() {
             className="mt-2 text-center text-[10px] font-medium"
             style={{ color: 'var(--on-light-muted)' }}
           >
-            Mobile checklists
+            {t('mobileCaption')}
           </p>
         </div>
 
@@ -84,21 +85,21 @@ export default function HeroSection() {
             }}
           >
             <div className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: 'var(--blue-brand)' }} />
-            Operations platform for campervan rental
+            {t('heroBadge')}
           </div>
 
           <h1
             className="text-[36px] sm:text-[48px] lg:text-[56px] font-bold leading-[1.08] tracking-tight mb-6"
             style={{ color: 'var(--on-light-primary)' }}
           >
-            Your booking system takes the reservation. CamperFlow runs the operation.
+            {t('heroHeadline')}
           </h1>
 
           <p
             className="text-[18px] leading-relaxed mb-8 max-w-2xl"
             style={{ color: 'var(--on-light-secondary)' }}
           >
-            The operational layer built for campervan and motorhome rental. Everything after the booking — vehicle readiness, digital checklists, compliance tracking, and guest portals — handled in one place. Built for this industry, by an active operator.
+            {t('heroBody')}
           </p>
 
           <div className="flex flex-wrap gap-3 mb-6">
@@ -106,7 +107,7 @@ export default function HeroSection() {
               href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
-              Book a demo
+              {t('ctaDemo')}
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                 <path d="M3 8h10M8 3l5 5-5 5" />
               </svg>
@@ -116,7 +117,7 @@ export default function HeroSection() {
               className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
               style={{ borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)' }}
             >
-              See the problem it solves
+              {t('ctaSecondary')}
             </a>
           </div>
 
@@ -152,12 +153,12 @@ export default function HeroSection() {
             width={2561}
             height={5507}
             containerStyle={{ height: '540px' }}
-            viewLabel="View full screenshot"
+            viewLabel={tCommon('viewFullScreenshot')}
             priority
           >
             <div className="sc-callout" style={{ top: '17%', right: '3.5%' }}>
               <div className="sc-dot sc-dot--pulse" />
-              <span className="sc-label">Time until pickup</span>
+              <span className="sc-label">{t('pickupCountdown')}</span>
             </div>
           </ScreenshotFrame>
         </div>
