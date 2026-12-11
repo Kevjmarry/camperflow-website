@@ -13,15 +13,16 @@ export const LEGAL_DETAILS = {
   vatId: 'SK2023781617',
   fileNo: '28265/R',
   email: 'info@camperflow.io',
-  updated: '[TODO: date these pages take effect]',
 };
+
+/** The date these pages take effect (shown as "Last updated"), formatted per language on the page. */
+export const LEGAL_EFFECTIVE_DATE = '2026-12-11';
 
 /** Paragraphs written as {todo:key} in the messages render as a TODO box with this text. */
 export const LEGAL_TODOS: Record<string, string> = {
   dpa: 'Data processing agreement: describe or link the DPA customers get for the guest and driver data CamperFlow processes for them.',
   liability: 'Limitation of liability: wording from your lawyer.',
   deletion: "What happens to a company's data after it cancels or its account is closed: how long it is kept, and whether it can be exported first.",
-  law: 'Governing law and courts. Likely Slovak law and Slovak courts, as Epic Travel s. r. o. is registered in Slovakia: confirm with your lawyer.',
   transfers: 'International transfers: which region Supabase stores data in, and the safeguards used for providers outside the EU/EEA.',
   retention: 'Retention periods: contact form emails, account data after cancellation, invoices (legal minimum).',
 };

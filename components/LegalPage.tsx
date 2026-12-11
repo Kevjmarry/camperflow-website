@@ -1,7 +1,7 @@
-import {getTranslations} from 'next-intl/server';
+import {getLocale, getTranslations} from 'next-intl/server';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import {LEGAL_DETAILS, fillLegal, legalTodo, type LegalSection} from '@/lib/legal';
+import {LEGAL_DETAILS, LEGAL_EFFECTIVE_DATE, fillLegal, legalTodo, type LegalSection} from '@/lib/legal';
 
 function Paragraph({text, vars}: {text: string; vars: Record<string, string>}) {
   const todo = legalTodo(text);
@@ -27,7 +27,9 @@ export default async function LegalPage({page}: {page: 'terms' | 'privacy'}) {
   const t = await getTranslations(`legal.${page}`);
   const tLegal = await getTranslations('legal');
   const sections = t.raw('sections') as LegalSection[];
+  const locale = await getLocale();
   const vars: Record<string, string> = {...LEGAL_DETAILS};
+  vars.updated = new Intl.DateTimeFormat(locale, {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(LEGAL_EFFECTIVE_DATE));
   vars.address = fillLegal(tLegal.raw('address') as string, vars);
   vars.registration = fillLegal(tLegal.raw('registration') as string, vars);
 
