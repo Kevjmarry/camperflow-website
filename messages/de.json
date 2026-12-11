@@ -1702,7 +1702,8 @@
         {
           "h": "Wer wir sind",
           "p": [
-            "CamperFlow wird bereitgestellt von {company}, {address} ({registration}). Sie erreichen uns unter {email}."
+            "CamperFlow wird bereitgestellt von {company}, {address} ({registration}). Sie erreichen uns unter {email} oder {phone}.",
+            "Aufsichtsbehörde: Slowakische Handelsinspektion (Slovenská obchodná inšpekcia), Inspektorat für die Region Trenčín, Hurbanova 59, 911 01 Trenčín, Slowakei."
           ]
         },
         {
@@ -1743,7 +1744,27 @@
           "p": [
             "Die Daten, die Sie in CamperFlow eingeben, gehören Ihnen. Wir nutzen sie nur, um Ihnen den Dienst bereitzustellen, wie in unserer Datenschutzerklärung beschrieben.",
             "Wenn Sie personenbezogene Daten Ihrer Gäste und Fahrer in CamperFlow speichern, entscheiden Sie, was erhoben wird und wozu, und wir verarbeiten diese Daten in Ihrem Auftrag.",
-            "{todo:dpa}"
+            "Wie wir das tun, regelt der Auftragsverarbeitungsvertrag unten, wie es Artikel 28 DSGVO verlangt."
+          ]
+        },
+        {
+          "h": "Auftragsverarbeitungsvertrag",
+          "p": [
+            "Wenn wir personenbezogene Daten für Sie verarbeiten, sind Sie der Verantwortliche und wir der Auftragsverarbeiter. Dieser Abschnitt ist unser Auftragsverarbeitungsvertrag nach Artikel 28 DSGVO (Verordnung (EU) 2016/679) und Teil dieser Bedingungen."
+          ],
+          "items": [
+            "Gegenstand und Dauer: Wir verarbeiten die Daten, die Sie in CamperFlow eingeben, nur, um Ihnen den Dienst bereitzustellen – Buchungen, Check-in, Checklisten, Verträge, Nachrichten, Berichte und die anderen Funktionen, die Sie nutzen –, solange Ihr Konto besteht, und danach bis zur Löschung wie unter „Beendigung“ beschrieben.",
+            "Betroffene Personen und Daten: Ihre Gäste, Fahrer und Mitarbeiter. Die Daten können Namen, Kontaktdaten, Adressen, Geburtsdaten, Führerscheindaten, Fotos von Ausweisdokumenten, Unterschriften, Fahrzeug- und Schadensfotos, Buchungs- und Zahlungsstatus sowie Nachrichten umfassen.",
+            "Ihre Weisungen: Wir verarbeiten die Daten nur nach Ihren dokumentierten Weisungen – diesen Bedingungen und der Art, wie Sie CamperFlow einrichten und nutzen –, sofern nicht EU-Recht oder slowakisches Recht etwas anderes verlangt. Wir informieren Sie, wenn eine Weisung unserer Ansicht nach gegen Datenschutzrecht verstößt.",
+            "Vertraulichkeit: Alle, die an CamperFlow arbeiten und Zugriff auf die Daten haben, sind zur Vertraulichkeit verpflichtet.",
+            "Sicherheit: Wir setzen geeignete technische und organisatorische Maßnahmen ein, darunter Verschlüsselung bei der Übertragung und Speicherung, rollenbasierte Zugriffsrechte und die Trennung der Daten jedes Unternehmens von denen anderer Unternehmen.",
+            "Fotos von Ausweisdokumenten werden nach der von Ihnen festgelegten Aufbewahrungsfrist automatisch gelöscht: 1 bis 365 Tage nach der Miete, standardmäßig 30 Tage.",
+            "Unterauftragsverarbeiter: Sie gestatten uns, die in unserer Datenschutzerklärung genannten Anbieter einzusetzen. Wir verpflichten sie zu gleichwertigen Datenschutzpflichten. Wir informieren Sie mindestens 30 Tage, bevor wir einen Anbieter hinzufügen oder ersetzen; widersprechen Sie und finden wir keine Lösung, können Sie kündigen.",
+            "Unterstützung: Soweit zumutbar, unterstützen wir Sie bei Anfragen von Personen, die ihre Rechte ausüben, sowie bei Ihren Pflichten zu Sicherheit, Meldung von Datenschutzverletzungen und Datenschutz-Folgenabschätzung.",
+            "Datenschutzverletzungen: Wir informieren Sie unverzüglich, nachdem uns eine Verletzung des Schutzes personenbezogener Daten bekannt wird, die Ihre Daten betrifft.",
+            "Übermittlungen außerhalb der EU/des EWR erfolgen nur wie in unserer Datenschutzerklärung beschrieben, auf Grundlage eines Angemessenheitsbeschlusses oder der Standardvertragsklauseln der Europäischen Kommission.",
+            "Vertragsende: Wir löschen Ihre Daten wie unter „Beendigung“ beschrieben, sofern nicht EU-Recht oder slowakisches Recht eine Aufbewahrung verlangt. Vorher können Sie einen Export anfordern.",
+            "Kontrollen: Wir stellen die Informationen bereit, die zum Nachweis dieser Pflichten nötig sind, und ermöglichen angemessene Kontrollen mit mindestens 30 Tagen Vorankündigung auf Ihre Kosten."
           ]
         },
         {
@@ -1767,20 +1788,23 @@
         {
           "h": "Haftung",
           "p": [
-            "{todo:liability}"
+            "Wir haften für Schäden nach dem slowakischen Handelsgesetzbuch (Obchodný zákonník). Nichts in diesen Bedingungen bedeutet einen Verzicht auf Schadensersatz im Voraus oder eine Haftungsbeschränkung, wo das Gesetz sie nicht zulässt.",
+            "Außer bei Vorsatz oder grober Fahrlässigkeit ist unsere Gesamthaftung für alle Ansprüche aus dem Vertrag auf die Entgelte begrenzt, die Sie uns in den 12 Monaten vor dem schadensauslösenden Ereignis gezahlt haben, und auf 100 Euro, wenn Sie noch keine Entgelte gezahlt haben. Wir haften nur für Schäden, die bei Vertragsschluss vorhersehbar waren.",
+            "Wir haften nicht für Schäden, die durch Ihre eigenen Inhalte, Verträge oder Weisungen, durch Ihre Gäste oder Mitarbeiter, durch Dienste Dritter, die Sie mit CamperFlow nutzen (etwa WhatsApp, Buchungsplattformen oder Ihre Website), oder durch Umstände entstehen, die die Haftung nach § 374 des Handelsgesetzbuchs ausschließen.",
+            "Sie haften für Schäden, die Sie uns durch einen Verstoß gegen diese Bedingungen verursachen, einschließlich Ansprüchen gegen uns, weil personenbezogene Daten in CamperFlow ohne Rechtsgrundlage auf Ihrer Seite verarbeitet wurden."
           ]
         },
         {
           "h": "Beendigung",
           "p": [
             "Wir können ein Konto, das gegen diese Bedingungen verstößt oder nicht bezahlt wurde, sperren oder schließen – wo zumutbar, nachdem wir Sie vorher informiert haben.",
-            "{todo:deletion}"
+            "Nach Ende Ihres Abonnements bewahren wir Ihre Daten 90 Tage auf, damit Sie zurückkehren oder unter {email} einen Export anfordern können. Danach löschen wir sie; Kopien in Backups werden innerhalb weiterer 30 Tage entfernt. Endet eine Testphase ohne Plan, bleibt das Konto bis zu 12 Monate eingeschränkt, und wir informieren Sie mindestens 30 Tage vor der Löschung per E-Mail. Daten, die wir gesetzlich aufbewahren müssen, etwa Rechnungen, bewahren wir so lange auf, wie das Gesetz es verlangt."
           ]
         },
         {
           "h": "Anwendbares Recht",
           "p": [
-            "Für diese Bedingungen gilt das Recht der Slowakischen Republik. Streitigkeiten entscheiden die zuständigen Gerichte der Slowakischen Republik."
+            "Für diese Bedingungen und den Vertrag gilt das Recht der Slowakischen Republik, insbesondere das Handelsgesetzbuch (Gesetz Nr. 513/1991 Slg.). Streitigkeiten entscheiden die zuständigen Gerichte der Slowakischen Republik."
           ]
         },
         {
@@ -1842,20 +1866,25 @@
           ],
           "items": [
             "Vercel – Hosting der Website und der App",
-            "Supabase – Datenbank, Login und Dateispeicher",
+            "Supabase – Datenbank, Login und Dateispeicher (gespeichert in London, Vereinigtes Königreich)",
             "Stripe – Zahlungen und Rechnungen",
             "Resend – Versand von E-Mails",
             "OpenAI – KI-Inhaltsassistent und automatische Übersetzung (der Text, den Sie an diese Funktionen senden)",
             "Push-Dienste der Browser (zum Beispiel Google, Apple oder Mozilla) – Zustellung von Push-Benachrichtigungen"
           ],
           "after": [
-            "{todo:transfers}"
+            "Wo Daten gespeichert und verarbeitet werden: Unsere Datenbank und Dateien speichert Supabase in London, Vereinigtes Königreich (AWS-Region eu-west-2). Die EU hat das Vereinigte Königreich als Land mit angemessenem Datenschutzniveau anerkannt (Angemessenheitsbeschluss, gültig bis 27. Dezember 2031). Die App und die Website laufen bei Vercel, das Anfragen in den USA verarbeitet; auch Stripe, Resend und OpenAI können Daten in den USA verarbeiten. Für diese Übermittlungen stützen wir uns auf das EU-US Data Privacy Framework oder die Standardvertragsklauseln der Europäischen Kommission, wie in den Datenverarbeitungsbedingungen des jeweiligen Anbieters festgelegt."
           ]
         },
         {
           "h": "Speicherdauer",
-          "p": [
-            "{todo:retention}"
+          "items": [
+            "Nachrichten über das Kontaktformular: bis zu 2 Jahre nach unserem letzten Kontakt, sofern Sie nicht Kunde werden.",
+            "Konto- und App-Daten: solange Ihr Konto besteht, danach 90 Tage; anschließend werden sie gelöscht und innerhalb weiterer 30 Tage aus Backups entfernt (siehe Nutzungsbedingungen).",
+            "Fotos von Ausweisdokumenten, die Vermietungsunternehmen speichern: automatisch gelöscht 1 bis 365 Tage nach der Miete, je nach Einstellung des Unternehmens (standardmäßig 30 Tage).",
+            "Rechnungen und Buchhaltungsunterlagen: 10 Jahre, wie es das slowakische Rechnungslegungsgesetz (Gesetz Nr. 431/2002 Slg.) und das Mehrwertsteuergesetz (Gesetz Nr. 222/2004 Slg.) verlangen.",
+            "Adressen für Push-Benachrichtigungen: bis Sie Benachrichtigungen ausschalten oder die Adresse nicht mehr funktioniert.",
+            "Server-Protokolle: nur kurz, wie sie unser Hosting-Anbieter für Sicherheit und Fehlerbehebung aufbewahrt."
           ]
         },
         {

@@ -1694,7 +1694,8 @@
         {
           "h": "Kto sme",
           "p": [
-            "CamperFlow poskytuje {company}, {address} ({registration}). Zastihnete nás na {email}."
+            "CamperFlow poskytuje {company}, {address} ({registration}). Zastihnete nás na {email} alebo {phone}.",
+            "Orgán dozoru: Slovenská obchodná inšpekcia, Inšpektorát SOI pre Trenčiansky kraj, Hurbanova 59, 911 01 Trenčín."
           ]
         },
         {
@@ -1735,7 +1736,27 @@
           "p": [
             "Údaje, ktoré do CamperFlow zadáte, zostávajú vaše. Používame ich len na poskytovanie služby vám, ako popisujú naše Zásady ochrany osobných údajov.",
             "Keď v CamperFlow ukladáte osobné údaje svojich hostí a vodičov, rozhodujete vy, čo sa zbiera a prečo, a my ich spracúvame vo vašom mene.",
-            "{todo:dpa}"
+            "Ako to robíme, upravuje zmluva o spracúvaní osobných údajov nižšie, ako to vyžaduje článok 28 GDPR."
+          ]
+        },
+        {
+          "h": "Zmluva o spracúvaní osobných údajov",
+          "p": [
+            "Keď pre vás spracúvame osobné údaje, vy ste prevádzkovateľ a my sprostredkovateľ. Tento oddiel je našou zmluvou o spracúvaní osobných údajov podľa článku 28 GDPR (nariadenie (EÚ) 2016/679) a je súčasťou týchto podmienok."
+          ],
+          "items": [
+            "Predmet a doba: údaje, ktoré zadáte do CamperFlow, spracúvame len na to, aby sme vám poskytovali službu – rezervácie, check-in, kontrolné zoznamy, zmluvy, správy, prehľady a ďalšie funkcie, ktoré používate –, a to počas existencie vášho účtu a potom až do ich vymazania podľa časti „Ukončenie služby“.",
+            "Dotknuté osoby a údaje: vaši hostia, vodiči a zamestnanci. Údaje môžu zahŕňať mená, kontaktné údaje, adresy, dátumy narodenia, údaje vodičského preukazu, fotografie dokladov totožnosti, podpisy, fotografie vozidiel a škôd, stav rezervácií a platieb a správy.",
+            "Vaše pokyny: údaje spracúvame len na základe vašich zdokumentovaných pokynov – týchto podmienok a spôsobu, akým CamperFlow nastavíte a používate –, pokiaľ právo EÚ alebo Slovenskej republiky nevyžaduje inak. Ak sa domnievame, že pokyn porušuje predpisy o ochrane údajov, upozorníme vás.",
+            "Mlčanlivosť: každý, kto pracuje na CamperFlow a má prístup k údajom, je viazaný mlčanlivosťou.",
+            "Bezpečnosť: používame primerané technické a organizačné opatrenia vrátane šifrovania pri prenose aj uložení, prístupových práv podľa rolí a oddelenia údajov každej firmy od údajov iných firiem.",
+            "Fotografie dokladov totožnosti sa automaticky vymažú po uplynutí lehoty, ktorú nastavíte: 1 až 365 dní po prenájme, predvolene 30 dní.",
+            "Ďalší sprostredkovatelia: súhlasíte, aby sme využívali poskytovateľov uvedených v našich Zásadách ochrany osobných údajov. Zaviažeme ich rovnocennými povinnosťami ochrany údajov. Najmenej 30 dní pred pridaním alebo výmenou poskytovateľa vás upozorníme; ak namietnete a nenájdeme riešenie, môžete predplatné zrušiť.",
+            "Súčinnosť: v primeranom rozsahu vám pomôžeme vybavovať žiadosti osôb, ktoré uplatňujú svoje práva, a plniť povinnosti týkajúce sa bezpečnosti, oznamovania porušení ochrany údajov a posúdenia vplyvu.",
+            "Porušenie ochrany údajov: bez zbytočného odkladu vás informujeme, keď sa dozvieme o porušení ochrany osobných údajov, ktoré sa týka vašich údajov.",
+            "Prenosy mimo EÚ/EHP prebiehajú len tak, ako to popisujú naše Zásady ochrany osobných údajov, na základe rozhodnutia o primeranosti alebo štandardných zmluvných doložiek Európskej komisie.",
+            "Koniec zmluvy: vaše údaje vymažeme podľa časti „Ukončenie služby“, pokiaľ ich podľa práva EÚ alebo Slovenskej republiky nemusíme uchovávať. Predtým si môžete vyžiadať ich export.",
+            "Kontroly: poskytneme informácie potrebné na preukázanie plnenia týchto povinností a umožníme primerané kontroly s oznámením najmenej 30 dní vopred na vaše náklady."
           ]
         },
         {
@@ -1759,20 +1780,23 @@
         {
           "h": "Zodpovednosť",
           "p": [
-            "{todo:liability}"
+            "Za škodu zodpovedáme podľa Obchodného zákonníka. Nič v týchto podmienkach neznamená vzdanie sa nároku na náhradu škody vopred ani obmedzenie zodpovednosti tam, kde to zákon nedovoľuje.",
+            "Okrem škody spôsobenej úmyselne alebo hrubou nedbanlivosťou je naša celková zodpovednosť za všetky nároky zo zmluvy obmedzená na sumu poplatkov, ktoré ste nám zaplatili za 12 mesiacov pred udalosťou, ktorá škodu spôsobila, a na 100 eur, ak ste ešte žiadne poplatky nezaplatili. Zodpovedáme len za škodu, ktorú bolo možné predvídať pri uzavretí zmluvy.",
+            "Nezodpovedáme za škodu spôsobenú vaším vlastným obsahom, zmluvami alebo pokynmi, vašimi hosťami alebo zamestnancami, službami tretích strán, ktoré s CamperFlow používate (napríklad WhatsApp, rezervačné platformy alebo vaša webová stránka), ani okolnosťami vylučujúcimi zodpovednosť podľa § 374 Obchodného zákonníka.",
+            "Za škodu, ktorú nám spôsobíte porušením týchto podmienok, zodpovedáte vy, vrátane nárokov uplatnených voči nám preto, že osobné údaje boli v CamperFlow spracúvané bez právneho základu na vašej strane."
           ]
         },
         {
           "h": "Ukončenie služby",
           "p": [
             "Účet, ktorý porušuje tieto podmienky alebo nie je zaplatený, môžeme pozastaviť alebo zrušiť – ak je to rozumné, až po predchádzajúcom upozornení.",
-            "{todo:deletion}"
+            "Po skončení predplatného uchovávame vaše údaje 90 dní, aby ste sa mohli vrátiť alebo si na {email} vyžiadať export. Potom ich vymažeme; kópie v zálohách sa odstránia do ďalších 30 dní. Ak skúšobné obdobie skončí bez plánu, účet ponecháme obmedzený najviac 12 mesiacov a najmenej 30 dní pred vymazaním vám pošleme e-mail. Údaje, ktoré musíme uchovávať zo zákona, napríklad faktúry, uchovávame tak dlho, ako to zákon vyžaduje."
           ]
         },
         {
           "h": "Rozhodné právo",
           "p": [
-            "Tieto podmienky sa riadia právnym poriadkom Slovenskej republiky. Spory rozhodujú príslušné súdy Slovenskej republiky."
+            "Tieto podmienky a zmluva sa riadia právnym poriadkom Slovenskej republiky, najmä Obchodným zákonníkom (zákon č. 513/1991 Zb.). Spory rozhodujú príslušné súdy Slovenskej republiky."
           ]
         },
         {
@@ -1834,20 +1858,25 @@
           ],
           "items": [
             "Vercel – hosting webovej stránky a aplikácie",
-            "Supabase – databáza, prihlasovanie a ukladanie súborov",
+            "Supabase – databáza, prihlasovanie a ukladanie súborov (uložené v Londýne, Spojené kráľovstvo)",
             "Stripe – platby a faktúry",
             "Resend – odosielanie e-mailov",
             "OpenAI – AI asistent pre obsah a automatický preklad (text, ktorý týmto funkciám pošlete)",
             "Push služby prehliadačov (napríklad Google, Apple alebo Mozilla) – doručovanie push notifikácií"
           ],
           "after": [
-            "{todo:transfers}"
+            "Kde sa údaje ukladajú a spracúvajú: našu databázu a súbory ukladá Supabase v Londýne, Spojené kráľovstvo (región AWS eu-west-2). EÚ uznala, že Spojené kráľovstvo poskytuje primeranú úroveň ochrany (rozhodnutie o primeranosti platné do 27. decembra 2031). Aplikácia a webová stránka bežia na Verceli, ktorý spracúva požiadavky v USA, a aj Stripe, Resend a OpenAI môžu spracúvať údaje v USA. Pri týchto prenosoch sa opierame o rámec ochrany údajov EÚ – USA (Data Privacy Framework) alebo o štandardné zmluvné doložky Európskej komisie podľa podmienok spracúvania údajov jednotlivých poskytovateľov."
           ]
         },
         {
           "h": "Ako dlho ich uchovávame",
-          "p": [
-            "{todo:retention}"
+          "items": [
+            "Správy z kontaktného formulára: najviac 2 roky od nášho posledného kontaktu, ak sa nestanete zákazníkom.",
+            "Údaje účtu a aplikácie: počas existencie účtu, potom 90 dní; následne sa vymažú a zo záloh sa odstránia do ďalších 30 dní (pozri Podmienky používania).",
+            "Fotografie dokladov totožnosti uložené požičovňami: automaticky sa vymažú 1 až 365 dní po prenájme podľa nastavenia požičovne (predvolene 30 dní).",
+            "Faktúry a účtovné záznamy: 10 rokov, ako to vyžaduje zákon o účtovníctve (zákon č. 431/2002 Z. z.) a zákon o DPH (zákon č. 222/2004 Z. z.).",
+            "Adresy pre push notifikácie: kým notifikácie nevypnete alebo adresa neprestane fungovať.",
+            "Záznamy servera: len krátko, ako ich uchováva náš poskytovateľ hostingu na účely bezpečnosti a riešenia problémov."
           ]
         },
         {

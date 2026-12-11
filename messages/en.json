@@ -1694,7 +1694,8 @@
         {
           "h": "Who we are",
           "p": [
-            "CamperFlow is provided by {company}, {address} ({registration}). You can reach us at {email}."
+            "CamperFlow is provided by {company}, {address} ({registration}). You can reach us at {email} or {phone}.",
+            "Supervisory authority: Slovak Trade Inspection (Slovenská obchodná inšpekcia), Inspectorate for the Trenčín Region, Hurbanova 59, 911 01 Trenčín, Slovakia."
           ]
         },
         {
@@ -1735,7 +1736,27 @@
           "p": [
             "The data you put into CamperFlow stays yours. We use it only to provide the service to you, as described in our Privacy Policy.",
             "When you store your guests' and drivers' personal data in CamperFlow, you decide what is collected and why, and we process it on your behalf.",
-            "{todo:dpa}"
+            "The data processing agreement below sets out how we do that, as Article 28 of the GDPR requires."
+          ]
+        },
+        {
+          "h": "Data processing agreement",
+          "p": [
+            "When we process personal data for you, you are the controller and we are the processor. This section is our data processing agreement under Article 28 of the GDPR (Regulation (EU) 2016/679) and forms part of these terms."
+          ],
+          "items": [
+            "Subject and duration: we process the data you put into CamperFlow only to provide the service to you — bookings, check-in, checklists, contracts, messages, reports and the other features you use — for as long as your account exists, and then until it is deleted as described under “Ending the service”.",
+            "People and data concerned: your guests, drivers and staff. The data can include names, contact details, addresses, dates of birth, driving licence details, ID document photos, signatures, vehicle and damage photos, booking and payment status, and messages.",
+            "Your instructions: we process the data only on your documented instructions — these terms and the way you set up and use CamperFlow — unless EU or Slovak law requires otherwise. We tell you if we believe an instruction breaks data protection law.",
+            "Confidentiality: everyone who works on CamperFlow with access to the data is bound to keep it confidential.",
+            "Security: we use appropriate technical and organisational measures, including encryption in transit and at rest, role-based access, and separation of each company's data from other companies' data.",
+            "ID document photos are deleted automatically after the retention period you set: 1 to 365 days after the trip, 30 days by default.",
+            "Sub-processors: you authorise us to use the providers listed in our Privacy Policy. We bind them to equivalent data protection obligations. We will tell you at least 30 days before we add or replace one; if you object and we can't resolve it, you can cancel.",
+            "Assistance: as far as we reasonably can, we help you respond to requests from people exercising their rights, and with your security, breach notification and data protection impact assessment obligations.",
+            "Breaches: we tell you without undue delay after we become aware of a personal data breach affecting your data.",
+            "Transfers outside the EU/EEA happen only as described in our Privacy Policy, under an adequacy decision or the European Commission's Standard Contractual Clauses.",
+            "End of the contract: we delete your data as described under “Ending the service”, unless EU or Slovak law requires us to keep it. You can ask for an export before then.",
+            "Audits: we make available the information needed to show we meet these obligations, and allow reasonable audits with at least 30 days' notice, at your cost."
           ]
         },
         {
@@ -1759,20 +1780,23 @@
         {
           "h": "Liability",
           "p": [
-            "{todo:liability}"
+            "We are liable for damage under the Slovak Commercial Code. Nothing in these terms waives a right to damages in advance, or limits liability where the law does not allow it.",
+            "Unless the damage was caused intentionally or through gross negligence, our total liability for all claims under the contract is limited to the fees you paid us in the 12 months before the event that caused the damage, and to 100 euros if you haven't paid any fees yet. We are liable only for damage that could have been foreseen when the contract was made.",
+            "We are not liable for damage caused by your own content, contracts or instructions, by your guests or staff, by third-party services you use with CamperFlow (such as WhatsApp, booking platforms or your website), or by circumstances excluding liability under § 374 of the Commercial Code.",
+            "You are liable for damage you cause us by breaking these terms, including claims made against us because personal data was processed in CamperFlow without a legal basis on your side."
           ]
         },
         {
           "h": "Ending the service",
           "p": [
             "We may suspend or close an account that breaks these terms or hasn't been paid for, after telling you first where reasonable.",
-            "{todo:deletion}"
+            "When your subscription ends, we keep your data for 90 days so you can come back or ask us for an export at {email}. After that we delete it; copies in backups are removed within a further 30 days. If a trial ends without a plan, we keep the account limited for up to 12 months and email you at least 30 days before we delete it. Data we must keep by law, such as invoices, is kept for as long as the law requires."
           ]
         },
         {
           "h": "Governing law",
           "p": [
-            "These terms are governed by the laws of the Slovak Republic. Disputes are decided by the competent courts of the Slovak Republic."
+            "These terms and the contract are governed by the laws of the Slovak Republic, in particular the Commercial Code (Act No. 513/1991 Coll.). Disputes are decided by the competent courts of the Slovak Republic."
           ]
         },
         {
@@ -1834,20 +1858,25 @@
           ],
           "items": [
             "Vercel — hosting of the website and the app",
-            "Supabase — database, login and file storage",
+            "Supabase — database, login and file storage (stored in London, United Kingdom)",
             "Stripe — payments and invoices",
             "Resend — sending emails",
             "OpenAI — the AI content assistant and automatic translation (the text you send to these features)",
             "Browser push services (for example Google, Apple or Mozilla) — delivering push notifications"
           ],
           "after": [
-            "{todo:transfers}"
+            "Where data is stored and processed: our database and files are stored by Supabase in London, United Kingdom (AWS region eu-west-2). The EU has recognised the UK as providing adequate protection (adequacy decision, valid until 27 December 2031). The app and website run on Vercel, which processes requests in the United States, and Stripe, Resend and OpenAI may also process data in the United States. For these transfers we rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses, as set out in each provider's data processing terms."
           ]
         },
         {
           "h": "How long we keep it",
-          "p": [
-            "{todo:retention}"
+          "items": [
+            "Contact form messages: up to 2 years after our last contact, unless you become a customer.",
+            "Account and app data: for as long as your account exists, then 90 days; after that it is deleted, and removed from backups within a further 30 days (see our Terms of Service).",
+            "ID document photos stored by rental companies: deleted automatically 1 to 365 days after the trip, as the rental company sets (30 days by default).",
+            "Invoices and accounting records: 10 years, as the Slovak Accounting Act (Act No. 431/2002 Coll.) and VAT Act (Act No. 222/2004 Coll.) require.",
+            "Push notification addresses: until you turn notifications off or the address stops working.",
+            "Server logs: only briefly, as kept by our hosting provider for security and troubleshooting."
           ]
         },
         {
