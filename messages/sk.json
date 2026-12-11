@@ -464,7 +464,7 @@
     "tableCompleteTotal": "spolu {total}",
     "tableSave": "Ušetríte {percent} %",
     "trialBadge": "{days} dní zadarmo",
-    "trialBody": "Nové firmy vyskúšajú všetko {days} dní zadarmo — váš plán plus oba doplnky. Po skončení skúšobného obdobia si plán ponecháte; doplnky sa vypnú, pokiaľ si ich nevyberiete.",
+    "trialBody": "Nové firmy vyskúšajú všetko {days} dní zadarmo — váš plán plus oba doplnky, bez platobnej karty. Plán a doplnky si vyberiete v aplikácii pred koncom skúšobného obdobia. Aj keď si vyberiete skôr, prvá platba sa strhne až v deň, keď skúšobné obdobie skončí.",
     "standardFeatures": [
       {
         "title": "Operačný panel",
@@ -561,11 +561,11 @@
       },
       {
         "q": "Ako funguje bezplatné vyskúšanie?",
-        "a": "Nové firmy vyskúšajú všetko {days} dní zadarmo: váš plán plus oba doplnky. Môžete si nastaviť flotilu a vybaviť skutočné rezervácie skôr, než sa rozhodnete."
+        "a": "Nové firmy vyskúšajú všetko {days} dní zadarmo: váš plán plus oba doplnky, bez platobnej karty. Môžete si nastaviť flotilu a vybaviť skutočné rezervácie skôr, než sa rozhodnete. Plán si vyberiete v aplikácii, keď budete pripravení — prvá platba sa strhne v deň, keď skúšobné obdobie skončí."
       },
       {
         "q": "Čo sa stane po skončení skúšobného obdobia?",
-        "a": "Plán si ponecháte. Doplnky sa vypnú, pokiaľ si ich nevyberiete, a ktorýkoľvek z nich — alebo Komplet — môžete pridať kedykoľvek neskôr."
+        "a": "Dovtedy si v aplikácii vyberte plán a doplnky, ktoré chcete — aplikácia vám to pripomenie týždeň a deň vopred. Doplnky, ktoré si nevyberiete, sa vypnú; pridať ich môžete kedykoľvek neskôr. Ak si do konca skúšobného obdobia plán nevyberiete, máte na to ešte {graceDays} dní. Potom budete stále vidieť všetko a môžete dokončiť prebiehajúce prenájmy, no pridávať rezervácie, vozidlá či zamestnancov budete môcť až po výbere plánu."
       },
       {
         "q": "Čo ak sa moja flotila rozrastie?",
@@ -751,11 +751,11 @@
           },
           {
             "q": "Ako funguje bezplatné vyskúšanie?",
-            "a": "Nové firmy vyskúšajú všetko {days} dní zadarmo: váš plán plus oba doplnky."
+            "a": "Nové firmy vyskúšajú všetko {days} dní zadarmo: váš plán plus oba doplnky, bez platobnej karty. Plán si vyberiete v aplikácii pred koncom skúšobného obdobia."
           },
           {
             "q": "Čo sa stane po skončení skúšobného obdobia?",
-            "a": "Plán si ponecháte. Doplnky sa vypnú, pokiaľ si ich nevyberiete, a pridať ich môžete kedykoľvek neskôr."
+            "a": "Dovtedy si v aplikácii vyberte plán a doplnky, ktoré chcete — aplikácia vám to pripomenie týždeň a deň vopred. Doplnky, ktoré si nevyberiete, sa vypnú; pridať ich môžete kedykoľvek neskôr. Ak si do konca skúšobného obdobia plán nevyberiete, máte na to ešte {graceDays} dní. Potom budete stále vidieť všetko a môžete dokončiť prebiehajúce prenájmy, no pridávať rezervácie, vozidlá či zamestnancov budete môcť až po výbere plánu."
           },
           {
             "q": "Čo ak dosiahnem limit vozidiel?",

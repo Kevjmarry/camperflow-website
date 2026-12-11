@@ -705,7 +705,7 @@
     "tableCompleteTotal": "{total} total",
     "tableSave": "Save {percent}%",
     "trialBadge": "{days} days free",
-    "trialBody": "New companies try everything free for {days} days — your plan plus both add-ons. When the trial ends you keep your plan; add-ons switch off unless you choose them.",
+    "trialBody": "New companies try everything free for {days} days — your plan plus both add-ons, no card needed. Choose your plan and any add-ons in the app before the trial ends. If you choose early, the first charge is still on the day the trial ends.",
     "standardFeatures": [
       {
         "icon": "board",
@@ -802,11 +802,11 @@
       },
       {
         "q": "How does the free trial work?",
-        "a": "New companies try everything free for {days} days: your plan plus both add-ons. You can set up your fleet and run real bookings before you decide."
+        "a": "New companies try everything free for {days} days: your plan plus both add-ons, with no card needed. You can set up your fleet and run real bookings before you decide. Choose your plan in the app whenever you're ready — the first charge is on the day the trial ends."
       },
       {
         "q": "What happens when the trial ends?",
-        "a": "You keep your plan. The add-ons switch off unless you choose them, and you can add either one — or Complete — at any time later."
+        "a": "Choose your plan and any add-ons in the app before then — the app reminds you a week before and the day before. Add-ons you don't choose switch off; you can add them at any time later. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see everything and finish trips under way, but adding bookings, vans or staff waits until you choose a plan."
       },
       {
         "q": "What happens when my fleet grows?",
@@ -848,11 +848,11 @@
           },
           {
             "q": "How does the free trial work?",
-            "a": "New companies try everything free for {days} days: your plan plus both add-ons."
+            "a": "New companies try everything free for {days} days: your plan plus both add-ons, with no card needed. Choose your plan in the app before the trial ends."
           },
           {
             "q": "What happens when the trial ends?",
-            "a": "You keep your plan. The add-ons switch off unless you choose them, and you can add them at any time later."
+            "a": "Choose your plan and any add-ons in the app before then — the app reminds you a week before and the day before. Add-ons you don't choose switch off; you can add them at any time later. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see everything and finish trips under way, but adding bookings, vans or staff waits until you choose a plan."
           },
           {
             "q": "What happens when I reach my vehicle limit?",

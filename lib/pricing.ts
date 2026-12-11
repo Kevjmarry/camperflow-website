@@ -24,6 +24,8 @@ export const PLANS: Plan[] = [
 ];
 
 export const TRIAL_DAYS = 30;
+/** Days after the trial to choose a plan before adding bookings, vans and staff pauses (the app's GRACE_DAYS). */
+export const GRACE_DAYS = 7;
 export const COMPLETE_SAVING_PERCENT = 20;
 export const CURRENCY_SYMBOL = '€';
 
@@ -40,12 +42,13 @@ export function packageTotal(plan: Plan, pkg: PackageKey): number {
 }
 
 /**
- * Fills {days} and {percent} in copy that is read with t.raw (FAQ arrays), so the
+ * Fills {days}, {graceDays} and {percent} in copy that is read with t.raw (FAQ arrays), so the
  * numbers in the text always follow the constants above.
  */
 export function fillPricingTokens(text: string): string {
   return text
     .replaceAll('{days}', String(TRIAL_DAYS))
+    .replaceAll('{graceDays}', String(GRACE_DAYS))
     .replaceAll('{percent}', String(COMPLETE_SAVING_PERCENT));
 }
 

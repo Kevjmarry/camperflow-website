@@ -705,7 +705,7 @@
     "tableCompleteTotal": "razem {total}",
     "tableSave": "Oszczędzasz {percent}%",
     "trialBadge": "{days} dni za darmo",
-    "trialBody": "Nowe firmy testują wszystko za darmo przez {days} dni — Twój plan plus oba dodatki. Po okresie próbnym zachowujesz swój plan; dodatki wyłączają się, chyba że je wybierzesz.",
+    "trialBody": "Nowe firmy testują wszystko za darmo przez {days} dni — Twój plan plus oba dodatki, bez karty płatniczej. Plan i dodatki wybierasz w aplikacji przed końcem okresu próbnego. Nawet jeśli wybierzesz wcześniej, pierwsza płatność zostanie pobrana dopiero w dniu zakończenia okresu próbnego.",
     "standardFeatures": [
       {
         "title": "Tablica operacyjna",
@@ -802,11 +802,11 @@
       },
       {
         "q": "Jak działa bezpłatny okres próbny?",
-        "a": "Nowe firmy testują wszystko za darmo przez {days} dni: Twój plan plus oba dodatki. Możesz skonfigurować flotę i obsłużyć prawdziwe rezerwacje, zanim podejmiesz decyzję."
+        "a": "Nowe firmy testują wszystko za darmo przez {days} dni: Twój plan plus oba dodatki, bez karty płatniczej. Możesz skonfigurować flotę i obsłużyć prawdziwe rezerwacje, zanim podejmiesz decyzję. Plan wybierasz w aplikacji, kiedy jesteś gotowy — pierwsza płatność jest pobierana w dniu zakończenia okresu próbnego."
       },
       {
         "q": "Co się dzieje po okresie próbnym?",
-        "a": "Zachowujesz swój plan. Dodatki wyłączają się, chyba że je wybierzesz, a każdy z nich — lub Komplet — możesz dodać w dowolnym momencie później."
+        "a": "Wcześniej wybierz w aplikacji plan i dodatki, których chcesz używać — aplikacja przypomni Ci o tym tydzień i dzień wcześniej. Dodatki, których nie wybierzesz, wyłączają się; możesz je dodać w dowolnym momencie później. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz wszystko i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
       },
       {
         "q": "Co, gdy moja flota się powiększy?",
@@ -848,11 +848,11 @@
           },
           {
             "q": "Jak działa bezpłatny okres próbny?",
-            "a": "Nowe firmy testują wszystko za darmo przez {days} dni: Twój plan plus oba dodatki."
+            "a": "Nowe firmy testują wszystko za darmo przez {days} dni: Twój plan plus oba dodatki, bez karty płatniczej. Plan wybierasz w aplikacji przed końcem okresu próbnego."
           },
           {
             "q": "Co się dzieje po okresie próbnym?",
-            "a": "Zachowujesz swój plan. Dodatki wyłączają się, chyba że je wybierzesz, a dodać je możesz w dowolnym momencie później."
+            "a": "Wcześniej wybierz w aplikacji plan i dodatki, których chcesz używać — aplikacja przypomni Ci o tym tydzień i dzień wcześniej. Dodatki, których nie wybierzesz, wyłączają się; możesz je dodać w dowolnym momencie później. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz wszystko i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
           },
           {
             "q": "Co, gdy osiągnę limit pojazdów?",
