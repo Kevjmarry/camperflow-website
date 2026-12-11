@@ -18,7 +18,9 @@
     "contact": "Kontakt",
     "bookDemo": "Rezervovat demo",
     "onlineBooking": "Online rezervace",
-    "contracts": "Digitální smlouvy"
+    "contracts": "Digitální smlouvy",
+    "terms": "Podmínky",
+    "privacy": "Ochrana údajů"
   },
   "hero": {
     "headline": "Software pro provoz půjčovny obytných vozidel",
@@ -1285,7 +1287,11 @@
     "aboutTitle": "O nás",
     "aboutDescription": "CamperFlow vznikl přímo v provozu půjčovny karavanů. Proč jsme ho vytvořili a jak zapadá do vašeho podnikání.",
     "contactTitle": "Kontakt",
-    "contactDescription": "Rezervujte si demo nebo se nás zeptejte na CamperFlow."
+    "contactDescription": "Rezervujte si demo nebo se nás zeptejte na CamperFlow.",
+    "termsTitle": "Podmínky používání",
+    "termsDescription": "Podmínky používání CamperFlow: zkušební období, plány a platby, zrušení, vaše data a vaše povinnosti.",
+    "privacyTitle": "Zásady ochrany osobních údajů",
+    "privacyDescription": "Jaké osobní údaje CamperFlow shromažďuje, proč, jaké poskytovatele služeb používáme a jaká máte práva."
   },
   "outcomes": {
     "badge": "Co CamperFlow dělá",
@@ -1675,5 +1681,194 @@
       }
     ],
     "ctaHeadline": "Při dalším předání bez papíru."
+  },
+  "legal": {
+    "badge": "Právní informace",
+    "updated": "Poslední aktualizace: {updated}",
+    "terms": {
+      "title": "Podmínky používání",
+      "intro": "Tyto podmínky platí, když se firma zaregistruje do CamperFlow a používá ho. Přečtěte si je spolu s našimi Zásadami ochrany osobních údajů.",
+      "sections": [
+        {
+          "h": "Kdo jsme",
+          "p": [
+            "CamperFlow poskytuje {company}, {address} ({registration}). Zastihnete nás na {email}."
+          ]
+        },
+        {
+          "h": "Pro koho je CamperFlow",
+          "p": [
+            "CamperFlow je software pro firmy, které pronajímají obytné vozy a jiná vozidla. Registrací potvrzujete, že ho používáte pro svou firmu a že za ni můžete tyto podmínky přijmout."
+          ]
+        },
+        {
+          "h": "Váš účet",
+          "p": [
+            "Zaregistrujete se s názvem firmy, e-mailovou adresou a heslem. Přihlašovací údaje chraňte a údaje v účtu udržujte správné. Odpovídáte za vše, co se ve vašem účtu děje, včetně toho, co dělají členové vašeho týmu s přístupem, který jim dáte."
+          ]
+        },
+        {
+          "h": "Bezplatné zkušební období",
+          "p": [
+            "Nové firmy mohou {days} dní používat vše zdarma včetně obou doplňků. Pro začátek nepotřebujete platební kartu.",
+            "Před koncem zkušebního období si v aplikaci vyberte plán a doplňky. Pokud si vyberete během zkušebního období, první platba se strhne v den, kdy zkušební období skončí. Pokud si do konce zkušebního období plán nevyberete, máte na to ještě {graceDays} dní. Poté budete dál vidět svá data a můžete dokončit probíhající pronájmy, ale přidávat rezervace, vozidla nebo pracovníky půjde až po výběru plánu."
+          ]
+        },
+        {
+          "h": "Plány, ceny a platby",
+          "p": [
+            "Plány a doplňky se účtují měsíčně podle cen na naší stránce s ceníkem. Ceny jsou bez DPH; DPH se připočítá tam, kde se uplatňuje.",
+            "Platíte kartou přes Stripe, našeho poskytovatele plateb. Úplné údaje o vaší kartě nedostáváme ani neukládáme. Každý měsíc se účtuje předem.",
+            "Pokud změníte plán nebo doplňky, změna platí hned a rozdíl za zbytek měsíce se doúčtuje nebo dobropisuje."
+          ]
+        },
+        {
+          "h": "Zrušení",
+          "p": [
+            "Předplatné můžete kdykoli zrušit ve svém účtu. Skončí na konci měsíce, který už máte zaplacený, a do té doby můžete CamperFlow dál používat."
+          ]
+        },
+        {
+          "h": "Vaše data",
+          "p": [
+            "Data, která do CamperFlow zadáte, zůstávají vaše. Používáme je jen k tomu, abychom vám poskytovali službu, jak popisují naše Zásady ochrany osobních údajů.",
+            "Když v CamperFlow ukládáte osobní údaje svých hostů a řidičů, rozhodujete vy, co se shromažďuje a proč, a my je zpracováváme vaším jménem.",
+            "{todo:dpa}"
+          ]
+        },
+        {
+          "h": "Vaše povinnosti",
+          "items": [
+            "Používejte CamperFlow v souladu se zákonem a jen pro své vlastní půjčovní podnikání.",
+            "Ujistěte se, že smíte shromažďovat a používat osobní údaje svých hostů, řidičů a pracovníků, a informujte je, jak je používáte.",
+            "Smlouvy a podmínky: CamperFlow poskytuje nástroje k vyplnění a podpisu smluv a k uchování důkazů. Text smlouvy a podmínek dodáváte vy. Neposkytujeme právní dokumenty ani právní poradenství.",
+            "Zprávy přes WhatsApp: CamperFlow otevře WhatsApp s připravenou zprávou. Odešlete ji sami ze svého účtu WhatsApp.",
+            "Obsah z AI asistenta nebo z automatického překladu může obsahovat chyby. Před zveřejněním nebo odesláním ho zkontrolujte.",
+            "Nepokoušejte se CamperFlow narušit, přetížit ani obejít jeho zabezpečení a nepřistupujte k datům jiných firem."
+          ]
+        },
+        {
+          "h": "Dostupnost a změny",
+          "p": [
+            "Snažíme se, aby CamperFlow fungoval spolehlivě, ale nemůžeme zaručit, že bude vždy dostupný a bez chyb. Funkce můžeme časem vylepšit, změnit nebo odstranit.",
+            "Pokud tyto podmínky podstatně změníme, předem vás o tom informujeme e-mailem nebo v aplikaci."
+          ]
+        },
+        {
+          "h": "Odpovědnost",
+          "p": [
+            "{todo:liability}"
+          ]
+        },
+        {
+          "h": "Ukončení služby",
+          "p": [
+            "Účet, který porušuje tyto podmínky nebo není zaplacen, můžeme pozastavit nebo zrušit – pokud je to rozumné, až po předchozím upozornění.",
+            "{todo:deletion}"
+          ]
+        },
+        {
+          "h": "Rozhodné právo",
+          "p": [
+            "{todo:law}"
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Dotazy k těmto podmínkám: {email}."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Zásady ochrany osobních údajů",
+      "intro": "Tyto zásady vysvětlují, jaké osobní údaje CamperFlow shromažďuje, proč a jaká máte práva.",
+      "sections": [
+        {
+          "h": "Kdo je správce",
+          "p": [
+            "Za osobní údaje popsané v těchto zásadách odpovídá {company}, {address} ({registration}). Kontakt: {email}."
+          ]
+        },
+        {
+          "h": "Na co se zásady vztahují",
+          "p": [
+            "Tyto zásady se vztahují na návštěvníky camperflow.io, na lidi, kteří nás kontaktují, a na firmy a členy týmů, kteří CamperFlow používají.",
+            "Půjčovny v CamperFlow spravují i údaje svých vlastních hostů a řidičů. Za tyto údaje odpovídá půjčovna a my je zpracováváme jejím jménem. Pokud jste host, s žádostmi o své údaje se obraťte na půjčovnu."
+          ]
+        },
+        {
+          "h": "Jaké údaje shromažďujeme",
+          "items": [
+            "Kontaktní formulář: vaše jméno, e-mailová adresa, velikost flotily a zpráva.",
+            "Účet: název firmy, vaše jméno, e-mailová adresa a heslo. Hesla ukládá náš poskytovatel přihlašování jen v chráněné (hashované) podobě.",
+            "Fakturace: váš plán, faktury a stav plateb. Údaje o kartě zpracovává Stripe; my je neukládáme.",
+            "Co zadáte do CamperFlow: například vozidla, rezervace, kontrolní seznamy, fotografie, smlouvy a zprávy.",
+            "Push notifikace: pokud je povolíte, technická adresa vašeho zařízení, abychom je mohli posílat.",
+            "Technické údaje: jako u každého webu naše servery zpracovávají vaši IP adresu a údaje o prohlížeči, aby web doručily a chránily."
+          ]
+        },
+        {
+          "h": "Proč je používáme",
+          "items": [
+            "Abychom odpověděli na váš dotaz a domluvili ukázku (opatření před uzavřením smlouvy nebo náš oprávněný zájem odpovídat na dotazy).",
+            "Abychom vám poskytovali CamperFlow na základě naší smlouvy, včetně zkušebního období, podpory a servisních e-mailů.",
+            "Abychom vám vystavovali faktury a uchovávali účetní záznamy, jak vyžaduje zákon.",
+            "Aby CamperFlow zůstal bezpečný a funkční (náš oprávněný zájem)."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Web nastavuje jeden soubor cookie, NEXT_LOCALE, který si pamatuje váš jazyk. Nepoužívá analytické ani reklamní cookies.",
+            "Aplikace používá cookies, které vás udrží přihlášené. Jsou nezbytné pro její fungování."
+          ]
+        },
+        {
+          "h": "Poskytovatelé služeb",
+          "p": [
+            "K provozu CamperFlow používáme tyto poskytovatele. Osobní údaje zpracovávají jen podle našich pokynů."
+          ],
+          "items": [
+            "Vercel – hosting webu a aplikace",
+            "Supabase – databáze, přihlašování a ukládání souborů",
+            "Stripe – platby a faktury",
+            "Resend – odesílání e-mailů",
+            "OpenAI – AI asistent pro obsah a automatický překlad (text, který těmto funkcím pošlete)",
+            "Push služby prohlížečů (například Google, Apple nebo Mozilla) – doručování push notifikací"
+          ],
+          "after": [
+            "{todo:transfers}"
+          ]
+        },
+        {
+          "h": "Jak dlouho je uchováváme",
+          "p": [
+            "{todo:retention}"
+          ]
+        },
+        {
+          "h": "Vaše práva",
+          "p": [
+            "Můžete nás požádat o přístup ke svým osobním údajům, jejich opravu, výmaz nebo přenos. Můžete také vznést námitku proti některým způsobům zpracování nebo požádat o jejich omezení. Napište na {email}.",
+            "Máte také právo podat stížnost u dozorového úřadu pro ochranu osobních údajů.",
+            "{todo:authority}"
+          ]
+        },
+        {
+          "h": "Změny",
+          "p": [
+            "Pokud tyto zásady změníme, aktualizujeme tuto stránku i datum nahoře."
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Dotazy k ochraně osobních údajů: {email}."
+          ]
+        }
+      ]
+    }
   }
 }

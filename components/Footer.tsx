@@ -14,6 +14,8 @@ const companyLinks = [
   {key: 'about', href: '/about'},
   {key: 'faq', href: '/faq'},
   {key: 'contact', href: '/contact'},
+  {key: 'terms', href: '/terms'},
+  {key: 'privacy', href: '/privacy'},
 ] as const;
 
 export default function Footer() {

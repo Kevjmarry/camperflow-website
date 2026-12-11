@@ -18,7 +18,9 @@
     "contact": "Kontakt",
     "bookDemo": "Demo buchen",
     "onlineBooking": "Online-Buchung",
-    "contracts": "Digitale Verträge"
+    "contracts": "Digitale Verträge",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutz"
   },
   "hero": {
     "headline": "Software für den Campervermietungsbetrieb",
@@ -1293,7 +1295,11 @@
     "aboutTitle": "Über uns",
     "aboutDescription": "CamperFlow wurde aus einer laufenden Campervermietung heraus entwickelt. Warum wir es gebaut haben und wie es zu Ihrem Betrieb passt.",
     "contactTitle": "Kontakt",
-    "contactDescription": "Buchen Sie eine Demo oder stellen Sie uns eine Frage zu CamperFlow."
+    "contactDescription": "Buchen Sie eine Demo oder stellen Sie uns eine Frage zu CamperFlow.",
+    "termsTitle": "Nutzungsbedingungen",
+    "termsDescription": "Die Bedingungen für die Nutzung von CamperFlow: Testphase, Pläne und Zahlung, Kündigung, Ihre Daten und Ihre Pflichten.",
+    "privacyTitle": "Datenschutzerklärung",
+    "privacyDescription": "Welche personenbezogenen Daten CamperFlow erhebt, wozu, welche Dienstleister wir nutzen und welche Rechte Sie haben."
   },
   "outcomes": {
     "badge": "Was CamperFlow macht",
@@ -1683,5 +1689,194 @@
       }
     ],
     "ctaHeadline": "Arbeiten Sie bei der nächsten Übergabe papierlos."
+  },
+  "legal": {
+    "badge": "Rechtliches",
+    "updated": "Stand: {updated}",
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "intro": "Diese Bedingungen gelten, wenn sich ein Unternehmen für CamperFlow registriert und es nutzt. Bitte lesen Sie sie zusammen mit unserer Datenschutzerklärung.",
+      "sections": [
+        {
+          "h": "Wer wir sind",
+          "p": [
+            "CamperFlow wird bereitgestellt von {company}, {address} ({registration}). Sie erreichen uns unter {email}."
+          ]
+        },
+        {
+          "h": "Für wen CamperFlow ist",
+          "p": [
+            "CamperFlow ist Software für Unternehmen, die Campervans und andere Fahrzeuge vermieten. Mit der Registrierung bestätigen Sie, dass Sie CamperFlow für Ihr Unternehmen nutzen und diese Bedingungen für dieses Unternehmen akzeptieren dürfen."
+          ]
+        },
+        {
+          "h": "Ihr Konto",
+          "p": [
+            "Sie registrieren sich mit Ihrem Firmennamen, Ihrer E-Mail-Adresse und einem Passwort. Bewahren Sie Ihre Zugangsdaten sicher auf und halten Sie die Angaben in Ihrem Konto korrekt. Sie sind für alles verantwortlich, was in Ihrem Konto geschieht – auch dafür, was Ihre Teammitglieder mit dem Zugang tun, den Sie ihnen geben."
+          ]
+        },
+        {
+          "h": "Kostenlose Testphase",
+          "p": [
+            "Neue Unternehmen können {days} Tage lang alles kostenlos nutzen, einschließlich beider Add-ons. Für den Start ist keine Karte nötig.",
+            "Wählen Sie vor Ende der Testphase in der App einen Plan und die gewünschten Add-ons. Wenn Sie während der Testphase wählen, erfolgt die erste Abbuchung an dem Tag, an dem die Testphase endet. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin Ihre Daten und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
+          ]
+        },
+        {
+          "h": "Pläne, Preise und Zahlung",
+          "p": [
+            "Pläne und Add-ons werden monatlich zu den Preisen auf unserer Preisseite abgerechnet. Die Preise verstehen sich zzgl. MwSt.; die MwSt. wird hinzugefügt, wo sie anfällt.",
+            "Sie zahlen per Karte über Stripe, unseren Zahlungsanbieter. Ihre vollständigen Kartendaten erhalten oder speichern wir nicht. Jeder Monat wird im Voraus abgerechnet.",
+            "Wenn Sie Ihren Plan oder Ihre Add-ons ändern, gilt die Änderung sofort; die Differenz für den Rest des Monats wird abgebucht oder gutgeschrieben."
+          ]
+        },
+        {
+          "h": "Kündigung",
+          "p": [
+            "Sie können jederzeit in Ihrem Konto kündigen. Ihr Abonnement endet am Ende des bereits bezahlten Monats, und bis dahin können Sie CamperFlow weiter nutzen."
+          ]
+        },
+        {
+          "h": "Ihre Daten",
+          "p": [
+            "Die Daten, die Sie in CamperFlow eingeben, gehören Ihnen. Wir nutzen sie nur, um Ihnen den Dienst bereitzustellen, wie in unserer Datenschutzerklärung beschrieben.",
+            "Wenn Sie personenbezogene Daten Ihrer Gäste und Fahrer in CamperFlow speichern, entscheiden Sie, was erhoben wird und wozu, und wir verarbeiten diese Daten in Ihrem Auftrag.",
+            "{todo:dpa}"
+          ]
+        },
+        {
+          "h": "Ihre Pflichten",
+          "items": [
+            "Nutzen Sie CamperFlow rechtmäßig und nur für Ihr eigenes Vermietungsgeschäft.",
+            "Stellen Sie sicher, dass Sie die personenbezogenen Daten Ihrer Gäste, Fahrer und Mitarbeiter erheben und nutzen dürfen, und informieren Sie sie darüber, wie Sie sie nutzen.",
+            "Verträge und AGB: CamperFlow stellt die Werkzeuge zum Ausfüllen und Unterschreiben von Verträgen und zum Sichern von Nachweisen bereit. Vertrags- und AGB-Text liefern Sie selbst. Wir stellen keine Rechtsdokumente bereit und leisten keine Rechtsberatung.",
+            "WhatsApp-Nachrichten: CamperFlow öffnet WhatsApp mit einer fertigen Nachricht. Sie senden sie selbst über Ihr eigenes WhatsApp-Konto.",
+            "Inhalte vom KI-Assistenten oder aus der automatischen Übersetzung können Fehler enthalten. Prüfen Sie sie, bevor Sie sie veröffentlichen oder versenden.",
+            "Versuchen Sie nicht, CamperFlow zu stören, zu überlasten oder seine Sicherheit zu umgehen, und greifen Sie nicht auf Daten anderer Unternehmen zu."
+          ]
+        },
+        {
+          "h": "Verfügbarkeit und Änderungen",
+          "p": [
+            "Wir arbeiten daran, dass CamperFlow zuverlässig läuft, können aber nicht garantieren, dass es immer verfügbar oder fehlerfrei ist. Wir können Funktionen mit der Zeit verbessern, ändern oder entfernen.",
+            "Wenn wir diese Bedingungen wesentlich ändern, informieren wir Sie vorher per E-Mail oder in der App."
+          ]
+        },
+        {
+          "h": "Haftung",
+          "p": [
+            "{todo:liability}"
+          ]
+        },
+        {
+          "h": "Beendigung",
+          "p": [
+            "Wir können ein Konto, das gegen diese Bedingungen verstößt oder nicht bezahlt wurde, sperren oder schließen – wo zumutbar, nachdem wir Sie vorher informiert haben.",
+            "{todo:deletion}"
+          ]
+        },
+        {
+          "h": "Anwendbares Recht",
+          "p": [
+            "{todo:law}"
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Fragen zu diesen Bedingungen: {email}."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "intro": "Diese Erklärung beschreibt, welche personenbezogenen Daten CamperFlow erhebt, wozu, und welche Rechte Sie haben.",
+      "sections": [
+        {
+          "h": "Verantwortlicher",
+          "p": [
+            "Verantwortlich für die hier beschriebenen personenbezogenen Daten ist {company}, {address} ({registration}). Kontakt: {email}."
+          ]
+        },
+        {
+          "h": "Geltungsbereich",
+          "p": [
+            "Diese Erklärung gilt für Besucher von camperflow.io, für Personen, die uns kontaktieren, sowie für die Unternehmen und Teammitglieder, die CamperFlow nutzen.",
+            "Vermietungsunternehmen verwalten mit CamperFlow auch die Daten ihrer eigenen Gäste und Fahrer. Für diese Daten ist das Vermietungsunternehmen verantwortlich, und wir verarbeiten sie in dessen Auftrag. Wenn Sie Gast sind, wenden Sie sich zu Ihren Daten bitte an das Vermietungsunternehmen."
+          ]
+        },
+        {
+          "h": "Welche Daten wir erheben",
+          "items": [
+            "Kontaktformular: Ihr Name, Ihre E-Mail-Adresse, die Größe Ihrer Flotte und Ihre Nachricht.",
+            "Konto: Ihr Firmenname, Ihr Name, Ihre E-Mail-Adresse und Ihr Passwort. Passwörter werden von unserem Login-Anbieter nur in geschützter (gehashter) Form gespeichert.",
+            "Abrechnung: Ihr Plan, Ihre Rechnungen und der Zahlungsstatus. Kartendaten verarbeitet Stripe; wir speichern sie nicht.",
+            "Was Sie in CamperFlow eingeben: zum Beispiel Fahrzeuge, Buchungen, Checklisten, Fotos, Verträge und Nachrichten.",
+            "Push-Benachrichtigungen: Wenn Sie sie erlauben, eine technische Adresse Ihres Geräts, damit wir sie senden können.",
+            "Technische Daten: Wie bei jeder Website verarbeiten unsere Server Ihre IP-Adresse und Browserangaben, um die Seite auszuliefern und sicher zu halten."
+          ]
+        },
+        {
+          "h": "Wozu wir sie nutzen",
+          "items": [
+            "Um Ihre Anfrage zu beantworten und eine Demo zu vereinbaren (vorvertragliche Maßnahmen bzw. unser berechtigtes Interesse, Anfragen zu beantworten).",
+            "Um CamperFlow im Rahmen unseres Vertrags mit Ihnen bereitzustellen, einschließlich Testphase, Support und Service-E-Mails.",
+            "Um Ihnen Rechnungen zu stellen und Buchhaltungsunterlagen aufzubewahren, wie es das Gesetz verlangt.",
+            "Um CamperFlow sicher und funktionsfähig zu halten (unser berechtigtes Interesse)."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Die Website setzt ein Cookie, NEXT_LOCALE, das sich Ihre Sprache merkt. Sie verwendet keine Analyse- oder Werbe-Cookies.",
+            "Die App verwendet Cookies, die Sie angemeldet halten. Sie sind für die Funktion notwendig."
+          ]
+        },
+        {
+          "h": "Dienstleister",
+          "p": [
+            "Wir nutzen diese Anbieter, um CamperFlow zu betreiben. Sie verarbeiten personenbezogene Daten nur nach unseren Weisungen."
+          ],
+          "items": [
+            "Vercel – Hosting der Website und der App",
+            "Supabase – Datenbank, Login und Dateispeicher",
+            "Stripe – Zahlungen und Rechnungen",
+            "Resend – Versand von E-Mails",
+            "OpenAI – KI-Inhaltsassistent und automatische Übersetzung (der Text, den Sie an diese Funktionen senden)",
+            "Push-Dienste der Browser (zum Beispiel Google, Apple oder Mozilla) – Zustellung von Push-Benachrichtigungen"
+          ],
+          "after": [
+            "{todo:transfers}"
+          ]
+        },
+        {
+          "h": "Speicherdauer",
+          "p": [
+            "{todo:retention}"
+          ]
+        },
+        {
+          "h": "Ihre Rechte",
+          "p": [
+            "Sie können Auskunft über Ihre personenbezogenen Daten verlangen sowie deren Berichtigung, Löschung oder Herausgabe. Sie können außerdem bestimmten Verarbeitungen widersprechen oder deren Einschränkung verlangen. Schreiben Sie an {email}.",
+            "Sie haben zudem das Recht, sich bei einer Datenschutzbehörde zu beschweren.",
+            "{todo:authority}"
+          ]
+        },
+        {
+          "h": "Änderungen",
+          "p": [
+            "Wenn wir diese Erklärung ändern, aktualisieren wir diese Seite und das Datum oben."
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Fragen zum Datenschutz: {email}."
+          ]
+        }
+      ]
+    }
   }
 }

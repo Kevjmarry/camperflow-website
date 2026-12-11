@@ -18,7 +18,9 @@
     "contact": "Contact",
     "bookDemo": "Book a demo",
     "onlineBooking": "Online booking",
-    "contracts": "Digital contracts"
+    "contracts": "Digital contracts",
+    "terms": "Terms",
+    "privacy": "Privacy"
   },
   "hero": {
     "headline": "Software for camper rental operations",
@@ -1285,7 +1287,11 @@
     "aboutTitle": "About",
     "aboutDescription": "CamperFlow was built from inside a campervan rental operation. Why we built it and how it fits your business.",
     "contactTitle": "Contact",
-    "contactDescription": "Book a demo or ask a question about CamperFlow."
+    "contactDescription": "Book a demo or ask a question about CamperFlow.",
+    "termsTitle": "Terms of Service",
+    "termsDescription": "The terms for using CamperFlow: free trial, plans and payment, cancelling, your data and your responsibilities.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "What personal data CamperFlow collects, why, which service providers we use, and your rights."
   },
   "outcomes": {
     "badge": "What CamperFlow does",
@@ -1675,5 +1681,194 @@
       }
     ],
     "ctaHeadline": "Go paperless at your next handover."
+  },
+  "legal": {
+    "badge": "Legal",
+    "updated": "Last updated: {updated}",
+    "terms": {
+      "title": "Terms of Service",
+      "intro": "These terms apply when a business signs up for and uses CamperFlow. Please read them together with our Privacy Policy.",
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "CamperFlow is provided by {company}, {address} ({registration}). You can reach us at {email}."
+          ]
+        },
+        {
+          "h": "Who CamperFlow is for",
+          "p": [
+            "CamperFlow is software for businesses that rent out campervans and other vehicles. By signing up, you confirm that you are using it for your business and that you may accept these terms for that business."
+          ]
+        },
+        {
+          "h": "Your account",
+          "p": [
+            "You sign up with your company name, email address and a password. Keep your login details safe and the information in your account correct. You are responsible for what happens in your account, including what your team members do with the access you give them."
+          ]
+        },
+        {
+          "h": "Free trial",
+          "p": [
+            "New companies can use everything free for {days} days, including both add-ons. No card is needed to start.",
+            "Before the trial ends, choose a plan and any add-ons in the app. If you choose during the trial, the first charge is on the day the trial ends. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see your data and finish trips under way, but adding bookings, vans or staff is paused until you choose a plan."
+          ]
+        },
+        {
+          "h": "Plans, prices and payment",
+          "p": [
+            "Plans and add-ons are billed monthly at the prices on our pricing page. Prices exclude VAT; VAT is added where it applies.",
+            "You pay by card through Stripe, our payment provider. We don't receive or store your full card details. Each month is charged in advance.",
+            "If you change your plan or add-ons, the change applies straight away and the difference for the rest of the month is charged or credited."
+          ]
+        },
+        {
+          "h": "Cancelling",
+          "p": [
+            "You can cancel any time from your account. Your subscription ends at the end of the month you've already paid for, and you can keep using CamperFlow until then."
+          ]
+        },
+        {
+          "h": "Your data",
+          "p": [
+            "The data you put into CamperFlow stays yours. We use it only to provide the service to you, as described in our Privacy Policy.",
+            "When you store your guests' and drivers' personal data in CamperFlow, you decide what is collected and why, and we process it on your behalf.",
+            "{todo:dpa}"
+          ]
+        },
+        {
+          "h": "Your responsibilities",
+          "items": [
+            "Use CamperFlow lawfully, and only for your own rental business.",
+            "Make sure you may collect and use the personal data of your guests, drivers and staff, and tell them how you use it.",
+            "Contracts and terms: CamperFlow provides the tools for filling in and signing contracts and for keeping evidence. You supply your own contract and terms text. We don't provide legal documents or legal advice.",
+            "WhatsApp messages: CamperFlow opens WhatsApp with a message ready. You send it yourself from your own WhatsApp account.",
+            "Content made with the AI assistant or automatic translation can contain mistakes. Check it before you publish or send it.",
+            "Don't try to break, overload or get around the security of CamperFlow, and don't access other companies' data."
+          ]
+        },
+        {
+          "h": "Availability and changes",
+          "p": [
+            "We work to keep CamperFlow running reliably, but we can't promise it will always be available or free of errors. We may improve, change or remove features over time.",
+            "If we make important changes to these terms, we will tell you by email or in the app before they apply."
+          ]
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "{todo:liability}"
+          ]
+        },
+        {
+          "h": "Ending the service",
+          "p": [
+            "We may suspend or close an account that breaks these terms or hasn't been paid for, after telling you first where reasonable.",
+            "{todo:deletion}"
+          ]
+        },
+        {
+          "h": "Governing law",
+          "p": [
+            "{todo:law}"
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions about these terms: {email}."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This policy explains what personal data CamperFlow collects, why, and what your rights are.",
+      "sections": [
+        {
+          "h": "Who is responsible",
+          "p": [
+            "{company}, {address} ({registration}) is responsible for the personal data described here. Contact: {email}."
+          ]
+        },
+        {
+          "h": "What this policy covers",
+          "p": [
+            "This policy covers visitors to camperflow.io, people who contact us, and the businesses and team members who use CamperFlow.",
+            "Rental companies also use CamperFlow to manage their own guests' and drivers' data. For that data, the rental company is responsible and we process it on its behalf. If you are a guest, please contact the rental company about your data."
+          ]
+        },
+        {
+          "h": "What we collect",
+          "items": [
+            "Contact form: your name, email address, fleet size and message.",
+            "Account: your company name, your name, email address and password. Passwords are stored only in protected (hashed) form by our login provider.",
+            "Billing: your plan, invoices and payment status. Card details are handled by Stripe; we don't store them.",
+            "What you put into CamperFlow: for example vans, bookings, checklists, photos, contracts and messages.",
+            "Push notifications: if you allow them, a technical address for your device so we can send them.",
+            "Technical data: like any website, our servers process your IP address and browser details to deliver the site and keep it secure."
+          ]
+        },
+        {
+          "h": "Why we use it",
+          "items": [
+            "To reply to your enquiry and arrange a demo (steps before a contract, or our legitimate interest in answering enquiries).",
+            "To provide CamperFlow under our contract with you, including the free trial, support and service emails.",
+            "To bill you and keep accounting records, as the law requires.",
+            "To keep CamperFlow secure and working (our legitimate interest)."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "The website sets one cookie, NEXT_LOCALE, which remembers your language. It uses no analytics or advertising cookies.",
+            "The app uses cookies that keep you logged in. These are necessary for it to work."
+          ]
+        },
+        {
+          "h": "Service providers",
+          "p": [
+            "We use these providers to run CamperFlow. They process personal data only on our instructions."
+          ],
+          "items": [
+            "Vercel — hosting of the website and the app",
+            "Supabase — database, login and file storage",
+            "Stripe — payments and invoices",
+            "Resend — sending emails",
+            "OpenAI — the AI content assistant and automatic translation (the text you send to these features)",
+            "Browser push services (for example Google, Apple or Mozilla) — delivering push notifications"
+          ],
+          "after": [
+            "{todo:transfers}"
+          ]
+        },
+        {
+          "h": "How long we keep it",
+          "p": [
+            "{todo:retention}"
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can ask us for access to your personal data, and to correct, delete or export it. You can also object to some uses or ask us to restrict them. Write to {email}.",
+            "You also have the right to complain to a data protection authority.",
+            "{todo:authority}"
+          ]
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "If we change this policy, we will update this page and the date at the top."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions about privacy: {email}."
+          ]
+        }
+      ]
+    }
   }
 }
