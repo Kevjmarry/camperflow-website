@@ -4,10 +4,13 @@ import { useState, useEffect, useCallback } from 'react'
 import { createPortal } from 'react-dom'
 
 interface Props {
-  src: string
+  /** Leave out to show a placeholder until the real screenshot exists. */
+  src?: string
   alt: string
-  width: number
-  height: number
+  width?: number
+  height?: number
+  /** Text shown in the placeholder box when there is no src. */
+  placeholderLabel?: string
   containerStyle?: React.CSSProperties
   imageStyle?: React.CSSProperties
   viewLabel: string
@@ -25,6 +28,7 @@ export default function ScreenshotFrame({
   viewLabel,
   priority,
   children,
+  placeholderLabel,
 }: Props) {
   const [open, setOpen] = useState(false)
   const close = useCallback(() => setOpen(false), [])
@@ -68,14 +72,53 @@ export default function ScreenshotFrame({
     </div>
   )
 
+  if (!src) {
+    // TODO(screenshot): replace with the real screenshot from the demo company.
+    return (
+      <div
+        className="sc-placeholder"
+        role="img"
+        aria-label={alt}
+        style={{
+          position: 'relative',
+          overflow: 'hidden',
+          minHeight: '220px',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          padding: '24px',
+          textAlign: 'center',
+          backgroundColor: 'var(--surface-light)',
+          backgroundImage:
+            'repeating-linear-gradient(135deg, rgba(37,99,235,0.04) 0 12px, transparent 12px 24px)',
+          color: 'var(--on-light-muted)',
+          fontSize: '13px',
+          ...containerStyle,
+        }}
+      >
+        <span
+          style={{
+            border: '1.5px dashed var(--border-blue-light)',
+            borderRadius: '12px',
+            padding: '10px 16px',
+            backgroundColor: 'rgba(255,255,255,0.8)',
+          }}
+        >
+          {placeholderLabel ?? alt}
+        </span>
+        {children}
+      </div>
+    )
+  }
+
   return (
     <>
       <div style={{ overflow: 'hidden', position: 'relative', ...containerStyle }}>
         <Image
           src={src}
           alt={alt}
-          width={width}
-          height={height}
+          width={width ?? 2561}
+          height={height ?? 1600}
           style={imageStyle ?? { width: '100%', height: 'auto', display: 'block' }}
           priority={priority}
         />

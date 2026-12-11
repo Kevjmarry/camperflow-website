@@ -2,7 +2,7 @@
   "common": {
     "siteName": "CamperFlow",
     "viewFullScreenshot": "View full screenshot",
-    "footerTagline": "Operational control layer for campervan rental companies.",
+    "footerTagline": "Run the fleet, take bookings and go paperless — software for campervan rental companies.",
     "copyright": "© {year} CamperFlow. All rights reserved."
   },
   "nav": {
@@ -16,7 +16,9 @@
     "about": "About",
     "company": "Company",
     "contact": "Contact",
-    "bookDemo": "Book a demo"
+    "bookDemo": "Book a demo",
+    "onlineBooking": "Online booking",
+    "contracts": "Digital contracts"
   },
   "hero": {
     "headline": "Software for camper rental operations",
@@ -25,12 +27,12 @@
     "ctaDemo": "Book a demo",
     "ctaHow": "See how it works",
     "trust": "Built by Kevin Marry — former operator of Epic Vans",
-    "bookingNote": "Works alongside your booking system — or without one. Accept enquiries and manage operations from day one.",
-    "heroBadge": "Operations platform for campervan rental",
-    "heroHeadline": "Your booking system takes the reservation. CamperFlow runs the operation.",
-    "heroBody": "The operational layer built for campervan and motorhome rental. Everything after the booking — vehicle readiness, digital checklists, compliance tracking, and guest portals — handled in one place. Built for this industry, by an active operator.",
-    "ctaSecondary": "See the problem it solves",
-    "mobileCaption": "Mobile checklists",
+    "bookingNote": "Try everything free for {days} days — your plan plus both add-ons.",
+    "heroBadge": "Software for campervan rental companies",
+    "heroHeadline": "Run your fleet. Take bookings. Go paperless.",
+    "heroBody": "CamperFlow runs the day: pickups and returns, handover checklists with photos, and a guest portal for every booking. Add online booking and digital contracts when you need them. Works alongside your booking system — or takes bookings itself.",
+    "ctaSecondary": "See what it does",
+    "mobileCaption": "Checklists on any phone",
     "pickupCountdown": "Time until pickup"
   },
   "problem": {
@@ -59,7 +61,7 @@
     "after1": "Structured workflows guiding every staff member, every shift",
     "after2": "Photo-documented condition at pickup and return",
     "after3": "Compliance alerts before deadlines are missed",
-    "after4": "Guests arrive informed — portal, instructions, return info sent ahead"
+    "after4": "Guests check in online and know their pickup slot, the place and what to pack"
   },
   "lifecycle": {
     "badge": "The complete operation cycle",
@@ -150,44 +152,44 @@
   "operations": {
     "heroBadge": "Daily operations visibility",
     "heroHeadline": "Know what needs attention today — before it becomes a problem at handover.",
-    "heroSubheadline": "CamperFlow gives you a live view of every upcoming rental: vehicle readiness, outstanding tasks, compliance blockers, and automated reminders — all in one place your team can act on.",
+    "heroSubheadline": "One board for today: pickups, returns, what's late and what still needs doing — with vehicle readiness, compliance blockers and push notifications for your team. Works on any phone.",
     "heroCta": "Book a demo",
     "heroSecondary": "See the dashboard",
     "heroTrust": "No need to replace your booking system. Staff can use any phone, tablet, or laptop.",
     "dashboardBadge": "Fleet command center",
     "dashboardHeadline": "Every vehicle, every booking, every open task. One view.",
-    "dashboardBody": "The operations dashboard is the control layer your booking system never built. Upcoming pickups, vehicle readiness, compliance deadlines, and outstanding actions — all surfaced in one view so nothing slips through before keys change hands.",
-    "stat0Value": "100%",
-    "stat0Label": "of fleet status visible in one view",
-    "stat1Value": "0",
-    "stat1Label": "spreadsheets or status meetings required",
-    "stat2Value": "Real-time",
-    "stat2Label": "readiness and task status across all vehicles",
+    "dashboardBody": "The operations board is the view your booking system never built. Today's pickups and returns, vehicle readiness, compliance dates and open tasks — on one screen, so nothing slips before keys change hands.",
+    "stat0Value": "One board",
+    "stat0Label": "for today's pickups, returns and what's late",
+    "stat1Value": "Any phone",
+    "stat1Label": "the board works on the phone in your pocket",
+    "stat2Value": "Push",
+    "stat2Label": "alerts for missed handovers, requests and guest messages",
     "workflowBadge": "Today's view",
     "workflowHeadline": "What needs to happen today — surfaced, not buried.",
     "workflowBody": "CamperFlow tells your team what to do next. No digging through emails or WhatsApp threads — just the current status of every active and upcoming rental, with the actions that still need to happen before keys change hands.",
     "workflowCallout": "Next action due",
-    "remindersLabel": "Automated Reminders",
-    "remindersDesc": "Guests and staff are notified at every critical moment — pre-pickup confirmations, return reminders, and outstanding task alerts. No one has to remember to send them.",
+    "remindersLabel": "Push notifications",
+    "remindersDesc": "Missed handovers, new booking requests, guest messages, and contract and balance reminders go to the right people's phones.",
     "readinessLabel": "Fleet Readiness at a Glance",
     "readinessDesc": "See the live readiness status of every vehicle in your fleet. Know what's prepped, what's pending, and what's blocked — before it becomes a problem at pickup.",
     "featuresBadge": "What it shows you",
-    "featuresHeadline": "Reminders sent. Readiness tracked. Nothing missed.",
+    "featuresHeadline": "Today's work, visible. Nothing missed.",
     "outcome0Title": "Today's pickups — in full view",
     "outcome0Desc": "See every upcoming rental with vehicle status and outstanding actions — before it becomes a last-minute scramble at handover.",
     "outcome1Title": "Blockers surfaced before they matter",
     "outcome1Desc": "Compliance gaps, unresolved issues, and vehicles not cleared for rental are flagged automatically — before they cause problems at pickup.",
-    "outcome2Title": "Coordination handled by the system",
-    "outcome2Desc": "Reminders go out automatically. Staff see what needs doing without being chased. The operational layer runs so you don't have to manage it manually.",
+    "outcome2Title": "The right people hear about it",
+    "outcome2Desc": "Push notifications tell managers and staff when a handover is missed, a request comes in or a guest writes — no one has to chase.",
     "consistencyBadge": "No missed handovers",
     "consistencyHeadline": "The system runs the coordination so your team runs the operation.",
-    "remindersSectionBadge": "Automated reminders",
+    "remindersSectionBadge": "Push notifications",
     "remindersSectionHeadline": "CamperFlow watches the calendar so you don't have to.",
-    "remindersSectionBody": "Pre-pickup confirmations, return reminders, invoice follow-ups, and compliance nudges — sent automatically at the right moment. Nothing waits for someone to remember to send it.",
-    "remindersList0": "Pre-pickup guest confirmation, sent 48h before handover",
-    "remindersList1": "Return reminder delivered before drop-off window",
-    "remindersList2": "Staff task alerts when actions are still outstanding",
-    "remindersList3": "Invoice and compliance follow-ups, automated by default",
+    "remindersSectionBody": "When something needs attention, the right person gets a push notification on their phone. Managers hear about missed handovers and new requests; staff hear about what's coming up for them.",
+    "remindersList0": "Missed handovers and overdue returns",
+    "remindersList1": "New booking requests, and requests about to expire",
+    "remindersList2": "Guest messages and problem reports",
+    "remindersList3": "Unsigned contracts, balances due and compliance dates",
     "readinessSectionBadge": "Vehicle readiness",
     "readinessSectionHeadline": "Amber and red states surfaced before pickup.",
     "readinessSectionBody": "Every vehicle in your fleet has a live readiness status. Vehicles with open issues, expired compliance items, or incomplete prep checks are flagged clearly — so nothing leaves in a state it shouldn't.",
@@ -212,23 +214,61 @@
     "heroCallout": "Time until pickup",
     "dashboardCallout0": "Vehicle readiness",
     "dashboardCallout1": "Pickup in 2h",
-    "remindersCallout": "Sent automatically",
-    "readinessCallout": "Action needed"
+    "remindersCallout": "Sent to your phone",
+    "readinessCallout": "Action needed",
+    "moreGroups": [
+      {
+        "badge": "Also in Standard",
+        "headline": "The rest of the day-to-day.",
+        "items": [
+          {
+            "icon": "timeline",
+            "title": "Bookings timeline",
+            "desc": "Every van and booking on one timeline. Add bookings by hand with the price you agreed."
+          },
+          {
+            "icon": "import",
+            "title": "Imports and iCal",
+            "desc": "Import bookings from a file or another system, sync van calendars by iCal, export to other calendars."
+          },
+          {
+            "icon": "van",
+            "title": "Vans",
+            "desc": "Details, condition history and closed dates for every van."
+          },
+          {
+            "icon": "chart",
+            "title": "Earnings",
+            "desc": "What you've earned and what's coming up, by month and by van, with charts and tables."
+          },
+          {
+            "icon": "team",
+            "title": "Team and roles",
+            "desc": "Managers and staff, each with the access they need."
+          },
+          {
+            "icon": "user",
+            "title": "Client profiles",
+            "desc": "History per guest, a return-guest badge and a do-not-contact flag."
+          }
+        ]
+      }
+    ]
   },
   "checklists": {
     "heroBadge": "Guided staff workflows",
     "heroHeadline": "Every staff member follows the same process. Every time.",
-    "heroSubheadline": "CamperFlow guides staff through pickup, return, and deep clean — with mandatory steps, photo capture, and timestamped sign-off. The process doesn't depend on who's working that day.",
+    "heroSubheadline": "CamperFlow guides staff through pickup, return and preparation — with required steps, photos and timestamped sign-off. Express when the guest is in a hurry, catch-up when a handover was missed.",
     "heroCta": "Book a demo",
     "heroSecondary": "See how it works",
     "heroTrust": "Works on any phone or tablet. No app download required.",
     "proofBadge": "From assignment to sign-off",
     "proofHeadline": "A guided process staff can't skip.",
     "proofBody": "Each booking automatically has pickup and return checklists assigned. Staff open CamperFlow on their phone and work through every step in order — required items, photos, notes. Nothing closes until everything is done.",
-    "stat0Value": "100%",
-    "stat0Label": "of required steps enforced before sign-off",
-    "stat1Value": "Every checklist",
-    "stat1Label": "timestamped and permanently stored",
+    "stat0Value": "Required",
+    "stat0Label": "steps must be done before sign-off",
+    "stat1Value": "Locked",
+    "stat1Label": "once complete — the record can't be changed",
     "stat2Value": "Photos",
     "stat2Label": "attached per step, linked to vehicle and booking",
     "workflowBadge": "Per-booking checklists",
@@ -248,8 +288,8 @@
     "item0Desc": "You build the checklist once. Every staff member follows that exact template — on every vehicle, for every rental. No one improvises or abbreviates.",
     "item1Title": "Required steps can't be bypassed",
     "item1Desc": "Mark a step as mandatory and staff must complete it before the checklist closes. No workarounds, no unchecked boxes, no assumptions.",
-    "item2Title": "Full audit trail, permanently stored",
-    "item2Desc": "Every completed checklist is permanently stored — who did it, when, what was checked, what was flagged. Reviewable at any point, linked to the vehicle and booking.",
+    "item2Title": "Locked when complete",
+    "item2Desc": "Every completed checklist is locked and stored — who did it, when, what was checked and what was flagged. The evidence can't be changed later.",
     "step0Title": "Assigned automatically to each booking",
     "step0Desc": "When a booking is confirmed, pickup and return checklists are automatically assigned to the vehicle. Staff open CamperFlow and see exactly what needs checking — no verbal handoff, no guessing.",
     "step1Title": "Work through every mandatory step",
@@ -274,7 +314,57 @@
     "finalCtaHeadline": "See the checklist system running on your fleet.",
     "finalCtaBody": "Book a 30-minute demo. We'll walk through your current handover process and show you exactly how CamperFlow runs it from pickup to return.",
     "finalCtaNote": "No commitment. No pitch deck. Just a real look at the product.",
-    "heroCallout": "Pickup checklist"
+    "heroCallout": "Pickup checklist",
+    "moreGroups": [
+      {
+        "badge": "Handover tools",
+        "headline": "Built for real handovers — including the messy ones.",
+        "items": [
+          {
+            "icon": "bolt",
+            "title": "Express handover",
+            "desc": "A shorter handover for when the guest is in a hurry. The key checks still get done and recorded."
+          },
+          {
+            "icon": "rewind",
+            "title": "Catch-up handover",
+            "desc": "A handover was missed? Catch up afterwards so the record is complete."
+          },
+          {
+            "icon": "camera",
+            "title": "Damage and condition history",
+            "desc": "Damage and condition recorded with photos, building a history for every van."
+          }
+        ]
+      },
+      {
+        "badge": "Digital contracts",
+        "tag": "Add-on",
+        "headline": "Add the signed contract to the same record.",
+        "body": "With the Digital contracts add-on, the guest signs at handover on the same tablet, and the evidence package bundles contract, checklists, photos and guest reports into one ZIP.",
+        "link": {
+          "href": "/contracts",
+          "label": "Explore Digital contracts"
+        },
+        "items": [
+          {
+            "icon": "pen",
+            "title": "Sign at handover",
+            "desc": "On a tablet at the van, or remotely before pickup."
+          },
+          {
+            "icon": "archive",
+            "title": "Evidence package",
+            "desc": "Everything for a dispute in one download."
+          },
+          {
+            "icon": "id",
+            "title": "Driver rules and document check",
+            "desc": "Minimum age and licence years, with manager override."
+          }
+        ]
+      }
+    ]
   },
   "cta": {
     "headline": "See CamperFlow in action",
@@ -283,59 +373,17 @@
     "note": "No commitment. No pitch deck. Just a real look at the product.",
     "homeBadge": "Ready to get started?",
     "homeHeadline": "Run a tighter operation. Starting now.",
-    "homeBody": "See CamperFlow working with your fleet, your team, your workflow. No need to replace your existing booking system.",
+    "homeBody": "See CamperFlow working with your fleet, your team and your workflow — with or without your current booking system.",
     "viewPricing": "View pricing",
-    "homeNote": "Works on any device · No long-term contract"
+    "homeNote": "{days}-day free trial of everything · Works on any device · Cancel any time"
   },
   "featuresPage": {
     "heroBadge": "Full capability overview",
-    "heroHeadline": "Every operational tool your fleet needs, built in.",
-    "heroSubheadline": "CamperFlow covers the full rental operation — vehicle readiness, digital checklists, compliance tracking, guest handovers, reminders, and more. Not a booking platform. A system built specifically for how rental operations work.",
+    "heroHeadline": "Everything CamperFlow does, in one place.",
+    "heroSubheadline": "The Standard package runs your fleet day to day and comes with every plan. Two optional add-ons take bookings on your own website and replace paper contracts.",
     "heroCta": "Book a demo",
     "heroSecondary": "Browse capabilities",
-    "heroTrust": "Works alongside your existing reservation system. No data migration required.",
-    "group0Badge": "Core operations",
-    "group0Headline": "The operational layer your booking system never built.",
-    "cap0Title": "Operations Dashboard",
-    "cap0Desc": "A live view of every upcoming rental: vehicle readiness, outstanding tasks, compliance blockers, and staff actions — all in one place your team can act on before handover.",
-    "cap1Title": "Digital Checklists",
-    "cap1Desc": "Guided pickup, return, and vehicle prep workflows. Mandatory steps enforced. Photos attached per step. Every checklist timestamped and permanently stored against the booking.",
-    "cap2Title": "Vehicle Readiness",
-    "cap2Desc": "Live readiness status for every vehicle in your fleet. Know what's cleared, what's pending, and what needs attention before keys change hands.",
-    "group1Badge": "Guest & communication",
-    "group1Headline": "Professional handoff, handled automatically.",
-    "cap3Title": "Guest Experience",
-    "cap3Desc": "Each booking generates a clean guest portal with pickup details, vehicle guide, emergency contacts, and return instructions. Accessible via QR code or direct link. No app download.",
-    "cap4Title": "Reminders & Communication",
-    "cap4Desc": "Pre-pickup confirmations, return reminders, and staff task alerts sent automatically at the right moment. No one on your team has to remember to trigger them.",
-    "group2Badge": "Compliance & risk",
-    "group2Headline": "Nothing expires or gets missed.",
-    "cap5Title": "Compliance & Expiry Tracking",
-    "cap5Desc": "Track service intervals, roadworthiness certificates, warranty conditions, and regulatory deadlines per vehicle. Alerts surface before expiry — not after something fails at handover.",
-    "cap6Title": "Issues & Damage Tracking",
-    "cap6Desc": "Staff log damage and defects from the field, linked to the vehicle and the rental. Every issue tracked from discovery to resolution — with a timestamped audit trail.",
-    "group3Badge": "Booking & accountability",
-    "group3Headline": "Data tied to every rental, every vehicle, every person.",
-    "cap7Title": "Booking Imports & Sync",
-    "cap7Desc": "Connect your existing reservation platform and bookings flow in automatically. Checklists, readiness checks, and reminders attach without manual re-entry.",
-    "cap8Title": "Staff Accountability",
-    "cap8Desc": "Every action logged: who ran which checklist, who flagged which issue, who signed off at handover. A full audit trail tied to every vehicle and rental.",
-    "cap9Title": "Reviews & Feedback",
-    "cap9Desc": "Collect structured post-rental feedback from guests. Track satisfaction over time and surface recurring issues before they become a pattern.",
-    "group4Badge": "Growth tools",
-    "group4Headline": "Grow your reputation. Fill your calendar.",
-    "cap10Title": "Review Funnel",
-    "cap10Desc": "Turn happy guests into reviews. Capture unhappy feedback before it becomes a public review.",
-    "cap11Title": "Availability Calendar",
-    "cap11Desc": "Add a live availability calendar to your website and receive enquiries directly in your inbox.",
-    "group5Badge": "Content & setup",
-    "group5Headline": "Create your guest portal in minutes, not hours.",
-    "cap12Title": "Built-In Content Assistant",
-    "cap12Desc": "Instead of writing pickup instructions, return instructions, FAQs, and help pages from scratch, CamperFlow can generate a complete first draft for you. Simply review, edit, and publish.",
-    "cap13Title": "Automatic Translation",
-    "cap13Desc": "Create your content in your preferred language and translate it into English, German, Slovak, Polish, and Czech with one click. Review before saving.",
-    "cap14Title": "Generate → Review → Translate → Publish",
-    "cap14Desc": "Many rental operators spend hours creating guest information. With CamperFlow, guest portal setup can take just a few minutes.",
+    "heroTrust": "Works alongside your booking system — or takes bookings itself with the Online booking add-on.",
     "evidenceBadge": "In practice",
     "evidenceHeadline": "What the system looks like in use.",
     "evidence0Label": "Operations dashboard",
@@ -343,26 +391,247 @@
     "evidence1Label": "Digital checklists",
     "evidence1Desc": "Every pickup and return guided step by step. Mandatory items can't be bypassed. Photo evidence attached per step.",
     "evidence2Label": "Compliance tracking",
-    "evidence2Desc": "Service dates, expiry certificates, and warranty conditions per vehicle. Alerts before anything lapses."
+    "evidence2Desc": "Service dates, expiry certificates, and warranty conditions per vehicle. Alerts before anything lapses.",
+    "groups": [
+      {
+        "badge": "Standard · Daily operations",
+        "headline": "Know what needs doing today.",
+        "items": [
+          {
+            "icon": "board",
+            "title": "Operations board",
+            "desc": "Today's pickups and returns, what's late and what needs doing — on one screen that works on phones."
+          },
+          {
+            "icon": "timeline",
+            "title": "Bookings timeline",
+            "desc": "Every van and every booking on a timeline. Add bookings by hand with the price you agreed."
+          },
+          {
+            "icon": "import",
+            "title": "Imports and iCal",
+            "desc": "Import bookings from a file or another system, sync van calendars by iCal, and export to other calendars."
+          },
+          {
+            "icon": "van",
+            "title": "Vans",
+            "desc": "Details, condition history and closed dates for every van, plus compliance dates flagged before they lapse."
+          },
+          {
+            "icon": "bell",
+            "title": "Push notifications",
+            "desc": "Missed handovers, new booking requests, guest messages, and contract and balance reminders — on staff phones."
+          },
+          {
+            "icon": "team",
+            "title": "Team and roles",
+            "desc": "Managers and staff each see what they need. Every action is tied to the person who did it."
+          }
+        ]
+      },
+      {
+        "badge": "Standard · Handovers and evidence",
+        "headline": "A record of every handover that can't be changed later.",
+        "items": [
+          {
+            "icon": "checklist",
+            "title": "Handover and return checklists",
+            "desc": "Step-by-step checklists with photos for every pickup and return. Required steps can't be skipped."
+          },
+          {
+            "icon": "bolt",
+            "title": "Express handover",
+            "desc": "A shorter handover for when the guest is in a hurry — the key checks still get done."
+          },
+          {
+            "icon": "rewind",
+            "title": "Catch-up handover",
+            "desc": "A handover was missed? Catch up afterwards so the record is complete."
+          },
+          {
+            "icon": "camera",
+            "title": "Damage and condition records",
+            "desc": "Damage and condition logged with photos against the van and the booking."
+          },
+          {
+            "icon": "lock",
+            "title": "Locked when complete",
+            "desc": "Completed checklists are locked, so the evidence can't be changed afterwards."
+          },
+          {
+            "icon": "phone",
+            "title": "Works on any phone",
+            "desc": "Staff run checklists in the browser on a phone or tablet, with the camera built in."
+          }
+        ]
+      },
+      {
+        "badge": "Standard · Guests",
+        "headline": "Guests arrive prepared. You know who they are.",
+        "items": [
+          {
+            "icon": "portal",
+            "title": "Guest portal",
+            "desc": "A secure link for every booking — no app, no account. Trip info, packing list, how-to guides and van photos."
+          },
+          {
+            "icon": "calendar",
+            "title": "Online check-in and time slots",
+            "desc": "Guests check in online and choose their pickup and return time slots."
+          },
+          {
+            "icon": "camera",
+            "title": "Problem reports",
+            "desc": "Guests report problems from the road with photos. Add-ons and rebooking from the same page."
+          },
+          {
+            "icon": "user",
+            "title": "Client profiles",
+            "desc": "History per guest, a return-guest badge and a do-not-contact flag."
+          },
+          {
+            "icon": "message",
+            "title": "One-tap WhatsApp messages",
+            "desc": "One tap opens WhatsApp with the message ready to send. You press send — nothing goes out automatically."
+          },
+          {
+            "icon": "star",
+            "title": "Review requests",
+            "desc": "Ask guests for a review after the trip with a ready message and your review link."
+          }
+        ]
+      },
+      {
+        "badge": "Standard · Business and setup",
+        "headline": "See what you earn. Get set up quickly.",
+        "items": [
+          {
+            "icon": "chart",
+            "title": "Earnings",
+            "desc": "What you've earned and what's coming up, by month and by van, with charts and tables."
+          },
+          {
+            "icon": "widget",
+            "title": "Availability widget",
+            "desc": "Show free dates on your own website."
+          },
+          {
+            "icon": "globe",
+            "title": "5 languages",
+            "desc": "English, German, Slovak, Polish and Czech. Text your staff enter, like van names and extras, is translated automatically."
+          },
+          {
+            "icon": "sparkle",
+            "title": "Content assistant",
+            "desc": "Generate a first draft of pickup and return instructions and FAQs for your guest portal, then review and edit."
+          },
+          {
+            "icon": "compass",
+            "title": "Setup guide",
+            "desc": "A step-by-step guide walks a new company through setup, so you don't start from a blank page."
+          },
+          {
+            "icon": "shield",
+            "title": "Your data, isolated",
+            "desc": "Built multi-tenant from day one: each company's data is kept separate from every other company's."
+          }
+        ]
+      },
+      {
+        "badge": "Online booking",
+        "tag": "Add-on",
+        "headline": "Take bookings on your own website.",
+        "body": "A request-to-book widget with your own pricing rules. Guests see the price straight away; you confirm or decline.",
+        "link": {
+          "href": "/online-booking",
+          "label": "Explore Online booking"
+        },
+        "items": [
+          {
+            "icon": "widget",
+            "title": "Request-to-book widget",
+            "desc": "Guests pick dates and extras, see the price and accept your terms. You confirm or decline from the Requests inbox."
+          },
+          {
+            "icon": "tag",
+            "title": "Pricing engine",
+            "desc": "Per night or per day, seasons with a season calendar, minimum nights, return-guest discounts, full payment or deposit."
+          },
+          {
+            "icon": "layers",
+            "title": "Extras and packages",
+            "desc": "Extras and packages with stock and rules, so you never sell what you don't have."
+          },
+          {
+            "icon": "code",
+            "title": "Embed anywhere",
+            "desc": "Inline, popup button, side tab or floating button. Choose vans, colour and language."
+          },
+          {
+            "icon": "target",
+            "title": "Ads and analytics",
+            "desc": "Widget events to Google Tag Manager, Analytics and Ads without code, and a Requests & sources report."
+          },
+          {
+            "icon": "mail",
+            "title": "Email offers",
+            "desc": "Send offers to past guests by email."
+          }
+        ]
+      },
+      {
+        "badge": "Digital contracts",
+        "tag": "Add-on",
+        "headline": "Contracts signed without paper.",
+        "body": "Your own contract and terms, filled in from the booking. CamperFlow provides the signing and evidence tools — the contract text stays yours.",
+        "link": {
+          "href": "/contracts",
+          "label": "Explore Digital contracts"
+        },
+        "items": [
+          {
+            "icon": "doc",
+            "title": "Your own templates",
+            "desc": "Contracts from your own templates, filled in from the booking."
+          },
+          {
+            "icon": "pen",
+            "title": "Signing",
+            "desc": "On a tablet at handover or remotely. A paper option is still there."
+          },
+          {
+            "icon": "archive",
+            "title": "Evidence package",
+            "desc": "Signed contract, checklists, photos and guest reports in one ZIP for disputes."
+          },
+          {
+            "icon": "scale",
+            "title": "Lawyer review pack",
+            "desc": "Send your contract and terms to your own lawyer in one go."
+          },
+          {
+            "icon": "id",
+            "title": "Driver rules and document check",
+            "desc": "Minimum age and licence years, with manager override. ID photos are deleted automatically after a set time."
+          }
+        ]
+      }
+    ]
   },
   "pricingPage": {
     "heroBadge": "Pricing",
     "heroHeadline": "Pricing built around how fleets actually grow.",
-    "heroSubheadline": "Start small. Scale within your plan. Upgrade when you're ready. Every plan includes the full operational layer — no feature tiers.",
+    "heroSubheadline": "One standard package in every plan — the price follows your fleet size. Add online booking or digital contracts when you need them.",
     "heroCta": "See the plans",
     "heroSecondary": "Common questions",
-    "heroTrust": "No long-term contracts. Cancel anytime.",
+    "heroTrust": "No long-term contracts. Cancel any time.",
     "plansBadge": "Plans",
-    "plansHeadline": "Four plans, one operational system.",
-    "plansSubheadline": "Every plan includes unlimited bookings, digital checklists, automated reminders, and guest portal access.",
+    "plansHeadline": "One standard package. Two optional add-ons.",
+    "plansSubheadline": "Every plan includes the full Standard package. Plans differ only in how many vans and staff you manage. Choose add-ons to see the total.",
     "mostPopular": "Most popular",
     "perMonth": "/mo",
     "vehiclesIncluded": "vehicles included",
     "staffIncluded": "staff included",
-    "included0": "Unlimited bookings",
-    "included1": "Digital checklists",
-    "included2": "Automated reminders",
-    "included3": "Guest portal access",
     "bookDemo": "Book a demo",
     "getStarted": "Get started",
     "starterName": "Starter",
@@ -375,60 +644,27 @@
     "proDesc": "For large professional operations.",
     "setupBadge": "Getting started",
     "setupHeadline": "Up and running in days, not months.",
-    "setupSubheadline": "We work through setup with you — not a generic onboarding flow.",
-    "setup0Title": "We configure it with you",
-    "setup0Desc": "A dedicated setup session. We build your fleet structure, checklists, and workflows together. You don't start from a blank slate.",
-    "setup1Title": "Works alongside your booking system",
-    "setup1Desc": "CamperFlow connects to your existing reservation platform. No migration, no disruption, no need to switch anything.",
+    "setupSubheadline": "A setup guide walks you through it step by step — and we're an email away if you get stuck.",
+    "setup0Title": "Step-by-step setup guide",
+    "setup0Desc": "CamperFlow walks a new company through setup: vans, team, checklists and guest information. You don't start from a blank page.",
+    "setup1Title": "Bring your bookings with you",
+    "setup1Desc": "Import bookings from a file or another system, or sync each van's calendar by iCal. No retyping.",
     "setup2Title": "Your team is operational in days",
     "setup2Desc": "Staff access CamperFlow from any phone, tablet, or laptop. No app download. No IT project. No training week.",
     "setup3Title": "No long-term commitment",
     "setup3Desc": "Month-to-month billing. Cancel anytime. No exit fees, no locked-in contracts.",
     "faqBadge": "FAQ",
     "faqHeadline": "Common questions.",
-    "faq0Q": "Does CamperFlow replace my booking platform?",
-    "faq0A": "No. CamperFlow is the operational layer that runs alongside your existing reservation system. It handles vehicle readiness, checklists, compliance tracking, and guest handovers — everything your booking platform doesn't. You keep your reservation system as-is.",
-    "faq1Q": "Can I add vehicles without upgrading my plan?",
-    "faq1A": "No. Each plan includes a fixed number of vehicles. When you need more, upgrade to the next tier — it takes a few clicks with no data loss or configuration reset.",
-    "faq2Q": "What happens when I hit my plan's vehicle limit?",
-    "faq2A": "You upgrade to the next plan. It takes a few clicks — no data loss, no configuration reset. Your fleet history, checklists, and staff accounts all carry over automatically.",
-    "faq3Q": "How long does setup take?",
-    "faq3A": "Most operators are fully operational within a few days. We run a dedicated setup session with you — your fleet, your checklists, your workflows. You're not left with generic templates to figure out alone.",
-    "faq4Q": "Is there a long-term contract?",
-    "faq4A": "No. CamperFlow is billed month-to-month. Cancel anytime, no questions asked. We keep customers by being useful, not by locking them in.",
-    "faq5Q": "Can I change my plan later?",
-    "faq5A": "Yes. Upgrade or downgrade at any time. Changes take effect immediately — no waiting for renewal periods, no re-setup required.",
-    "outcome0": "All features included",
-    "outcome1": "Price scales by fleet size",
+    "outcome0": "Standard package in every plan",
+    "outcome1": "{days}-day free trial of everything",
     "outcome2": "No per-booking fees",
-    "plansFootnote": "All prices excluding VAT. Billed monthly. Cancel anytime.",
-    "earlyAccessNote": "Early customers receive access to current add-ons at no additional cost.",
-    "includedBadge": "What's included",
-    "includedHeadline": "Every plan. Full system. No feature tiers.",
-    "includedSubheadline": "CamperFlow doesn't split features across plans. The difference between Starter and Pro is how many vehicles and staff you manage — not what you can do.",
-    "feat0Title": "Unlimited bookings",
-    "feat0Desc": "No per-booking fees. No caps on reservations. Connect your booking platform and all rentals flow in automatically.",
-    "feat1Title": "Digital checklists",
-    "feat1Desc": "Guided pickup, return, and deep clean workflows. Mandatory steps enforced. Photo capture per step. Timestamped sign-off.",
-    "feat2Title": "Automated reminders",
-    "feat2Desc": "Pre-pickup confirmations, return reminders, and staff task alerts sent at the right moment — no manual triggers needed.",
-    "feat3Title": "Guest portal access",
-    "feat3Desc": "Every booking generates a clean guest page with trip info, vehicle guide, and return instructions. Accessible via QR code or direct link.",
-    "feat4Title": "Compliance tracking",
-    "feat4Desc": "Service intervals, roadworthiness certificates, and warranty deadlines tracked per vehicle. Alerts before anything expires.",
-    "feat5Title": "Issue & damage logging",
-    "feat5Desc": "Staff report defects from the field. Every issue linked to the vehicle and rental — tracked from discovery to resolution.",
-    "feat6Title": "Vehicle readiness",
-    "feat6Desc": "Live readiness status for every vehicle. Know what's prepped, what's pending, and what's blocked before each pickup.",
-    "feat7Title": "Staff accountability",
-    "feat7Desc": "Every action logged — who completed which checklist, who flagged which issue, who signed off at handover.",
-    "feat8Title": "Built-In Content Assistant",
-    "feat8Desc": "Generate a complete first draft for your guest portal automatically — pickup instructions, FAQs, and help pages. Review, edit, and publish in minutes.",
-    "feat9Title": "Built-In Translation",
-    "feat9Desc": "Translate your guest portal content into five languages with one click — English, German, Slovak, Polish, and Czech. Review before saving.",
+    "plansFootnote": "All prices exclude VAT. Billed monthly. Cancel any time.",
+    "includedBadge": "Standard — every plan",
+    "includedHeadline": "Every plan. The full Standard package.",
+    "includedSubheadline": "Starter and Pro do the same things. The difference is how many vans and staff you manage.",
     "screenshotsBadge": "The platform",
     "screenshotsHeadline": "What you get access to.",
-    "screenshotsSubheadline": "Every tool included across all plans — from the fleet command centre to guest-facing portals.",
+    "screenshotsSubheadline": "The Standard package in every plan — from the operations board to the guest portal.",
     "shot0Label": "Operations dashboard",
     "shot0Desc": "Upcoming rentals, vehicle readiness, and outstanding tasks in one view.",
     "shot1Label": "Digital checklists",
@@ -436,11 +672,154 @@
     "shot2Label": "Vehicle readiness",
     "shot2Desc": "Live status for every vehicle — cleared, pending, or blocked before pickup.",
     "shot3Label": "Guest portal",
-    "shot3Desc": "Branded guest page with trip info, vehicle guide, and return instructions via QR.",
+    "shot3Desc": "Secure guest link with check-in, trip info, guides and return slots.",
     "finalCtaBadge": "Ready to start",
     "finalCtaHeadline": "See the full system before you commit.",
     "finalCtaBody": "Book a 30-minute demo. We'll walk through your fleet, your current setup, and show you exactly how CamperFlow handles your operation.",
-    "finalCtaNote": "No long-term contract. Cancel anytime. No per-booking fees."
+    "finalCtaNote": "No long-term contract. Cancel any time. No per-booking fees.",
+    "toggleLabel": "Show prices with",
+    "pkgStandard": "Standard",
+    "pkgBooking": "+ Online booking",
+    "pkgContracts": "+ Digital contracts",
+    "pkgComplete": "Complete",
+    "bestValue": "Best value",
+    "planPriceNote": "Plan {price} + add-ons",
+    "addOnNote": "Add-ons are switched on or off in your CamperFlow account, any time.",
+    "cardIncluded": [
+      "Operations board and bookings timeline",
+      "Handover checklists with photos",
+      "Guest portal and online check-in",
+      "Earnings, team roles and push alerts",
+      "5 languages, auto-translated"
+    ],
+    "cardAddOnBooking": "Online booking widget and pricing engine",
+    "cardAddOnContracts": "Digital contracts and evidence package",
+    "tableBadge": "Add-ons",
+    "tableHeadline": "Add-on prices follow your plan size.",
+    "tableBody": "Add one or both. Complete gives you Online booking and Digital contracts together for {percent}% less.",
+    "tablePlan": "Plan",
+    "tableBooking": "Online booking",
+    "tableContracts": "Digital contracts",
+    "tableComplete": "Complete (both)",
+    "tableCompleteTotal": "{total} total",
+    "tableSave": "Save {percent}%",
+    "trialBadge": "{days} days free",
+    "trialBody": "New companies try everything free for {days} days — your plan plus both add-ons. When the trial ends you keep your plan; add-ons switch off unless you choose them.",
+    "standardFeatures": [
+      {
+        "icon": "board",
+        "title": "Operations board",
+        "desc": "Today's pickups and returns, what's late and what needs doing. Works on phones."
+      },
+      {
+        "icon": "timeline",
+        "title": "Bookings timeline",
+        "desc": "Timeline view, manual bookings and an agreed price per booking."
+      },
+      {
+        "icon": "import",
+        "title": "Imports and iCal",
+        "desc": "Import from a file or another system. Export to other calendars."
+      },
+      {
+        "icon": "van",
+        "title": "Vans",
+        "desc": "Details, condition history, closed dates and compliance dates."
+      },
+      {
+        "icon": "checklist",
+        "title": "Handover checklists",
+        "desc": "Handover and return checklists with photos and required steps."
+      },
+      {
+        "icon": "bolt",
+        "title": "Express and catch-up",
+        "desc": "Express handover for guests in a hurry; catch-up when one was missed."
+      },
+      {
+        "icon": "lock",
+        "title": "Locked evidence",
+        "desc": "Damage and condition records. Completed checklists can't be changed."
+      },
+      {
+        "icon": "portal",
+        "title": "Guest portal",
+        "desc": "Check-in, trip info, guides, time slots, problem reports, add-ons and rebooking."
+      },
+      {
+        "icon": "user",
+        "title": "Client profiles",
+        "desc": "History per guest, return-guest badge and do-not-contact flag."
+      },
+      {
+        "icon": "bell",
+        "title": "Push notifications",
+        "desc": "Missed handovers, booking requests, guest messages and reminders."
+      },
+      {
+        "icon": "team",
+        "title": "Team and roles",
+        "desc": "Managers and staff, each with the right access."
+      },
+      {
+        "icon": "chart",
+        "title": "Earnings",
+        "desc": "Earned and upcoming, by month and by van, with charts and tables."
+      },
+      {
+        "icon": "widget",
+        "title": "Website tools",
+        "desc": "Availability widget, review requests and iCal export."
+      },
+      {
+        "icon": "message",
+        "title": "WhatsApp messages",
+        "desc": "One tap opens WhatsApp with the message ready to send."
+      },
+      {
+        "icon": "globe",
+        "title": "5 languages and setup guide",
+        "desc": "Staff text translated automatically. A guide walks you through setup."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What's included in Standard?",
+        "a": "Everything you need to run the fleet: the operations board, the bookings timeline with manual bookings and imports, van records, handover and return checklists with photos (including express and catch-up handovers), the guest portal with online check-in, client profiles, push notifications, team roles, the earnings page, the availability widget, review requests, iCal export, one-tap WhatsApp messages, 5 languages and the setup guide. Every plan includes all of it."
+      },
+      {
+        "q": "What does Online booking add?",
+        "a": "A request-to-book widget for your own website, priced by your own rules: per night or per day, seasons, minimum nights, extras and packages, return-guest discounts, full payment or deposit. Guests accept your terms in the widget and you confirm or decline from the Requests inbox. It also includes email offers to past guests, Google Analytics and Google Ads tracking, and the Requests & sources report."
+      },
+      {
+        "q": "What does Digital contracts add?",
+        "a": "Contracts made from your own templates and filled in from the booking, signed on a tablet at handover or remotely (paper still works), an evidence package for disputes, a lawyer review pack, and driver rules with a document check. You supply the contract and terms text — CamperFlow provides the signing and evidence tools, not legal documents or legal advice."
+      },
+      {
+        "q": "What is Complete?",
+        "a": "Both add-ons together — Online booking and Digital contracts — for {percent}% less than buying them separately. Like the add-ons, the price follows your plan size."
+      },
+      {
+        "q": "How does the free trial work?",
+        "a": "New companies try everything free for {days} days: your plan plus both add-ons. You can set up your fleet and run real bookings before you decide."
+      },
+      {
+        "q": "What happens when the trial ends?",
+        "a": "You keep your plan. The add-ons switch off unless you choose them, and you can add either one — or Complete — at any time later."
+      },
+      {
+        "q": "What happens when my fleet grows?",
+        "a": "Switch to the next plan when you need more vans or staff. Your vans, bookings, checklists and team carry over. Add-on prices move with the plan."
+      },
+      {
+        "q": "Is there a long-term contract?",
+        "a": "No. Billing is monthly and you can cancel any time. All prices exclude VAT."
+      },
+      {
+        "q": "Does CamperFlow replace my booking platform?",
+        "a": "It doesn't have to. CamperFlow runs alongside your booking system — import bookings or sync calendars by iCal. If you'd rather take bookings directly, the Online booking add-on puts a booking widget on your own website."
+      }
+    ]
   },
   "faqPage": {
     "heroBadge": "FAQ",
@@ -448,53 +827,145 @@
     "heroSubheadline": "Common questions from operators before they get started — grouped by topic.",
     "heroCta": "Book a demo",
     "heroTrust": "Not finding what you need? Email us at info@camperflow.io",
-
-    "g0Badge": "Pricing & Plans",
-    "g0Headline": "No feature tiers. No lock-in.",
-    "g0q0": "What's included in every plan?",
-    "g0a0": "The full operational system — unlimited bookings, digital checklists, automated reminders, compliance tracking, guest portal access, and staff accountability. No feature tiers. The difference between plans is vehicle and staff capacity.",
-    "g0q1": "What happens when I reach my vehicle limit?",
-    "g0a1": "You upgrade to the next plan. It takes a few clicks — no data loss, no configuration reset. Your fleet history, checklists, and staff accounts all carry over automatically.",
-    "g0q2": "Is there a long-term contract?",
-    "g0a2": "No. Month-to-month billing. Cancel anytime, no questions asked, no exit fees.",
-
-    "g1Badge": "Setup & Onboarding",
-    "g1Headline": "Getting started doesn't take long.",
-    "g1q0": "How long does setup take?",
-    "g1a0": "Most operators are fully operational within a few days. We run a dedicated setup session — your fleet, your checklists, your workflows — so you're not left figuring out a blank-slate tool on your own.",
-    "g1q1": "Do you help with setup, or is it self-serve?",
-    "g1a1": "We help. Setup is a guided session with the CamperFlow team. We build your fleet structure, checklist templates, and staff access together — not an automated onboarding wizard you work through alone.",
-    "g1q2": "Does CamperFlow replace my booking platform?",
-    "g1a2": "No. CamperFlow is the operational layer that runs alongside your existing reservation system. It handles vehicle readiness, checklists, compliance, and guest handovers — everything your booking platform doesn't. Your reservation system stays as-is.",
-
-    "g2Badge": "Features & Platform",
-    "g2Headline": "Works on any device. No app download.",
-    "g2q0": "How do staff use CamperFlow at handover?",
-    "g2a0": "Staff open CamperFlow on any phone, tablet, or laptop — no app download required. They find the booking, open the assigned checklist, and work through it step by step: items checked off, photos attached where needed.",
-    "g2q1": "What do guests receive?",
-    "g2a1": "Each booking generates a clean portal with pickup details, vehicle guide, emergency contacts, and return instructions — accessible via QR code or direct link. No app download, no account required.",
-    "g2q2": "Are reminders sent automatically?",
-    "g2a2": "Yes. Pre-pickup confirmations, return reminders, and staff task alerts go out automatically at the right moments. Nothing needs to be manually triggered.",
-
-    "g3Badge": "Privacy & Data",
-    "g3Headline": "Your data stays yours.",
-    "g3q0": "Who owns my data?",
-    "g3a0": "You do. Fleet records, checklist history, guest data, and booking information all belong to you. CamperFlow doesn't sell or share it.",
-    "g3q1": "What happens to my data if I cancel?",
-    "g3a1": "You can export your checklist records, vehicle history, and booking data before cancelling. Nothing is deleted without notice.",
-
-    "g4Badge": "Support",
-    "g4Headline": "We're here when you need us.",
-    "g4q0": "How do I get support?",
-    "g4a0": "Email us at info@camperflow.io — we typically respond within one business day. For setup questions, your onboarding session is the best place to raise them.",
-    "g4q1": "Can I talk to someone before signing up?",
-    "g4a1": "Yes. Book a 30-minute demo and we'll walk through your fleet, your current setup, and whether CamperFlow is the right fit. No commitment, no pitch deck.",
-
     "ctaBadge": "Still have questions?",
     "ctaHeadline": "Not finding what you need?",
     "ctaBody": "Email us directly or book a 30-minute demo. We'll answer every question before you commit to anything.",
     "ctaCta": "Book a demo",
-    "ctaNote": "Or email info@camperflow.io — we respond within one business day."
+    "ctaNote": "Or email info@camperflow.io — we respond within one business day.",
+    "groups": [
+      {
+        "badge": "Pricing & Plans",
+        "headline": "One standard package. Two optional add-ons.",
+        "items": [
+          {
+            "q": "What's included in every plan?",
+            "a": "The full Standard package: operations board, bookings timeline, handover checklists with photos, guest portal with online check-in, client profiles, push notifications, team roles, earnings, website tools, one-tap WhatsApp messages, 5 languages and the setup guide. Plans differ only in how many vans and staff you manage."
+          },
+          {
+            "q": "What do the add-ons cost?",
+            "a": "Online booking and Digital contracts are priced by plan size — see the table on the pricing page. Complete gives you both for {percent}% less than buying them separately."
+          },
+          {
+            "q": "How does the free trial work?",
+            "a": "New companies try everything free for {days} days: your plan plus both add-ons."
+          },
+          {
+            "q": "What happens when the trial ends?",
+            "a": "You keep your plan. The add-ons switch off unless you choose them, and you can add them at any time later."
+          },
+          {
+            "q": "What happens when I reach my vehicle limit?",
+            "a": "Switch to the next plan. Your vans, bookings, checklists and team carry over. Add-on prices move with the plan."
+          },
+          {
+            "q": "Is there a long-term contract?",
+            "a": "No. Monthly billing, cancel any time. All prices exclude VAT."
+          }
+        ]
+      },
+      {
+        "badge": "Setup & Onboarding",
+        "headline": "Getting started doesn't take long.",
+        "items": [
+          {
+            "q": "How does setup work?",
+            "a": "A step-by-step setup guide walks you through it — vans, team, checklists and guest information — so you're not facing a blank tool. If you get stuck, email us."
+          },
+          {
+            "q": "Can I bring my existing bookings?",
+            "a": "Yes. Import bookings from a file or another system, or sync each van's calendar by iCal."
+          },
+          {
+            "q": "Does CamperFlow replace my booking platform?",
+            "a": "It doesn't have to. CamperFlow runs alongside your booking system. If you'd rather take bookings directly, the Online booking add-on puts a booking widget on your own website."
+          }
+        ]
+      },
+      {
+        "badge": "Features & Platform",
+        "headline": "Works on any device. No app download.",
+        "items": [
+          {
+            "q": "How do staff use CamperFlow at handover?",
+            "a": "Staff open CamperFlow on any phone, tablet or laptop, find the booking and work through the checklist step by step, with photos where needed. There's an express handover for guests in a hurry and a catch-up handover if one was missed. Completed checklists are locked."
+          },
+          {
+            "q": "What do guests receive?",
+            "a": "A secure link to their guest page — no app, no account. They check in online, choose pickup and return slots, read the trip info, packing list and van guides, and report problems with photos."
+          },
+          {
+            "q": "Does CamperFlow send WhatsApp messages automatically?",
+            "a": "No. CamperFlow prepares the message: one tap opens WhatsApp with the text ready, and you press send. It isn't automated sending or an official WhatsApp integration."
+          },
+          {
+            "q": "Does my team get notified?",
+            "a": "Yes. Push notifications go to staff phones for missed handovers, new booking requests, guest messages, and contract and balance reminders."
+          },
+          {
+            "q": "Which languages does CamperFlow support?",
+            "a": "English, German, Slovak, Polish and Czech. Text your staff enter, like van names and extras, is translated automatically."
+          }
+        ]
+      },
+      {
+        "badge": "Add-ons",
+        "headline": "Online booking and Digital contracts.",
+        "items": [
+          {
+            "q": "Can guests book directly on my website?",
+            "a": "With the Online booking add-on, guests send a booking request from a widget on your own website — dates, extras and the price included. You confirm or decline from the Requests inbox."
+          },
+          {
+            "q": "Will the widget work on my website?",
+            "a": "It can be embedded inline or as a popup button, side tab or floating button, on WordPress, Wix, Squarespace or plain HTML. You can also send your web person a secure 14-day link with just the website setup."
+          },
+          {
+            "q": "Do you provide the rental contract?",
+            "a": "No. You supply your own contract and terms text. CamperFlow fills it in from the booking and provides the signing and evidence tools. We don't provide legal documents or legal advice — the lawyer review pack makes it easy to send your contract to your own lawyer."
+          },
+          {
+            "q": "What's in the evidence package?",
+            "a": "The signed contract, the checklists, the photos and any guest reports for a booking, in one ZIP."
+          }
+        ]
+      },
+      {
+        "badge": "Privacy & Data",
+        "headline": "Your data stays yours.",
+        "items": [
+          {
+            "q": "Who owns my data?",
+            "a": "You do. Fleet records, checklist history, guest data and booking information all belong to you. CamperFlow doesn't sell or share it."
+          },
+          {
+            "q": "Is my data separate from other companies?",
+            "a": "Yes. CamperFlow is built multi-tenant from day one: each company's data is isolated from every other company's."
+          },
+          {
+            "q": "What happens to guests' ID photos?",
+            "a": "With Digital contracts, ID photos from the document check are deleted automatically after a set time."
+          },
+          {
+            "q": "What happens to my data if I cancel?",
+            "a": "You can export your checklist records, vehicle history and booking data before cancelling. Nothing is deleted without notice."
+          }
+        ]
+      },
+      {
+        "badge": "Support",
+        "headline": "We're here when you need us.",
+        "items": [
+          {
+            "q": "How do I get support?",
+            "a": "Email us at info@camperflow.io — we typically respond within one business day."
+          },
+          {
+            "q": "Can I talk to someone before signing up?",
+            "a": "Yes. Book a 30-minute demo and we'll walk through your fleet, your current setup and whether CamperFlow is the right fit. No commitment, no pitch deck."
+          }
+        ]
+      }
+    ]
   },
   "contactPage": {
     "heroBadge": "Book a walkthrough",
@@ -520,13 +991,13 @@
     "for2Title": "Not sure if it's the right fit",
     "for2Desc": "Bring your questions. We'll be honest about whether CamperFlow makes sense for your setup — and what it would and wouldn't solve.",
     "for3Title": "Ready to get started",
-    "for3Desc": "Know what you want and just need to see setup? We can walk through onboarding in the same session.",
+    "for3Desc": "Know what you want and just need to see setup? We can walk through it in the same call.",
     "setupBadge": "Assisted setup",
     "setupHeadline": "We set it up with you — not a self-serve wizard.",
-    "setup0Title": "A dedicated setup session",
-    "setup0Desc": "We build your fleet structure, checklists, and workflows together. You don't start from a blank slate.",
+    "setup0Title": "A step-by-step setup guide",
+    "setup0Desc": "CamperFlow walks you through your vans, team, checklists and guest information. You don't start from a blank page.",
     "setup1Title": "Works alongside your booking system",
-    "setup1Desc": "CamperFlow connects to your existing reservation platform. No migration, no disruption.",
+    "setup1Desc": "Import bookings from a file or another system, or sync calendars by iCal. No disruption.",
     "setup2Title": "Operational in days",
     "setup2Desc": "Staff access CamperFlow on any phone, tablet, or laptop. No app download. No IT project.",
     "setup3Title": "Month-to-month billing",
@@ -551,9 +1022,9 @@
     "faqTeaserBadge": "Before you reach out",
     "faqTeaserHeadline": "Quick answers to common questions.",
     "faqTeaser0Q": "Does CamperFlow replace my booking platform?",
-    "faqTeaser0A": "No. It runs alongside whatever you already have — handling vehicle readiness, checklists, compliance, and guest handovers. Your reservation system stays as-is.",
+    "faqTeaser0A": "It doesn't have to. CamperFlow runs alongside whatever you already have. If you'd rather take bookings directly, the Online booking add-on puts a booking widget on your own website.",
     "faqTeaser1Q": "How long does setup take?",
-    "faqTeaser1A": "Most operators are up and running within a few days. We run a dedicated setup session with you — your fleet, your checklists, your workflows. You don't start from a blank slate.",
+    "faqTeaser1A": "A step-by-step setup guide walks you through your fleet, checklists and guest information, so you don't start from a blank page. If you get stuck, email us.",
     "faqTeaser2Q": "Is there a long-term contract?",
     "faqTeaser2A": "No. Month-to-month billing. Cancel anytime, no exit fees.",
     "faqTeaserCta": "See all common questions"
@@ -580,44 +1051,44 @@
   "guestExperience": {
     "heroBadge": "Guest experience",
     "heroHeadline": "Guests arrive prepared. Your team handles fewer calls.",
-    "heroSubheadline": "CamperFlow sends every guest a clean portal — pickup details, vehicle guide, emergency contacts, and return instructions — automatically. Before they need to ask.",
+    "heroSubheadline": "Every booking gets a secure guest link — online check-in, trip info, packing list, van guides, pickup and return slots and a way to report problems. No app, no account.",
     "heroCta": "Book a demo",
     "heroSecondary": "See the guest portal",
-    "heroTrust": "No app download. Guests access everything via QR code or direct link.",
+    "heroTrust": "No app download, no account. Guests open everything from one secure link.",
     "portalBadge": "Clear booking information",
     "portalHeadline": "Guests know what they're collecting, when, and where.",
-    "portalBody": "When a booking is confirmed, your guest automatically receives a link to their trip information — collection time, vehicle details, what to bring, and who to call. No back-and-forth emails. No 'where do I go?' messages on the morning of pickup.",
+    "portalBody": "Send your guest their link and they have their trip information — pickup time and place, the van, what to bring and who to call. No back-and-forth emails. No 'where do I go?' messages on the morning of pickup.",
     "portalCallout": "Pickup confirmed",
     "workflowBadge": "From confirmation to return",
     "workflowHeadline": "A professional experience at every stage of the rental.",
-    "workflowBody": "CamperFlow creates a branded guest portal for every rental. Guests open it before pickup, use it during their trip, and return to it for drop-off instructions. Everything in one place — not scattered across email threads and WhatsApp messages.",
+    "workflowBody": "CamperFlow creates a guest page for every rental. Guests open it before pickup, use it during the trip and come back to it for the return. Everything in one place — not scattered across email threads and WhatsApp messages.",
     "workflowCallout": "Trip guide active",
     "stat0Value": "One link",
     "stat0Label": "for everything the guest needs throughout their rental",
-    "stat1Value": "Zero",
-    "stat1Label": "phone calls asking 'where do I go?' on pickup day",
-    "stat2Value": "Auto",
-    "stat2Label": "reminders sent before pickup and before return",
-    "step0Title": "Booking confirmed — portal goes live",
-    "step0Desc": "The moment a booking is confirmed, a personalised guest portal is generated. Pickup time, vehicle, location, and everything else the guest needs — already in their inbox.",
+    "stat1Value": "Self-serve",
+    "stat1Label": "check-in and time slots before arrival",
+    "stat2Value": "One tap",
+    "stat2Label": "to send a guest a ready WhatsApp message",
+    "step0Title": "Booking confirmed — the guest link is ready",
+    "step0Desc": "Every booking has its own secure guest page. Pickup time, van, location and everything else the guest needs — in one link to send.",
     "step1Title": "Guests arrive informed and prepared",
-    "step1Desc": "Your guest opens their portal before the trip. Vehicle guide, what to check, emergency contacts. They know what they're picking up and what to expect — before they arrive.",
-    "step2Title": "Return instructions delivered automatically",
-    "step2Desc": "Before the rental ends, your guest receives a return reminder with drop-off instructions. No chasing, no confusion about the process.",
+    "step1Desc": "Guests check in online, choose their pickup slot, and read the van guide and packing list. They know what they're picking up before they arrive.",
+    "step2Title": "Return slot and instructions in the same place",
+    "step2Desc": "Guests choose a return slot and find the return instructions on the same page. Want to remind them? Send a ready WhatsApp message with one tap.",
     "portalLabel": "Guest Portal",
-    "portalDesc": "A clean, professional page containing everything the guest needs for their rental — pickup details, vehicle guide, emergency contacts, and return instructions. Accessible via QR code or direct link.",
-    "remindersLabel": "Automated Guest Reminders",
-    "remindersDesc": "Pre-pickup confirmations, return reminders, and important trip information are sent automatically — at the right moment, without anyone on your team having to remember.",
+    "portalDesc": "A clean page with everything for the rental — check-in, pickup details, van guide, packing list, emergency contacts and return instructions. Opens from one secure link.",
+    "remindersLabel": "One-tap WhatsApp messages",
+    "remindersDesc": "Pre-arrival, return and review messages are ready to go — one tap opens WhatsApp with the text filled in, and you press send.",
     "featuresBadge": "What guests receive",
-    "featuresHeadline": "Professional, organised, automatic.",
+    "featuresHeadline": "Professional, organised, ready before they ask.",
     "outcome0Title": "Pickup information delivered upfront",
     "outcome0Desc": "Guests receive collection time, vehicle details, and location before they ask — eliminating the day-of-pickup messages that interrupt your handover process.",
     "outcome1Title": "Everything in one organised place",
     "outcome1Desc": "Vehicle guide, emergency contacts, return instructions — all on a single page your guest can return to throughout the rental. Not buried in an email chain.",
-    "outcome2Title": "Reminders and follow-up without manual work",
-    "outcome2Desc": "Confirmation, pre-pickup reminder, and return instructions go out automatically. Your guest is handled — without your team needing to chase or remember.",
+    "outcome2Title": "Messages ready in one tap",
+    "outcome2Desc": "Pre-arrival, return and review messages open in WhatsApp with the text filled in. You stay in control of what's sent.",
     "consistencyBadge": "Every rental",
-    "consistencyHeadline": "Every guest gets the same professional experience — automatically.",
+    "consistencyHeadline": "Every guest gets the same professional experience.",
     "mobileBadge": "No app download",
     "mobileHeadline": "Guests open it on any phone. No login required.",
     "mobileBody": "The guest portal is a clean web page — no app, no account setup, no instructions to follow. Guests tap the link and everything is there. Whether they're at home before the trip or standing in the car park at pickup.",
@@ -629,59 +1100,118 @@
     "fewerCallsBody": "Most pickup-day calls ask the same three questions. CamperFlow puts the answers in the guest portal before they ever pick up the phone.",
     "fewerCallsList0": "Pickup location confirmed upfront — no 'where exactly are you?' on the morning",
     "fewerCallsList1": "Vehicle details and what to bring shared before arrival — no surprises at handover",
-    "fewerCallsList2": "Return instructions delivered automatically — guests know the process without being chased",
+    "fewerCallsList2": "Return slot and instructions on the guest page — guests know the process without being chased",
     "finalCtaBadge": "Book a demo",
     "finalCtaHeadline": "See the guest experience your fleet could be sending.",
     "finalCtaBody": "Book a 30-minute demo. We'll walk through your current guest communication process and show you exactly how CamperFlow handles it.",
     "finalCtaNote": "No commitment. No pitch deck. Just a real look at the product.",
     "reviewBadge": "Post-rental follow-up",
     "reviewHeadline": "Turn happy guests into reviews. Keep unhappy feedback private.",
-    "reviewBody": "CamperFlow sends a post-rental message to every guest. Happy guests are guided towards leaving a review. Guests with a complaint are directed to you first — before their feedback reaches a public platform.",
+    "reviewBody": "After the trip, send a review request with one tap — WhatsApp opens with your message and your Google review link. Guests can also send feedback privately from their guest page, so complaints reach you first.",
     "review0Title": "Happy guests become reviews",
-    "review0Desc": "Guests who had a great experience receive a direct prompt to share it publicly — on Google, Trustpilot, or wherever you collect reviews.",
+    "review0Desc": "A ready-made review request with your Google review link, sent from WhatsApp in one tap.",
     "review1Title": "Unhappy feedback stays private",
-    "review1Desc": "Guests with a complaint land in your inbox first. You get the chance to respond before a frustrated review appears in public.",
-    "fewerCallsCallout": "Sent automatically"
+    "review1Desc": "Guests can send private feedback from their guest page. You get the chance to respond before a frustrated review appears in public.",
+    "fewerCallsCallout": "Ready on the guest page",
+    "moreGroups": [
+      {
+        "badge": "Guest portal",
+        "headline": "Everything on the guest page.",
+        "items": [
+          {
+            "icon": "checklist",
+            "title": "Online check-in",
+            "desc": "Guests fill in their details before they arrive."
+          },
+          {
+            "icon": "calendar",
+            "title": "Pickup and return slots",
+            "desc": "Guests choose their pickup and return time slots."
+          },
+          {
+            "icon": "layers",
+            "title": "Packing list and trip info",
+            "desc": "What to bring, where to go and what to expect."
+          },
+          {
+            "icon": "compass",
+            "title": "How-to guides and van photos",
+            "desc": "How to use the van they're getting, with photos."
+          },
+          {
+            "icon": "camera",
+            "title": "Problem reports",
+            "desc": "Guests report problems from the road with photos."
+          },
+          {
+            "icon": "repeat",
+            "title": "Add-ons and rebooking",
+            "desc": "Guests add extras and book their next trip."
+          }
+        ]
+      },
+      {
+        "badge": "Guests and messages",
+        "headline": "Know your guests. Message them in one tap.",
+        "items": [
+          {
+            "icon": "user",
+            "title": "Client profiles",
+            "desc": "History per guest, a return-guest badge and a do-not-contact flag."
+          },
+          {
+            "icon": "message",
+            "title": "One-tap WhatsApp",
+            "desc": "One tap opens WhatsApp with the message ready. It isn't automated sending — you press send."
+          },
+          {
+            "icon": "globe",
+            "title": "5 languages",
+            "desc": "Guests see the portal in their language. Text your staff enter, like van names and extras, is translated automatically."
+          }
+        ]
+      }
+    ]
   },
   "homeMid": {
-    "opsBadge": "Operations Dashboard",
+    "opsBadge": "Operations board",
     "opsHeadline": "When it's busy, things fall through the cracks.",
-    "opsBody": "Vehicles go out with open issues. Compliance lapses unseen. Staff rush handovers without knowing what's still outstanding. CamperFlow gives your whole team one view — every upcoming rental, every open task, every vehicle's readiness state — before problems surface at pickup.",
-    "opsFeature0Label": "Live fleet readiness",
-    "opsFeature0Desc": "See which vehicles are ready, in prep, or have open issues before the next pickup.",
-    "opsFeature1Label": "Upcoming handovers",
-    "opsFeature1Desc": "Today's pickups and returns with time-to-handover visible for every active booking.",
-    "opsFeature2Label": "Compliance deadlines",
-    "opsFeature2Desc": "MOTs, service dates, insurance renewals — surfaced before they become problems.",
-    "opsFeature3Label": "Open issues and reminders",
-    "opsFeature3Desc": "Nothing falls through. Every outstanding item tracked and assigned.",
+    "opsBody": "Vans go out with open issues. Compliance lapses unseen. Staff rush handovers without knowing what's still outstanding. CamperFlow gives your whole team one board — today's pickups and returns, what's late and what still needs doing — on any phone.",
+    "opsFeature0Label": "Today at a glance",
+    "opsFeature0Desc": "Pickups, returns and what's late, with time-to-handover on every booking.",
+    "opsFeature1Label": "Vehicle readiness",
+    "opsFeature1Desc": "See which vans are ready, being prepared or blocked before the next pickup.",
+    "opsFeature2Label": "Compliance dates",
+    "opsFeature2Desc": "Inspection, service and insurance dates per van — flagged before they lapse.",
+    "opsFeature3Label": "Push notifications",
+    "opsFeature3Desc": "Missed handovers, new booking requests and guest messages reach the right person's phone.",
     "opsLink": "Learn more about Operations",
-    "opsCalendarPrefix": "Also available:",
-    "opsCalendarName": "Availability Calendar",
-    "opsCalendarSuffix": "— add a live widget to your website and receive enquiries directly.",
+    "opsCalendarPrefix": "Also included:",
+    "opsCalendarName": "Availability widget and iCal export",
+    "opsCalendarSuffix": "— show free dates on your website and send bookings to other calendars.",
     "checkBadge": "Checklists & Evidence",
     "checkHeadline": "A skipped step today becomes a damage dispute tomorrow.",
-    "checkBody": "Without a record of what was checked and when, you lose the argument. CamperFlow guides every pickup and return step by step — with timestamped photo evidence stored against the booking. Permanently.",
+    "checkBody": "Without a record of what was checked and when, you lose the argument. CamperFlow guides every pickup and return step by step, with photos stored against the booking — and locks the checklist when it's done.",
     "checkFeature0Label": "Guided step-by-step checklists",
     "checkFeature0Desc": "Every pickup and return follows the same structured process — regardless of who is on shift.",
-    "checkFeature1Label": "Timestamped photo evidence",
-    "checkFeature1Desc": "Photos tied to each step, each booking. When a guest disputes damage, you have the record.",
-    "checkFeature2Label": "Consistent across your whole team",
-    "checkFeature2Desc": "New staff follow the same process as your most experienced. No shortcuts, no guesswork.",
-    "checkFeature3Label": "Signed off and stored permanently",
-    "checkFeature3Desc": "Each checklist is signed at completion and stored against the booking — retrievable any time.",
+    "checkFeature1Label": "Express and catch-up handovers",
+    "checkFeature1Desc": "Guest in a hurry? Run the express handover. Handover missed? Catch up afterwards — the record stays complete.",
+    "checkFeature2Label": "Photos, damage and condition",
+    "checkFeature2Desc": "Photos tied to each step and each booking. Damage and condition recorded against the van.",
+    "checkFeature3Label": "Locked when complete",
+    "checkFeature3Desc": "Completed checklists can't be edited, so the evidence holds up later.",
     "checkLink": "Learn more about Checklists",
     "guestBadge": "Guest Experience",
     "guestHeadline": "Unprepared guests feel the gaps in your operation.",
-    "guestBody": "When guests don't know where to go, what to bring, or what the return process is — your team pays for it in calls, delays, and complaints. A branded portal for every booking puts that information in their hands before they need to ask.",
-    "guestFeature0Label": "Branded booking portal",
-    "guestFeature0Desc": "Every guest gets a dedicated portal with their booking details, vehicle guide, and pickup instructions.",
-    "guestFeature1Label": "Pickup and return instructions",
-    "guestFeature1Desc": "Guests know exactly what to bring, where to go, and what to expect — before they arrive.",
-    "guestFeature2Label": "Vehicle-specific guides",
-    "guestFeature2Desc": "How to use the van, key features, tips — specific to their vehicle, attached to their booking.",
-    "guestFeature3Label": "Automated reminders",
-    "guestFeature3Desc": "Guests receive timely reminders before pickup and return so nothing is forgotten on either side.",
+    "guestBody": "When guests don't know where to go, what to bring or how the return works, your team pays for it in calls and delays. Every booking gets a secure guest link — no app, no account — with everything they need before they ask.",
+    "guestFeature0Label": "Online check-in and time slots",
+    "guestFeature0Desc": "Guests check in before they arrive and choose their pickup and return time slots.",
+    "guestFeature1Label": "Trip info and packing list",
+    "guestFeature1Desc": "Pickup place, what to bring and what to expect — in one place.",
+    "guestFeature2Label": "How-to guides and van photos",
+    "guestFeature2Desc": "How to use the van — specific to the van they're getting.",
+    "guestFeature3Label": "Problem reports with photos",
+    "guestFeature3Desc": "Guests report a problem from the road with photos, and your team gets a push notification.",
     "guestLink": "Learn more about Guest Experience",
     "calloutReadyForPickup": "Ready for pickup",
     "calloutComplianceDue": "Compliance due",
@@ -693,7 +1223,6 @@
     "heroSubheadline": "CamperFlow came from a real operational problem — not a product hypothesis. The frustrations that built it are the same ones your team faces every time a handover goes sideways.",
     "heroCta": "Book a demo",
     "heroSecondary": "Our story",
-
     "originBadge": "How it started",
     "originHeadline": "Running a fleet taught us what booking systems miss.",
     "originBody1": "Before CamperFlow, Kevin Marry — a commercial pilot — ran Epic Vans, a campervan rental operation. The booking system handled reservations fine. But the operational side — vehicle readiness, compliance deadlines, staff checklists, handover records — lived in spreadsheets, WhatsApp threads, and institutional memory.",
@@ -702,7 +1231,6 @@
     "founderName": "Kevin Marry",
     "founderRole": "Founder, CamperFlow · Commercial pilot · Active operator, Epic Vans",
     "founderQuote": "I built the tool I needed and couldn't find anywhere else. Not imagined problems — the exact friction points that made running a rental fleet harder than it needed to be.",
-
     "gapBadge": "Why booking systems aren't enough",
     "gapHeadline": "Reservations are handled. Operations aren't.",
     "gapBody": "Booking platforms are excellent at what they do: taking reservations, processing payments, managing availability. But they stop at confirmation. They don't know if the vehicle is ready, which compliance dates are expiring, or what state it came back in after the last rental.",
@@ -712,21 +1240,19 @@
     "gap1Desc": "Who checked what, when, and what they found — this doesn't live in your booking platform. When something goes wrong, there's no record to look back on.",
     "gap2Title": "Compliance tracking",
     "gap2Desc": "Service intervals, roadworthiness certificates, warranty conditions — these run on their own deadlines, independent of bookings. Until something expires. Then they become urgent.",
-
     "philosophyBadge": "Our approach",
     "philosophyHeadline": "Operational discipline isn't optional in a rental business.",
     "philosophyBody1": "In a rental operation, consistency isn't a nice-to-have — it's what keeps a damage dispute from becoming a lengthy argument, what ensures a vehicle is always in the condition it was rented out in, and what gives staff a clear process to follow regardless of how experienced they are.",
     "philosophyBody2": "CamperFlow is built around a simple idea: every step of the rental cycle — prep, handover, return — should be structured, logged, and accountable. Not to create bureaucracy, but because unstructured operations create real-world risk.",
     "philosophyQuote": "The checklist exists so the experienced staff member doesn't have to rely on memory, and the new hire doesn't have to guess.",
-
     "positionBadge": "How it fits in",
-    "positionHeadline": "Works alongside your current booking system. Doesn't replace it.",
-    "positionBody": "CamperFlow isn't a reservation platform. It's the operational layer that runs alongside one — whichever you're already using. Bookings flow in from your existing system; CamperFlow handles everything from that point: vehicle readiness, staff checklists, compliance tracking, guest portals, and the full handover record.",
-    "positionNote": "Works with Checkfront, Rentman, Wheelbase, and others.",
+    "positionHeadline": "Works alongside your booking system — or takes bookings itself.",
+    "positionBody": "CamperFlow started as the operational layer next to a reservation platform, and it still works that way: import bookings or sync calendars from whichever system you use. If you'd rather take bookings directly, the Online booking add-on puts a request-to-book widget on your own website.",
+    "positionNote": "Import bookings from a file or another system, or sync calendars by iCal.",
     "position0Title": "No migration required",
-    "position0Desc": "Your existing reservations connect directly. No data export, no parallel running period, no disruption to how you take bookings.",
+    "position0Desc": "Import your existing bookings from a file or sync each van's calendar by iCal. No disruption to how you take bookings.",
     "position1Title": "Staff operational in days",
-    "position1Desc": "Any phone, tablet, or laptop. No app download. A quick setup session and your team is using it on their next shift.",
+    "position1Desc": "Any phone, tablet or laptop. No app download. A step-by-step setup guide gets your team using it on their next shift.",
     "position2Title": "You stay in control",
     "position2Desc": "CamperFlow adds structure to your operation without dictating how you run it. Configure checklists, compliance items, and workflows around how your fleet actually works.",
     "ctaBadge": "Get started",
@@ -735,5 +1261,418 @@
     "ctaPrimary": "Book a demo",
     "ctaSecondary": "See pricing",
     "ctaTrustNote": "No commitment. No pitch deck. Just a real look at the product."
+  },
+  "meta": {
+    "homeTitle": "CamperFlow — software for campervan rental companies",
+    "homeDescription": "Run your campervan fleet, take bookings on your own website and go paperless with digital contracts. Operations board, handover checklists with photos, guest portal and earnings — in 5 languages.",
+    "featuresTitle": "Features",
+    "featuresDescription": "Everything CamperFlow does: operations board, bookings timeline, handover checklists with photos, guest portal and earnings — plus optional Online booking and Digital contracts add-ons.",
+    "operationsTitle": "Operations board",
+    "operationsDescription": "Today's pickups and returns, what's late and what needs doing — one operations board for your campervan fleet, on any phone, with push notifications for your team.",
+    "checklistsTitle": "Handover checklists",
+    "checklistsDescription": "Handover and return checklists with photos, express and catch-up handovers, damage and condition records — locked when complete so the evidence can't be changed.",
+    "guestExperienceTitle": "Guest portal",
+    "guestExperienceDescription": "A secure guest link for every booking: online check-in, trip info, packing list, van guides, pickup and return slots and problem reports with photos. No app, no account.",
+    "onlineBookingTitle": "Online booking",
+    "onlineBookingDescription": "A request-to-book widget for your own website, priced by your own rules — seasons, minimum nights, extras, deposits. See which ads and campaigns bring requests and bookings.",
+    "contractsTitle": "Digital contracts",
+    "contractsDescription": "Your own contract, filled in from the booking and signed on a tablet or remotely, with an evidence package for disputes. You supply the contract text; CamperFlow provides the signing and evidence tools.",
+    "pricingTitle": "Pricing",
+    "pricingDescription": "Four plans by fleet size with the full Standard package, plus optional Online booking and Digital contracts add-ons. Free trial of everything. Monthly billing, cancel any time.",
+    "faqTitle": "FAQ",
+    "faqDescription": "Answers about CamperFlow plans, add-ons, the free trial, setup, the guest portal, digital contracts and your data.",
+    "aboutTitle": "About",
+    "aboutDescription": "CamperFlow was built from inside a campervan rental operation. Why we built it and how it fits your business.",
+    "contactTitle": "Contact",
+    "contactDescription": "Book a demo or ask a question about CamperFlow."
+  },
+  "outcomes": {
+    "badge": "What CamperFlow does",
+    "headline": "Three jobs. One system.",
+    "body": "Every plan runs your fleet day to day. Two optional add-ons take bookings on your own website and replace paper contracts.",
+    "cards": [
+      {
+        "icon": "board",
+        "tag": "Every plan",
+        "title": "Run the fleet",
+        "desc": "Know what's happening today and keep a record of every handover.",
+        "bullets": [
+          "Operations board: today's pickups, returns and what's late",
+          "Bookings timeline, manual bookings and imports",
+          "Handover checklists with photos, locked when complete",
+          "Guest portal with online check-in — no app, no account",
+          "Earnings by month and by van"
+        ],
+        "href": "/features",
+        "link": "See everything in Standard",
+        "addOn": false
+      },
+      {
+        "icon": "widget",
+        "tag": "Add-on",
+        "title": "Get bookings",
+        "desc": "Take booking requests on your own website, priced by your own rules.",
+        "bullets": [
+          "Request-to-book widget for any website",
+          "Seasons, minimum nights, extras and deposits",
+          "Confirm or decline from one Requests inbox",
+          "See which ads and campaigns bring bookings"
+        ],
+        "href": "/online-booking",
+        "link": "Explore Online booking",
+        "addOn": true
+      },
+      {
+        "icon": "pen",
+        "tag": "Add-on",
+        "title": "Go paperless",
+        "desc": "Your own contract, filled in from the booking and signed without paper.",
+        "bullets": [
+          "Contracts from your own templates",
+          "Signed on a tablet at handover or remotely",
+          "Evidence package for disputes in one ZIP",
+          "Driver rules and document check"
+        ],
+        "href": "/contracts",
+        "link": "Explore Digital contracts",
+        "addOn": true
+      }
+    ]
+  },
+  "homeAddOns": {
+    "addOnTag": "Add-on",
+    "booking": {
+      "badge": "Online booking",
+      "headline": "Take booking requests on your own website.",
+      "body": "Guests pick dates and extras and see the price straight away. You confirm or decline from the Requests inbox — nothing is booked until you say so.",
+      "features": [
+        {
+          "label": "Your pricing rules",
+          "desc": "Per night or per day, seasons, minimum nights, extras, packages and return-guest discounts."
+        },
+        {
+          "label": "Works on any website",
+          "desc": "Inline, popup button, side tab or floating button — on WordPress, Wix, Squarespace or plain HTML."
+        },
+        {
+          "label": "Know what your ads bring",
+          "desc": "Send widget events to Google Analytics and Google Ads, and see which campaigns bring requests and bookings."
+        }
+      ],
+      "link": "Explore Online booking",
+      "screenshotAlt": "CamperFlow booking widget on a rental company website",
+      "screenshotPlaceholder": "Screenshot coming soon: booking widget"
+    },
+    "contracts": {
+      "badge": "Digital contracts",
+      "headline": "Contracts signed without paper — and evidence when you need it.",
+      "body": "CamperFlow fills in your own contract from the booking. The guest signs on a tablet at handover or remotely. If a dispute comes up, everything is in one download.",
+      "features": [
+        {
+          "label": "Your own templates",
+          "desc": "You supply the contract and terms text; CamperFlow fills in the booking details."
+        },
+        {
+          "label": "Signed at handover or remotely",
+          "desc": "On a tablet at the van, or by link before pickup. Paper is still an option."
+        },
+        {
+          "label": "Evidence package",
+          "desc": "Signed contract, checklists, photos and guest reports in one ZIP."
+        }
+      ],
+      "link": "Explore Digital contracts",
+      "screenshotAlt": "A guest signing a rental contract on a tablet in CamperFlow",
+      "screenshotPlaceholder": "Screenshot coming soon: contract signing"
+    }
+  },
+  "addOnPages": {
+    "addOnTag": "Add-on",
+    "heroCta": "See prices",
+    "heroSecondary": "What's included",
+    "heroTrust": "Included in the {days}-day free trial. Works with every plan.",
+    "screenshotsBadge": "In practice",
+    "priceBadge": "Price",
+    "priceBody": "The add-on price follows your plan size and comes on top of the plan price.",
+    "planUpTo": "up to {vehicles} vans",
+    "completeHint": "Want both add-ons? Complete saves {percent}%.",
+    "seeAllPrices": "See all prices",
+    "faqBadge": "FAQ",
+    "ctaBadge": "Try it free",
+    "ctaBody": "Every new company gets {days} days of everything — your plan plus both add-ons.",
+    "ctaPrimary": "See prices",
+    "ctaSecondary": "Book a demo"
+  },
+  "onlineBookingPage": {
+    "heroBadge": "Online booking",
+    "heroHeadline": "Take booking requests on your own website.",
+    "heroSubheadline": "A request-to-book widget with your own pricing rules. Guests pick dates and extras and see the price; you confirm or decline. And you can see which ads and campaigns bring the bookings.",
+    "groups": [
+      {
+        "badge": "The widget",
+        "headline": "Guests see the price. You decide.",
+        "items": [
+          {
+            "icon": "widget",
+            "title": "Request to book",
+            "desc": "Guests pick dates and extras and see the price straight away. Nothing is booked until you confirm."
+          },
+          {
+            "icon": "mail",
+            "title": "Requests inbox",
+            "desc": "Confirm or decline every request from one inbox, with a push notification when a new one comes in."
+          },
+          {
+            "icon": "doc",
+            "title": "Terms acceptance",
+            "desc": "Guests accept your terms in the widget before they send the request."
+          }
+        ]
+      },
+      {
+        "badge": "Pricing engine",
+        "headline": "Your prices, your rules.",
+        "items": [
+          {
+            "icon": "tag",
+            "title": "Per night or per day",
+            "desc": "Choose how you charge, with minimum nights."
+          },
+          {
+            "icon": "calendar",
+            "title": "Seasons",
+            "desc": "Season prices set on a season calendar."
+          },
+          {
+            "icon": "layers",
+            "title": "Extras and packages",
+            "desc": "Extras and packages with stock and rules."
+          },
+          {
+            "icon": "repeat",
+            "title": "Return-guest discounts",
+            "desc": "Reward guests who come back."
+          },
+          {
+            "icon": "euro",
+            "title": "Full payment or deposit",
+            "desc": "Ask for the full amount or a deposit."
+          },
+          {
+            "icon": "mail",
+            "title": "Email offers",
+            "desc": "Send offers to past guests by email."
+          }
+        ]
+      },
+      {
+        "badge": "On your website",
+        "headline": "Fits the website you already have.",
+        "items": [
+          {
+            "icon": "code",
+            "title": "Four embed styles",
+            "desc": "Inline, popup button, side tab or floating button."
+          },
+          {
+            "icon": "van",
+            "title": "Your vans, colour and language",
+            "desc": "Choose which vans to show, your colour and the widget language."
+          },
+          {
+            "icon": "globe",
+            "title": "Any website",
+            "desc": "Works on WordPress, Wix, Squarespace or plain HTML."
+          },
+          {
+            "icon": "link",
+            "title": "Send to my webmaster",
+            "desc": "A secure 14-day link that gives your web or ads person only the website setup — no login."
+          }
+        ]
+      },
+      {
+        "badge": "Ads and analytics",
+        "headline": "See which ads bring bookings.",
+        "items": [
+          {
+            "icon": "target",
+            "title": "Google tools without code",
+            "desc": "Widget events go to Google Tag Manager, Google Analytics and Google Ads conversions, booking value included."
+          },
+          {
+            "icon": "compass",
+            "title": "Where requests come from",
+            "desc": "Records the source of each request — Google Ads, Meta, campaigns — only after cookie consent."
+          },
+          {
+            "icon": "import",
+            "title": "Bookings back to Google Ads",
+            "desc": "Export confirmed bookings back to Google Ads."
+          },
+          {
+            "icon": "chart",
+            "title": "Requests & sources report",
+            "desc": "Which ads and campaigns bring requests and bookings, and what those bookings are worth."
+          }
+        ]
+      }
+    ],
+    "screenshotsHeadline": "What Online booking looks like.",
+    "screenshots": [
+      {
+        "label": "Booking widget",
+        "desc": "Dates and extras picked, price shown — on a sample website.",
+        "placeholder": "Screenshot coming soon: booking widget"
+      },
+      {
+        "label": "Requests inbox",
+        "desc": "Confirm or decline incoming requests.",
+        "placeholder": "Screenshot coming soon: requests inbox"
+      },
+      {
+        "label": "Season calendar",
+        "desc": "Season prices and minimum nights.",
+        "placeholder": "Screenshot coming soon: season calendar"
+      },
+      {
+        "label": "Embed settings",
+        "desc": "Inline, popup, side tab or floating button.",
+        "placeholder": "Screenshot coming soon: embed settings"
+      },
+      {
+        "label": "Requests & sources",
+        "desc": "Which campaigns bring requests and bookings.",
+        "placeholder": "Screenshot coming soon: requests & sources report"
+      }
+    ],
+    "priceHeadline": "Online booking, priced by plan size.",
+    "faq": [
+      {
+        "q": "Do guests book instantly?",
+        "a": "No. Guests send a booking request with their dates, extras and the price. You confirm or decline it from the Requests inbox."
+      },
+      {
+        "q": "Do I need a developer to add the widget?",
+        "a": "No. You copy the embed code into your website. If someone else looks after your site, send them a secure 14-day link with only the website setup — no login needed."
+      },
+      {
+        "q": "Does it track visitors before they consent?",
+        "a": "No. Where requests come from is recorded only after cookie consent."
+      },
+      {
+        "q": "Can I use it alongside my current booking system?",
+        "a": "Yes. Bookings from the widget sit on the same timeline as imported and manual bookings."
+      }
+    ],
+    "ctaHeadline": "Put a booking widget on your website."
+  },
+  "contractsPage": {
+    "heroBadge": "Digital contracts",
+    "heroHeadline": "Contracts signed without paper — and evidence when you need it.",
+    "heroSubheadline": "CamperFlow fills in your own contract from the booking. The guest signs on a tablet at handover or remotely. If there's a dispute, everything is in one download. You supply the contract text; CamperFlow provides the signing and evidence tools.",
+    "groups": [
+      {
+        "badge": "Contracts",
+        "headline": "Your contract, filled in from the booking.",
+        "items": [
+          {
+            "icon": "doc",
+            "title": "Your own templates",
+            "desc": "You supply the contract and terms text. CamperFlow fills in the booking details."
+          },
+          {
+            "icon": "pen",
+            "title": "Sign on a tablet or remotely",
+            "desc": "At handover on a tablet, or by link before pickup."
+          },
+          {
+            "icon": "checklist",
+            "title": "Paper still works",
+            "desc": "Prefer paper for some guests? The paper option is still there."
+          }
+        ]
+      },
+      {
+        "badge": "Evidence",
+        "headline": "Everything for a dispute in one download.",
+        "items": [
+          {
+            "icon": "archive",
+            "title": "Evidence package",
+            "desc": "Signed contract, checklists, photos and guest reports in one ZIP."
+          },
+          {
+            "icon": "scale",
+            "title": "Lawyer review pack",
+            "desc": "Send your contract and terms to your own lawyer in one go."
+          },
+          {
+            "icon": "lock",
+            "title": "Locked checklists",
+            "desc": "Completed checklists can't be changed, so the evidence holds up."
+          }
+        ]
+      },
+      {
+        "badge": "Drivers",
+        "headline": "Check the driver before the keys change hands.",
+        "items": [
+          {
+            "icon": "user",
+            "title": "Driver rules",
+            "desc": "Minimum age and licence years, with manager override."
+          },
+          {
+            "icon": "id",
+            "title": "Document check",
+            "desc": "Check the driver's documents as part of the handover."
+          },
+          {
+            "icon": "shield",
+            "title": "ID photos deleted automatically",
+            "desc": "ID photos are deleted automatically after a set time."
+          }
+        ]
+      }
+    ],
+    "screenshotsHeadline": "What Digital contracts looks like.",
+    "screenshots": [
+      {
+        "label": "Signing on a tablet",
+        "desc": "The guest signs at handover.",
+        "placeholder": "Screenshot coming soon: contract signing"
+      },
+      {
+        "label": "Evidence package",
+        "desc": "Contract, checklists, photos and reports in one ZIP.",
+        "placeholder": "Screenshot coming soon: evidence package"
+      },
+      {
+        "label": "Driver rules",
+        "desc": "Age, licence years and the document check.",
+        "placeholder": "Screenshot coming soon: driver rules"
+      }
+    ],
+    "priceHeadline": "Digital contracts, priced by plan size.",
+    "faq": [
+      {
+        "q": "Do you provide the contract?",
+        "a": "No. You supply your own contract and terms text. CamperFlow fills it in from the booking and provides the signing and evidence tools. We don't provide legal documents or legal advice."
+      },
+      {
+        "q": "Can my lawyer review it?",
+        "a": "Yes. The lawyer review pack sends your contract and terms to your lawyer in one go."
+      },
+      {
+        "q": "Can guests still sign on paper?",
+        "a": "Yes. The paper option is still available."
+      },
+      {
+        "q": "How long are ID photos kept?",
+        "a": "ID photos from the document check are deleted automatically after a set time."
+      }
+    ],
+    "ctaHeadline": "Go paperless at your next handover."
   }
 }

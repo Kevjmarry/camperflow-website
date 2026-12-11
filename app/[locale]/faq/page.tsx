@@ -4,56 +4,19 @@ import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
+import {pageMetadata} from '@/lib/metadata';
+import {fillFaq} from '@/lib/pricing';
+
+export function generateMetadata({params}: {params: Promise<{locale: string}>}) {
+  return pageMetadata(params, 'faq');
+}
 import PricingFAQAccordion from '@/components/PricingFAQAccordion';
 
 export default async function FaqPage() {
   const t = await getTranslations('faqPage');
 
-  const groups = [
-    {
-      badge: t('g0Badge'),
-      headline: t('g0Headline'),
-      items: [
-        {q: t('g0q0'), a: t('g0a0')},
-        {q: t('g0q1'), a: t('g0a1')},
-        {q: t('g0q2'), a: t('g0a2')},
-      ],
-    },
-    {
-      badge: t('g1Badge'),
-      headline: t('g1Headline'),
-      items: [
-        {q: t('g1q0'), a: t('g1a0')},
-        {q: t('g1q1'), a: t('g1a1')},
-        {q: t('g1q2'), a: t('g1a2')},
-      ],
-    },
-    {
-      badge: t('g2Badge'),
-      headline: t('g2Headline'),
-      items: [
-        {q: t('g2q0'), a: t('g2a0')},
-        {q: t('g2q1'), a: t('g2a1')},
-        {q: t('g2q2'), a: t('g2a2')},
-      ],
-    },
-    {
-      badge: t('g3Badge'),
-      headline: t('g3Headline'),
-      items: [
-        {q: t('g3q0'), a: t('g3a0')},
-        {q: t('g3q1'), a: t('g3a1')},
-      ],
-    },
-    {
-      badge: t('g4Badge'),
-      headline: t('g4Headline'),
-      items: [
-        {q: t('g4q0'), a: t('g4a0')},
-        {q: t('g4q1'), a: t('g4a1')},
-      ],
-    },
-  ];
+  const groups = (t.raw('groups') as {badge: string; headline: string; items: {q: string; a: string}[]}[])
+    .map((g) => ({...g, items: fillFaq(g.items)}));
 
   return (
     <div className="faq-page relative overflow-hidden" style={{background: '#eef4ff'}}>

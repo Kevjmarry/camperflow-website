@@ -1,0 +1,54 @@
+// Single source of truth for marketing-site prices (launch prices, EUR, excl. VAT, monthly).
+// Change prices here only. Stripe price IDs live separately in app/api/checkout/route.ts.
+
+export type PlanKey = 'starter' | 'core' | 'growth' | 'pro';
+export type AddOnKey = 'booking' | 'contracts';
+export type PackageKey = 'standard' | AddOnKey | 'complete';
+
+export type Plan = {
+  key: PlanKey;
+  price: number;
+  vehicles: number;
+  staff: number;
+  popular: boolean;
+  addOns: Record<AddOnKey, number>;
+  /** Price of both add-ons together (the "Complete" bundle), on top of the plan price. */
+  complete: number;
+};
+
+export const PLANS: Plan[] = [
+  {key: 'starter', price: 29,  vehicles: 3,  staff: 3,  popular: false, addOns: {booking: 15, contracts: 10}, complete: 20},
+  {key: 'core',    price: 49,  vehicles: 5,  staff: 5,  popular: true,  addOns: {booking: 25, contracts: 19}, complete: 35},
+  {key: 'growth',  price: 79,  vehicles: 15, staff: 15, popular: false, addOns: {booking: 39, contracts: 29}, complete: 54},
+  {key: 'pro',     price: 119, vehicles: 30, staff: 30, popular: false, addOns: {booking: 59, contracts: 45}, complete: 83},
+];
+
+export const TRIAL_DAYS = 30;
+export const COMPLETE_SAVING_PERCENT = 20;
+export const CURRENCY_SYMBOL = '€';
+
+/** Extra monthly cost of a package on top of the plan price. */
+export function packageExtra(plan: Plan, pkg: PackageKey): number {
+  if (pkg === 'standard') return 0;
+  if (pkg === 'complete') return plan.complete;
+  return plan.addOns[pkg];
+}
+
+/** Total monthly price of a plan with a package. */
+export function packageTotal(plan: Plan, pkg: PackageKey): number {
+  return plan.price + packageExtra(plan, pkg);
+}
+
+/**
+ * Fills {days} and {percent} in copy that is read with t.raw (FAQ arrays), so the
+ * numbers in the text always follow the constants above.
+ */
+export function fillPricingTokens(text: string): string {
+  return text
+    .replaceAll('{days}', String(TRIAL_DAYS))
+    .replaceAll('{percent}', String(COMPLETE_SAVING_PERCENT));
+}
+
+export function fillFaq<T extends {q: string; a: string}>(items: T[]): T[] {
+  return items.map((item) => ({...item, q: fillPricingTokens(item.q), a: fillPricingTokens(item.a)}));
+}

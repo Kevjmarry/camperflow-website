@@ -4,6 +4,11 @@ import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
+import {pageMetadata} from '@/lib/metadata';
+
+export function generateMetadata({params}: {params: Promise<{locale: string}>}) {
+  return pageMetadata(params, 'about');
+}
 
 export default async function AboutPage() {
   const t = await getTranslations('aboutPage');
@@ -460,13 +465,13 @@ export default async function AboutPage() {
                     <path d="M3 8h10M8 3l5 5-5 5" />
                   </svg>
                 </Link>
-                <a
+                <Link
                   href="/pricing"
                   className="inline-flex items-center px-7 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
                   style={{borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)'}}
                 >
                   {t('ctaSecondary')}
-                </a>
+                </Link>
               </div>
 
               <p className="text-[13px]" style={{color: 'var(--on-light-muted)'}}>

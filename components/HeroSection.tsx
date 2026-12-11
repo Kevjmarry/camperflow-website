@@ -1,6 +1,8 @@
 import Image from 'next/image';
+import { Link } from '@/navigation';
 import { useTranslations } from 'next-intl';
 import ScreenshotFrame from '@/components/ScreenshotFrame';
+import { TRIAL_DAYS } from '@/lib/pricing';
 
 export default function HeroSection() {
   const t = useTranslations('hero');
@@ -103,7 +105,7 @@ export default function HeroSection() {
           </p>
 
           <div className="flex flex-wrap gap-3 mb-6">
-            <a
+            <Link
               href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
@@ -111,9 +113,9 @@ export default function HeroSection() {
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                 <path d="M3 8h10M8 3l5 5-5 5" />
               </svg>
-            </a>
+            </Link>
             <a
-              href="#problem"
+              href="#outcomes"
               className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
               style={{ borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)' }}
             >
@@ -122,7 +124,7 @@ export default function HeroSection() {
           </div>
 
           <p className="text-[13px]" style={{ color: 'var(--on-light-muted)' }}>
-            {t('bookingNote')}
+            {t('bookingNote', { days: TRIAL_DAYS })}
           </p>
         </div>
 

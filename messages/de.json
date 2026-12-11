@@ -2,7 +2,7 @@
   "common": {
     "siteName": "CamperFlow",
     "viewFullScreenshot": "Gesamten Screenshot anzeigen",
-    "footerTagline": "Operative Kontrollebene für Campervermietungsunternehmen.",
+    "footerTagline": "Flotte führen, Buchungen annehmen, papierlos arbeiten — Software für Campervermietungen.",
     "copyright": "© {year} CamperFlow. Alle Rechte vorbehalten."
   },
   "nav": {
@@ -16,7 +16,9 @@
     "about": "Über uns",
     "company": "Unternehmen",
     "contact": "Kontakt",
-    "bookDemo": "Demo buchen"
+    "bookDemo": "Demo buchen",
+    "onlineBooking": "Online-Buchung",
+    "contracts": "Digitale Verträge"
   },
   "hero": {
     "headline": "Software für den Campervermietungsbetrieb",
@@ -25,12 +27,12 @@
     "ctaDemo": "Demo buchen",
     "ctaHow": "So funktioniert es",
     "trust": "Entwickelt von Kevin Marry — ehemaliger Betreiber von Epic Vans",
-    "bookingNote": "Funktioniert neben Ihrem Buchungssystem — oder auch ohne eines. Anfragen entgegennehmen und den Betrieb vom ersten Tag an verwalten.",
-    "heroBadge": "Betriebsplattform für Campervermietung",
-    "heroHeadline": "Ihr Buchungssystem nimmt die Reservierung an. CamperFlow führt den Betrieb.",
-    "heroBody": "Die operative Schicht für die Camper- und Wohnmobilvermietung. Alles nach der Buchung — Fahrzeugbereitschaft, digitale Checklisten, Compliance-Tracking und Gästeportale — an einem Ort. Entwickelt für diese Branche, von einem aktiven Betreiber.",
-    "ctaSecondary": "Das Problem ansehen, das es löst",
-    "mobileCaption": "Mobile Checklisten",
+    "bookingNote": "{days} Tage alles kostenlos testen — Ihr Plan plus beide Add-ons.",
+    "heroBadge": "Software für Campervermietungen",
+    "heroHeadline": "Flotte führen. Buchungen annehmen. Papierlos arbeiten.",
+    "heroBody": "CamperFlow organisiert den Tag: Abholungen und Rückgaben, Übergabe-Checklisten mit Fotos und ein Gästeportal für jede Buchung. Online-Buchung und digitale Verträge kommen dazu, wenn Sie sie brauchen. Funktioniert neben Ihrem Buchungssystem — oder nimmt selbst Buchungen an.",
+    "ctaSecondary": "Was es kann",
+    "mobileCaption": "Checklisten auf jedem Smartphone",
     "pickupCountdown": "Zeit bis zur Abholung"
   },
   "problem": {
@@ -59,7 +61,7 @@
     "after1": "Strukturierte Workflows leiten jeden Mitarbeiter, in jeder Schicht",
     "after2": "Fotodokumentierter Zustand bei Abholung und Rückgabe",
     "after3": "Compliance-Warnungen, bevor Fristen verstreichen",
-    "after4": "Gäste kommen informiert an — Portal, Anweisungen und Rückgabeinfos vorab gesendet"
+    "after4": "Gäste checken online ein und kennen ihr Abholzeitfenster, den Ort und die Packliste"
   },
   "lifecycle": {
     "badge": "Der komplette Betriebsablauf",
@@ -154,44 +156,44 @@
   "operations": {
     "heroBadge": "Tägliche Betriebsübersicht",
     "heroHeadline": "Sehen Sie, was heute Aufmerksamkeit braucht — bevor es bei der Übergabe zum Problem wird.",
-    "heroSubheadline": "CamperFlow gibt Ihnen eine Live-Ansicht jedes bevorstehenden Verleihs: Fahrzeugbereitschaft, ausstehende Aufgaben, Compliance-Blocker und automatische Erinnerungen — alles an einem Ort, auf den Ihr Team sofort reagieren kann.",
+    "heroSubheadline": "Ein Board für heute: Abholungen, Rückgaben, Verspätungen und was noch zu tun ist — mit Fahrzeugbereitschaft, Sperrgründen und Push-Benachrichtigungen für Ihr Team. Läuft auf jedem Smartphone.",
     "heroCta": "Demo buchen",
     "heroSecondary": "Dashboard ansehen",
     "heroTrust": "Kein Ersatz Ihres Buchungssystems nötig. Mitarbeiter können jedes Smartphone, Tablet oder Laptop verwenden.",
     "dashboardBadge": "Flotten-Kommandozentrale",
     "dashboardHeadline": "Jedes Fahrzeug, jede Buchung, jede offene Aufgabe. Eine Ansicht.",
-    "dashboardBody": "Das Operations-Dashboard ist die Steuerungsebene, die Ihr Buchungssystem nie gebaut hat. Bevorstehende Abholungen, Fahrzeugbereitschaft, Compliance-Fristen und ausstehende Aktionen — alles in einer Ansicht, damit nichts vor der Schlüsselübergabe durchs Raster fällt.",
-    "stat0Value": "100%",
-    "stat0Label": "des Flottenstatus in einer Ansicht sichtbar",
-    "stat1Value": "0",
-    "stat1Label": "Tabellen oder Status-Meetings erforderlich",
-    "stat2Value": "Echtzeit",
-    "stat2Label": "Bereitschafts- und Aufgabenstatus für alle Fahrzeuge",
+    "dashboardBody": "Das Operations-Board ist die Ansicht, die Ihr Buchungssystem nie hatte. Heutige Abholungen und Rückgaben, Fahrzeugbereitschaft, Prüftermine und offene Aufgaben — auf einem Bildschirm, damit nichts durchrutscht, bevor die Schlüssel übergeben werden.",
+    "stat0Value": "Ein Board",
+    "stat0Label": "für heutige Abholungen, Rückgaben und Verspätungen",
+    "stat1Value": "Jedes Smartphone",
+    "stat1Label": "das Board läuft auf dem Smartphone in Ihrer Tasche",
+    "stat2Value": "Push",
+    "stat2Label": "Hinweise zu verpassten Übergaben, Anfragen und Gästenachrichten",
     "workflowBadge": "Tagesansicht",
     "workflowHeadline": "Was heute erledigt werden muss — sichtbar, nicht vergraben.",
     "workflowBody": "CamperFlow zeigt Ihrem Team, was als nächstes zu tun ist. Kein Suchen in E-Mails oder WhatsApp — nur der aktuelle Status jeder aktiven und bevorstehenden Vermietung, mit den Aktionen, die noch vor der Schlüsselübergabe anfallen.",
     "workflowCallout": "Nächste fällige Aktion",
-    "remindersLabel": "Automatische Erinnerungen",
-    "remindersDesc": "Gäste und Mitarbeiter werden zu jedem wichtigen Moment benachrichtigt — Bestätigungen vor der Abholung, Rückgabeerinnerungen und Aufgabenwarnungen. Niemand muss daran denken, sie zu senden.",
+    "remindersLabel": "Push-Benachrichtigungen",
+    "remindersDesc": "Verpasste Übergaben, neue Buchungsanfragen, Gästenachrichten sowie Vertrags- und Zahlungserinnerungen gehen auf die Smartphones der richtigen Personen.",
     "readinessLabel": "Flottenbereitschaft auf einen Blick",
     "readinessDesc": "Sehen Sie den Live-Bereitschaftsstatus jedes Fahrzeugs in Ihrer Flotte. Wissen Sie, was vorbereitet, was ausstehend und was blockiert ist — bevor es bei der Abholung zum Problem wird.",
     "featuresBadge": "Was es Ihnen zeigt",
-    "featuresHeadline": "Erinnerungen versandt. Bereitschaft verfolgt. Nichts übersehen.",
+    "featuresHeadline": "Die Arbeit von heute, sichtbar. Nichts geht unter.",
     "outcome0Title": "Heutige Abholungen — vollständig im Blick",
     "outcome0Desc": "Jede bevorstehende Vermietung mit Fahrzeugstatus und ausstehenden Aktionen — bevor es kurz vor der Übergabe zum Zeitdruck kommt.",
     "outcome1Title": "Blocker sichtbar, bevor sie zählen",
     "outcome1Desc": "Compliance-Lücken, ungelöste Probleme und nicht freigegebene Fahrzeuge werden automatisch markiert — bevor sie bei der Abholung zum Problem werden.",
-    "outcome2Title": "Koordination übernimmt das System",
-    "outcome2Desc": "Erinnerungen gehen automatisch raus. Mitarbeiter sehen, was zu tun ist, ohne nachgefragt zu werden. Die operative Schicht läuft — damit Sie es nicht manuell verwalten müssen.",
+    "outcome2Title": "Die Richtigen erfahren es",
+    "outcome2Desc": "Push-Benachrichtigungen informieren Manager und Mitarbeiter, wenn eine Übergabe verpasst wird, eine Anfrage eingeht oder ein Gast schreibt — niemand muss hinterhertelefonieren.",
     "consistencyBadge": "Keine vergessenen Übergaben",
     "consistencyHeadline": "Das System übernimmt die Koordination, damit Ihr Team den Betrieb führt.",
-    "remindersSectionBadge": "Automatische Erinnerungen",
+    "remindersSectionBadge": "Push-Benachrichtigungen",
     "remindersSectionHeadline": "CamperFlow überwacht den Kalender, damit Sie es nicht müssen.",
-    "remindersSectionBody": "Vorabbestätigungen, Rückgabeerinnerungen, Rechnungsnachfragen und Compliance-Hinweise — automatisch zum richtigen Zeitpunkt gesendet. Niemand muss daran denken.",
-    "remindersList0": "Gästebestätigung vor der Abholung, 48h im Voraus gesendet",
-    "remindersList1": "Rückgabeerinnerung vor dem Rückgabefenster zugestellt",
-    "remindersList2": "Mitarbeiter-Aufgabenwarnungen bei ausstehenden Aktionen",
-    "remindersList3": "Rechnungs- und Compliance-Nachfragen standardmäßig automatisiert",
+    "remindersSectionBody": "Wenn etwas Aufmerksamkeit braucht, bekommt die richtige Person eine Push-Benachrichtigung aufs Smartphone. Manager erfahren von verpassten Übergaben und neuen Anfragen; Mitarbeiter von dem, was für sie ansteht.",
+    "remindersList0": "Verpasste Übergaben und überfällige Rückgaben",
+    "remindersList1": "Neue Buchungsanfragen und Anfragen kurz vor Ablauf",
+    "remindersList2": "Gästenachrichten und Problemmeldungen",
+    "remindersList3": "Nicht unterschriebene Verträge, offene Restzahlungen und Prüftermine",
     "readinessSectionBadge": "Fahrzeugbereitschaft",
     "readinessSectionHeadline": "Gelbe und rote Status vor der Abholung sichtbar.",
     "readinessSectionBody": "Jedes Fahrzeug in Ihrer Flotte hat einen Live-Bereitschaftsstatus. Fahrzeuge mit offenen Problemen, abgelaufenen Compliance-Einträgen oder unvollständigen Vorbereitungsprüfungen werden klar markiert.",
@@ -216,23 +218,61 @@
     "heroCallout": "Zeit bis zur Abholung",
     "dashboardCallout0": "Fahrzeugbereitschaft",
     "dashboardCallout1": "Abholung in 2 Std.",
-    "remindersCallout": "Wird automatisch gesendet",
-    "readinessCallout": "Aktion erforderlich"
+    "remindersCallout": "Aufs Smartphone gesendet",
+    "readinessCallout": "Aktion erforderlich",
+    "moreGroups": [
+      {
+        "badge": "Ebenfalls im Standard-Paket",
+        "headline": "Der Rest des Alltags.",
+        "items": [
+          {
+            "title": "Buchungs-Zeitleiste",
+            "desc": "Jedes Fahrzeug und jede Buchung auf einer Zeitleiste. Buchungen manuell anlegen, mit dem vereinbarten Preis.",
+            "icon": "timeline"
+          },
+          {
+            "title": "Importe und iCal",
+            "desc": "Buchungen aus einer Datei oder einem anderen System importieren, Fahrzeugkalender per iCal synchronisieren, an andere Kalender exportieren.",
+            "icon": "import"
+          },
+          {
+            "title": "Fahrzeuge",
+            "desc": "Details, Zustandshistorie und Sperrzeiten für jedes Fahrzeug.",
+            "icon": "van"
+          },
+          {
+            "title": "Umsätze",
+            "desc": "Was Sie verdient haben und was noch kommt, nach Monat und nach Fahrzeug, mit Diagrammen und Tabellen.",
+            "icon": "chart"
+          },
+          {
+            "title": "Team und Rollen",
+            "desc": "Manager und Mitarbeiter, jeweils mit den Rechten, die sie brauchen.",
+            "icon": "team"
+          },
+          {
+            "title": "Kundenprofile",
+            "desc": "Historie pro Gast, ein Stammgast-Abzeichen und eine Nicht-kontaktieren-Markierung.",
+            "icon": "user"
+          }
+        ]
+      }
+    ]
   },
   "checklists": {
     "heroBadge": "Geführte Mitarbeiter-Workflows",
     "heroHeadline": "Jeder Mitarbeiter folgt demselben Prozess. Immer.",
-    "heroSubheadline": "CamperFlow führt Mitarbeiter durch Abholung, Rückgabe und Tiefenreinigung — mit Pflichtschritten, Fotodokumentation und zeitgestempelter Abzeichnung. Der Prozess hängt nicht davon ab, wer an dem Tag arbeitet.",
+    "heroSubheadline": "CamperFlow führt Ihr Team durch Abholung, Rückgabe und Vorbereitung — mit Pflichtschritten, Fotos und Abschluss mit Zeitstempel. Express, wenn der Gast in Eile ist; Nachholen, wenn eine Übergabe verpasst wurde.",
     "heroCta": "Demo buchen",
     "heroSecondary": "So funktioniert es",
     "heroTrust": "Funktioniert auf jedem Smartphone oder Tablet. Kein App-Download erforderlich.",
     "proofBadge": "Von der Zuweisung bis zur Abzeichnung",
     "proofHeadline": "Ein geführter Prozess, den Mitarbeiter nicht überspringen können.",
     "proofBody": "Jeder Buchung werden automatisch Abnahme- und Rückgabechecklisten zugewiesen. Mitarbeiter öffnen CamperFlow auf ihrem Smartphone und arbeiten jeden Schritt der Reihe nach ab — Pflichtpunkte, Fotos, Notizen. Nichts schließt, bis alles erledigt ist.",
-    "stat0Value": "100%",
-    "stat0Label": "der Pflichtschritte werden vor der Abzeichnung erzwungen",
-    "stat1Value": "Jede Checkliste",
-    "stat1Label": "zeitgestempelt und dauerhaft gespeichert",
+    "stat0Value": "Pflicht",
+    "stat0Label": "Schritte müssen vor dem Abschluss erledigt sein",
+    "stat1Value": "Gesperrt",
+    "stat1Label": "nach Abschluss — der Nachweis lässt sich nicht ändern",
     "stat2Value": "Fotos",
     "stat2Label": "pro Schritt angehängt, verknüpft mit Fahrzeug und Buchung",
     "workflowBadge": "Checklisten pro Buchung",
@@ -252,8 +292,8 @@
     "item0Desc": "Sie erstellen die Checkliste einmal. Jeder Mitarbeiter folgt exakt dieser Vorlage — bei jedem Fahrzeug, bei jedem Verleih. Niemand improvisiert oder kürzt.",
     "item1Title": "Pflichtschritte können nicht umgangen werden",
     "item1Desc": "Markieren Sie einen Schritt als Pflicht, und Mitarbeiter müssen ihn abschließen, bevor die Checkliste schließt. Keine Umgehung, keine leeren Felder, keine Annahmen.",
-    "item2Title": "Vollständiges Prüfprotokoll, dauerhaft gespeichert",
-    "item2Desc": "Jede abgeschlossene Checkliste wird dauerhaft gespeichert — wer, wann, was geprüft, was markiert wurde. Jederzeit einsehbar, verknüpft mit Fahrzeug und Buchung.",
+    "item2Title": "Nach Abschluss gesperrt",
+    "item2Desc": "Jede abgeschlossene Checkliste wird gesperrt und gespeichert — wer, wann, was geprüft und was markiert wurde. Die Nachweise lassen sich später nicht ändern.",
     "step0Title": "Automatisch jeder Buchung zugewiesen",
     "step0Desc": "Wenn eine Buchung bestätigt wird, werden Abnahme- und Rückgabechecklisten automatisch dem Fahrzeug zugewiesen. Mitarbeiter öffnen CamperFlow und sehen genau, was zu prüfen ist — kein mündlicher Handover, kein Raten.",
     "step1Title": "Jeden Pflichtschritt abarbeiten",
@@ -278,7 +318,57 @@
     "finalCtaHeadline": "Sehen Sie das Checklisten-System auf Ihrer Flotte im Einsatz.",
     "finalCtaBody": "Buchen Sie eine 30-minütige Demo. Wir gehen Ihren aktuellen Übergabeprozess durch und zeigen Ihnen genau, wie CamperFlow ihn von der Abholung bis zur Rückgabe abwickelt.",
     "finalCtaNote": "Keine Verpflichtung. Keine Präsentation. Nur ein echter Blick auf das Produkt.",
-    "heroCallout": "Abholcheckliste"
+    "heroCallout": "Abholcheckliste",
+    "moreGroups": [
+      {
+        "badge": "Übergabe-Werkzeuge",
+        "headline": "Gebaut für echte Übergaben — auch die chaotischen.",
+        "items": [
+          {
+            "title": "Express-Übergabe",
+            "desc": "Eine kürzere Übergabe, wenn der Gast in Eile ist. Die wichtigen Prüfungen werden trotzdem erledigt und erfasst.",
+            "icon": "bolt"
+          },
+          {
+            "title": "Nachhol-Übergabe",
+            "desc": "Eine Übergabe wurde verpasst? Nachträglich erfassen, damit der Nachweis vollständig ist.",
+            "icon": "rewind"
+          },
+          {
+            "title": "Schadens- und Zustandshistorie",
+            "desc": "Schäden und Zustand mit Fotos erfasst — eine Historie für jedes Fahrzeug.",
+            "icon": "camera"
+          }
+        ]
+      },
+      {
+        "badge": "Digitale Verträge",
+        "tag": "Add-on",
+        "headline": "Den unterschriebenen Vertrag zum selben Nachweis hinzufügen.",
+        "body": "Mit dem Add-on Digitale Verträge unterschreibt der Gast bei der Übergabe auf demselben Tablet, und das Beweispaket bündelt Vertrag, Checklisten, Fotos und Gästemeldungen in einer ZIP-Datei.",
+        "link": {
+          "label": "Digitale Verträge entdecken",
+          "href": "/contracts"
+        },
+        "items": [
+          {
+            "title": "Unterschrift bei der Übergabe",
+            "desc": "Auf einem Tablet am Fahrzeug oder aus der Ferne vor der Abholung.",
+            "icon": "pen"
+          },
+          {
+            "title": "Beweispaket",
+            "desc": "Alles für einen Streitfall in einem Download.",
+            "icon": "archive"
+          },
+          {
+            "title": "Fahrerregeln und Dokumentenprüfung",
+            "desc": "Mindestalter und Führerscheinjahre, mit Freigabe durch den Manager.",
+            "icon": "id"
+          }
+        ]
+      }
+    ]
   },
   "cta": {
     "headline": "CamperFlow in Aktion sehen",
@@ -287,59 +377,17 @@
     "note": "Keine Verpflichtung. Kein Pitch Deck. Nur ein echter Blick auf das Produkt.",
     "homeBadge": "Bereit für den Einstieg?",
     "homeHeadline": "Führen Sie einen strafferen Betrieb. Ab sofort.",
-    "homeBody": "Erleben Sie, wie CamperFlow mit Ihrer Flotte, Ihrem Team und Ihrem Workflow funktioniert. Sie müssen Ihr bestehendes Buchungssystem nicht ersetzen.",
+    "homeBody": "Sehen Sie CamperFlow mit Ihrer Flotte, Ihrem Team und Ihren Abläufen — mit oder ohne Ihr bisheriges Buchungssystem.",
     "viewPricing": "Preise ansehen",
-    "homeNote": "Funktioniert auf jedem Gerät · Kein Langzeitvertrag"
+    "homeNote": "{days} Tage alles kostenlos testen · Läuft auf jedem Gerät · Jederzeit kündbar"
   },
   "featuresPage": {
     "heroBadge": "Vollständige Funktionsübersicht",
-    "heroHeadline": "Alle operativen Tools für Ihre Flotte, integriert.",
-    "heroSubheadline": "CamperFlow deckt den gesamten Vermietungsbetrieb ab — Fahrzeugbereitschaft, digitale Checklisten, Compliance-Tracking, Gästeübergaben, Erinnerungen und mehr. Keine Buchungsplattform. Ein System, das speziell für den Ablauf eines Vermietbetriebs entwickelt wurde.",
+    "heroHeadline": "Alles, was CamperFlow kann, an einem Ort.",
+    "heroSubheadline": "Das Standard-Paket organisiert Ihre Flotte im Alltag und ist in jedem Plan enthalten. Zwei optionale Add-ons nehmen Buchungen auf Ihrer eigenen Website an und ersetzen Papierverträge.",
     "heroCta": "Demo buchen",
     "heroSecondary": "Funktionen erkunden",
-    "heroTrust": "Läuft neben Ihrem bestehenden Reservierungssystem. Keine Datenmigration erforderlich.",
-    "group0Badge": "Kernbetrieb",
-    "group0Headline": "Die operative Schicht, die Ihr Buchungssystem nie gebaut hat.",
-    "cap0Title": "Operations-Dashboard",
-    "cap0Desc": "Eine Live-Ansicht jedes bevorstehenden Verleihs: Fahrzeugbereitschaft, ausstehende Aufgaben, Compliance-Blocker und Mitarbeiteraktionen — alles an einem Ort, auf den Ihr Team vor der Übergabe reagieren kann.",
-    "cap1Title": "Digitale Checklisten",
-    "cap1Desc": "Geführte Abnahme-, Rückgabe- und Vorbereitungs-Workflows. Pflichtschritte werden erzwungen. Fotos pro Schritt angehängt. Jede Checkliste zeitgestempelt und dauerhaft zur Buchung gespeichert.",
-    "cap2Title": "Fahrzeugbereitschaft",
-    "cap2Desc": "Live-Bereitschaftsstatus für jedes Fahrzeug in Ihrer Flotte. Wissen Sie, was freigegeben, was ausstehend und was vor der Schlüsselübergabe noch Aufmerksamkeit braucht.",
-    "group1Badge": "Gäste & Kommunikation",
-    "group1Headline": "Professionelle Übergabe, automatisch geregelt.",
-    "cap3Title": "Gästeerlebnis",
-    "cap3Desc": "Jede Buchung generiert ein übersichtliches Gästeportal mit Abholdetails, Fahrzeugführer, Notfallkontakten und Rückgabeanweisungen. Per QR-Code oder Direktlink zugänglich. Kein App-Download.",
-    "cap4Title": "Erinnerungen & Kommunikation",
-    "cap4Desc": "Vorab-Abholbestätigungen, Rückgabeerinnerungen und Mitarbeiter-Aufgabenwarnungen werden automatisch zum richtigen Zeitpunkt versendet. Niemand in Ihrem Team muss daran denken, sie auszulösen.",
-    "group2Badge": "Compliance & Risiko",
-    "group2Headline": "Nichts läuft ab oder wird übersehen.",
-    "cap5Title": "Compliance & Ablaufverfolgung",
-    "cap5Desc": "Wartungsintervalle, Fahrtüchtigkeitszertifikate, Garantiebedingungen und behördliche Fristen pro Fahrzeug. Warnungen werden vor Ablauf ausgegeben — nicht nachdem etwas bei der Übergabe scheitert.",
-    "cap6Title": "Problem- & Schadensverfolgung",
-    "cap6Desc": "Mitarbeiter protokollieren Schäden und Defekte direkt vor Ort, verknüpft mit Fahrzeug und Verleih. Jedes Problem von der Entdeckung bis zur Lösung verfolgt — mit zeitgestempeltem Prüfprotokoll.",
-    "group3Badge": "Buchung & Verantwortlichkeit",
-    "group3Headline": "Daten verknüpft mit jedem Verleih, Fahrzeug und Mitarbeiter.",
-    "cap7Title": "Buchungsimport & Synchronisierung",
-    "cap7Desc": "Verbinden Sie Ihre Reservierungsplattform und Buchungen fließen automatisch ein. Checklisten, Bereitschaftsprüfungen und Erinnerungen werden ohne manuelle Eingabe angehängt.",
-    "cap8Title": "Mitarbeiter-Verantwortlichkeit",
-    "cap8Desc": "Jede Aktion protokolliert: wer welche Checkliste durchgeführt hat, wer welches Problem gemeldet hat, wer bei der Übergabe abgezeichnet hat. Ein vollständiges Prüfprotokoll zu jedem Fahrzeug und Verleih.",
-    "cap9Title": "Bewertungen & Feedback",
-    "cap9Desc": "Strukturiertes Feedback nach dem Verleih von Gästen sammeln. Zufriedenheit über Zeit verfolgen und wiederkehrende Probleme erkennen, bevor sie zum Muster werden.",
-    "group4Badge": "Wachstumstools",
-    "group4Headline": "Reputation aufbauen. Kalender füllen.",
-    "cap10Title": "Bewertungstrichter",
-    "cap10Desc": "Verwandeln Sie zufriedene Gäste in Bewertungen. Fangen Sie unzufriedenes Feedback auf, bevor es zur öffentlichen Bewertung wird.",
-    "cap11Title": "Verfügbarkeitskalender",
-    "cap11Desc": "Fügen Sie Ihrer Website einen Live-Verfügbarkeitskalender hinzu und erhalten Sie Anfragen direkt in Ihren Posteingang.",
-    "group5Badge": "Content & Einrichtung",
-    "group5Headline": "Ihr Gästeportal in Minuten, nicht Stunden.",
-    "cap12Title": "Integrierter Content-Assistent",
-    "cap12Desc": "Statt Abholanweisungen, Rückgabeanweisungen, FAQs und Hilfeseiten von Grund auf zu schreiben, kann CamperFlow einen vollständigen Erstentwurf für Sie erstellen. Einfach überprüfen, bearbeiten und veröffentlichen.",
-    "cap13Title": "Automatische Übersetzung",
-    "cap13Desc": "Erstellen Sie Ihren Inhalt in Ihrer bevorzugten Sprache und übersetzen Sie ihn mit einem Klick ins Englische, Deutsche, Slowakische, Polnische und Tschechische. Vor dem Speichern überprüfen.",
-    "cap14Title": "Erstellen → Prüfen → Übersetzen → Veröffentlichen",
-    "cap14Desc": "Viele Vermieter verbringen Stunden damit, Gastinformationen zu erstellen. Mit CamperFlow kann die Einrichtung des Gästeportals nur wenige Minuten dauern.",
+    "heroTrust": "Funktioniert neben Ihrem Buchungssystem — oder nimmt mit dem Add-on Online-Buchung selbst Buchungen an.",
     "evidenceBadge": "In der Praxis",
     "evidenceHeadline": "So sieht das System im Einsatz aus.",
     "evidence0Label": "Operations-Dashboard",
@@ -347,26 +395,247 @@
     "evidence1Label": "Digitale Checklisten",
     "evidence1Desc": "Jede Abnahme und Rückgabe Schritt für Schritt geführt. Pflichtpunkte können nicht umgangen werden. Fotodokumentation pro Schritt angehängt.",
     "evidence2Label": "Compliance-Verfolgung",
-    "evidence2Desc": "Wartungsdaten, Ablaufzertifikate und Garantiebedingungen pro Fahrzeug. Warnungen bevor etwas verfällt."
+    "evidence2Desc": "Wartungsdaten, Ablaufzertifikate und Garantiebedingungen pro Fahrzeug. Warnungen bevor etwas verfällt.",
+    "groups": [
+      {
+        "badge": "Standard · Tagesgeschäft",
+        "headline": "Wissen, was heute zu tun ist.",
+        "items": [
+          {
+            "title": "Operations-Board",
+            "desc": "Heutige Abholungen und Rückgaben, was verspätet ist und was zu tun ist — auf einem Bildschirm, der auch auf dem Smartphone funktioniert.",
+            "icon": "board"
+          },
+          {
+            "title": "Buchungs-Zeitleiste",
+            "desc": "Jedes Fahrzeug und jede Buchung auf einer Zeitleiste. Buchungen manuell anlegen, mit dem vereinbarten Preis.",
+            "icon": "timeline"
+          },
+          {
+            "title": "Importe und iCal",
+            "desc": "Buchungen aus einer Datei oder einem anderen System importieren, Fahrzeugkalender per iCal synchronisieren und an andere Kalender exportieren.",
+            "icon": "import"
+          },
+          {
+            "title": "Fahrzeuge",
+            "desc": "Details, Zustandshistorie und Sperrzeiten für jedes Fahrzeug, plus Prüftermine, die vor Ablauf markiert werden.",
+            "icon": "van"
+          },
+          {
+            "title": "Push-Benachrichtigungen",
+            "desc": "Verpasste Übergaben, neue Buchungsanfragen, Gästenachrichten sowie Vertrags- und Zahlungserinnerungen — auf den Smartphones Ihres Teams.",
+            "icon": "bell"
+          },
+          {
+            "title": "Team und Rollen",
+            "desc": "Manager und Mitarbeiter sehen jeweils, was sie brauchen. Jede Aktion ist der Person zugeordnet, die sie ausgeführt hat.",
+            "icon": "team"
+          }
+        ]
+      },
+      {
+        "badge": "Standard · Übergaben und Nachweise",
+        "headline": "Ein Nachweis jeder Übergabe, der später nicht geändert werden kann.",
+        "items": [
+          {
+            "title": "Übergabe- und Rückgabe-Checklisten",
+            "desc": "Schritt-für-Schritt-Checklisten mit Fotos für jede Abholung und Rückgabe. Pflichtschritte können nicht übersprungen werden.",
+            "icon": "checklist"
+          },
+          {
+            "title": "Express-Übergabe",
+            "desc": "Eine kürzere Übergabe, wenn der Gast in Eile ist — die wichtigen Prüfungen werden trotzdem erledigt.",
+            "icon": "bolt"
+          },
+          {
+            "title": "Nachhol-Übergabe",
+            "desc": "Eine Übergabe wurde verpasst? Nachträglich erfassen, damit der Nachweis vollständig ist.",
+            "icon": "rewind"
+          },
+          {
+            "title": "Schadens- und Zustandsprotokolle",
+            "desc": "Schäden und Zustand mit Fotos beim Fahrzeug und bei der Buchung erfasst.",
+            "icon": "camera"
+          },
+          {
+            "title": "Nach Abschluss gesperrt",
+            "desc": "Abgeschlossene Checklisten werden gesperrt, damit die Nachweise nachträglich nicht verändert werden können.",
+            "icon": "lock"
+          },
+          {
+            "title": "Läuft auf jedem Smartphone",
+            "desc": "Mitarbeiter erledigen Checklisten im Browser auf Smartphone oder Tablet, mit integrierter Kamera.",
+            "icon": "phone"
+          }
+        ]
+      },
+      {
+        "badge": "Standard · Gäste",
+        "headline": "Gäste kommen vorbereitet. Sie wissen, wer sie sind.",
+        "items": [
+          {
+            "title": "Gästeportal",
+            "desc": "Ein sicherer Link für jede Buchung — keine App, kein Konto. Reiseinfos, Packliste, Anleitungen und Fahrzeugfotos.",
+            "icon": "portal"
+          },
+          {
+            "title": "Online-Check-in und Zeitfenster",
+            "desc": "Gäste checken online ein und wählen ihre Abhol- und Rückgabe-Zeitfenster.",
+            "icon": "calendar"
+          },
+          {
+            "title": "Problemmeldungen",
+            "desc": "Gäste melden Probleme unterwegs mit Fotos. Extras und erneute Buchung auf derselben Seite.",
+            "icon": "camera"
+          },
+          {
+            "title": "Kundenprofile",
+            "desc": "Historie pro Gast, ein Stammgast-Abzeichen und eine Nicht-kontaktieren-Markierung.",
+            "icon": "user"
+          },
+          {
+            "title": "WhatsApp-Nachrichten mit einem Tipp",
+            "desc": "Ein Tipp öffnet WhatsApp mit der fertigen Nachricht. Sie drücken auf Senden — nichts geht automatisch raus.",
+            "icon": "message"
+          },
+          {
+            "title": "Bewertungsanfragen",
+            "desc": "Gäste nach der Reise mit einer fertigen Nachricht und Ihrem Bewertungslink um eine Bewertung bitten.",
+            "icon": "star"
+          }
+        ]
+      },
+      {
+        "badge": "Standard · Geschäft und Einrichtung",
+        "headline": "Sehen, was Sie verdienen. Schnell eingerichtet.",
+        "items": [
+          {
+            "title": "Umsätze",
+            "desc": "Was Sie verdient haben und was noch kommt, nach Monat und nach Fahrzeug, mit Diagrammen und Tabellen.",
+            "icon": "chart"
+          },
+          {
+            "title": "Verfügbarkeits-Widget",
+            "desc": "Freie Termine auf Ihrer eigenen Website zeigen.",
+            "icon": "widget"
+          },
+          {
+            "title": "5 Sprachen",
+            "desc": "Englisch, Deutsch, Slowakisch, Polnisch und Tschechisch. Texte, die Ihr Team eingibt, etwa Fahrzeugnamen und Extras, werden automatisch übersetzt.",
+            "icon": "globe"
+          },
+          {
+            "title": "Inhaltsassistent",
+            "desc": "Einen ersten Entwurf von Abhol- und Rückgabehinweisen und FAQs für Ihr Gästeportal erzeugen, dann prüfen und bearbeiten.",
+            "icon": "sparkle"
+          },
+          {
+            "title": "Einrichtungsassistent",
+            "desc": "Ein Schritt-für-Schritt-Leitfaden führt ein neues Unternehmen durch die Einrichtung — Sie starten nicht bei null.",
+            "icon": "compass"
+          },
+          {
+            "title": "Ihre Daten, getrennt",
+            "desc": "Von Anfang an mandantenfähig gebaut: Die Daten jedes Unternehmens sind von denen aller anderen getrennt.",
+            "icon": "shield"
+          }
+        ]
+      },
+      {
+        "badge": "Online-Buchung",
+        "tag": "Add-on",
+        "headline": "Buchungen auf Ihrer eigenen Website annehmen.",
+        "body": "Ein Buchungsanfrage-Widget mit Ihren eigenen Preisregeln. Gäste sehen sofort den Preis; Sie bestätigen oder lehnen ab.",
+        "link": {
+          "label": "Online-Buchung entdecken",
+          "href": "/online-booking"
+        },
+        "items": [
+          {
+            "title": "Buchungsanfrage-Widget",
+            "desc": "Gäste wählen Termine und Extras, sehen den Preis und akzeptieren Ihre Bedingungen. Sie bestätigen oder lehnen im Anfragen-Postfach ab.",
+            "icon": "widget"
+          },
+          {
+            "title": "Preis-Engine",
+            "desc": "Pro Nacht oder pro Tag, Saisons mit Saisonkalender, Mindestnächte, Stammgast-Rabatte, Vollzahlung oder Anzahlung.",
+            "icon": "tag"
+          },
+          {
+            "title": "Extras und Pakete",
+            "desc": "Extras und Pakete mit Bestand und Regeln — Sie verkaufen nichts, was Sie nicht haben.",
+            "icon": "layers"
+          },
+          {
+            "title": "Überall einbetten",
+            "desc": "Eingebettet, Popup-Button, Seitenlasche oder schwebender Button. Fahrzeuge, Farbe und Sprache wählen.",
+            "icon": "code"
+          },
+          {
+            "title": "Anzeigen und Analyse",
+            "desc": "Widget-Ereignisse an Google Tag Manager, Analytics und Ads ohne Code, dazu ein Bericht „Anfragen & Quellen“.",
+            "icon": "target"
+          },
+          {
+            "title": "E-Mail-Angebote",
+            "desc": "Angebote per E-Mail an frühere Gäste senden.",
+            "icon": "mail"
+          }
+        ]
+      },
+      {
+        "badge": "Digitale Verträge",
+        "tag": "Add-on",
+        "headline": "Verträge ohne Papier unterschrieben.",
+        "body": "Ihr eigener Vertrag und Ihre AGB, aus der Buchung ausgefüllt. CamperFlow stellt die Werkzeuge für Unterschrift und Nachweise bereit — der Vertragstext bleibt Ihrer.",
+        "link": {
+          "label": "Digitale Verträge entdecken",
+          "href": "/contracts"
+        },
+        "items": [
+          {
+            "title": "Ihre eigenen Vorlagen",
+            "desc": "Verträge aus Ihren eigenen Vorlagen, aus der Buchung ausgefüllt.",
+            "icon": "doc"
+          },
+          {
+            "title": "Unterschrift",
+            "desc": "Auf einem Tablet bei der Übergabe oder aus der Ferne. Papier ist weiterhin möglich.",
+            "icon": "pen"
+          },
+          {
+            "title": "Beweispaket",
+            "desc": "Unterschriebener Vertrag, Checklisten, Fotos und Gästemeldungen in einer ZIP-Datei für Streitfälle.",
+            "icon": "archive"
+          },
+          {
+            "title": "Paket für die Anwaltsprüfung",
+            "desc": "Senden Sie Vertrag und AGB in einem Schritt an Ihren eigenen Anwalt.",
+            "icon": "scale"
+          },
+          {
+            "title": "Fahrerregeln und Dokumentenprüfung",
+            "desc": "Mindestalter und Führerscheinjahre, mit Freigabe durch den Manager. Ausweisfotos werden nach einer festgelegten Zeit automatisch gelöscht.",
+            "icon": "id"
+          }
+        ]
+      }
+    ]
   },
   "pricingPage": {
     "heroBadge": "Preise",
     "heroHeadline": "Preise, die mit Ihrer Flotte wachsen.",
-    "heroSubheadline": "Klein anfangen. Innerhalb Ihres Plans skalieren. Upgraden, wenn Sie bereit sind. Jeder Plan enthält die vollständige operative Schicht — ohne Feature-Stufen.",
+    "heroSubheadline": "Ein Standard-Paket in jedem Plan — der Preis richtet sich nach Ihrer Flottengröße. Online-Buchung oder digitale Verträge kommen dazu, wenn Sie sie brauchen.",
     "heroCta": "Pläne ansehen",
     "heroSecondary": "Häufige Fragen",
-    "heroTrust": "Keine Langzeitverträge. Jederzeit kündbar.",
+    "heroTrust": "Keine langfristigen Verträge. Jederzeit kündbar.",
     "plansBadge": "Pläne",
-    "plansHeadline": "Vier Pläne, ein Betriebssystem.",
-    "plansSubheadline": "Jeder Plan enthält unbegrenzte Buchungen, digitale Checklisten, automatische Erinnerungen und Gästeportal-Zugang.",
+    "plansHeadline": "Ein Standard-Paket. Zwei optionale Add-ons.",
+    "plansSubheadline": "Jeder Plan enthält das komplette Standard-Paket. Die Pläne unterscheiden sich nur darin, wie viele Fahrzeuge und Mitarbeiter Sie verwalten. Wählen Sie Add-ons, um den Gesamtpreis zu sehen.",
     "mostPopular": "Am beliebtesten",
     "perMonth": "/Monat",
     "vehiclesIncluded": "Fahrzeuge enthalten",
     "staffIncluded": "Mitarbeiter enthalten",
-    "included0": "Unbegrenzte Buchungen",
-    "included1": "Digitale Checklisten",
-    "included2": "Automatische Erinnerungen",
-    "included3": "Gästeportal-Zugang",
     "bookDemo": "Demo buchen",
     "getStarted": "Jetzt starten",
     "extraVehicle": "pro Zusatzfahrzeug",
@@ -383,60 +652,27 @@
     "proDesc": "Für große professionelle Betriebe.",
     "setupBadge": "Einstieg",
     "setupHeadline": "In Tagen betriebsbereit, nicht in Monaten.",
-    "setupSubheadline": "Wir arbeiten die Einrichtung gemeinsam durch — kein generischer Onboarding-Flow.",
-    "setup0Title": "Wir konfigurieren es mit Ihnen",
-    "setup0Desc": "Eine dedizierte Einrichtungssitzung. Wir bauen Ihre Flottenstruktur, Checklisten und Workflows gemeinsam auf. Sie starten nicht auf einem leeren Blatt.",
-    "setup1Title": "Läuft neben Ihrem Buchungssystem",
-    "setup1Desc": "CamperFlow verbindet sich mit Ihrer bestehenden Reservierungsplattform. Keine Migration, keine Unterbrechung, kein Systemwechsel erforderlich.",
+    "setupSubheadline": "Ein Einrichtungsassistent führt Sie Schritt für Schritt — und wenn Sie nicht weiterkommen, sind wir eine E-Mail entfernt.",
+    "setup0Title": "Schritt-für-Schritt-Einrichtung",
+    "setup0Desc": "CamperFlow führt ein neues Unternehmen durch die Einrichtung: Fahrzeuge, Team, Checklisten und Gästeinformationen. Sie starten nicht bei null.",
+    "setup1Title": "Bringen Sie Ihre Buchungen mit",
+    "setup1Desc": "Buchungen aus einer Datei oder einem anderen System importieren oder den Kalender jedes Fahrzeugs per iCal synchronisieren. Kein Abtippen.",
     "setup2Title": "Ihr Team ist in Tagen betriebsbereit",
     "setup2Desc": "Mitarbeiter greifen von jedem Smartphone, Tablet oder Laptop auf CamperFlow zu. Kein App-Download. Kein IT-Projekt. Keine Schulungswoche.",
     "setup3Title": "Keine langfristige Verpflichtung",
     "setup3Desc": "Monatliche Abrechnung. Jederzeit kündbar. Keine Austrittsgebühren, keine Vertragsbindung.",
     "faqBadge": "FAQ",
     "faqHeadline": "Häufige Fragen.",
-    "faq0Q": "Ersetzt CamperFlow meine Buchungsplattform?",
-    "faq0A": "Nein. CamperFlow ist die operative Schicht, die neben Ihrem bestehenden Reservierungssystem läuft. Es übernimmt Fahrzeugbereitschaft, Checklisten, Compliance-Tracking und Gästeübergaben — alles, was Ihre Buchungsplattform nicht kann. Sie behalten Ihr Reservierungssystem wie es ist.",
-    "faq1Q": "Kann ich Fahrzeuge hinzufügen, ohne meinen Plan zu upgraden?",
-    "faq1A": "Ja. Jeder Plan erlaubt das Hinzufügen von Zusatzfahrzeugen zu einem monatlichen Preis pro Fahrzeug. Starter unterstützt bis zu 3 Extras, Core bis zu 5, Growth bis zu 10. Bei Pro gibt es keine Obergrenze.",
-    "faq2Q": "Was passiert, wenn ich das Fahrzeuglimit meines Plans erreiche?",
-    "faq2A": "Sie upgraden auf den nächsten Plan. Das dauert nur wenige Klicks — kein Datenverlust, kein Konfigurations-Reset. Ihre Flottenhistorie, Checklisten und Mitarbeiterkonten werden automatisch übernommen.",
-    "faq3Q": "Wie lange dauert die Einrichtung?",
-    "faq3A": "Die meisten Betreiber sind innerhalb weniger Tage vollständig betriebsbereit. Wir führen gemeinsam eine dedizierte Einrichtungssitzung durch — Ihre Flotte, Ihre Checklisten, Ihre Workflows. Sie werden nicht mit generischen Vorlagen allein gelassen.",
-    "faq4Q": "Gibt es einen Langzeitvertrag?",
-    "faq4A": "Nein. CamperFlow wird monatlich abgerechnet. Jederzeit kündbar, ohne Fragen. Wir behalten Kunden durch Nützlichkeit, nicht durch Bindung.",
-    "faq5Q": "Kann ich meinen Plan später wechseln?",
-    "faq5A": "Ja. Jederzeit upgraden oder downgraden. Änderungen treten sofort in Kraft — keine Wartezeiten auf Verlängerungszeiträume, keine Neu-Einrichtung erforderlich.",
-    "outcome0": "Alle Funktionen inklusive",
-    "outcome1": "Preis skaliert nach Flottengröße",
-    "outcome2": "Keine Buchungsgebühren",
+    "outcome0": "Standard-Paket in jedem Plan",
+    "outcome1": "{days} Tage alles kostenlos testen",
+    "outcome2": "Keine Gebühren pro Buchung",
     "plansFootnote": "Alle Preise zzgl. MwSt. Monatliche Abrechnung. Jederzeit kündbar.",
-    "earlyAccessNote": "Frühkunden erhalten Zugang zu aktuellen Zusatzfunktionen ohne Mehrkosten.",
-    "includedBadge": "Was enthalten ist",
-    "includedHeadline": "Jeder Plan. Volles System. Keine Funktionsstufen.",
-    "includedSubheadline": "CamperFlow teilt keine Funktionen auf Pläne auf. Der Unterschied zwischen Starter und Pro ist die Anzahl der verwalteten Fahrzeuge — nicht was Sie tun können.",
-    "feat0Title": "Unbegrenzte Buchungen",
-    "feat0Desc": "Keine Buchungsgebühren. Keine Obergrenzen für Reservierungen. Verbinden Sie Ihre Buchungsplattform und alle Mietverträge fließen automatisch ein.",
-    "feat1Title": "Digitale Checklisten",
-    "feat1Desc": "Geführte Abnahme-, Rückgabe- und Reinigungsworkflows. Pflichtschritte erzwungen. Fotoerfassung pro Schritt. Zeitgestempelter Abschluss.",
-    "feat2Title": "Automatisierte Erinnerungen",
-    "feat2Desc": "Vorab-Bestätigungen, Rückgabeerinnerungen und Mitarbeiter-Benachrichtigungen — automatisch zum richtigen Zeitpunkt gesendet.",
-    "feat3Title": "Gästeportal-Zugang",
-    "feat3Desc": "Jede Buchung erzeugt eine übersichtliche Gästeseite mit Tripinfo, Fahrzeugführer und Rückgabeanweisungen. Zugänglich per QR-Code oder direktem Link.",
-    "feat4Title": "Compliance-Verfolgung",
-    "feat4Desc": "Wartungsintervalle, Fahrzeugtauglichkeitszertifikate und Garantiefristen pro Fahrzeug verfolgt. Warnungen bevor etwas abläuft.",
-    "feat5Title": "Problem- & Schadenprotokollierung",
-    "feat5Desc": "Mitarbeiter melden Mängel vor Ort. Jedes Problem verknüpft mit Fahrzeug und Buchung — von der Entdeckung bis zur Lösung nachverfolgt.",
-    "feat6Title": "Fahrzeugbereitschaft",
-    "feat6Desc": "Live-Bereitschaftsstatus für jedes Fahrzeug. Wissen Sie was fertig, ausstehend und blockiert ist — vor jeder Abnahme.",
-    "feat7Title": "Mitarbeiterverantwortung",
-    "feat7Desc": "Jede Aktion protokolliert — wer welche Checkliste abgeschlossen hat, wer welches Problem gemeldet hat, wer bei der Übergabe abgezeichnet hat.",
-    "feat8Title": "Integrierter Content-Assistent",
-    "feat8Desc": "Erstellen Sie automatisch einen vollständigen Erstentwurf für Ihr Gästeportal — Abholanweisungen, FAQs und Hilfeseiten. In wenigen Minuten überprüfen, bearbeiten und veröffentlichen.",
-    "feat9Title": "Integrierte Übersetzung",
-    "feat9Desc": "Übersetzen Sie Ihre Gästeportal-Inhalte mit einem Klick in fünf Sprachen — Englisch, Deutsch, Slowakisch, Polnisch und Tschechisch. Vor dem Speichern überprüfen.",
-    "screenshotsBadge":"Die Plattform",
+    "includedBadge": "Standard — in jedem Plan",
+    "includedHeadline": "Jeder Plan. Das komplette Standard-Paket.",
+    "includedSubheadline": "Starter und Pro können dasselbe. Der Unterschied ist, wie viele Fahrzeuge und Mitarbeiter Sie verwalten.",
+    "screenshotsBadge": "Die Plattform",
     "screenshotsHeadline": "Worauf Sie Zugriff erhalten.",
-    "screenshotsSubheadline": "Alle Tools in allen Plänen enthalten — von der Flottenkommandozentrale bis zu gästeseitigen Portalen.",
+    "screenshotsSubheadline": "Das Standard-Paket in jedem Plan — vom Operations-Board bis zum Gästeportal.",
     "shot0Label": "Betriebsdashboard",
     "shot0Desc": "Bevorstehende Mietverträge, Fahrzeugbereitschaft und offene Aufgaben in einer Ansicht.",
     "shot1Label": "Digitale Checklisten",
@@ -444,11 +680,154 @@
     "shot2Label": "Fahrzeugbereitschaft",
     "shot2Desc": "Live-Status für jedes Fahrzeug — freigegeben, ausstehend oder blockiert vor der Abnahme.",
     "shot3Label": "Gästeportal",
-    "shot3Desc": "Gästeseite mit Tripinfo, Fahrzeugführer und Rückgabeanweisungen per QR-Code.",
+    "shot3Desc": "Sicherer Gästelink mit Check-in, Reiseinfos, Anleitungen und Rückgabe-Zeitfenstern.",
     "finalCtaBadge": "Bereit loszulegen",
     "finalCtaHeadline": "Sehen Sie das vollständige System, bevor Sie sich entscheiden.",
     "finalCtaBody": "Buchen Sie eine 30-minütige Demo. Wir gehen durch Ihre Flotte, Ihr aktuelles Setup und zeigen Ihnen genau, wie CamperFlow Ihren Betrieb handhabt.",
-    "finalCtaNote": "Kein Langzeitvertrag. Jederzeit kündbar. Keine Buchungsgebühren."
+    "finalCtaNote": "Kein langfristiger Vertrag. Jederzeit kündbar. Keine Gebühren pro Buchung.",
+    "toggleLabel": "Preise anzeigen mit",
+    "pkgStandard": "Standard",
+    "pkgBooking": "+ Online-Buchung",
+    "pkgContracts": "+ Digitale Verträge",
+    "pkgComplete": "Komplett",
+    "bestValue": "Bestes Angebot",
+    "planPriceNote": "Plan {price} + Add-ons",
+    "addOnNote": "Add-ons werden in Ihrem CamperFlow-Konto jederzeit ein- oder ausgeschaltet.",
+    "cardIncluded": [
+      "Operations-Board und Buchungs-Zeitleiste",
+      "Übergabe-Checklisten mit Fotos",
+      "Gästeportal und Online-Check-in",
+      "Umsätze, Teamrollen und Push-Benachrichtigungen",
+      "5 Sprachen, automatisch übersetzt"
+    ],
+    "cardAddOnBooking": "Online-Buchungswidget und Preis-Engine",
+    "cardAddOnContracts": "Digitale Verträge und Beweispaket",
+    "tableBadge": "Add-ons",
+    "tableHeadline": "Add-on-Preise richten sich nach Ihrer Plangröße.",
+    "tableBody": "Fügen Sie eins oder beide hinzu. Komplett bietet Online-Buchung und Digitale Verträge zusammen {percent} % günstiger.",
+    "tablePlan": "Plan",
+    "tableBooking": "Online-Buchung",
+    "tableContracts": "Digitale Verträge",
+    "tableComplete": "Komplett (beide)",
+    "tableCompleteTotal": "{total} gesamt",
+    "tableSave": "{percent} % sparen",
+    "trialBadge": "{days} Tage kostenlos",
+    "trialBody": "Neue Unternehmen testen {days} Tage lang alles kostenlos — Ihren Plan plus beide Add-ons. Nach der Testphase behalten Sie Ihren Plan; die Add-ons werden ausgeschaltet, wenn Sie sie nicht wählen.",
+    "standardFeatures": [
+      {
+        "title": "Operations-Board",
+        "desc": "Heutige Abholungen und Rückgaben, Verspätungen und offene Aufgaben. Läuft auf dem Smartphone.",
+        "icon": "board"
+      },
+      {
+        "title": "Buchungs-Zeitleiste",
+        "desc": "Zeitleisten-Ansicht, manuelle Buchungen und ein vereinbarter Preis pro Buchung.",
+        "icon": "timeline"
+      },
+      {
+        "title": "Importe und iCal",
+        "desc": "Import aus einer Datei oder einem anderen System. Export in andere Kalender.",
+        "icon": "import"
+      },
+      {
+        "title": "Fahrzeuge",
+        "desc": "Details, Zustandshistorie, Sperrzeiten und Prüftermine.",
+        "icon": "van"
+      },
+      {
+        "title": "Übergabe-Checklisten",
+        "desc": "Übergabe- und Rückgabe-Checklisten mit Fotos und Pflichtschritten.",
+        "icon": "checklist"
+      },
+      {
+        "title": "Express und Nachholen",
+        "desc": "Express-Übergabe für eilige Gäste; Nachhol-Übergabe, wenn eine verpasst wurde.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Gesperrte Nachweise",
+        "desc": "Schadens- und Zustandsprotokolle. Abgeschlossene Checklisten sind unveränderbar.",
+        "icon": "lock"
+      },
+      {
+        "title": "Gästeportal",
+        "desc": "Check-in, Reiseinfos, Anleitungen, Zeitfenster, Problemmeldungen, Extras und erneute Buchung.",
+        "icon": "portal"
+      },
+      {
+        "title": "Kundenprofile",
+        "desc": "Historie pro Gast, Stammgast-Abzeichen und Nicht-kontaktieren-Markierung.",
+        "icon": "user"
+      },
+      {
+        "title": "Push-Benachrichtigungen",
+        "desc": "Verpasste Übergaben, Buchungsanfragen, Gästenachrichten und Erinnerungen.",
+        "icon": "bell"
+      },
+      {
+        "title": "Team und Rollen",
+        "desc": "Manager und Mitarbeiter, jeweils mit den passenden Rechten.",
+        "icon": "team"
+      },
+      {
+        "title": "Umsätze",
+        "desc": "Verdient und erwartet, nach Monat und Fahrzeug, mit Diagrammen und Tabellen.",
+        "icon": "chart"
+      },
+      {
+        "title": "Website-Werkzeuge",
+        "desc": "Verfügbarkeits-Widget, Bewertungsanfragen und iCal-Export.",
+        "icon": "widget"
+      },
+      {
+        "title": "WhatsApp-Nachrichten",
+        "desc": "Ein Tipp öffnet WhatsApp mit der fertigen Nachricht.",
+        "icon": "message"
+      },
+      {
+        "title": "5 Sprachen und Einrichtungsassistent",
+        "desc": "Texte Ihres Teams automatisch übersetzt. Ein Leitfaden führt durch die Einrichtung.",
+        "icon": "globe"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Was ist im Standard-Paket enthalten?",
+        "a": "Alles, was Sie für den Flottenbetrieb brauchen: das Operations-Board, die Buchungs-Zeitleiste mit manuellen Buchungen und Importen, Fahrzeugdaten, Übergabe- und Rückgabe-Checklisten mit Fotos (inklusive Express- und Nachhol-Übergaben), das Gästeportal mit Online-Check-in, Kundenprofile, Push-Benachrichtigungen, Teamrollen, die Umsatzseite, das Verfügbarkeits-Widget, Bewertungsanfragen, iCal-Export, WhatsApp-Nachrichten mit einem Tipp, 5 Sprachen und den Einrichtungsassistenten. Jeder Plan enthält alles davon."
+      },
+      {
+        "q": "Was bringt das Add-on Online-Buchung?",
+        "a": "Ein Buchungsanfrage-Widget für Ihre eigene Website mit Ihren eigenen Preisregeln: pro Nacht oder pro Tag, Saisons, Mindestnächte, Extras und Pakete, Stammgast-Rabatte, Vollzahlung oder Anzahlung. Gäste akzeptieren Ihre Bedingungen im Widget, und Sie bestätigen oder lehnen im Anfragen-Postfach ab. Dazu kommen E-Mail-Angebote an frühere Gäste, Tracking für Google Analytics und Google Ads sowie der Bericht „Anfragen & Quellen“."
+      },
+      {
+        "q": "Was bringt das Add-on Digitale Verträge?",
+        "a": "Verträge aus Ihren eigenen Vorlagen, aus der Buchung ausgefüllt, unterschrieben auf einem Tablet bei der Übergabe oder aus der Ferne (Papier geht weiterhin), ein Beweispaket für Streitfälle, ein Paket für die Anwaltsprüfung sowie Fahrerregeln mit Dokumentenprüfung. Vertrags- und AGB-Text liefern Sie — CamperFlow stellt die Werkzeuge für Unterschrift und Nachweise bereit, keine Rechtsdokumente und keine Rechtsberatung."
+      },
+      {
+        "q": "Was ist Komplett?",
+        "a": "Beide Add-ons zusammen — Online-Buchung und Digitale Verträge — {percent} % günstiger als einzeln. Wie bei den Add-ons richtet sich der Preis nach Ihrer Plangröße."
+      },
+      {
+        "q": "Wie funktioniert die kostenlose Testphase?",
+        "a": "Neue Unternehmen testen {days} Tage lang alles kostenlos: Ihren Plan plus beide Add-ons. So können Sie Ihre Flotte einrichten und echte Buchungen abwickeln, bevor Sie sich entscheiden."
+      },
+      {
+        "q": "Was passiert nach der Testphase?",
+        "a": "Sie behalten Ihren Plan. Die Add-ons werden ausgeschaltet, wenn Sie sie nicht wählen, und Sie können jedes davon — oder Komplett — jederzeit später hinzufügen."
+      },
+      {
+        "q": "Was passiert, wenn meine Flotte wächst?",
+        "a": "Wechseln Sie zum nächsten Plan, wenn Sie mehr Fahrzeuge oder Mitarbeiter brauchen. Ihre Fahrzeuge, Buchungen, Checklisten und Ihr Team bleiben erhalten. Die Add-on-Preise wandern mit dem Plan mit."
+      },
+      {
+        "q": "Gibt es einen langfristigen Vertrag?",
+        "a": "Nein. Die Abrechnung erfolgt monatlich, und Sie können jederzeit kündigen. Alle Preise zzgl. MwSt."
+      },
+      {
+        "q": "Ersetzt CamperFlow meine Buchungsplattform?",
+        "a": "Das muss es nicht. CamperFlow läuft neben Ihrem Buchungssystem — Buchungen importieren oder Kalender per iCal synchronisieren. Wenn Sie lieber direkt Buchungen annehmen möchten, bringt das Add-on Online-Buchung ein Buchungswidget auf Ihre eigene Website."
+      }
+    ]
   },
   "faqPage": {
     "heroBadge": "FAQ",
@@ -456,53 +835,145 @@
     "heroSubheadline": "Häufige Fragen von Betreibern vor dem Start — nach Themen geordnet.",
     "heroCta": "Demo buchen",
     "heroTrust": "Nichts gefunden? Schreiben Sie uns: info@camperflow.io",
-
-    "g0Badge": "Preise & Pläne",
-    "g0Headline": "Keine Funktionsstufen. Keine Bindung.",
-    "g0q0": "Was ist in jedem Plan enthalten?",
-    "g0a0": "Das vollständige Betriebssystem — unbegrenzte Buchungen, digitale Checklisten, automatische Erinnerungen, Compliance-Tracking, Gästeportal-Zugang und Mitarbeiterverantwortung. Keine Funktionsstufen. Der Unterschied zwischen den Plänen liegt in der Fahrzeug- und Personalkapazität.",
-    "g0q1": "Was passiert, wenn ich mein Fahrzeuglimit erreiche?",
-    "g0a1": "Sie upgraden auf den nächsten Plan. Es dauert nur wenige Klicks — kein Datenverlust, kein Konfigurations-Reset. Ihre Flottenhistorie, Checklisten und Mitarbeiterkonten werden automatisch übernommen.",
-    "g0q2": "Gibt es einen Langzeitvertrag?",
-    "g0a2": "Nein. Monatliche Abrechnung. Jederzeit kündbar, ohne Fragen, ohne Austrittsgebühren.",
-
-    "g1Badge": "Einrichtung & Onboarding",
-    "g1Headline": "Der Start geht schneller als erwartet.",
-    "g1q0": "Wie lange dauert die Einrichtung?",
-    "g1a0": "Die meisten Betreiber sind innerhalb weniger Tage vollständig betriebsbereit. Wir führen eine dedizierte Einrichtungssitzung mit Ihnen durch — Ihre Flotte, Ihre Checklisten, Ihre Workflows — damit Sie nicht allein mit einem leeren Tool dastehen.",
-    "g1q1": "Helfen Sie bei der Einrichtung oder ist sie selbstständig?",
-    "g1a1": "Wir helfen. Die Einrichtung ist eine geführte Sitzung mit dem CamperFlow-Team. Wir bauen gemeinsam Ihre Flottenstruktur, Checklistenvorlagen und Mitarbeiterzugänge auf — kein automatisierter Onboarding-Assistent.",
-    "g1q2": "Ersetzt CamperFlow meine Buchungsplattform?",
-    "g1a2": "Nein. CamperFlow ist die operative Schicht, die neben Ihrem bestehenden Reservierungssystem läuft. Es übernimmt Fahrzeugbereitschaft, Checklisten, Compliance und Gästeübergaben — alles, was Ihre Buchungsplattform nicht leistet. Ihr Reservierungssystem bleibt unverändert.",
-
-    "g2Badge": "Funktionen & Plattform",
-    "g2Headline": "Funktioniert auf jedem Gerät. Keine App nötig.",
-    "g2q0": "Wie nutzen Mitarbeiter CamperFlow bei der Übergabe?",
-    "g2a0": "Mitarbeiter öffnen CamperFlow auf jedem Smartphone, Tablet oder Laptop — kein App-Download erforderlich. Sie finden die Buchung, öffnen die zugewiesene Checkliste und arbeiten sie Schritt für Schritt ab: Punkte abhaken, Fotos anhängen wo nötig.",
-    "g2q1": "Was erhalten die Gäste?",
-    "g2a1": "Jede Buchung generiert ein übersichtliches Portal mit Abholdetails, Fahrzeugführer, Notfallkontakten und Rückgabeanweisungen — per QR-Code oder Direktlink zugänglich. Kein App-Download, kein Konto erforderlich.",
-    "g2q2": "Werden Erinnerungen automatisch versandt?",
-    "g2a2": "Ja. Vorab-Abholbestätigungen, Rückgabeerinnerungen und Mitarbeiter-Aufgabenwarnungen gehen automatisch zum richtigen Zeitpunkt raus. Nichts muss manuell ausgelöst werden.",
-
-    "g3Badge": "Datenschutz & Daten",
-    "g3Headline": "Ihre Daten gehören Ihnen.",
-    "g3q0": "Wem gehören meine Daten?",
-    "g3a0": "Ihnen. Flottenaufzeichnungen, Checklistenhistorie, Gastdaten und Buchungsinformationen gehören Ihnen. CamperFlow verkauft oder teilt diese nicht.",
-    "g3q1": "Was passiert mit meinen Daten, wenn ich kündige?",
-    "g3a1": "Sie können Ihre Checklistenaufzeichnungen, Fahrzeughistorie und Buchungsdaten vor der Kündigung exportieren. Nichts wird ohne Vorankündigung gelöscht.",
-
-    "g4Badge": "Support",
-    "g4Headline": "Wir sind da, wenn Sie uns brauchen.",
-    "g4q0": "Wie erhalte ich Support?",
-    "g4a0": "Schreiben Sie uns an info@camperflow.io — wir antworten in der Regel innerhalb eines Werktages. Für Einrichtungsfragen ist Ihre Onboarding-Sitzung der beste Anlaufpunkt.",
-    "g4q1": "Kann ich vor der Anmeldung mit jemandem sprechen?",
-    "g4a1": "Ja. Buchen Sie eine 30-minütige Demo — wir gehen Ihre Flotte, Ihr aktuelles Setup und die Passung durch. Ohne Verpflichtung, ohne Folienpräsentation.",
-
     "ctaBadge": "Noch Fragen?",
     "ctaHeadline": "Nicht gefunden, was Sie suchen?",
     "ctaBody": "Schreiben Sie uns direkt oder buchen Sie eine 30-minütige Demo. Wir beantworten jede Frage, bevor Sie sich zu irgendetwas verpflichten.",
     "ctaCta": "Demo buchen",
-    "ctaNote": "Oder schreiben Sie uns: info@camperflow.io — wir antworten innerhalb eines Werktages."
+    "ctaNote": "Oder schreiben Sie uns: info@camperflow.io — wir antworten innerhalb eines Werktages.",
+    "groups": [
+      {
+        "badge": "Preise & Pläne",
+        "headline": "Ein Standard-Paket. Zwei optionale Add-ons.",
+        "items": [
+          {
+            "q": "Was ist in jedem Plan enthalten?",
+            "a": "Das komplette Standard-Paket: Operations-Board, Buchungs-Zeitleiste, Übergabe-Checklisten mit Fotos, Gästeportal mit Online-Check-in, Kundenprofile, Push-Benachrichtigungen, Teamrollen, Umsätze, Website-Werkzeuge, WhatsApp-Nachrichten mit einem Tipp, 5 Sprachen und der Einrichtungsassistent. Die Pläne unterscheiden sich nur darin, wie viele Fahrzeuge und Mitarbeiter Sie verwalten."
+          },
+          {
+            "q": "Was kosten die Add-ons?",
+            "a": "Online-Buchung und Digitale Verträge kosten je nach Plangröße — siehe die Tabelle auf der Preisseite. Komplett bietet beide {percent} % günstiger als einzeln."
+          },
+          {
+            "q": "Wie funktioniert die kostenlose Testphase?",
+            "a": "Neue Unternehmen testen {days} Tage lang alles kostenlos: Ihren Plan plus beide Add-ons."
+          },
+          {
+            "q": "Was passiert nach der Testphase?",
+            "a": "Sie behalten Ihren Plan. Die Add-ons werden ausgeschaltet, wenn Sie sie nicht wählen, und Sie können sie jederzeit später hinzufügen."
+          },
+          {
+            "q": "Was passiert, wenn ich mein Fahrzeuglimit erreiche?",
+            "a": "Wechseln Sie zum nächsten Plan. Ihre Fahrzeuge, Buchungen, Checklisten und Ihr Team bleiben erhalten. Die Add-on-Preise wandern mit dem Plan mit."
+          },
+          {
+            "q": "Gibt es einen langfristigen Vertrag?",
+            "a": "Nein. Monatliche Abrechnung, jederzeit kündbar. Alle Preise zzgl. MwSt."
+          }
+        ]
+      },
+      {
+        "badge": "Einrichtung & Onboarding",
+        "headline": "Der Einstieg dauert nicht lange.",
+        "items": [
+          {
+            "q": "Wie funktioniert die Einrichtung?",
+            "a": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch alles — Fahrzeuge, Team, Checklisten und Gästeinformationen —, sodass Sie nicht vor einem leeren Werkzeug sitzen. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail."
+          },
+          {
+            "q": "Kann ich meine bestehenden Buchungen mitnehmen?",
+            "a": "Ja. Buchungen aus einer Datei oder einem anderen System importieren oder den Kalender jedes Fahrzeugs per iCal synchronisieren."
+          },
+          {
+            "q": "Ersetzt CamperFlow meine Buchungsplattform?",
+            "a": "Das muss es nicht. CamperFlow läuft neben Ihrem Buchungssystem. Wenn Sie lieber direkt Buchungen annehmen, bringt das Add-on Online-Buchung ein Buchungswidget auf Ihre eigene Website."
+          }
+        ]
+      },
+      {
+        "badge": "Funktionen & Plattform",
+        "headline": "Läuft auf jedem Gerät. Kein App-Download.",
+        "items": [
+          {
+            "q": "Wie nutzen Mitarbeiter CamperFlow bei der Übergabe?",
+            "a": "Mitarbeiter öffnen CamperFlow auf jedem Smartphone, Tablet oder Laptop, suchen die Buchung und arbeiten die Checkliste Schritt für Schritt ab, mit Fotos, wo nötig. Es gibt eine Express-Übergabe für eilige Gäste und eine Nachhol-Übergabe, falls eine verpasst wurde. Abgeschlossene Checklisten werden gesperrt."
+          },
+          {
+            "q": "Was erhalten Gäste?",
+            "a": "Einen sicheren Link zu ihrer Gästeseite — keine App, kein Konto. Sie checken online ein, wählen Abhol- und Rückgabe-Zeitfenster, lesen Reiseinfos, Packliste und Fahrzeug-Anleitungen und melden Probleme mit Fotos."
+          },
+          {
+            "q": "Sendet CamperFlow WhatsApp-Nachrichten automatisch?",
+            "a": "Nein. CamperFlow bereitet die Nachricht vor: Ein Tipp öffnet WhatsApp mit dem fertigen Text, und Sie drücken auf Senden. Es ist kein automatischer Versand und keine offizielle WhatsApp-Integration."
+          },
+          {
+            "q": "Wird mein Team benachrichtigt?",
+            "a": "Ja. Push-Benachrichtigungen gehen an die Smartphones Ihres Teams — bei verpassten Übergaben, neuen Buchungsanfragen, Gästenachrichten sowie Vertrags- und Zahlungserinnerungen."
+          },
+          {
+            "q": "Welche Sprachen unterstützt CamperFlow?",
+            "a": "Englisch, Deutsch, Slowakisch, Polnisch und Tschechisch. Texte, die Ihr Team eingibt, etwa Fahrzeugnamen und Extras, werden automatisch übersetzt."
+          }
+        ]
+      },
+      {
+        "badge": "Add-ons",
+        "headline": "Online-Buchung und Digitale Verträge.",
+        "items": [
+          {
+            "q": "Können Gäste direkt auf meiner Website buchen?",
+            "a": "Mit dem Add-on Online-Buchung senden Gäste über ein Widget auf Ihrer eigenen Website eine Buchungsanfrage — mit Terminen, Extras und Preis. Sie bestätigen oder lehnen im Anfragen-Postfach ab."
+          },
+          {
+            "q": "Funktioniert das Widget auf meiner Website?",
+            "a": "Es lässt sich eingebettet oder als Popup-Button, Seitenlasche oder schwebender Button einbinden, auf WordPress, Wix, Squarespace oder reinem HTML. Sie können Ihrem Webdesigner auch einen sicheren 14-Tage-Link senden, der nur die Website-Einrichtung enthält."
+          },
+          {
+            "q": "Stellen Sie den Mietvertrag bereit?",
+            "a": "Nein. Vertrags- und AGB-Text liefern Sie selbst. CamperFlow füllt ihn aus der Buchung aus und stellt die Werkzeuge für Unterschrift und Nachweise bereit. Wir stellen keine Rechtsdokumente bereit und leisten keine Rechtsberatung — mit dem Paket für die Anwaltsprüfung senden Sie Ihren Vertrag einfach an Ihren eigenen Anwalt."
+          },
+          {
+            "q": "Was ist im Beweispaket enthalten?",
+            "a": "Der unterschriebene Vertrag, die Checklisten, die Fotos und alle Gästemeldungen zu einer Buchung, in einer ZIP-Datei."
+          }
+        ]
+      },
+      {
+        "badge": "Datenschutz & Daten",
+        "headline": "Ihre Daten bleiben Ihre.",
+        "items": [
+          {
+            "q": "Wem gehören meine Daten?",
+            "a": "Ihnen. Flottendaten, Checklisten-Historie, Gästedaten und Buchungsinformationen gehören Ihnen. CamperFlow verkauft oder teilt sie nicht."
+          },
+          {
+            "q": "Sind meine Daten von anderen Unternehmen getrennt?",
+            "a": "Ja. CamperFlow ist von Anfang an mandantenfähig gebaut: Die Daten jedes Unternehmens sind von denen aller anderen getrennt."
+          },
+          {
+            "q": "Was passiert mit den Ausweisfotos der Gäste?",
+            "a": "Mit Digitale Verträge werden Ausweisfotos aus der Dokumentenprüfung nach einer festgelegten Zeit automatisch gelöscht."
+          },
+          {
+            "q": "Was passiert mit meinen Daten, wenn ich kündige?",
+            "a": "Sie können Ihre Checklisten, Fahrzeughistorie und Buchungsdaten vor der Kündigung exportieren. Nichts wird ohne Vorankündigung gelöscht."
+          }
+        ]
+      },
+      {
+        "badge": "Support",
+        "headline": "Wir sind da, wenn Sie uns brauchen.",
+        "items": [
+          {
+            "q": "Wie bekomme ich Support?",
+            "a": "Schreiben Sie uns an info@camperflow.io — wir antworten in der Regel innerhalb eines Werktags."
+          },
+          {
+            "q": "Kann ich vor der Anmeldung mit jemandem sprechen?",
+            "a": "Ja. Buchen Sie eine 30-minütige Demo, und wir gehen Ihre Flotte, Ihre aktuelle Arbeitsweise und die Frage durch, ob CamperFlow passt. Ohne Verpflichtung, ohne Verkaufspräsentation."
+          }
+        ]
+      }
+    ]
   },
   "contactPage": {
     "heroBadge": "Walkthrough buchen",
@@ -528,13 +999,13 @@
     "for2Title": "Nicht sicher, ob es passt",
     "for2Desc": "Bringen Sie Ihre Fragen mit. Wir sind ehrlich darüber, ob CamperFlow für Ihr Setup sinnvoll ist — und was es lösen würde und was nicht.",
     "for3Title": "Bereit zum Starten",
-    "for3Desc": "Sie wissen, was Sie wollen, und möchten nur das Setup sehen? Wir können das Onboarding in derselben Session durchgehen.",
+    "for3Desc": "Sie wissen, was Sie wollen, und möchten nur die Einrichtung sehen? Die gehen wir im selben Gespräch durch.",
     "setupBadge": "Unterstützte Einrichtung",
     "setupHeadline": "Wir richten es gemeinsam ein — kein Self-Serve-Assistent.",
-    "setup0Title": "Eine dedizierte Setup-Session",
-    "setup0Desc": "Wir bauen Ihre Flottenstruktur, Checklisten und Workflows gemeinsam auf. Sie starten nicht mit einer leeren Seite.",
+    "setup0Title": "Ein Schritt-für-Schritt-Einrichtungsassistent",
+    "setup0Desc": "CamperFlow führt Sie durch Fahrzeuge, Team, Checklisten und Gästeinformationen. Sie starten nicht bei null.",
     "setup1Title": "Läuft neben Ihrem Buchungssystem",
-    "setup1Desc": "CamperFlow verbindet sich mit Ihrer bestehenden Reservierungsplattform. Keine Migration, keine Unterbrechung.",
+    "setup1Desc": "Buchungen aus einer Datei oder einem anderen System importieren oder Kalender per iCal synchronisieren. Ohne Unterbrechung.",
     "setup2Title": "In Tagen betriebsbereit",
     "setup2Desc": "Mitarbeiter nutzen CamperFlow auf jedem Telefon, Tablet oder Laptop. Kein App-Download. Kein IT-Projekt.",
     "setup3Title": "Monatliche Abrechnung",
@@ -559,9 +1030,9 @@
     "faqTeaserBadge": "Vor Ihrer Kontaktaufnahme",
     "faqTeaserHeadline": "Schnelle Antworten auf häufige Fragen.",
     "faqTeaser0Q": "Ersetzt CamperFlow meine Buchungsplattform?",
-    "faqTeaser0A": "Nein. Es läuft neben dem, was Sie bereits haben — und übernimmt Fahrzeugbereitschaft, Checklisten, Compliance und Gästeübergaben. Ihr Reservierungssystem bleibt wie es ist.",
+    "faqTeaser0A": "Das muss es nicht. CamperFlow läuft neben dem, was Sie bereits nutzen. Wenn Sie lieber direkt Buchungen annehmen, bringt das Add-on Online-Buchung ein Buchungswidget auf Ihre eigene Website.",
     "faqTeaser1Q": "Wie lange dauert die Einrichtung?",
-    "faqTeaser1A": "Die meisten Betreiber sind innerhalb weniger Tage betriebsbereit. Wir führen eine dedizierte Einrichtungssession mit Ihnen durch — Ihre Flotte, Ihre Checklisten, Ihre Workflows. Sie starten nicht mit einer leeren Seite.",
+    "faqTeaser1A": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch Flotte, Checklisten und Gästeinformationen, sodass Sie nicht bei null starten. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail.",
     "faqTeaser2Q": "Gibt es einen Langzeitvertrag?",
     "faqTeaser2A": "Nein. Monatliche Abrechnung. Jederzeit kündbar, ohne Austrittsgebühren.",
     "faqTeaserCta": "Alle häufigen Fragen ansehen"
@@ -588,44 +1059,44 @@
   "guestExperience": {
     "heroBadge": "Gästeerlebnis",
     "heroHeadline": "Gäste kommen vorbereitet. Ihr Team bearbeitet weniger Anrufe.",
-    "heroSubheadline": "CamperFlow sendet jedem Gast automatisch ein übersichtliches Portal — Abholdetails, Fahrzeugführer, Notfallkontakte und Rückgabeanweisungen. Bevor sie fragen müssen.",
+    "heroSubheadline": "Jede Buchung bekommt einen sicheren Gästelink — Online-Check-in, Reiseinfos, Packliste, Fahrzeug-Anleitungen, Abhol- und Rückgabe-Zeitfenster und eine Möglichkeit, Probleme zu melden. Keine App, kein Konto.",
     "heroCta": "Demo buchen",
     "heroSecondary": "Gästeportal ansehen",
-    "heroTrust": "Kein App-Download. Gäste greifen per QR-Code oder Direktlink auf alles zu.",
+    "heroTrust": "Kein App-Download, kein Konto. Gäste öffnen alles über einen sicheren Link.",
     "portalBadge": "Klare Buchungsinformationen",
     "portalHeadline": "Gäste wissen, was sie abholen, wann und wo.",
-    "portalBody": "Wenn eine Buchung bestätigt wird, erhält Ihr Gast automatisch einen Link zu seinen Reiseinformationen — Abholzeit, Fahrzeugdetails, was mitzubringen ist und wen man anrufen kann. Kein Hin-und-Her per E-Mail. Keine 'Wo soll ich hin?'-Nachrichten am Morgen der Abholung.",
+    "portalBody": "Senden Sie Ihrem Gast seinen Link, und er hat alle Reiseinformationen — Abholzeit und -ort, das Fahrzeug, was mitzubringen ist und wen er anrufen kann. Kein Hin und Her per E-Mail. Keine „Wo muss ich hin?“-Nachrichten am Morgen der Abholung.",
     "portalCallout": "Abholung bestätigt",
     "workflowBadge": "Von der Bestätigung bis zur Rückgabe",
     "workflowHeadline": "Ein professionelles Erlebnis in jeder Phase des Verleihs.",
-    "workflowBody": "CamperFlow erstellt für jeden Verleih ein gebrandetes Gästeportal. Gäste öffnen es vor der Abholung, nutzen es während der Reise und kehren für Rückgabeanweisungen zurück. Alles an einem Ort — nicht verteilt über E-Mail-Threads und WhatsApp-Nachrichten.",
+    "workflowBody": "CamperFlow erstellt für jede Vermietung eine Gästeseite. Gäste öffnen sie vor der Abholung, nutzen sie während der Reise und kommen für die Rückgabe darauf zurück. Alles an einem Ort — nicht verstreut über E-Mail-Verläufe und WhatsApp-Nachrichten.",
     "workflowCallout": "Reiseführer aktiv",
     "stat0Value": "Ein Link",
     "stat0Label": "für alles, was der Gast während des Verleihs benötigt",
-    "stat1Value": "Null",
-    "stat1Label": "Anrufe mit 'Wo soll ich hin?' am Abholtag",
-    "stat2Value": "Auto",
-    "stat2Label": "Erinnerungen vor Abholung und Rückgabe versendet",
-    "step0Title": "Buchung bestätigt — Portal geht live",
-    "step0Desc": "Sobald eine Buchung bestätigt wird, wird ein personalisiertes Gästeportal erstellt. Abholzeit, Fahrzeug, Ort und alles andere, was der Gast braucht — bereits in seinem Posteingang.",
+    "stat1Value": "Selbstständig",
+    "stat1Label": "Check-in und Zeitfenster vor der Ankunft",
+    "stat2Value": "Ein Tipp",
+    "stat2Label": "um einem Gast eine fertige WhatsApp-Nachricht zu senden",
+    "step0Title": "Buchung bestätigt — der Gästelink ist bereit",
+    "step0Desc": "Jede Buchung hat ihre eigene sichere Gästeseite. Abholzeit, Fahrzeug, Ort und alles andere, was der Gast braucht — in einem Link zum Versenden.",
     "step1Title": "Gäste kommen informiert und vorbereitet",
-    "step1Desc": "Ihr Gast öffnet das Portal vor der Reise. Fahrzeugführer, was zu prüfen ist, Notfallkontakte. Er weiß, was er abholt und was ihn erwartet — bevor er ankommt.",
-    "step2Title": "Rückgabeanweisungen automatisch geliefert",
-    "step2Desc": "Vor Ende des Verleihs erhält Ihr Gast eine Rückgabeerinnerung mit Abgabeanweisungen. Kein Nachjagen, keine Verwirrung über den Prozess.",
+    "step1Desc": "Gäste checken online ein, wählen ihr Abholzeitfenster und lesen die Fahrzeug-Anleitung und die Packliste. Sie wissen, was sie abholen, bevor sie ankommen.",
+    "step2Title": "Rückgabe-Zeitfenster und Hinweise am selben Ort",
+    "step2Desc": "Gäste wählen ein Rückgabe-Zeitfenster und finden die Rückgabehinweise auf derselben Seite. Erinnern? Mit einem Tipp eine fertige WhatsApp-Nachricht senden.",
     "portalLabel": "Gästeportal",
-    "portalDesc": "Eine übersichtliche, professionelle Seite mit allem, was der Gast für seinen Verleih benötigt — Abholdetails, Fahrzeugführer, Notfallkontakte und Rückgabeanweisungen. Per QR-Code oder Direktlink zugänglich.",
-    "remindersLabel": "Automatische Gäste-Erinnerungen",
-    "remindersDesc": "Vorab-Abholbestätigungen, Rückgabeerinnerungen und wichtige Reiseinformationen werden automatisch versendet — zum richtigen Zeitpunkt, ohne dass jemand in Ihrem Team daran denken muss.",
+    "portalDesc": "Eine übersichtliche Seite mit allem für die Vermietung — Check-in, Abholdetails, Fahrzeug-Anleitung, Packliste, Notfallkontakte und Rückgabehinweise. Öffnet sich über einen sicheren Link.",
+    "remindersLabel": "WhatsApp-Nachrichten mit einem Tipp",
+    "remindersDesc": "Nachrichten vor der Ankunft, zur Rückgabe und zur Bewertung sind vorbereitet — ein Tipp öffnet WhatsApp mit ausgefülltem Text, und Sie drücken auf Senden.",
     "featuresBadge": "Was Gäste erhalten",
-    "featuresHeadline": "Professionell, organisiert, automatisch.",
+    "featuresHeadline": "Professionell, organisiert, bereit, bevor sie fragen.",
     "outcome0Title": "Abholinformationen im Voraus geliefert",
     "outcome0Desc": "Gäste erhalten Abholzeit, Fahrzeugdetails und Ort, bevor sie fragen — das eliminiert die Nachrichten am Abholtag, die Ihren Übergabeprozess unterbrechen.",
     "outcome1Title": "Alles an einem organisierten Ort",
     "outcome1Desc": "Fahrzeugführer, Notfallkontakte, Rückgabeanweisungen — alles auf einer Seite, zu der Ihr Gast während des Verleihs zurückkehren kann. Nicht in einer E-Mail-Kette vergraben.",
-    "outcome2Title": "Erinnerungen und Nachverfolgung ohne manuelle Arbeit",
-    "outcome2Desc": "Bestätigung, Vorab-Abholung-Erinnerung und Rückgabeanweisungen gehen automatisch raus. Ihr Gast ist versorgt — ohne dass Ihr Team nachjagen oder sich erinnern muss.",
+    "outcome2Title": "Nachrichten mit einem Tipp",
+    "outcome2Desc": "Nachrichten vor der Ankunft, zur Rückgabe und zur Bewertung öffnen sich in WhatsApp mit ausgefülltem Text. Sie behalten die Kontrolle darüber, was gesendet wird.",
     "consistencyBadge": "Jeder Verleih",
-    "consistencyHeadline": "Jeder Gast bekommt dasselbe professionelle Erlebnis — automatisch.",
+    "consistencyHeadline": "Jeder Gast bekommt dasselbe professionelle Erlebnis.",
     "mobileBadge": "Kein App-Download",
     "mobileHeadline": "Gäste öffnen es auf jedem Smartphone. Kein Login erforderlich.",
     "mobileBody": "Das Gästeportal ist eine saubere Webseite — keine App, keine Kontoeinrichtung, keine Anweisungen zu befolgen. Gäste tippen auf den Link und alles ist da. Ob zu Hause vor der Reise oder auf dem Parkplatz bei der Abholung.",
@@ -637,59 +1108,118 @@
     "fewerCallsBody": "Die meisten Anrufe am Abholtag stellen dieselben drei Fragen. CamperFlow beantwortet sie im Gästeportal, bevor sie je zum Telefon greifen.",
     "fewerCallsList0": "Abholort vorab bestätigt — kein 'Wo genau seid ihr?' am Morgen",
     "fewerCallsList1": "Fahrzeugdetails und was mitzubringen ist vor der Ankunft geteilt — keine Überraschungen bei der Übergabe",
-    "fewerCallsList2": "Rückgabeanweisungen automatisch zugestellt — Gäste kennen den Prozess ohne Nachjagen",
+    "fewerCallsList2": "Rückgabe-Zeitfenster und Hinweise auf der Gästeseite — Gäste kennen den Ablauf, ohne dass Sie nachhaken müssen",
     "finalCtaBadge": "Demo buchen",
     "finalCtaHeadline": "Sehen Sie das Gästeerlebnis, das Ihr Fuhrpark liefern könnte.",
     "finalCtaBody": "Buchen Sie eine 30-minütige Demo. Wir gehen Ihren aktuellen Gästekommunikationsprozess durch und zeigen Ihnen genau, wie CamperFlow ihn handhabt.",
     "finalCtaNote": "Keine Verpflichtung. Kein Präsentationsdeck. Nur ein echter Blick auf das Produkt.",
     "reviewBadge": "Nachvermiet-Follow-up",
     "reviewHeadline": "Zufriedene Gäste werden zu Bewertungen. Unzufriedenes Feedback bleibt privat.",
-    "reviewBody": "CamperFlow sendet jedem Gast nach dem Verleih eine Nachricht. Zufriedene Gäste werden zur öffentlichen Bewertung weitergeleitet. Gäste mit einer Beschwerde landen zuerst in Ihrem Posteingang — bevor ihr Feedback eine öffentliche Plattform erreicht.",
+    "reviewBody": "Senden Sie nach der Reise mit einem Tipp eine Bewertungsanfrage — WhatsApp öffnet sich mit Ihrer Nachricht und Ihrem Google-Bewertungslink. Gäste können außerdem über ihre Gästeseite privat Feedback senden, sodass Beschwerden zuerst bei Ihnen landen.",
     "review0Title": "Zufriedene Gäste werden zu Bewertungen",
-    "review0Desc": "Gäste, die eine tolle Erfahrung gemacht haben, erhalten eine direkte Aufforderung, sie öffentlich zu teilen — auf Google, Trustpilot oder wo Sie Bewertungen sammeln.",
+    "review0Desc": "Eine fertige Bewertungsanfrage mit Ihrem Google-Bewertungslink, mit einem Tipp über WhatsApp gesendet.",
     "review1Title": "Unzufriedenes Feedback bleibt privat",
-    "review1Desc": "Gäste mit einer Beschwerde landen zuerst in Ihrem Posteingang. Sie haben die Möglichkeit zu reagieren, bevor eine frustrierte Bewertung öffentlich erscheint.",
-    "fewerCallsCallout": "Wird automatisch gesendet"
+    "review1Desc": "Gäste können über ihre Gästeseite privat Feedback senden. Sie haben die Chance zu reagieren, bevor eine verärgerte Bewertung öffentlich erscheint.",
+    "fewerCallsCallout": "Bereit auf der Gästeseite",
+    "moreGroups": [
+      {
+        "badge": "Gästeportal",
+        "headline": "Alles auf der Gästeseite.",
+        "items": [
+          {
+            "title": "Online-Check-in",
+            "desc": "Gäste geben ihre Daten vor der Ankunft ein.",
+            "icon": "checklist"
+          },
+          {
+            "title": "Abhol- und Rückgabe-Zeitfenster",
+            "desc": "Gäste wählen ihre Abhol- und Rückgabe-Zeitfenster.",
+            "icon": "calendar"
+          },
+          {
+            "title": "Packliste und Reiseinfos",
+            "desc": "Was mitzubringen ist, wohin es geht und was sie erwartet.",
+            "icon": "layers"
+          },
+          {
+            "title": "Anleitungen und Fahrzeugfotos",
+            "desc": "So funktioniert das Fahrzeug, das sie bekommen — mit Fotos.",
+            "icon": "compass"
+          },
+          {
+            "title": "Problemmeldungen",
+            "desc": "Gäste melden Probleme unterwegs mit Fotos.",
+            "icon": "camera"
+          },
+          {
+            "title": "Extras und erneute Buchung",
+            "desc": "Gäste buchen Extras dazu und ihre nächste Reise.",
+            "icon": "repeat"
+          }
+        ]
+      },
+      {
+        "badge": "Gäste und Nachrichten",
+        "headline": "Kennen Sie Ihre Gäste. Schreiben Sie ihnen mit einem Tipp.",
+        "items": [
+          {
+            "title": "Kundenprofile",
+            "desc": "Historie pro Gast, ein Stammgast-Abzeichen und eine Nicht-kontaktieren-Markierung.",
+            "icon": "user"
+          },
+          {
+            "title": "WhatsApp mit einem Tipp",
+            "desc": "Ein Tipp öffnet WhatsApp mit der fertigen Nachricht. Kein automatischer Versand — Sie drücken auf Senden.",
+            "icon": "message"
+          },
+          {
+            "title": "5 Sprachen",
+            "desc": "Gäste sehen das Portal in ihrer Sprache. Texte, die Ihr Team eingibt, etwa Fahrzeugnamen und Extras, werden automatisch übersetzt.",
+            "icon": "globe"
+          }
+        ]
+      }
+    ]
   },
   "homeMid": {
-    "opsBadge": "Operations-Dashboard",
+    "opsBadge": "Operations-Board",
     "opsHeadline": "Wenn es stressig wird, fallen Dinge durchs Raster.",
-    "opsBody": "Fahrzeuge werden mit offenen Problemen herausgegeben. Compliance-Fristen verfallen unbemerkt. Mitarbeiter hetzen durch Übergaben, ohne zu wissen, was noch aussteht. CamperFlow gibt Ihrem gesamten Team eine Übersicht — jede bevorstehende Vermietung, jede offene Aufgabe, den Bereitschaftsstatus jedes Fahrzeugs — bevor Probleme bei der Abholung entstehen.",
-    "opsFeature0Label": "Live-Flottenbereitschaft",
-    "opsFeature0Desc": "Sehen Sie, welche Fahrzeuge bereit sind, in Vorbereitung oder mit offenen Problemen — vor der nächsten Übergabe.",
-    "opsFeature1Label": "Bevorstehende Übergaben",
-    "opsFeature1Desc": "Die Übergaben und Rückgaben des heutigen Tages mit der Zeit bis zur Übergabe für jede aktive Buchung.",
-    "opsFeature2Label": "Compliance-Fristen",
-    "opsFeature2Desc": "HU, Servicetermine, Versicherungsverlängerungen — angezeigt, bevor sie zum Problem werden.",
-    "opsFeature3Label": "Offene Probleme und Erinnerungen",
-    "opsFeature3Desc": "Nichts fällt durchs Raster. Jede ausstehende Aufgabe wird verfolgt und zugewiesen.",
+    "opsBody": "Fahrzeuge gehen mit offenen Mängeln raus. Fristen laufen unbemerkt ab. Mitarbeiter hetzen durch Übergaben, ohne zu wissen, was noch offen ist. CamperFlow gibt Ihrem ganzen Team ein Board — heutige Abholungen und Rückgaben, was verspätet ist und was noch zu tun ist — auf jedem Smartphone.",
+    "opsFeature0Label": "Der Tag auf einen Blick",
+    "opsFeature0Desc": "Abholungen, Rückgaben und Verspätungen, mit der Zeit bis zur Übergabe bei jeder Buchung.",
+    "opsFeature1Label": "Fahrzeugbereitschaft",
+    "opsFeature1Desc": "Sehen, welche Fahrzeuge bereit sind, vorbereitet werden oder gesperrt sind — vor der nächsten Abholung.",
+    "opsFeature2Label": "Prüf- und Fristtermine",
+    "opsFeature2Desc": "Prüf-, Service- und Versicherungstermine pro Fahrzeug — markiert, bevor sie ablaufen.",
+    "opsFeature3Label": "Push-Benachrichtigungen",
+    "opsFeature3Desc": "Verpasste Übergaben, neue Buchungsanfragen und Gästenachrichten landen auf dem Smartphone der richtigen Person.",
     "opsLink": "Mehr über Operations erfahren",
-    "opsCalendarPrefix": "Ebenfalls verfügbar:",
-    "opsCalendarName": "Verfügbarkeitskalender",
-    "opsCalendarSuffix": "— fügen Sie ein Live-Widget zu Ihrer Website hinzu und empfangen Sie Anfragen direkt.",
+    "opsCalendarPrefix": "Ebenfalls enthalten:",
+    "opsCalendarName": "Verfügbarkeits-Widget und iCal-Export",
+    "opsCalendarSuffix": "— freie Termine auf Ihrer Website zeigen und Buchungen an andere Kalender senden.",
     "checkBadge": "Checklisten & Nachweise",
     "checkHeadline": "Ein übersprungener Schritt heute wird morgen zum Schadensstreit.",
-    "checkBody": "Ohne eine Aufzeichnung dessen, was wann geprüft wurde, verlieren Sie das Argument. CamperFlow führt jeden Schritt der Übergabe und Rücknahme — mit zeitgestempelten Fotobeweisen, die dauerhaft der Buchung zugeordnet sind.",
+    "checkBody": "Ohne Nachweis, was wann geprüft wurde, verlieren Sie die Diskussion. CamperFlow führt Schritt für Schritt durch jede Abholung und Rückgabe, mit Fotos zur Buchung gespeichert — und sperrt die Checkliste, wenn sie fertig ist.",
     "checkFeature0Label": "Geführte Schritt-für-Schritt-Checklisten",
     "checkFeature0Desc": "Jede Übergabe und Rückgabe folgt dem gleichen strukturierten Prozess — unabhängig davon, wer im Dienst ist.",
-    "checkFeature1Label": "Zeitgestempelte Fotobeweise",
-    "checkFeature1Desc": "Fotos verknüpft mit jedem Schritt und jeder Buchung. Wenn ein Gast Schäden bestreitet, haben Sie die Dokumentation.",
-    "checkFeature2Label": "Konsistent im gesamten Team",
-    "checkFeature2Desc": "Neue Mitarbeiter folgen demselben Prozess wie Ihre erfahrensten. Keine Abkürzungen, kein Rätselraten.",
-    "checkFeature3Label": "Unterzeichnet und dauerhaft gespeichert",
-    "checkFeature3Desc": "Jede Checkliste wird nach Abschluss unterzeichnet und der Buchung zugeordnet — jederzeit abrufbar.",
+    "checkFeature1Label": "Express- und Nachhol-Übergaben",
+    "checkFeature1Desc": "Gast in Eile? Express-Übergabe. Übergabe verpasst? Nachträglich erfassen — der Nachweis bleibt vollständig.",
+    "checkFeature2Label": "Fotos, Schäden und Zustand",
+    "checkFeature2Desc": "Fotos zu jedem Schritt und jeder Buchung. Schäden und Zustand werden beim Fahrzeug erfasst.",
+    "checkFeature3Label": "Nach Abschluss gesperrt",
+    "checkFeature3Desc": "Abgeschlossene Checklisten können nicht bearbeitet werden — die Nachweise halten auch später.",
     "checkLink": "Mehr über Checklisten erfahren",
     "guestBadge": "Gästeerlebnis",
     "guestHeadline": "Unvorbereitete Gäste spüren die Lücken in Ihrem Betrieb.",
-    "guestBody": "Wenn Gäste nicht wissen, wohin sie sollen, was sie mitbringen sollen oder wie der Rückgabeprozess abläuft — zahlt Ihr Team den Preis in Form von Anrufen, Verzögerungen und Beschwerden. Ein gebrandetes Portal für jede Buchung stellt diese Informationen bereit, bevor sie fragen müssen.",
-    "guestFeature0Label": "Gebrandetes Buchungsportal",
-    "guestFeature0Desc": "Jeder Gast erhält ein eigenes Portal mit Buchungsdetails, Fahrzeugführer und Abholanweisungen.",
-    "guestFeature1Label": "Abhol- und Rückgabeanweisungen",
-    "guestFeature1Desc": "Gäste wissen genau, was sie mitbringen sollen, wohin sie gehen sollen und was sie erwartet — bevor sie ankommen.",
-    "guestFeature2Label": "Fahrzeugspezifische Leitfäden",
-    "guestFeature2Desc": "Bedienung des Fahrzeugs, wichtige Funktionen, Tipps — spezifisch für ihr Fahrzeug, ihrer Buchung zugeordnet.",
-    "guestFeature3Label": "Automatische Erinnerungen",
-    "guestFeature3Desc": "Gäste erhalten rechtzeitige Erinnerungen vor Abholung und Rückgabe, damit auf beiden Seiten nichts vergessen wird.",
+    "guestBody": "Wenn Gäste nicht wissen, wohin, was mitbringen oder wie die Rückgabe läuft, zahlt Ihr Team mit Anrufen und Verzögerungen. Jede Buchung bekommt einen sicheren Gästelink — keine App, kein Konto — mit allem, was Gäste brauchen, bevor sie fragen.",
+    "guestFeature0Label": "Online-Check-in und Zeitfenster",
+    "guestFeature0Desc": "Gäste checken vor der Ankunft ein und wählen ihre Abhol- und Rückgabe-Zeitfenster.",
+    "guestFeature1Label": "Reiseinfos und Packliste",
+    "guestFeature1Desc": "Abholort, was mitzubringen ist und was sie erwartet — an einem Ort.",
+    "guestFeature2Label": "Anleitungen und Fahrzeugfotos",
+    "guestFeature2Desc": "So funktioniert das Fahrzeug — passend zu dem Fahrzeug, das sie bekommen.",
+    "guestFeature3Label": "Problemmeldungen mit Fotos",
+    "guestFeature3Desc": "Gäste melden unterwegs ein Problem mit Fotos, und Ihr Team bekommt eine Push-Benachrichtigung.",
     "guestLink": "Mehr über Gästeerlebnis erfahren",
     "calloutReadyForPickup": "Bereit zur Abholung",
     "calloutComplianceDue": "Compliance fällig",
@@ -701,7 +1231,6 @@
     "heroSubheadline": "CamperFlow entstand aus einem realen Betriebsproblem — nicht aus einer Produkthypothese. Die Frustrationen, die es hervorgebracht haben, sind dieselben, mit denen Ihr Team bei jeder schief gelaufenen Übergabe konfrontiert ist.",
     "heroCta": "Demo buchen",
     "heroSecondary": "Unsere Geschichte",
-
     "originBadge": "Wie alles begann",
     "originHeadline": "Wir haben gelernt, was Buchungssysteme vermissen lassen — indem wir eine Flotte betrieben haben.",
     "originBody1": "Vor CamperFlow betrieb Kevin Marry — Verkehrspilot — Epic Vans, einen Campervermietungsbetrieb. Das Buchungssystem verwaltete Reservierungen problemlos. Aber die operative Seite — Fahrzeugbereitschaft, Compliance-Fristen, Mitarbeiter-Checklisten, Übergabeprotokolle — lebte in Tabellen, WhatsApp-Threads und institutionellem Gedächtnis.",
@@ -710,7 +1239,6 @@
     "founderName": "Kevin Marry",
     "founderRole": "Gründer, CamperFlow · Verkehrspilot · Aktiver Betreiber von Epic Vans",
     "founderQuote": "Ich habe das Tool gebaut, das ich brauchte und nirgendwo sonst fand. Keine erdachten Probleme — genau die Reibungspunkte, die den Betrieb einer Mietflotte unnötig schwer machten.",
-
     "gapBadge": "Warum Buchungssysteme nicht ausreichen",
     "gapHeadline": "Reservierungen sind geregelt. Der Betrieb nicht.",
     "gapBody": "Buchungsplattformen sind hervorragend in dem, was sie tun: Reservierungen annehmen, Zahlungen abwickeln, Verfügbarkeit verwalten. Aber sie hören bei der Bestätigung auf. Sie wissen nicht, ob das Fahrzeug bereit ist, welche Compliance-Fristen ablaufen oder in welchem Zustand es nach dem letzten Verleih zurückgegeben wurde.",
@@ -720,21 +1248,19 @@
     "gap1Desc": "Wer was wann geprüft hat und was dabei gefunden wurde — das lebt nicht in Ihrer Buchungsplattform. Wenn etwas schiefläuft, gibt es kein Protokoll, das man nachschlagen könnte.",
     "gap2Title": "Compliance-Tracking",
     "gap2Desc": "Wartungsintervalle, Hauptuntersuchungen, Garantiebedingungen — diese laufen nach eigenen Fristen, unabhängig von Buchungen. Bis etwas abläuft. Dann wird es dringend.",
-
     "philosophyBadge": "Unser Ansatz",
     "philosophyHeadline": "Operative Disziplin ist in einem Verleihbetrieb keine Option.",
     "philosophyBody1": "In einem Verleihbetrieb ist Konsequenz kein Luxus — es ist das, was einen Schadensstreit davon abhält, ein langes Argument zu werden, was sicherstellt, dass ein Fahrzeug immer in dem Zustand ist, in dem es vermietet wurde, und was dem Personal einen klaren Prozess gibt, dem es folgen kann, unabhängig von ihrer Erfahrung.",
     "philosophyBody2": "CamperFlow basiert auf einem einfachen Gedanken: Jeder Schritt des Vermiet-Zyklus — Vorbereitung, Übergabe, Rückgabe — sollte strukturiert, protokolliert und rechenschaftspflichtig sein. Nicht um Bürokratie zu schaffen, sondern weil unstrukturierte Abläufe reale Risiken erzeugen.",
     "philosophyQuote": "Die Checkliste existiert, damit der erfahrene Mitarbeiter sich nicht auf sein Gedächtnis verlassen muss, und der neue Mitarbeiter nicht raten muss.",
-
     "positionBadge": "Wie es passt",
-    "positionHeadline": "Läuft neben Ihrem aktuellen Buchungssystem. Ersetzt es nicht.",
-    "positionBody": "CamperFlow ist keine Reservierungsplattform. Es ist die operative Schicht, die neben einer läuft — welche auch immer Sie bereits verwenden. Buchungen fließen aus Ihrem bestehenden System ein; CamperFlow übernimmt alles ab diesem Punkt: Fahrzeugbereitschaft, Mitarbeiter-Checklisten, Compliance-Tracking, Gästeportale und das vollständige Übergabeprotokoll.",
-    "positionNote": "Funktioniert mit Checkfront, Rentman, Wheelbase und anderen.",
+    "positionHeadline": "Funktioniert neben Ihrem Buchungssystem — oder nimmt selbst Buchungen an.",
+    "positionBody": "CamperFlow begann als Betriebsschicht neben einer Reservierungsplattform und funktioniert immer noch so: Buchungen importieren oder Kalender aus jedem System synchronisieren, das Sie nutzen. Wenn Sie lieber direkt Buchungen annehmen, bringt das Add-on Online-Buchung ein Buchungsanfrage-Widget auf Ihre eigene Website.",
+    "positionNote": "Buchungen aus einer Datei oder einem anderen System importieren oder Kalender per iCal synchronisieren.",
     "position0Title": "Keine Migration erforderlich",
-    "position0Desc": "Ihre bestehenden Reservierungen verbinden sich direkt. Kein Datenexport, keine parallele Betriebsphase, keine Unterbrechung Ihrer Buchungsprozesse.",
+    "position0Desc": "Bestehende Buchungen aus einer Datei importieren oder den Kalender jedes Fahrzeugs per iCal synchronisieren. Keine Störung Ihrer Buchungsabläufe.",
     "position1Title": "Mitarbeiter in Tagen einsatzbereit",
-    "position1Desc": "Jedes Telefon, Tablet oder Laptop. Kein App-Download. Eine kurze Setup-Sitzung und Ihr Team nutzt es bei der nächsten Schicht.",
+    "position1Desc": "Jedes Smartphone, Tablet oder Laptop. Kein App-Download. Ein Schritt-für-Schritt-Einrichtungsassistent bringt Ihr Team bis zur nächsten Schicht an den Start.",
     "position2Title": "Sie behalten die Kontrolle",
     "position2Desc": "CamperFlow fügt Struktur zu Ihrem Betrieb hinzu, ohne vorzuschreiben, wie Sie ihn führen. Konfigurieren Sie Checklisten, Compliance-Elemente und Workflows entsprechend Ihrer Flotte.",
     "ctaBadge": "Loslegen",
@@ -743,5 +1269,418 @@
     "ctaPrimary": "Demo buchen",
     "ctaSecondary": "Preise ansehen",
     "ctaTrustNote": "Keine Verpflichtung. Kein Präsentationsdeck. Nur ein echter Blick auf das Produkt."
+  },
+  "meta": {
+    "homeTitle": "CamperFlow — Software für Campervermietungen",
+    "homeDescription": "Führen Sie Ihre Camperflotte, nehmen Sie Buchungen auf Ihrer eigenen Website an und arbeiten Sie papierlos mit digitalen Verträgen. Operations-Board, Übergabe-Checklisten mit Fotos, Gästeportal und Umsätze — in 5 Sprachen.",
+    "featuresTitle": "Funktionen",
+    "featuresDescription": "Alles, was CamperFlow kann: Operations-Board, Buchungs-Zeitleiste, Übergabe-Checklisten mit Fotos, Gästeportal und Umsätze — plus die optionalen Add-ons Online-Buchung und Digitale Verträge.",
+    "operationsTitle": "Operations-Board",
+    "operationsDescription": "Heutige Abholungen und Rückgaben, was verspätet ist und was zu tun ist — ein Operations-Board für Ihre Camperflotte, auf jedem Smartphone, mit Push-Benachrichtigungen für Ihr Team.",
+    "checklistsTitle": "Übergabe-Checklisten",
+    "checklistsDescription": "Übergabe- und Rückgabe-Checklisten mit Fotos, Express- und Nachhol-Übergaben, Schadens- und Zustandsprotokolle — nach Abschluss gesperrt, damit die Nachweise nicht verändert werden können.",
+    "guestExperienceTitle": "Gästeportal",
+    "guestExperienceDescription": "Ein sicherer Gästelink für jede Buchung: Online-Check-in, Reiseinfos, Packliste, Fahrzeug-Anleitungen, Abhol- und Rückgabe-Zeitfenster und Problemmeldungen mit Fotos. Keine App, kein Konto.",
+    "onlineBookingTitle": "Online-Buchung",
+    "onlineBookingDescription": "Ein Buchungsanfrage-Widget für Ihre eigene Website mit Ihren eigenen Preisregeln — Saisons, Mindestnächte, Extras, Anzahlungen. Sehen Sie, welche Anzeigen und Kampagnen Anfragen und Buchungen bringen.",
+    "contractsTitle": "Digitale Verträge",
+    "contractsDescription": "Ihr eigener Vertrag, aus der Buchung ausgefüllt und auf einem Tablet oder aus der Ferne unterschrieben, mit einem Beweispaket für Streitfälle. Den Vertragstext liefern Sie; CamperFlow stellt die Werkzeuge für Unterschrift und Nachweise bereit.",
+    "pricingTitle": "Preise",
+    "pricingDescription": "Vier Pläne nach Flottengröße mit dem kompletten Standard-Paket, plus die optionalen Add-ons Online-Buchung und Digitale Verträge. Kostenlose Testphase für alles. Monatliche Abrechnung, jederzeit kündbar.",
+    "faqTitle": "FAQ",
+    "faqDescription": "Antworten zu CamperFlow-Plänen, Add-ons, der kostenlosen Testphase, Einrichtung, Gästeportal, digitalen Verträgen und Ihren Daten.",
+    "aboutTitle": "Über uns",
+    "aboutDescription": "CamperFlow wurde aus einer laufenden Campervermietung heraus entwickelt. Warum wir es gebaut haben und wie es zu Ihrem Betrieb passt.",
+    "contactTitle": "Kontakt",
+    "contactDescription": "Buchen Sie eine Demo oder stellen Sie uns eine Frage zu CamperFlow."
+  },
+  "outcomes": {
+    "badge": "Was CamperFlow macht",
+    "headline": "Drei Aufgaben. Ein System.",
+    "body": "Jeder Plan organisiert Ihre Flotte im Alltag. Zwei optionale Add-ons nehmen Buchungen auf Ihrer eigenen Website an und ersetzen Papierverträge.",
+    "cards": [
+      {
+        "tag": "In jedem Plan",
+        "title": "Flotte führen",
+        "desc": "Wissen, was heute passiert — und jede Übergabe dokumentieren.",
+        "bullets": [
+          "Operations-Board: heutige Abholungen, Rückgaben und Verspätungen",
+          "Buchungs-Zeitleiste, manuelle Buchungen und Importe",
+          "Übergabe-Checklisten mit Fotos, nach Abschluss gesperrt",
+          "Gästeportal mit Online-Check-in — keine App, kein Konto",
+          "Umsätze nach Monat und nach Fahrzeug"
+        ],
+        "link": "Alles im Standard-Paket ansehen",
+        "icon": "board",
+        "href": "/features",
+        "addOn": false
+      },
+      {
+        "tag": "Add-on",
+        "title": "Buchungen bekommen",
+        "desc": "Buchungsanfragen auf Ihrer eigenen Website — zu Ihren eigenen Preisregeln.",
+        "bullets": [
+          "Buchungsanfrage-Widget für jede Website",
+          "Saisons, Mindestnächte, Extras und Anzahlungen",
+          "Bestätigen oder ablehnen in einem Anfragen-Postfach",
+          "Sehen, welche Anzeigen und Kampagnen Buchungen bringen"
+        ],
+        "link": "Online-Buchung entdecken",
+        "icon": "widget",
+        "href": "/online-booking",
+        "addOn": true
+      },
+      {
+        "tag": "Add-on",
+        "title": "Papierlos arbeiten",
+        "desc": "Ihr eigener Vertrag, aus der Buchung ausgefüllt und ohne Papier unterschrieben.",
+        "bullets": [
+          "Verträge aus Ihren eigenen Vorlagen",
+          "Unterschrift auf dem Tablet bei der Übergabe oder aus der Ferne",
+          "Beweispaket für Streitfälle in einer ZIP-Datei",
+          "Fahrerregeln und Dokumentenprüfung"
+        ],
+        "link": "Digitale Verträge entdecken",
+        "icon": "pen",
+        "href": "/contracts",
+        "addOn": true
+      }
+    ]
+  },
+  "homeAddOns": {
+    "addOnTag": "Add-on",
+    "booking": {
+      "badge": "Online-Buchung",
+      "headline": "Buchungsanfragen auf Ihrer eigenen Website.",
+      "body": "Gäste wählen Termine und Extras und sehen sofort den Preis. Sie bestätigen oder lehnen im Anfragen-Postfach ab — gebucht ist erst, wenn Sie zusagen.",
+      "features": [
+        {
+          "label": "Ihre Preisregeln",
+          "desc": "Pro Nacht oder pro Tag, Saisons, Mindestnächte, Extras, Pakete und Rabatte für Stammgäste."
+        },
+        {
+          "label": "Funktioniert auf jeder Website",
+          "desc": "Eingebettet, als Popup-Button, Seitenlasche oder schwebender Button — auf WordPress, Wix, Squarespace oder reinem HTML."
+        },
+        {
+          "label": "Wissen, was Ihre Anzeigen bringen",
+          "desc": "Widget-Ereignisse an Google Analytics und Google Ads senden und sehen, welche Kampagnen Anfragen und Buchungen bringen."
+        }
+      ],
+      "link": "Online-Buchung entdecken",
+      "screenshotAlt": "CamperFlow-Buchungswidget auf der Website einer Vermietung",
+      "screenshotPlaceholder": "Screenshot folgt: Buchungswidget"
+    },
+    "contracts": {
+      "badge": "Digitale Verträge",
+      "headline": "Verträge ohne Papier unterschrieben — und Nachweise, wenn Sie sie brauchen.",
+      "body": "CamperFlow füllt Ihren eigenen Vertrag aus der Buchung aus. Der Gast unterschreibt bei der Übergabe auf einem Tablet oder aus der Ferne. Kommt es zum Streit, ist alles in einem Download.",
+      "features": [
+        {
+          "label": "Ihre eigenen Vorlagen",
+          "desc": "Vertrags- und AGB-Text liefern Sie; CamperFlow füllt die Buchungsdaten ein."
+        },
+        {
+          "label": "Unterschrift bei der Übergabe oder aus der Ferne",
+          "desc": "Auf einem Tablet am Fahrzeug oder per Link vor der Abholung. Papier bleibt eine Option."
+        },
+        {
+          "label": "Beweispaket",
+          "desc": "Unterschriebener Vertrag, Checklisten, Fotos und Gästemeldungen in einer ZIP-Datei."
+        }
+      ],
+      "link": "Digitale Verträge entdecken",
+      "screenshotAlt": "Ein Gast unterschreibt einen Mietvertrag auf einem Tablet in CamperFlow",
+      "screenshotPlaceholder": "Screenshot folgt: Vertragsunterschrift"
+    }
+  },
+  "addOnPages": {
+    "addOnTag": "Add-on",
+    "heroCta": "Preise ansehen",
+    "heroSecondary": "Was enthalten ist",
+    "heroTrust": "In der {days}-tägigen kostenlosen Testphase enthalten. Funktioniert mit jedem Plan.",
+    "screenshotsBadge": "In der Praxis",
+    "priceBadge": "Preis",
+    "priceBody": "Der Add-on-Preis richtet sich nach Ihrer Plangröße und kommt zum Planpreis hinzu.",
+    "planUpTo": "bis zu {vehicles} Fahrzeuge",
+    "completeHint": "Beide Add-ons gewünscht? Mit Komplett sparen Sie {percent} %.",
+    "seeAllPrices": "Alle Preise ansehen",
+    "faqBadge": "FAQ",
+    "ctaBadge": "Kostenlos testen",
+    "ctaBody": "Jedes neue Unternehmen bekommt {days} Tage alles — Ihren Plan plus beide Add-ons.",
+    "ctaPrimary": "Preise ansehen",
+    "ctaSecondary": "Demo buchen"
+  },
+  "onlineBookingPage": {
+    "heroBadge": "Online-Buchung",
+    "heroHeadline": "Buchungsanfragen auf Ihrer eigenen Website.",
+    "heroSubheadline": "Ein Buchungsanfrage-Widget mit Ihren eigenen Preisregeln. Gäste wählen Termine und Extras und sehen den Preis; Sie bestätigen oder lehnen ab. Und Sie sehen, welche Anzeigen und Kampagnen die Buchungen bringen.",
+    "groups": [
+      {
+        "badge": "Das Widget",
+        "headline": "Gäste sehen den Preis. Sie entscheiden.",
+        "items": [
+          {
+            "title": "Buchungsanfrage",
+            "desc": "Gäste wählen Termine und Extras und sehen sofort den Preis. Gebucht ist erst, wenn Sie bestätigen.",
+            "icon": "widget"
+          },
+          {
+            "title": "Anfragen-Postfach",
+            "desc": "Jede Anfrage in einem Postfach bestätigen oder ablehnen, mit Push-Benachrichtigung, wenn eine neue eingeht.",
+            "icon": "mail"
+          },
+          {
+            "title": "Akzeptanz der Bedingungen",
+            "desc": "Gäste akzeptieren Ihre Bedingungen im Widget, bevor sie die Anfrage senden.",
+            "icon": "doc"
+          }
+        ]
+      },
+      {
+        "badge": "Preis-Engine",
+        "headline": "Ihre Preise, Ihre Regeln.",
+        "items": [
+          {
+            "title": "Pro Nacht oder pro Tag",
+            "desc": "Wählen Sie, wie Sie abrechnen, mit Mindestnächten.",
+            "icon": "tag"
+          },
+          {
+            "title": "Saisons",
+            "desc": "Saisonpreise in einem Saisonkalender festlegen.",
+            "icon": "calendar"
+          },
+          {
+            "title": "Extras und Pakete",
+            "desc": "Extras und Pakete mit Bestand und Regeln.",
+            "icon": "layers"
+          },
+          {
+            "title": "Stammgast-Rabatte",
+            "desc": "Belohnen Sie Gäste, die wiederkommen.",
+            "icon": "repeat"
+          },
+          {
+            "title": "Vollzahlung oder Anzahlung",
+            "desc": "Verlangen Sie den vollen Betrag oder eine Anzahlung.",
+            "icon": "euro"
+          },
+          {
+            "title": "E-Mail-Angebote",
+            "desc": "Angebote per E-Mail an frühere Gäste senden.",
+            "icon": "mail"
+          }
+        ]
+      },
+      {
+        "badge": "Auf Ihrer Website",
+        "headline": "Passt zu der Website, die Sie schon haben.",
+        "items": [
+          {
+            "title": "Vier Einbettungsarten",
+            "desc": "Eingebettet, Popup-Button, Seitenlasche oder schwebender Button.",
+            "icon": "code"
+          },
+          {
+            "title": "Ihre Fahrzeuge, Farbe und Sprache",
+            "desc": "Wählen Sie, welche Fahrzeuge angezeigt werden, Ihre Farbe und die Sprache des Widgets.",
+            "icon": "van"
+          },
+          {
+            "title": "Jede Website",
+            "desc": "Funktioniert auf WordPress, Wix, Squarespace oder reinem HTML.",
+            "icon": "globe"
+          },
+          {
+            "title": "An meinen Webmaster senden",
+            "desc": "Ein sicherer 14-Tage-Link, der Ihrem Web- oder Anzeigenbetreuer nur die Website-Einrichtung gibt — ohne Login.",
+            "icon": "link"
+          }
+        ]
+      },
+      {
+        "badge": "Anzeigen und Analyse",
+        "headline": "Sehen, welche Anzeigen Buchungen bringen.",
+        "items": [
+          {
+            "title": "Google-Werkzeuge ohne Code",
+            "desc": "Widget-Ereignisse gehen an Google Tag Manager, Google Analytics und Google-Ads-Conversions, inklusive Buchungswert.",
+            "icon": "target"
+          },
+          {
+            "title": "Woher Anfragen kommen",
+            "desc": "Erfasst die Quelle jeder Anfrage — Google Ads, Meta, Kampagnen — erst nach Cookie-Zustimmung.",
+            "icon": "compass"
+          },
+          {
+            "title": "Buchungen zurück an Google Ads",
+            "desc": "Bestätigte Buchungen zurück an Google Ads exportieren.",
+            "icon": "import"
+          },
+          {
+            "title": "Bericht „Anfragen & Quellen“",
+            "desc": "Welche Anzeigen und Kampagnen Anfragen und Buchungen bringen und was diese Buchungen wert sind.",
+            "icon": "chart"
+          }
+        ]
+      }
+    ],
+    "screenshotsHeadline": "So sieht Online-Buchung aus.",
+    "screenshots": [
+      {
+        "label": "Buchungswidget",
+        "desc": "Termine und Extras gewählt, Preis angezeigt — auf einer Beispiel-Website.",
+        "placeholder": "Screenshot folgt: Buchungswidget"
+      },
+      {
+        "label": "Anfragen-Postfach",
+        "desc": "Eingehende Anfragen bestätigen oder ablehnen.",
+        "placeholder": "Screenshot folgt: Anfragen-Postfach"
+      },
+      {
+        "label": "Saisonkalender",
+        "desc": "Saisonpreise und Mindestnächte.",
+        "placeholder": "Screenshot folgt: Saisonkalender"
+      },
+      {
+        "label": "Einbettungs-Einstellungen",
+        "desc": "Eingebettet, Popup, Seitenlasche oder schwebender Button.",
+        "placeholder": "Screenshot folgt: Einbettungs-Einstellungen"
+      },
+      {
+        "label": "Anfragen & Quellen",
+        "desc": "Welche Kampagnen Anfragen und Buchungen bringen.",
+        "placeholder": "Screenshot folgt: Bericht Anfragen & Quellen"
+      }
+    ],
+    "priceHeadline": "Online-Buchung, nach Plangröße bepreist.",
+    "faq": [
+      {
+        "q": "Buchen Gäste sofort?",
+        "a": "Nein. Gäste senden eine Buchungsanfrage mit Terminen, Extras und Preis. Sie bestätigen oder lehnen sie im Anfragen-Postfach ab."
+      },
+      {
+        "q": "Brauche ich einen Entwickler, um das Widget einzubinden?",
+        "a": "Nein. Sie kopieren den Einbettungscode in Ihre Website. Wenn sich jemand anderes um Ihre Website kümmert, senden Sie ihm einen sicheren 14-Tage-Link mit nur der Website-Einrichtung — ohne Login."
+      },
+      {
+        "q": "Werden Besucher vor ihrer Zustimmung erfasst?",
+        "a": "Nein. Woher Anfragen kommen, wird erst nach Cookie-Zustimmung erfasst."
+      },
+      {
+        "q": "Kann ich es neben meinem aktuellen Buchungssystem nutzen?",
+        "a": "Ja. Buchungen aus dem Widget stehen auf derselben Zeitleiste wie importierte und manuelle Buchungen."
+      }
+    ],
+    "ctaHeadline": "Bringen Sie ein Buchungswidget auf Ihre Website."
+  },
+  "contractsPage": {
+    "heroBadge": "Digitale Verträge",
+    "heroHeadline": "Verträge ohne Papier unterschrieben — und Nachweise, wenn Sie sie brauchen.",
+    "heroSubheadline": "CamperFlow füllt Ihren eigenen Vertrag aus der Buchung aus. Der Gast unterschreibt bei der Übergabe auf einem Tablet oder aus der Ferne. Kommt es zum Streit, ist alles in einem Download. Den Vertragstext liefern Sie; CamperFlow stellt die Werkzeuge für Unterschrift und Nachweise bereit.",
+    "groups": [
+      {
+        "badge": "Verträge",
+        "headline": "Ihr Vertrag, aus der Buchung ausgefüllt.",
+        "items": [
+          {
+            "title": "Ihre eigenen Vorlagen",
+            "desc": "Vertrags- und AGB-Text liefern Sie. CamperFlow füllt die Buchungsdaten ein.",
+            "icon": "doc"
+          },
+          {
+            "title": "Unterschrift auf dem Tablet oder aus der Ferne",
+            "desc": "Bei der Übergabe auf einem Tablet oder per Link vor der Abholung.",
+            "icon": "pen"
+          },
+          {
+            "title": "Papier geht weiterhin",
+            "desc": "Für manche Gäste lieber Papier? Die Papier-Option bleibt.",
+            "icon": "checklist"
+          }
+        ]
+      },
+      {
+        "badge": "Nachweise",
+        "headline": "Alles für einen Streitfall in einem Download.",
+        "items": [
+          {
+            "title": "Beweispaket",
+            "desc": "Unterschriebener Vertrag, Checklisten, Fotos und Gästemeldungen in einer ZIP-Datei.",
+            "icon": "archive"
+          },
+          {
+            "title": "Paket für die Anwaltsprüfung",
+            "desc": "Senden Sie Vertrag und AGB in einem Schritt an Ihren eigenen Anwalt.",
+            "icon": "scale"
+          },
+          {
+            "title": "Gesperrte Checklisten",
+            "desc": "Abgeschlossene Checklisten lassen sich nicht ändern — die Nachweise halten.",
+            "icon": "lock"
+          }
+        ]
+      },
+      {
+        "badge": "Fahrer",
+        "headline": "Den Fahrer prüfen, bevor die Schlüssel übergeben werden.",
+        "items": [
+          {
+            "title": "Fahrerregeln",
+            "desc": "Mindestalter und Führerscheinjahre, mit Freigabe durch den Manager.",
+            "icon": "user"
+          },
+          {
+            "title": "Dokumentenprüfung",
+            "desc": "Die Dokumente des Fahrers als Teil der Übergabe prüfen.",
+            "icon": "id"
+          },
+          {
+            "title": "Ausweisfotos automatisch gelöscht",
+            "desc": "Ausweisfotos werden nach einer festgelegten Zeit automatisch gelöscht.",
+            "icon": "shield"
+          }
+        ]
+      }
+    ],
+    "screenshotsHeadline": "So sehen Digitale Verträge aus.",
+    "screenshots": [
+      {
+        "label": "Unterschrift auf dem Tablet",
+        "desc": "Der Gast unterschreibt bei der Übergabe.",
+        "placeholder": "Screenshot folgt: Vertragsunterschrift"
+      },
+      {
+        "label": "Beweispaket",
+        "desc": "Vertrag, Checklisten, Fotos und Meldungen in einer ZIP-Datei.",
+        "placeholder": "Screenshot folgt: Beweispaket"
+      },
+      {
+        "label": "Fahrerregeln",
+        "desc": "Alter, Führerscheinjahre und Dokumentenprüfung.",
+        "placeholder": "Screenshot folgt: Fahrerregeln"
+      }
+    ],
+    "priceHeadline": "Digitale Verträge, nach Plangröße bepreist.",
+    "faq": [
+      {
+        "q": "Stellen Sie den Vertrag bereit?",
+        "a": "Nein. Vertrags- und AGB-Text liefern Sie selbst. CamperFlow füllt ihn aus der Buchung aus und stellt die Werkzeuge für Unterschrift und Nachweise bereit. Wir stellen keine Rechtsdokumente bereit und leisten keine Rechtsberatung."
+      },
+      {
+        "q": "Kann mein Anwalt ihn prüfen?",
+        "a": "Ja. Das Paket für die Anwaltsprüfung sendet Vertrag und AGB in einem Schritt an Ihren Anwalt."
+      },
+      {
+        "q": "Können Gäste weiterhin auf Papier unterschreiben?",
+        "a": "Ja. Die Papier-Option ist weiterhin verfügbar."
+      },
+      {
+        "q": "Wie lange werden Ausweisfotos aufbewahrt?",
+        "a": "Ausweisfotos aus der Dokumentenprüfung werden nach einer festgelegten Zeit automatisch gelöscht."
+      }
+    ],
+    "ctaHeadline": "Arbeiten Sie bei der nächsten Übergabe papierlos."
   }
 }

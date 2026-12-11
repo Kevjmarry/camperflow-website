@@ -2,6 +2,8 @@ import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import ProblemSection from '@/components/ProblemSection';
+import OutcomesSection from '@/components/OutcomesSection';
+import AddOnMomentSection from '@/components/AddOnMomentSection';
 import OperationsMomentSection from '@/components/OperationsMomentSection';
 import ChecklistMomentSection from '@/components/ChecklistMomentSection';
 import GuestExperienceMomentSection from '@/components/GuestExperienceMomentSection';
@@ -27,22 +29,33 @@ export default function LocalePage() {
         {/* ── 1. Hero ────────────────────────────────────────────────── */}
         <HeroSection />
 
-        {/* ── 2. Problem ─────────────────────────────────────────────── */}
+        {/* ── 2. Three outcomes ──────────────────────────────────────── */}
+        <OutcomesSection />
+
+        {/* ── 3. Problem ─────────────────────────────────────────────── */}
         <ProblemSection />
 
-        {/* ── 3. Founder credibility ─────────────────────────────────── */}
+        {/* ── 4. Founder credibility ─────────────────────────────────── */}
         <FounderSection />
 
-        {/* ── 4. Operations Moment ───────────────────────────────────── */}
+        {/* ── 5. Operations Moment ───────────────────────────────────── */}
         <OperationsMomentSection />
 
-        {/* ── 5. Checklist Moment ────────────────────────────────────── */}
+        {/* ── 6. Checklist Moment ────────────────────────────────────── */}
         <ChecklistMomentSection />
 
-        {/* ── 6. Guest Experience Moment ─────────────────────────────── */}
+        {/* ── 7. Guest Experience Moment ─────────────────────────────── */}
         <GuestExperienceMomentSection />
 
-        {/* ── 7. Final CTA ───────────────────────────────────────────── */}
+        {/* ── 8. Add-on: Online booking ──────────────────────────────── */}
+        {/* TODO(screenshot): booking widget on a sample website — pass src/width/height when ready */}
+        <AddOnMomentSection which="booking" href="/online-booking" url="online-booking" />
+
+        {/* ── 9. Add-on: Digital contracts ───────────────────────────── */}
+        {/* TODO(screenshot): contract signing on a tablet — pass src/width/height when ready */}
+        <AddOnMomentSection which="contracts" href="/contracts" url="contracts" reverse />
+
+        {/* ── 10. Final CTA ──────────────────────────────────────────── */}
         <FinalCtaSection />
 
       </main>
