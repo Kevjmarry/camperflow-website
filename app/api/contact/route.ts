@@ -24,7 +24,7 @@ export async function POST(req: NextRequest) {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          from: 'CamperFlow <onboarding@resend.dev>',
+          from: process.env.CONTACT_FROM_EMAIL || 'CamperFlow <onboarding@resend.dev>',
           to: ['info@camperflow.io'],
           subject: `Demo request from ${body.name}`,
           text,

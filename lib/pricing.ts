@@ -1,5 +1,5 @@
 // Single source of truth for marketing-site prices (launch prices, EUR, excl. VAT, monthly).
-// Change prices here only. Stripe price IDs live separately in app/api/checkout/route.ts.
+// Change prices here only.
 
 export type PlanKey = 'starter' | 'core' | 'growth' | 'pro';
 export type AddOnKey = 'booking' | 'contracts';

@@ -1,7 +1,7 @@
 'use client';
 
 import {useState} from 'react';
-import CheckoutButton from '@/components/CheckoutButton';
+import TrialButton from '@/components/TrialButton';
 import {
   PLANS,
   CURRENCY_SYMBOL,
@@ -19,7 +19,8 @@ export type AddOnPricingLabels = {
   perMonth: string;
   vehiclesIncluded: string;
   staffIncluded: string;
-  getStarted: string;
+  startTrial: string;
+  trialNote: string;
   plans: Record<PlanKey, {name: string; desc: string}>;
   standardIncluded: string[];
   addOnIncluded: {booking: string; contracts: string};
@@ -200,11 +201,15 @@ export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
                 )}
               </ul>
 
-              <CheckoutButton plan={plan.key} dark={dark} label={labels.getStarted} />
+              <TrialButton plan={plan.key} dark={dark} label={labels.startTrial} />
             </div>
           );
         })}
       </div>
+
+      <p className="mt-5 text-[13px] text-center" style={{color: 'var(--on-light-muted)'}}>
+        {labels.trialNote}
+      </p>
 
       {/* Add-on table */}
       <div data-reveal="" className="mt-14">
