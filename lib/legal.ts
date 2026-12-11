@@ -4,10 +4,14 @@
 
 import {fillPricingTokens} from '@/lib/pricing';
 
+// From the Slovak Commercial Register (orsr.sk) and EU VIES, checked 2026-12-11.
+// The sentences around them (legal.address, legal.registration) are translated in messages/*.json.
 export const LEGAL_DETAILS = {
-  company: '[TODO: legal company name]',
-  address: '[TODO: registered address]',
-  registration: '[TODO: company registration number, and VAT ID if any]',
+  company: 'Epic Travel s. r. o.',
+  street: 'Sokolská 62/15, 020 61 Lednické Rovne',
+  ico: '47 173 564',
+  vatId: 'SK2023781617',
+  fileNo: '28265/R',
   email: 'info@camperflow.io',
   updated: '[TODO: date these pages take effect]',
 };
@@ -17,18 +21,17 @@ export const LEGAL_TODOS: Record<string, string> = {
   dpa: 'Data processing agreement: describe or link the DPA customers get for the guest and driver data CamperFlow processes for them.',
   liability: 'Limitation of liability: wording from your lawyer.',
   deletion: "What happens to a company's data after it cancels or its account is closed: how long it is kept, and whether it can be exported first.",
-  law: 'Governing law and courts, for example the country where your company is registered.',
+  law: 'Governing law and courts. Likely Slovak law and Slovak courts, as Epic Travel s. r. o. is registered in Slovakia: confirm with your lawyer.',
   transfers: 'International transfers: which region Supabase stores data in, and the safeguards used for providers outside the EU/EEA.',
   retention: 'Retention periods: contact form emails, account data after cancellation, invoices (legal minimum).',
-  authority: 'Name the data protection authority for the country where your company is registered.',
 };
 
 export type LegalSection = {h: string; p?: string[]; items?: string[]; after?: string[]};
 
-/** Fills {company}, {address}, {registration}, {email}, {updated}, {days} and {graceDays}. */
-export function fillLegal(text: string): string {
+/** Fills {key} tokens from vars, then {days} and {graceDays}. */
+export function fillLegal(text: string, vars: Record<string, string>): string {
   let out = fillPricingTokens(text);
-  for (const [key, value] of Object.entries(LEGAL_DETAILS)) out = out.replaceAll(`{${key}}`, value);
+  for (const [key, value] of Object.entries(vars)) out = out.replaceAll(`{${key}}`, value);
   return out;
 }
 

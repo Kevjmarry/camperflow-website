@@ -1685,6 +1685,8 @@
   "legal": {
     "badge": "Legal",
     "updated": "Last updated: {updated}",
+    "address": "{street}, Slovakia",
+    "registration": "Company ID (IČO) {ico}, VAT ID {vatId}, registered in the Commercial Register of the District Court Trenčín, section Sro, file no. {fileNo}",
     "terms": {
       "title": "Terms of Service",
       "intro": "These terms apply when a business signs up for and uses CamperFlow. Please read them together with our Privacy Policy.",
@@ -1853,7 +1855,7 @@
           "p": [
             "You can ask us for access to your personal data, and to correct, delete or export it. You can also object to some uses or ask us to restrict them. Write to {email}.",
             "You also have the right to complain to a data protection authority.",
-            "{todo:authority}"
+            "Our supervisory authority is the Office for Personal Data Protection of the Slovak Republic (Úrad na ochranu osobných údajov Slovenskej republiky), Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. You can also complain to the authority in the EU country where you live or work."
           ]
         },
         {

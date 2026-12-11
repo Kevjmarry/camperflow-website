@@ -1685,6 +1685,8 @@
   "legal": {
     "badge": "Právne informácie",
     "updated": "Posledná aktualizácia: {updated}",
+    "address": "{street}, Slovensko",
+    "registration": "IČO {ico}, IČ DPH {vatId}, zapísaná v Obchodnom registri Okresného súdu Trenčín, oddiel Sro, vložka č. {fileNo}",
     "terms": {
       "title": "Podmienky používania",
       "intro": "Tieto podmienky platia, keď sa firma zaregistruje do CamperFlow a používa ho. Prečítajte si ich spolu s našimi Zásadami ochrany osobných údajov.",
@@ -1853,7 +1855,7 @@
           "p": [
             "Môžete nás požiadať o prístup k svojim osobným údajom, ich opravu, vymazanie alebo prenos. Môžete tiež namietať proti niektorým spôsobom spracúvania alebo požiadať o ich obmedzenie. Napíšte na {email}.",
             "Máte tiež právo podať sťažnosť dozornému orgánu pre ochranu osobných údajov.",
-            "{todo:authority}"
+            "Naším dozorným orgánom je Úrad na ochranu osobných údajov Slovenskej republiky, Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. Sťažnosť môžete podať aj orgánu v krajine EÚ, kde žijete alebo pracujete."
           ]
         },
         {

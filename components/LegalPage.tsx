@@ -1,9 +1,9 @@
 import {getTranslations} from 'next-intl/server';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import {fillLegal, legalTodo, type LegalSection} from '@/lib/legal';
+import {LEGAL_DETAILS, fillLegal, legalTodo, type LegalSection} from '@/lib/legal';
 
-function Paragraph({text}: {text: string}) {
+function Paragraph({text, vars}: {text: string; vars: Record<string, string>}) {
   const todo = legalTodo(text);
   if (todo) {
     // TODO(legal): shown on the page until the detail in lib/legal.ts is filled in.
@@ -18,7 +18,7 @@ function Paragraph({text}: {text: string}) {
   }
   return (
     <p className="text-[16px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
-      {fillLegal(text)}
+      {fillLegal(text, vars)}
     </p>
   );
 }
@@ -27,6 +27,9 @@ export default async function LegalPage({page}: {page: 'terms' | 'privacy'}) {
   const t = await getTranslations(`legal.${page}`);
   const tLegal = await getTranslations('legal');
   const sections = t.raw('sections') as LegalSection[];
+  const vars: Record<string, string> = {...LEGAL_DETAILS};
+  vars.address = fillLegal(tLegal.raw('address') as string, vars);
+  vars.registration = fillLegal(tLegal.raw('registration') as string, vars);
 
   return (
     <div style={{background: 'var(--surface-light)'}}>
@@ -52,10 +55,10 @@ export default async function LegalPage({page}: {page: 'terms' | 'privacy'}) {
               {t('title')}
             </h1>
             <p className="text-[18px] leading-relaxed mb-3" style={{color: 'var(--on-light-secondary)'}}>
-              {fillLegal(t.raw('intro') as string)}
+              {fillLegal(t.raw('intro') as string, vars)}
             </p>
             <p className="text-[13px]" style={{color: 'var(--on-light-muted)'}}>
-              {fillLegal(tLegal.raw('updated') as string)}
+              {fillLegal(tLegal.raw('updated') as string, vars)}
             </p>
           </div>
         </section>
@@ -69,13 +72,13 @@ export default async function LegalPage({page}: {page: 'terms' | 'privacy'}) {
                     {i + 1}. {s.h}
                   </h2>
                   <div className="space-y-3">
-                    {s.p?.map((text, j) => <Paragraph key={`p${j}`} text={text} />)}
+                    {s.p?.map((text, j) => <Paragraph key={`p${j}`} text={text} vars={vars} />)}
                     {s.items && (
                       <ul className="list-disc pl-5 space-y-2 text-[16px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
-                        {s.items.map((text, j) => <li key={j}>{fillLegal(text)}</li>)}
+                        {s.items.map((text, j) => <li key={j}>{fillLegal(text, vars)}</li>)}
                       </ul>
                     )}
-                    {s.after?.map((text, j) => <Paragraph key={`a${j}`} text={text} />)}
+                    {s.after?.map((text, j) => <Paragraph key={`a${j}`} text={text} vars={vars} />)}
                   </div>
                 </li>
               ))}

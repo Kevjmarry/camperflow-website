@@ -1685,6 +1685,8 @@
   "legal": {
     "badge": "Informacje prawne",
     "updated": "Ostatnia aktualizacja: {updated}",
+    "address": "{street}, Słowacja",
+    "registration": "IČO (numer identyfikacyjny) {ico}, NIP UE {vatId}, wpisana do rejestru handlowego Sądu Rejonowego w Trenczynie, sekcja Sro, wpis nr {fileNo}",
     "terms": {
       "title": "Regulamin",
       "intro": "Ten regulamin obowiązuje, gdy firma zakłada konto w CamperFlow i z niego korzysta. Przeczytaj go razem z naszą Polityką prywatności.",
@@ -1853,7 +1855,7 @@
           "p": [
             "Możesz poprosić nas o dostęp do swoich danych osobowych, ich sprostowanie, usunięcie lub przeniesienie. Możesz też sprzeciwić się niektórym sposobom przetwarzania lub zażądać ich ograniczenia. Napisz na {email}.",
             "Masz też prawo złożyć skargę do organu ochrony danych osobowych.",
-            "{todo:authority}"
+            "Naszym organem nadzorczym jest Urząd Ochrony Danych Osobowych Republiki Słowackiej (Úrad na ochranu osobných údajov Slovenskej republiky), Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. Skargę możesz też złożyć do organu w kraju UE, w którym mieszkasz lub pracujesz."
           ]
         },
         {

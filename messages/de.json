@@ -1693,6 +1693,8 @@
   "legal": {
     "badge": "Rechtliches",
     "updated": "Stand: {updated}",
+    "address": "{street}, Slowakei",
+    "registration": "IČO {ico}, USt-IdNr. {vatId}, eingetragen im Handelsregister des Bezirksgerichts Trenčín, Abteilung Sro, Einlage Nr. {fileNo}",
     "terms": {
       "title": "Nutzungsbedingungen",
       "intro": "Diese Bedingungen gelten, wenn sich ein Unternehmen für CamperFlow registriert und es nutzt. Bitte lesen Sie sie zusammen mit unserer Datenschutzerklärung.",
@@ -1861,7 +1863,7 @@
           "p": [
             "Sie können Auskunft über Ihre personenbezogenen Daten verlangen sowie deren Berichtigung, Löschung oder Herausgabe. Sie können außerdem bestimmten Verarbeitungen widersprechen oder deren Einschränkung verlangen. Schreiben Sie an {email}.",
             "Sie haben zudem das Recht, sich bei einer Datenschutzbehörde zu beschweren.",
-            "{todo:authority}"
+            "Unsere Aufsichtsbehörde ist das Amt für den Schutz personenbezogener Daten der Slowakischen Republik (Úrad na ochranu osobných údajov Slovenskej republiky), Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. Sie können sich auch bei der Behörde in dem EU-Land beschweren, in dem Sie leben oder arbeiten."
           ]
         },
         {
