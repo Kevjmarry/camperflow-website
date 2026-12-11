@@ -637,7 +637,8 @@
     "vehiclesIncluded": "Fahrzeuge enthalten",
     "staffIncluded": "Mitarbeiter enthalten",
     "bookDemo": "Demo buchen",
-    "getStarted": "Jetzt starten",
+    "startTrial": "{days} Tage kostenlos testen",
+    "trialNote": "Keine Karte nötig. Wählen Sie Ihren Plan in der App, bevor die Testphase endet.",
     "extraVehicle": "pro Zusatzfahrzeug",
     "extraStaff": "pro zusätzlichem Mitarbeiter",
     "maxExtraNote": "Max. +{n} Zusatzfahrzeuge in diesem Plan",
@@ -712,7 +713,7 @@
     "tableCompleteTotal": "{total} gesamt",
     "tableSave": "{percent} % sparen",
     "trialBadge": "{days} Tage kostenlos",
-    "trialBody": "Neue Unternehmen testen {days} Tage lang alles kostenlos — Ihren Plan plus beide Add-ons. Nach der Testphase behalten Sie Ihren Plan; die Add-ons werden ausgeschaltet, wenn Sie sie nicht wählen.",
+    "trialBody": "Neue Unternehmen testen {days} Tage lang alles kostenlos — Ihren Plan plus beide Add-ons, ohne Karte. Wählen Sie Ihren Plan und die gewünschten Add-ons vor Ende der Testphase in der App. Auch wenn Sie früher wählen, erfolgt die erste Abbuchung erst an dem Tag, an dem die Testphase endet.",
     "standardFeatures": [
       {
         "title": "Operations-Board",
@@ -809,11 +810,11 @@
       },
       {
         "q": "Wie funktioniert die kostenlose Testphase?",
-        "a": "Neue Unternehmen testen {days} Tage lang alles kostenlos: Ihren Plan plus beide Add-ons. So können Sie Ihre Flotte einrichten und echte Buchungen abwickeln, bevor Sie sich entscheiden."
+        "a": "Neue Unternehmen testen {days} Tage lang alles kostenlos: Ihren Plan plus beide Add-ons, ohne Karte. So können Sie Ihre Flotte einrichten und echte Buchungen abwickeln, bevor Sie sich entscheiden. Wählen Sie Ihren Plan in der App, sobald Sie bereit sind — die erste Abbuchung erfolgt an dem Tag, an dem die Testphase endet."
       },
       {
         "q": "Was passiert nach der Testphase?",
-        "a": "Sie behalten Ihren Plan. Die Add-ons werden ausgeschaltet, wenn Sie sie nicht wählen, und Sie können jedes davon — oder Komplett — jederzeit später hinzufügen."
+        "a": "Wählen Sie vorher Ihren Plan und die gewünschten Add-ons in der App — die App erinnert Sie eine Woche und einen Tag vorher daran. Add-ons, die Sie nicht wählen, werden ausgeschaltet; Sie können sie jederzeit später hinzufügen. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin alles und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
       },
       {
         "q": "Was passiert, wenn meine Flotte wächst?",
@@ -855,11 +856,11 @@
           },
           {
             "q": "Wie funktioniert die kostenlose Testphase?",
-            "a": "Neue Unternehmen testen {days} Tage lang alles kostenlos: Ihren Plan plus beide Add-ons."
+            "a": "Neue Unternehmen testen {days} Tage lang alles kostenlos: Ihren Plan plus beide Add-ons, ohne Karte. Ihren Plan wählen Sie vor Ende der Testphase in der App."
           },
           {
             "q": "Was passiert nach der Testphase?",
-            "a": "Sie behalten Ihren Plan. Die Add-ons werden ausgeschaltet, wenn Sie sie nicht wählen, und Sie können sie jederzeit später hinzufügen."
+            "a": "Wählen Sie vorher Ihren Plan und die gewünschten Add-ons in der App — die App erinnert Sie eine Woche und einen Tag vorher daran. Add-ons, die Sie nicht wählen, werden ausgeschaltet; Sie können sie jederzeit später hinzufügen. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin alles und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
           },
           {
             "q": "Was passiert, wenn ich mein Fahrzeuglimit erreiche?",

@@ -39,7 +39,8 @@ export default async function PricingPage() {
     perMonth: t('perMonth'),
     vehiclesIncluded: t('vehiclesIncluded'),
     staffIncluded: t('staffIncluded'),
-    getStarted: t('getStarted'),
+    startTrial: t('startTrial', {days: TRIAL_DAYS}),
+    trialNote: t('trialNote'),
     plans: {
       starter: {name: t('starterName'), desc: t('starterDesc')},
       core:    {name: t('coreName'),    desc: t('coreDesc')},
