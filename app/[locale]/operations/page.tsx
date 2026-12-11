@@ -5,6 +5,12 @@ import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
+import {pageMetadata} from '@/lib/metadata';
+import CapabilityGroups, {type CapabilityGroup} from '@/components/CapabilityGroups';
+
+export function generateMetadata({params}: {params: Promise<{locale: string}>}) {
+  return pageMetadata(params, 'operations');
+}
 import ScreenshotFrame from '@/components/ScreenshotFrame';
 
 export default async function OperationsPage() {
@@ -588,6 +594,9 @@ export default async function OperationsPage() {
 
           </div>
         </section>
+
+        {/* ── More capabilities ─────────────────────────────────────── */}
+        <CapabilityGroups groups={t.raw('moreGroups') as CapabilityGroup[]} />
 
         {/* ── 7. Final CTA ─────────────────────────────────────────── */}
         <section className="py-14 lg:py-20">

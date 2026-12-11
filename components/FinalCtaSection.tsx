@@ -1,4 +1,6 @@
 import { useTranslations } from 'next-intl';
+import { Link } from '@/navigation';
+import { TRIAL_DAYS } from '@/lib/pricing';
 
 export default function FinalCtaSection() {
   const t = useTranslations('cta');
@@ -38,7 +40,7 @@ export default function FinalCtaSection() {
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 mb-6">
-            <a
+            <Link
               href="/contact"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
@@ -46,18 +48,18 @@ export default function FinalCtaSection() {
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                 <path d="M3 8h10M8 3l5 5-5 5" />
               </svg>
-            </a>
-            <a
+            </Link>
+            <Link
               href="/pricing"
               className="inline-flex items-center px-8 py-4 rounded-xl text-[15px] font-semibold border transition-colors"
               style={{ borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)' }}
             >
               {t('viewPricing')}
-            </a>
+            </Link>
           </div>
 
           <p className="text-[13px]" style={{ color: 'var(--on-light-muted)' }}>
-            {t('homeNote')}
+            {t('homeNote', { days: TRIAL_DAYS })}
           </p>
         </div>
       </div>

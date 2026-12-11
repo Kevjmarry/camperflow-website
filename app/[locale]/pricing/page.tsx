@@ -6,38 +6,13 @@ import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
 import PricingFAQAccordion from '@/components/PricingFAQAccordion';
-import CheckoutButton from '@/components/CheckoutButton';
+import AddOnPricing, {type AddOnPricingLabels} from '@/components/AddOnPricing';
+import CapIcon from '@/components/CapIcon';
+import {TRIAL_DAYS, COMPLETE_SAVING_PERCENT, fillFaq} from '@/lib/pricing';
+import {pageMetadata} from '@/lib/metadata';
 
-type Plan = {
-  key: 'starter' | 'core' | 'growth' | 'pro';
-  price: number;
-  vehicles: number;
-  staff: number;
-  popular: boolean;
-};
-
-const PLANS: Plan[] = [
-  {key: 'starter', price: 29,  vehicles: 3,  staff: 3,  popular: false},
-  {key: 'core',    price: 49,  vehicles: 5,  staff: 5,  popular: true},
-  {key: 'growth',  price: 79,  vehicles: 15, staff: 15, popular: false},
-  {key: 'pro',     price: 119, vehicles: 30, staff: 30, popular: false},
-];
-
-function CheckIcon({bright}: {bright: boolean}) {
-  return (
-    <svg
-      viewBox="0 0 16 16"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="w-3.5 h-3.5 shrink-0"
-      style={{color: bright ? 'var(--blue-light)' : 'var(--blue-brand)'}}
-    >
-      <path d="M3 8l3.5 3.5L13 4" />
-    </svg>
-  );
+export function generateMetadata({params}: {params: Promise<{locale: string}>}) {
+  return pageMetadata(params, 'pricing');
 }
 
 function TickIcon() {
@@ -51,14 +26,42 @@ function TickIcon() {
 export default async function PricingPage() {
   const t = await getTranslations('pricingPage');
 
-  const planMeta = {
-    starter: {name: t('starterName'), desc: t('starterDesc')},
-    core:    {name: t('coreName'),    desc: t('coreDesc')},
-    growth:  {name: t('growthName'), desc: t('growthDesc')},
-    pro:     {name: t('proName'),     desc: t('proDesc')},
+  const labels: AddOnPricingLabels = {
+    toggleLabel: t('toggleLabel'),
+    packages: {
+      standard: t('pkgStandard'),
+      booking: t('pkgBooking'),
+      contracts: t('pkgContracts'),
+      complete: t('pkgComplete'),
+    },
+    bestValue: t('bestValue'),
+    mostPopular: t('mostPopular'),
+    perMonth: t('perMonth'),
+    vehiclesIncluded: t('vehiclesIncluded'),
+    staffIncluded: t('staffIncluded'),
+    getStarted: t('getStarted'),
+    plans: {
+      starter: {name: t('starterName'), desc: t('starterDesc')},
+      core:    {name: t('coreName'),    desc: t('coreDesc')},
+      growth:  {name: t('growthName'),  desc: t('growthDesc')},
+      pro:     {name: t('proName'),     desc: t('proDesc')},
+    },
+    standardIncluded: t.raw('cardIncluded') as string[],
+    addOnIncluded: {booking: t('cardAddOnBooking'), contracts: t('cardAddOnContracts')},
+    planPriceNote: t.raw('planPriceNote') as string,
+    addOnNote: t('addOnNote'),
+    table: {
+      badge: t('tableBadge'),
+      headline: t('tableHeadline'),
+      body: t('tableBody', {percent: COMPLETE_SAVING_PERCENT}),
+      plan: t('tablePlan'),
+      booking: t('tableBooking'),
+      contracts: t('tableContracts'),
+      complete: t('tableComplete'),
+      completeTotal: t.raw('tableCompleteTotal') as string,
+      save: t.raw('tableSave') as string,
+    },
   };
-
-  const included = [t('included0'), t('included1'), t('included2'), t('included3')];
 
   const setupItems = [
     {
@@ -106,124 +109,9 @@ export default async function PricingPage() {
     },
   ];
 
-  const faqItems = [
-    {q: t('faq0Q'), a: t('faq0A')},
-    {q: t('faq2Q'), a: t('faq2A')},
-    {q: t('faq3Q'), a: t('faq3A')},
-    {q: t('faq4Q'), a: t('faq4A')},
-    {q: t('faq5Q'), a: t('faq5A')},
-  ];
+  const faqItems = fillFaq(t.raw('faq') as {q: string; a: string}[]);
 
-  const fullFeatures = [
-    {
-      title: t('feat0Title'),
-      desc: t('feat0Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <rect x="2" y="3" width="14" height="11" rx="2" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M5 8h8M5 11h5" stroke="#2563eb" strokeWidth="1.3" strokeLinecap="round" />
-          <path d="M5 6V4.5M13 6V4.5" stroke="#2563eb" strokeWidth="1.3" strokeLinecap="round" opacity=".5" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat1Title'),
-      desc: t('feat1Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <rect x="3" y="2" width="12" height="14" rx="2" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M6 7l1.5 1.5L10.5 6M6 11l1.5 1.5L10.5 10" stroke="#2563eb" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat2Title'),
-      desc: t('feat2Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <circle cx="9" cy="9" r="6" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M9 5v4l2.5 2.5" stroke="#2563eb" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat3Title'),
-      desc: t('feat3Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <rect x="2" y="3.5" width="10" height="12" rx="1.5" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M4.5 7h5M4.5 9.5h3.5M4.5 12h4" stroke="#2563eb" strokeWidth="1.2" strokeLinecap="round" opacity=".6" />
-          <rect x="9" y="1.5" width="7" height="9" rx="1.5" stroke="#2563eb" strokeWidth="1.4" opacity=".4" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat4Title'),
-      desc: t('feat4Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path d="M9 2L3.5 4.5v5.5c0 3.5 2.5 5.5 5.5 6 3-.5 5.5-2.5 5.5-6V4.5L9 2z" stroke="#2563eb" strokeWidth="1.4" strokeLinejoin="round" />
-          <path d="M6.5 9l2 2 4-4" stroke="#2563eb" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat5Title'),
-      desc: t('feat5Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <circle cx="9" cy="9" r="6.5" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M9 6v3.5M9 12.2v.3" stroke="#2563eb" strokeWidth="1.6" strokeLinecap="round" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat6Title'),
-      desc: t('feat6Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <rect x="2" y="4" width="6" height="10" rx="1.5" stroke="#2563eb" strokeWidth="1.4" />
-          <rect x="10" y="2" width="6" height="6" rx="1.5" stroke="#2563eb" strokeWidth="1.4" />
-          <rect x="10" y="10" width="6" height="6" rx="1.5" stroke="#2563eb" strokeWidth="1.4" opacity=".4" />
-          <path d="M4.5 8h1M4.5 10h1M4.5 12h1" stroke="#2563eb" strokeWidth="1.2" strokeLinecap="round" opacity=".55" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat7Title'),
-      desc: t('feat7Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <circle cx="9" cy="5.5" r="2.5" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M4.5 15v-.5a4.5 4.5 0 0 1 9 0v.5" stroke="#2563eb" strokeWidth="1.4" strokeLinecap="round" />
-          <path d="M12.5 11.5l1.2 1.2 2.3-2.3" stroke="#2563eb" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat8Title'),
-      desc: t('feat8Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <rect x="2" y="2" width="10" height="13" rx="1.5" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M4.5 6.5h5M4.5 9h5M4.5 11.5h3" stroke="#2563eb" strokeWidth="1.1" strokeLinecap="round" opacity=".5" />
-          <path d="M14 2l.6 1.8 1.8.6-1.8.6L14 7l-.6-1.8L11.6 4.4l1.8-.6L14 2z" fill="#2563eb" />
-        </svg>
-      ),
-    },
-    {
-      title: t('feat9Title'),
-      desc: t('feat9Desc'),
-      icon: (
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <circle cx="9" cy="9" r="6.5" stroke="#2563eb" strokeWidth="1.4" />
-          <path d="M9 2.5c-2 1.5-2 11 0 13M9 2.5c2 1.5 2 11 0 13" stroke="#2563eb" strokeWidth="1.2" strokeLinecap="round" opacity=".55" />
-          <path d="M2.5 9h13" stroke="#2563eb" strokeWidth="1.2" strokeLinecap="round" opacity=".55" />
-          <path d="M3.5 6h11M3.5 12h11" stroke="#2563eb" strokeWidth="1" strokeLinecap="round" opacity=".35" />
-        </svg>
-      ),
-    },
-  ];
+  const fullFeatures = t.raw('standardFeatures') as {icon: string; title: string; desc: string}[];
 
   const screenshotItems = [
     {
@@ -303,7 +191,7 @@ export default async function PricingPage() {
 
               {/* Outcome framing pills */}
               <div className="flex flex-wrap gap-2 mb-8">
-                {([t('outcome0'), t('outcome1'), t('outcome2')] as string[]).map((item) => (
+                {([t('outcome0'), t('outcome1', {days: TRIAL_DAYS}), t('outcome2')] as string[]).map((item) => (
                   <div
                     key={item}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[12px] font-medium border"
@@ -372,112 +260,27 @@ export default async function PricingPage() {
               </p>
             </div>
 
-            <div data-reveal="" className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-start">
-              {PLANS.map((plan) => {
-                const dark = plan.popular;
-                const meta = planMeta[plan.key];
-                return (
-                  <div
-                    key={plan.key}
-                    className="relative flex flex-col rounded-2xl border p-6"
-                    style={{
-                      backgroundColor: dark ? 'var(--navy-800)' : 'var(--surface-white)',
-                      borderColor: dark ? 'var(--blue-brand)' : 'var(--border-light)',
-                      boxShadow: dark
-                        ? '0 0 0 1px var(--blue-brand), 0 8px 32px rgba(37,99,235,0.12)'
-                        : '0 2px 12px rgba(15,23,42,0.04)',
-                    }}
-                  >
-                    {dark && (
-                      <div
-                        className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-[11px] font-semibold whitespace-nowrap"
-                        style={{backgroundColor: 'var(--blue-brand)', color: '#fff'}}
-                      >
-                        {t('mostPopular')}
-                      </div>
-                    )}
-
-                    {/* Name + price */}
-                    <div className="mb-5">
-                      <div
-                        className="text-[11px] font-semibold uppercase tracking-widest mb-3"
-                        style={{color: dark ? 'var(--blue-light)' : 'var(--blue-brand)'}}
-                      >
-                        {meta.name}
-                      </div>
-                      <div className="flex items-baseline gap-1 mb-1.5">
-                        <span
-                          className="text-[34px] font-bold tracking-tight"
-                          style={{color: dark ? 'var(--text-primary)' : 'var(--on-light-primary)'}}
-                        >
-                          €{plan.price}
-                        </span>
-                        <span
-                          className="text-[13px]"
-                          style={{color: dark ? 'var(--text-muted)' : 'var(--on-light-muted)'}}
-                        >
-                          {t('perMonth')}
-                        </span>
-                      </div>
-                      <p
-                        className="text-[13px] leading-snug"
-                        style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-secondary)'}}
-                      >
-                        {meta.desc}
-                      </p>
-                    </div>
-
-                    {/* Vehicles + staff */}
-                    <div
-                      className="mb-4 pb-4 border-b"
-                      style={{borderColor: dark ? 'var(--border-subtle)' : 'var(--border-light)'}}
-                    >
-                      <div
-                        className="flex items-center gap-2 text-[13px] mb-1.5"
-                        style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-primary)'}}
-                      >
-                        <CheckIcon bright={dark} />
-                        {plan.vehicles} {t('vehiclesIncluded')}
-                      </div>
-                      <div
-                        className="flex items-center gap-2 text-[13px]"
-                        style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-primary)'}}
-                      >
-                        <CheckIcon bright={dark} />
-                        {plan.staff} {t('staffIncluded')}
-                      </div>
-                    </div>
-
-                    {/* Included features */}
-                    <ul className="flex-1 space-y-1.5 mb-5">
-                      {included.map((feature) => (
-                        <li
-                          key={feature}
-                          className="flex items-center gap-2 text-[13px]"
-                          style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-secondary)'}}
-                        >
-                          <CheckIcon bright={dark} />
-                          {feature}
-                        </li>
-                      ))}
-                    </ul>
-
-                    {/* CTA */}
-                    <CheckoutButton
-                      plan={plan.key}
-                      dark={dark}
-                      label={t('getStarted')}
-                    />
-                  </div>
-                );
-              })}
+            {/* Trial banner */}
+            <div
+              data-reveal=""
+              className="mb-10 rounded-2xl border px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6"
+              style={{backgroundColor: 'var(--surface-white)', borderColor: 'var(--border-blue-light)', boxShadow: '0 2px 12px rgba(37,99,235,0.06)'}}
+            >
+              <div
+                className="shrink-0 inline-flex items-center justify-center px-3 py-1.5 rounded-xl text-[13px] font-bold"
+                style={{backgroundColor: 'var(--blue-brand)', color: '#fff'}}
+              >
+                {t('trialBadge', {days: TRIAL_DAYS})}
+              </div>
+              <p className="text-[14px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
+                {t('trialBody', {days: TRIAL_DAYS})}
+              </p>
             </div>
+
+            <AddOnPricing labels={labels} />
 
             <p className="mt-6 text-[13px] text-center" style={{color: 'var(--on-light-muted)'}}>
               {t('plansFootnote')}
-            </p>
-            <p className="mt-2 text-[13px] text-center font-medium" style={{color: 'var(--on-light-secondary)'}}>
-              {t('earlyAccessNote')}
             </p>
 
           </div>
@@ -525,7 +328,7 @@ export default async function PricingPage() {
                     className="w-9 h-9 rounded-xl flex items-center justify-center mb-3"
                     style={{backgroundColor: 'rgba(37,99,235,0.08)'}}
                   >
-                    {feat.icon}
+                    <CapIcon name={feat.icon} />
                   </div>
                   <div className="text-[14px] font-semibold mb-1.5" style={{color: 'var(--on-light-primary)'}}>
                     {feat.title}

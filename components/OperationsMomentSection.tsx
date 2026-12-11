@@ -1,4 +1,5 @@
 import { useTranslations } from 'next-intl';
+import { Link } from '@/navigation';
 import ScreenshotFrame from '@/components/ScreenshotFrame';
 
 export default function OperationsMomentSection() {
@@ -55,7 +56,7 @@ export default function OperationsMomentSection() {
               ))}
             </div>
             <div className="mt-8">
-              <a
+              <Link
                 href="/operations"
                 className="inline-flex items-center gap-1.5 text-[14px] font-semibold"
                 style={{ color: 'var(--blue-brand)' }}
@@ -64,7 +65,7 @@ export default function OperationsMomentSection() {
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>
-              </a>
+              </Link>
             </div>
             <div className="mt-5 flex items-center gap-2 text-[12px]" style={{ color: 'var(--on-light-muted)' }}>
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style={{ flexShrink: 0 }}>

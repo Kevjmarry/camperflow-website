@@ -1,3 +1,5 @@
+import { Link } from '@/navigation';
+
 export default function CtaSection() {
   return (
     <section
@@ -34,7 +36,7 @@ export default function CtaSection() {
             See CamperFlow in action.
           </h2>
 
-          <a
+          <Link
             href="/contact"
             className="inline-flex items-center gap-2 px-8 py-4 rounded-xl text-[16px] font-semibold text-white transition-colors mb-7 bg-[#2563eb] hover:bg-[#1d4ed8]"
           >
@@ -42,7 +44,7 @@ export default function CtaSection() {
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
               <path d="M3 8h10M8 3l5 5-5 5" />
             </svg>
-          </a>
+          </Link>
 
           <p className="text-[16px] leading-relaxed mb-4 max-w-md mx-auto" style={{ color: 'var(--on-light-secondary)' }}>
             Book a 30-minute demo. We&apos;ll walk through your fleet, your current process, and show you exactly how CamperFlow fits your operation.

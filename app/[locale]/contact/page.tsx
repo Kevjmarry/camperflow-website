@@ -1,8 +1,14 @@
 import {getTranslations} from 'next-intl/server';
+import { Link } from '@/navigation';
 import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
+import {pageMetadata} from '@/lib/metadata';
+
+export function generateMetadata({params}: {params: Promise<{locale: string}>}) {
+  return pageMetadata(params, 'contact');
+}
 import DemoRequestForm from '@/components/DemoRequestForm';
 
 export default async function ContactPage() {
@@ -223,7 +229,7 @@ export default async function ContactPage() {
             </div>
 
             <div className="mt-6">
-              <a
+              <Link
                 href="/faq"
                 className="inline-flex items-center gap-2 text-[14px] font-semibold transition-colors hover:underline"
                 style={{color: 'var(--blue-brand)'}}
@@ -232,7 +238,7 @@ export default async function ContactPage() {
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>
-              </a>
+              </Link>
             </div>
 
           </div>

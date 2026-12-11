@@ -2,7 +2,7 @@
   "common": {
     "siteName": "CamperFlow",
     "viewFullScreenshot": "Zobraziť celý snímok",
-    "footerTagline": "Operatívna kontrolná vrstva pre spoločnosti prenajímajúce karavany.",
+    "footerTagline": "Riaďte flotilu, prijímajte rezervácie a pracujte bez papiera — softvér pre požičovne karavanov.",
     "copyright": "© {year} CamperFlow. Všetky práva vyhradené."
   },
   "nav": {
@@ -16,7 +16,9 @@
     "about": "O nás",
     "company": "Spoločnosť",
     "contact": "Kontakt",
-    "bookDemo": "Rezervovať demo"
+    "bookDemo": "Rezervovať demo",
+    "onlineBooking": "Online rezervácie",
+    "contracts": "Digitálne zmluvy"
   },
   "hero": {
     "headline": "Softvér pre prevádzku autopožičovní",
@@ -25,12 +27,12 @@
     "ctaDemo": "Rezervovať demo",
     "ctaHow": "Zistiť, ako to funguje",
     "trust": "Vytvorené Kevinom Marryom — bývalým prevádzkovateľom Epic Vans",
-    "bookingNote": "Funguje vedľa vášho rezervačného systému — alebo aj bez neho. Prijímajte dopyty a spravujte prevádzku od prvého dňa.",
-    "heroBadge": "Prevádzková platforma pre prenájom karavanov",
-    "heroHeadline": "Váš rezervačný systém prijme rezerváciu. CamperFlow vedie prevádzku.",
-    "heroBody": "Prevádzková vrstva vytvorená pre prenájom karavanov a obytných vozidiel. Všetko po rezervácii — pripravenosť vozidla, digitálne kontrolné zoznamy, sledovanie súladu s predpismi a portály pre hostí — na jednom mieste. Vytvorené pre toto odvetvie aktívnym prevádzkovateľom.",
-    "ctaSecondary": "Zobraziť problém, ktorý riešime",
-    "mobileCaption": "Mobilné kontrolné zoznamy",
+    "bookingNote": "Vyskúšajte všetko {days} dní zadarmo — váš plán plus oba doplnky.",
+    "heroBadge": "Softvér pre požičovne karavanov",
+    "heroHeadline": "Riaďte flotilu. Prijímajte rezervácie. Bez papiera.",
+    "heroBody": "CamperFlow riadi deň: vyzdvihnutia a vrátenia, kontrolné zoznamy pri odovzdaní s fotkami a portál pre hostí ku každej rezervácii. Online rezervácie a digitálne zmluvy pridáte, keď ich budete potrebovať. Funguje popri vašom rezervačnom systéme — alebo rezervácie prijíma sám.",
+    "ctaSecondary": "Pozrite, čo dokáže",
+    "mobileCaption": "Kontrolné zoznamy na akomkoľvek telefóne",
     "pickupCountdown": "Čas do vyzdvihnutia"
   },
   "problem": {
@@ -59,7 +61,7 @@
     "after1": "Štruktúrované pracovné postupy vedúce každého pracovníka v každej zmene",
     "after2": "Fotodokumentovaný stav pri vyzdvihnutí a vrátení",
     "after3": "Upozornenia na súlad s predpismi pred uplynutím termínov",
-    "after4": "Hostia prichádzajú informovaní — portál, pokyny a informácie o vrátení sú odoslané vopred"
+    "after4": "Hostia sa prihlásia online a vedia čas vyzdvihnutia, miesto aj čo si zbaliť"
   },
   "lifecycle": {
     "badge": "Kompletný prevádzkový cyklus",
@@ -150,44 +152,44 @@
   "operations": {
     "heroBadge": "Denná prevádzková viditeľnosť",
     "heroHeadline": "Vedzte, čo dnes potrebuje pozornosť — skôr, než sa to stane problémom pri odovzdaní.",
-    "heroSubheadline": "CamperFlow vám dáva živý pohľad na každý nadchádzajúci prenájom: pripravenosť vozidiel, otvorené úlohy, bloky súladu a automatické pripomienky — všetko na jednom mieste, kde váš tím môže okamžite konať.",
+    "heroSubheadline": "Jeden panel na dnešok: vyzdvihnutia, vrátenia, čo mešká a čo ešte treba urobiť — s pripravenosťou vozidiel, blokáciami a push notifikáciami pre váš tím. Funguje na akomkoľvek telefóne.",
     "heroCta": "Rezervovať demo",
     "heroSecondary": "Pozrieť dashboard",
     "heroTrust": "Nie je potrebné vymeniť váš rezervačný systém. Personál môže použiť akýkoľvek telefón, tablet alebo notebook.",
     "dashboardBadge": "Velíteľské centrum flotily",
     "dashboardHeadline": "Každé vozidlo, každá rezervácia, každá otvorená úloha. Jeden pohľad.",
-    "dashboardBody": "Prevádzkový dashboard je riadiaca vrstva, ktorú váš rezervačný systém nikdy nevytvoril. Nadchádzajúce vyzdvihnutia, pripravenosť vozidiel, termíny súladu a otvorené akcie — všetko v jednom pohľade, aby nič neprepadlo pred odovzdaním kľúčov.",
-    "stat0Value": "100%",
-    "stat0Label": "stavu flotily viditeľného v jednom pohľade",
-    "stat1Value": "0",
-    "stat1Label": "potrebných tabuliek ani statusových porád",
-    "stat2Value": "Reálny čas",
-    "stat2Label": "stav pripravenosti a úloh pre všetky vozidlá",
+    "dashboardBody": "Operačný panel je pohľad, ktorý váš rezervačný systém nikdy nemal. Dnešné vyzdvihnutia a vrátenia, pripravenosť vozidiel, termíny kontrol a otvorené úlohy — na jednej obrazovke, aby nič neuniklo pred odovzdaním kľúčov.",
+    "stat0Value": "Jeden panel",
+    "stat0Label": "pre dnešné vyzdvihnutia, vrátenia a meškania",
+    "stat1Value": "Každý telefón",
+    "stat1Label": "panel funguje na telefóne vo vrecku",
+    "stat2Value": "Push",
+    "stat2Label": "upozornenia na zmeškané odovzdania, žiadosti a správy hostí",
     "workflowBadge": "Dnešný pohľad",
     "workflowHeadline": "Čo je potrebné urobiť dnes — zobrazené, nie skryté.",
     "workflowBody": "CamperFlow hovorí vášmu tímu, čo treba urobiť ďalej. Žiadne prehľadávanie e-mailov alebo WhatsApp správ — len aktuálny stav každého aktívneho a nadchádzajúceho prenájmu s akciami, ktoré je ešte potrebné vykonať pred odovzdaním kľúčov.",
     "workflowCallout": "Ďalšia splatná akcia",
-    "remindersLabel": "Automatické pripomienky",
-    "remindersDesc": "Hostia a personál sú upozornení v každom kritickom momente — potvrdenia pred vyzdvihnutím, pripomienky vrátenia a upozornenia na otvorené úlohy. Nikto si nemusí pamätať, že ich pošle.",
+    "remindersLabel": "Push notifikácie",
+    "remindersDesc": "Zmeškané odovzdania, nové žiadosti o rezerváciu, správy hostí a pripomienky zmlúv a doplatkov idú na telefóny správnych ľudí.",
     "readinessLabel": "Pripravenosť flotily na prvý pohľad",
     "readinessDesc": "Sledujte živý stav pripravenosti každého vozidla vo flotile. Vedzte, čo je pripravené, čo čaká a čo je zablokované — skôr, než sa to stane problémom pri vyzdvihnutí.",
     "featuresBadge": "Čo vám to ukazuje",
-    "featuresHeadline": "Pripomienky odoslané. Pripravenosť sledovaná. Nič nezmeškané.",
+    "featuresHeadline": "Dnešná práca na očiach. Nič neunikne.",
     "outcome0Title": "Dnešné vyzdvihnutia — v plnom prehľade",
     "outcome0Desc": "Každý nadchádzajúci prenájom so stavom vozidla a otvorenými akciami — kým sa to nestane problémom v poslednej chvíli pri odovzdaní.",
     "outcome1Title": "Bloky viditeľné, kým ešte nie je neskoro",
     "outcome1Desc": "Medzery v súlade, nevyriešené problémy a vozidlá, ktoré nie sú schválené na prenájom, sú automaticky označené — pred vyzdvihnutím.",
-    "outcome2Title": "Koordinácia v réžii systému",
-    "outcome2Desc": "Pripomienky odchádzajú automaticky. Zamestnanci vidia, čo treba urobiť, bez poháňania. Prevádzková vrstva beží — aby ste to nemuseli riadiť ručne.",
+    "outcome2Title": "Dozvedia sa to správni ľudia",
+    "outcome2Desc": "Push notifikácie dajú vedieť manažérom aj personálu, keď sa zmešká odovzdanie, príde žiadosť alebo napíše hosť — nikto nemusí nikoho naháňať.",
     "consistencyBadge": "Žiadne zmeškané odovzdania",
     "consistencyHeadline": "Systém riadi koordináciu, aby váš tím mohol riadiť prevádzku.",
-    "remindersSectionBadge": "Automatické pripomienky",
+    "remindersSectionBadge": "Push notifikácie",
     "remindersSectionHeadline": "CamperFlow sleduje kalendár, aby ste to nemuseli robiť vy.",
-    "remindersSectionBody": "Potvrdenia pred vyzdvihnutím, pripomienky vrátenia, sledovanie faktúr a upomienky na súlad — odoslané automaticky v správnom momente. Nikto si nemusí pamätať, že ich pošle.",
-    "remindersList0": "Potvrdenie hosťa pred vyzdvihnutím, odoslané 48h vopred",
-    "remindersList1": "Pripomienka vrátenia doručená pred oknom odovzdania",
-    "remindersList2": "Upozornenia na úlohy personálu pri nevyriešených akciách",
-    "remindersList3": "Sledovanie faktúr a súladu automatizované v predvolenom nastavení",
+    "remindersSectionBody": "Keď niečo potrebuje pozornosť, správna osoba dostane push notifikáciu na telefón. Manažéri sa dozvedia o zmeškaných odovzdaniach a nových žiadostiach; personál o tom, čo ho čaká.",
+    "remindersList0": "Zmeškané odovzdania a oneskorené vrátenia",
+    "remindersList1": "Nové žiadosti o rezerváciu a žiadosti, ktoré čoskoro vypršia",
+    "remindersList2": "Správy hostí a hlásenia problémov",
+    "remindersList3": "Nepodpísané zmluvy, splatné doplatky a termíny kontrol",
     "readinessSectionBadge": "Pripravenosť vozidiel",
     "readinessSectionHeadline": "Žlté a červené stavy viditeľné pred vyzdvihnutím.",
     "readinessSectionBody": "Každé vozidlo vo flotile má živý stav pripravenosti. Vozidlá s otvorenými problémami, vypršanými položkami súladu alebo neúplnými prípravnými kontrolami sú jasne označené.",
@@ -212,23 +214,61 @@
     "heroCallout": "Čas do vyzdvihnutia",
     "dashboardCallout0": "Pripravenosť vozidla",
     "dashboardCallout1": "Vyzdvihnutie za 2 h",
-    "remindersCallout": "Odosiela sa automaticky",
-    "readinessCallout": "Vyžaduje sa akcia"
+    "remindersCallout": "Poslané na váš telefón",
+    "readinessCallout": "Vyžaduje sa akcia",
+    "moreGroups": [
+      {
+        "badge": "Aj v balíku Štandard",
+        "headline": "Zvyšok každodennej práce.",
+        "items": [
+          {
+            "title": "Časová os rezervácií",
+            "desc": "Každé vozidlo a rezervácia na jednej časovej osi. Rezervácie pridáte ručne s dohodnutou cenou.",
+            "icon": "timeline"
+          },
+          {
+            "title": "Importy a iCal",
+            "desc": "Importujte rezervácie zo súboru alebo iného systému, synchronizujte kalendáre vozidiel cez iCal, exportujte do iných kalendárov.",
+            "icon": "import"
+          },
+          {
+            "title": "Vozidlá",
+            "desc": "Údaje, história stavu a blokované termíny pre každé vozidlo.",
+            "icon": "van"
+          },
+          {
+            "title": "Tržby",
+            "desc": "Čo ste zarobili a čo vás čaká, podľa mesiacov a vozidiel, s grafmi a tabuľkami.",
+            "icon": "chart"
+          },
+          {
+            "title": "Tím a roly",
+            "desc": "Manažéri a personál, každý s prístupom, ktorý potrebuje.",
+            "icon": "team"
+          },
+          {
+            "title": "Profily klientov",
+            "desc": "História každého hosťa, odznak vracajúceho sa hosťa a príznak „nekontaktovať“.",
+            "icon": "user"
+          }
+        ]
+      }
+    ]
   },
   "checklists": {
     "heroBadge": "Riadené pracovné postupy pre personál",
     "heroHeadline": "Každý zamestnanec dodržuje rovnaký postup. Vždy.",
-    "heroSubheadline": "CamperFlow vedie personál cez vyzdvihnutie, vrátenie a hĺbkové čistenie — s povinnými krokmi, zachytením fotografií a podpisom s časovou pečiatkou. Postup nezávisí od toho, kto ten deň pracuje.",
+    "heroSubheadline": "CamperFlow prevedie personál vyzdvihnutím, vrátením a prípravou — s povinnými krokmi, fotkami a potvrdením s časovou pečiatkou. Expresne, keď sa hosť ponáhľa; dodatočne, keď sa odovzdanie zmeškalo.",
     "heroCta": "Rezervovať demo",
     "heroSecondary": "Pozrieť ako funguje",
     "heroTrust": "Funguje na akomkoľvek telefóne alebo tablete. Nevyžaduje stiahnutie aplikácie.",
     "proofBadge": "Od priradenia po podpis",
     "proofHeadline": "Riadený postup, ktorý personál nemôže preskočiť.",
     "proofBody": "Každej rezervácii sú automaticky priradené kontrolné zoznamy pre vyzdvihnutie a vrátenie. Personál otvorí CamperFlow na telefóne a prechádza každý krok postupne — povinné položky, fotografie, poznámky. Nič sa neuzavrie, kým nie je všetko hotové.",
-    "stat0Value": "100%",
-    "stat0Label": "povinných krokov vynútených pred podpísaním",
-    "stat1Value": "Každý zoznam",
-    "stat1Label": "s časovou pečiatkou a trvalo uložený",
+    "stat0Value": "Povinné",
+    "stat0Label": "kroky treba splniť pred potvrdením",
+    "stat1Value": "Uzamknuté",
+    "stat1Label": "po dokončení — záznam sa nedá zmeniť",
     "stat2Value": "Fotografie",
     "stat2Label": "priložené ku každému kroku, prepojené s vozidlom a rezerváciou",
     "workflowBadge": "Zoznamy podľa rezervácie",
@@ -248,8 +288,8 @@
     "item0Desc": "Kontrolný zoznam vytvoríte raz. Každý zamestnanec dodržiava presne túto šablónu — pri každom vozidle, pri každom prenájme. Nikto neimprovisuje ani neskracuje.",
     "item1Title": "Povinné kroky nemožno obísť",
     "item1Desc": "Označte krok ako povinný a zamestnanec ho musí dokončiť pred uzavretím zoznamu. Žiadne obchádzanie, žiadne prázdne políčka, žiadne predpoklady.",
-    "item2Title": "Úplný audit trail, trvalo uložený",
-    "item2Desc": "Každý dokončený kontrolný zoznam je trvalo uložený — kto, kedy, čo bolo skontrolované, čo bolo označené. Dostupný kedykoľvek, prepojený s vozidlom a rezerváciou.",
+    "item2Title": "Po dokončení uzamknuté",
+    "item2Desc": "Každý dokončený kontrolný zoznam sa uzamkne a uloží — kto ho urobil, kedy, čo sa skontrolovalo a čo sa označilo. Dôkazy sa neskôr nedajú zmeniť.",
     "step0Title": "Automaticky priradený ku každej rezervácii",
     "step0Desc": "Keď je rezervácia potvrdená, kontrolné zoznamy pre vyzdvihnutie a vrátenie sú automaticky priradené k vozidlu. Personál otvorí CamperFlow a presne vidí, čo treba skontrolovať — bez ústneho odovzdávania, bez hádania.",
     "step1Title": "Prejsť každý povinný krok",
@@ -274,7 +314,57 @@
     "finalCtaHeadline": "Pozrite systém kontrolných zoznamov v akcii na vašej flotile.",
     "finalCtaBody": "Rezervujte si 30-minútové demo. Prejdeme váš súčasný proces odovzdávania a ukážeme vám presne, ako CamperFlow zvláda všetko od prevzatia po vrátenie.",
     "finalCtaNote": "Žiadny záväzok. Žiadna prezentácia. Len skutočný pohľad na produkt.",
-    "heroCallout": "Kontrolný zoznam pri vyzdvihnutí"
+    "heroCallout": "Kontrolný zoznam pri vyzdvihnutí",
+    "moreGroups": [
+      {
+        "badge": "Nástroje na odovzdanie",
+        "headline": "Pre skutočné odovzdania — aj tie chaotické.",
+        "items": [
+          {
+            "title": "Expresné odovzdanie",
+            "desc": "Kratšie odovzdanie, keď sa hosť ponáhľa. Kľúčové kontroly sa aj tak urobia a zaznamenajú.",
+            "icon": "bolt"
+          },
+          {
+            "title": "Dodatočné odovzdanie",
+            "desc": "Odovzdanie sa zmeškalo? Doplňte ho dodatočne, aby bol záznam úplný.",
+            "icon": "rewind"
+          },
+          {
+            "title": "História poškodení a stavu",
+            "desc": "Poškodenia a stav zaznamenané s fotkami — história pre každé vozidlo.",
+            "icon": "camera"
+          }
+        ]
+      },
+      {
+        "badge": "Digitálne zmluvy",
+        "tag": "Doplnok",
+        "headline": "Pridajte podpísanú zmluvu k tomu istému záznamu.",
+        "body": "S doplnkom Digitálne zmluvy hosť podpíše pri odovzdaní na tom istom tablete a balík dôkazov spojí zmluvu, kontrolné zoznamy, fotky a hlásenia hostí do jedného ZIP súboru.",
+        "link": {
+          "label": "Preskúmať Digitálne zmluvy",
+          "href": "/contracts"
+        },
+        "items": [
+          {
+            "title": "Podpis pri odovzdaní",
+            "desc": "Na tablete pri vozidle alebo na diaľku pred vyzdvihnutím.",
+            "icon": "pen"
+          },
+          {
+            "title": "Balík dôkazov",
+            "desc": "Všetko pre spor v jednom stiahnutí.",
+            "icon": "archive"
+          },
+          {
+            "title": "Pravidlá pre vodičov a kontrola dokladov",
+            "desc": "Minimálny vek a roky vodičského preukazu, s výnimkou od manažéra.",
+            "icon": "id"
+          }
+        ]
+      }
+    ]
   },
   "cta": {
     "headline": "Pozrite CamperFlow v akcii",
@@ -283,28 +373,24 @@
     "note": "Žiadny záväzok. Žiadna prezentácia. Len skutočný pohľad na produkt.",
     "homeBadge": "Pripravení začať?",
     "homeHeadline": "Veďte efektívnejšiu prevádzku. Od teraz.",
-    "homeBody": "Pozrite si, ako CamperFlow funguje s vašou flotilou, vašim tímom a vašimi pracovnými postupmi. Nemusíte nahrádzať svoj existujúci rezervačný systém.",
+    "homeBody": "Pozrite si CamperFlow s vašou flotilou, vaším tímom a vaším postupom — s vaším súčasným rezervačným systémom alebo bez neho.",
     "viewPricing": "Zobraziť cenník",
-    "homeNote": "Funguje na akomkoľvek zariadení · Žiadna dlhodobá zmluva"
+    "homeNote": "{days} dní všetkého zadarmo · Funguje na každom zariadení · Zrušenie kedykoľvek"
   },
   "pricingPage": {
     "heroBadge": "Cenník",
     "heroHeadline": "Ceny navrhnuté pre to, ako flotily skutočne rastú.",
-    "heroSubheadline": "Začnite v malom. Škálujte v rámci plánu. Upgradujte, keď ste pripravení. Každý plán zahŕňa plnú prevádzkovú vrstvu — žiadne oddelené funkčné úrovne.",
+    "heroSubheadline": "Jeden balík Štandard v každom pláne — cena závisí od veľkosti flotily. Online rezervácie alebo digitálne zmluvy pridáte, keď ich budete potrebovať.",
     "heroCta": "Pozrieť plány",
     "heroSecondary": "Časté otázky",
     "heroTrust": "Žiadne dlhodobé zmluvy. Zrušenie kedykoľvek.",
     "plansBadge": "Plány",
-    "plansHeadline": "Štyri plány, jeden prevádzkový systém.",
-    "plansSubheadline": "Každý plán zahŕňa neobmedzené rezervácie, digitálne kontrolné zoznamy, automatické pripomienky a prístup k portálu pre hostí.",
+    "plansHeadline": "Jeden balík Štandard. Dva voliteľné doplnky.",
+    "plansSubheadline": "Každý plán obsahuje kompletný balík Štandard. Plány sa líšia len počtom vozidiel a zamestnancov. Vyberte doplnky a uvidíte celkovú cenu.",
     "mostPopular": "Najobľúbenejší",
     "perMonth": "/mes.",
     "vehiclesIncluded": "vozidiel v cene",
     "staffIncluded": "zamestnancov v cene",
-    "included0": "Neobmedzené rezervácie",
-    "included1": "Digitálne kontrolné zoznamy",
-    "included2": "Automatické pripomienky",
-    "included3": "Prístup k portálu pre hostí",
     "bookDemo": "Rezervovať demo",
     "getStarted": "Začať",
     "starterName": "Starter",
@@ -317,60 +403,27 @@
     "proDesc": "Pre veľké profesionálne prevádzky.",
     "setupBadge": "Začiatok",
     "setupHeadline": "Spustené za dni, nie mesiace.",
-    "setupSubheadline": "Nastavenie riešime spolu s vami — žiadny generický onboarding.",
-    "setup0Title": "Konfigurujeme to spolu s vami",
-    "setup0Desc": "Vyhradená nastavovacia relácia. Spoločne postavíme štruktúru vašej flotily, kontrolné zoznamy a pracovné postupy. Nezačínate na prázdnom mieste.",
-    "setup1Title": "Funguje vedľa vášho rezervačného systému",
-    "setup1Desc": "CamperFlow sa prepája s vašou existujúcou rezervačnou platformou. Žiadna migrácia, žiadne prerušenie, žiadna potreba meniť systémy.",
+    "setupSubheadline": "Sprievodca nastavením vás prevedie krok za krokom — a ak sa zaseknete, stačí nám napísať e-mail.",
+    "setup0Title": "Sprievodca nastavením krok za krokom",
+    "setup0Desc": "CamperFlow prevedie novú firmu nastavením: vozidlá, tím, kontrolné zoznamy a informácie pre hostí. Nezačínate od nuly.",
+    "setup1Title": "Prineste si svoje rezervácie",
+    "setup1Desc": "Importujte rezervácie zo súboru alebo iného systému, alebo synchronizujte kalendár každého vozidla cez iCal. Nič neprepisujete.",
     "setup2Title": "Váš tím je operatívny za dni",
     "setup2Desc": "Personál pristupuje k CamperFlow z akéhokoľvek telefónu, tabletu alebo notebooku. Bez stiahnutia aplikácie. Bez IT projektu. Bez školiaceho týždňa.",
     "setup3Title": "Žiadny dlhodobý záväzok",
     "setup3Desc": "Mesačné fakturovanie. Zrušenie kedykoľvek. Žiadne poplatky za odchod, žiadne viazanie.",
     "faqBadge": "FAQ",
     "faqHeadline": "Časté otázky.",
-    "faq0Q": "Nahrádza CamperFlow moju rezervačnú platformu?",
-    "faq0A": "Nie. CamperFlow je prevádzková vrstva, ktorá beží vedľa vášho existujúceho rezervačného systému. Rieši pripravenosť vozidiel, kontrolné zoznamy, sledovanie súladu a odovzdávanie hostí — všetko, čo vaša rezervačná platforma nerieši. Váš rezervačný systém zostáva nezmenený.",
-    "faq1Q": "Môžem pridávať vozidlá bez upgradu plánu?",
-    "faq1A": "Nie. Každý plán zahŕňa pevný počet vozidiel. Ak potrebujete viac, upgradujte na ďalší tier — stačí pár klikov, bez straty dát ani resetovania konfigurácie.",
-    "faq2Q": "Čo sa stane, keď dosiahnem limit vozidiel v pláne?",
-    "faq2A": "Upgradujete na ďalší plán. Trvá to len niekoľko klikov — žiadna strata dát, žiadny reset konfigurácie. História vašej flotily, kontrolné zoznamy a účty personálu sa automaticky prenesú.",
-    "faq3Q": "Ako dlho trvá nastavenie?",
-    "faq3A": "Väčšina prevádzkovateľov je plne operatívna do niekoľkých dní. Spoločne absolvujeme vyhradenú nastavovaciu reláciu — vaša flotila, vaše kontrolné zoznamy, vaše pracovné postupy. Nenecháme vás samého s generickými šablónami.",
-    "faq4Q": "Existuje dlhodobá zmluva?",
-    "faq4A": "Nie. CamperFlow sa fakturuje mesačne. Zrušenie kedykoľvek, bez otázok. Zákazníkov si udržujeme tým, že sme užitoční, nie viazaním.",
-    "faq5Q": "Môžem neskôr zmeniť plán?",
-    "faq5A": "Áno. Upgradujte alebo downgradujte kedykoľvek. Zmeny nadobudnú účinnosť okamžite — žiadne čakanie na obnovu, žiadne opätovné nastavenie.",
-    "outcome0": "Všetky funkcie zahrnuté",
-    "outcome1": "Cena rastie s veľkosťou flotily",
+    "outcome0": "Balík Štandard v každom pláne",
+    "outcome1": "{days} dní všetkého zadarmo",
     "outcome2": "Žiadne poplatky za rezerváciu",
-    "plansFootnote": "Všetky ceny bez DPH. Mesačné fakturovanie. Zrušenie kedykoľvek.",
-    "earlyAccessNote": "Prví zákazníci získajú prístup k aktuálnym doplnkom bez dodatočných nákladov.",
-    "includedBadge": "Čo je zahrnuté",
-    "includedHeadline": "Každý plán. Kompletný systém. Žiadne funkčné stupne.",
-    "includedSubheadline": "CamperFlow nedelí funkcie podľa plánov. Rozdiel medzi Starter a Pro je v počte spravovaných vozidiel a personálu — nie v tom, čo môžete robiť.",
-    "feat0Title": "Neobmedzené rezervácie",
-    "feat0Desc": "Žiadne poplatky za rezerváciu. Žiadne limity. Prepojte rezervačnú platformu a všetky prenájmy sa importujú automaticky.",
-    "feat1Title": "Digitálne kontrolné zoznamy",
-    "feat1Desc": "Riadené pracovné postupy pre prevzatie, vrátenie a čistenie. Povinné kroky vynútené. Fotodokumentácia. Časovo pečiatkované uzavretie.",
-    "feat2Title": "Automatizované pripomienky",
-    "feat2Desc": "Potvrdenia pred prevzatím, pripomienky vrátenia a upozornenia personálu odoslané v správnom čase — bez manuálnych spúšťačov.",
-    "feat3Title": "Prístup k portálu pre hostí",
-    "feat3Desc": "Každá rezervácia generuje prehľadnú stránku pre hosťa s informáciami o ceste, príručkou vozidla a pokynmi na vrátenie. Prístupné cez QR kód.",
-    "feat4Title": "Sledovanie súladu",
-    "feat4Desc": "Intervaly údržby, osvedčenia o spôsobilosti a záručné lehoty sledované pre každé vozidlo. Upozornenia pred uplynutím platnosti.",
-    "feat5Title": "Evidencia problémov a škôd",
-    "feat5Desc": "Personál hlási závady priamo z terénu. Každý problém prepojený s vozidlom a rezerváciou — sledovaný od objavenia po vyriešenie.",
-    "feat6Title": "Pripravenosť vozidla",
-    "feat6Desc": "Živý stav pripravenosti každého vozidla. Viete čo je pripravené, čo čaká a čo je zablokované — pred každým prevzatím.",
-    "feat7Title": "Zodpovednosť personálu",
-    "feat7Desc": "Každá akcia zaznamenaná — kto dokončil ktorý zoznam, kto nahlásil problém, kto podpísal odovzdanie.",
-    "feat8Title": "Vstavaný asistent obsahu",
-    "feat8Desc": "Automaticky vygenerujte kompletný prvý návrh obsahu hostiteľského portálu — pokyny na vyzdvihnutie, FAQ a stránky pomoci. Skontrolujte, upravte a publikujte za niekoľko minút.",
-    "feat9Title": "Vstavaný preklad",
-    "feat9Desc": "Preložte obsah hostiteľského portálu do piatich jazykov jedným kliknutím — angličtina, nemčina, slovenčina, poľština a čeština. Pred uložením skontrolujte.",
-    "screenshotsBadge":"Platforma",
+    "plansFootnote": "Všetky ceny bez DPH. Mesačná fakturácia. Zrušenie kedykoľvek.",
+    "includedBadge": "Štandard — v každom pláne",
+    "includedHeadline": "Každý plán. Kompletný balík Štandard.",
+    "includedSubheadline": "Starter aj Pro robia to isté. Rozdiel je len v tom, koľko vozidiel a zamestnancov spravujete.",
+    "screenshotsBadge": "Platforma",
     "screenshotsHeadline": "Čo získate prístup.",
-    "screenshotsSubheadline": "Všetky nástroje zahrnuté vo všetkých plánoch — od riadiacej centrály flotily po portály pre hostí.",
+    "screenshotsSubheadline": "Balík Štandard v každom pláne — od operačného panela po portál pre hostí.",
     "shot0Label": "Prevádzkový prehľad",
     "shot0Desc": "Nadchádzajúce prenájmy, pripravenosť vozidiel a otvorené úlohy v jednom zobrazení.",
     "shot1Label": "Digitálne kontrolné zoznamy",
@@ -378,11 +431,154 @@
     "shot2Label": "Pripravenosť vozidla",
     "shot2Desc": "Živý stav každého vozidla — uvoľnené, čakajúce alebo zablokované pred prevzatím.",
     "shot3Label": "Portál pre hostí",
-    "shot3Desc": "Stránka hosťa s informáciami o ceste, príručkou vozidla a pokynmi na vrátenie cez QR.",
+    "shot3Desc": "Zabezpečený odkaz pre hosťa s check-inom, informáciami o ceste, návodmi a časom vrátenia.",
     "finalCtaBadge": "Pripravení začať",
     "finalCtaHeadline": "Pozrite si celý systém predtým, ako sa rozhodnete.",
     "finalCtaBody": "Rezervujte si 30-minútové demo. Prejdeme vašou flotilou, vaším súčasným nastavením a ukážeme vám presne, ako CamperFlow rieši vašu prevádzku.",
-    "finalCtaNote": "Žiadna dlhodobá zmluva. Zrušenie kedykoľvek. Žiadne poplatky za rezerváciu."
+    "finalCtaNote": "Žiadna dlhodobá zmluva. Zrušenie kedykoľvek. Žiadne poplatky za rezerváciu.",
+    "toggleLabel": "Zobraziť ceny s",
+    "pkgStandard": "Štandard",
+    "pkgBooking": "+ Online rezervácie",
+    "pkgContracts": "+ Digitálne zmluvy",
+    "pkgComplete": "Komplet",
+    "bestValue": "Najvýhodnejšie",
+    "planPriceNote": "Plán {price} + doplnky",
+    "addOnNote": "Doplnky zapnete alebo vypnete vo svojom účte CamperFlow, kedykoľvek.",
+    "cardIncluded": [
+      "Operačný panel a časová os rezervácií",
+      "Kontrolné zoznamy pri odovzdaní s fotkami",
+      "Portál pre hostí a online check-in",
+      "Tržby, roly v tíme a push notifikácie",
+      "5 jazykov, automatický preklad"
+    ],
+    "cardAddOnBooking": "Rezervačný widget a cenový nástroj",
+    "cardAddOnContracts": "Digitálne zmluvy a balík dôkazov",
+    "tableBadge": "Doplnky",
+    "tableHeadline": "Ceny doplnkov závisia od veľkosti plánu.",
+    "tableBody": "Pridajte jeden alebo oba. Komplet vám dá Online rezervácie a Digitálne zmluvy spolu o {percent} % lacnejšie.",
+    "tablePlan": "Plán",
+    "tableBooking": "Online rezervácie",
+    "tableContracts": "Digitálne zmluvy",
+    "tableComplete": "Komplet (oba)",
+    "tableCompleteTotal": "spolu {total}",
+    "tableSave": "Ušetríte {percent} %",
+    "trialBadge": "{days} dní zadarmo",
+    "trialBody": "Nové firmy vyskúšajú všetko {days} dní zadarmo — váš plán plus oba doplnky. Po skončení skúšobného obdobia si plán ponecháte; doplnky sa vypnú, pokiaľ si ich nevyberiete.",
+    "standardFeatures": [
+      {
+        "title": "Operačný panel",
+        "desc": "Dnešné vyzdvihnutia a vrátenia, čo mešká a čo treba urobiť. Funguje na telefóne.",
+        "icon": "board"
+      },
+      {
+        "title": "Časová os rezervácií",
+        "desc": "Zobrazenie na časovej osi, ručné rezervácie a dohodnutá cena pri každej rezervácii.",
+        "icon": "timeline"
+      },
+      {
+        "title": "Importy a iCal",
+        "desc": "Import zo súboru alebo iného systému. Export do iných kalendárov.",
+        "icon": "import"
+      },
+      {
+        "title": "Vozidlá",
+        "desc": "Údaje, história stavu, blokované termíny a termíny kontrol.",
+        "icon": "van"
+      },
+      {
+        "title": "Kontrolné zoznamy pri odovzdaní",
+        "desc": "Kontrolné zoznamy pri odovzdaní a vrátení s fotkami a povinnými krokmi.",
+        "icon": "checklist"
+      },
+      {
+        "title": "Expresné a dodatočné",
+        "desc": "Expresné odovzdanie pre ponáhľajúcich sa hostí; dodatočné, keď sa nejaké zmeškalo.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Uzamknuté dôkazy",
+        "desc": "Záznamy o poškodení a stave. Dokončené kontrolné zoznamy sa nedajú zmeniť.",
+        "icon": "lock"
+      },
+      {
+        "title": "Portál pre hostí",
+        "desc": "Check-in, informácie o ceste, návody, časové okná, hlásenia problémov, doplnky a nová rezervácia.",
+        "icon": "portal"
+      },
+      {
+        "title": "Profily klientov",
+        "desc": "História hosťa, odznak vracajúceho sa hosťa a príznak „nekontaktovať“.",
+        "icon": "user"
+      },
+      {
+        "title": "Push notifikácie",
+        "desc": "Zmeškané odovzdania, žiadosti o rezerváciu, správy hostí a pripomienky.",
+        "icon": "bell"
+      },
+      {
+        "title": "Tím a roly",
+        "desc": "Manažéri a personál, každý so správnym prístupom.",
+        "icon": "team"
+      },
+      {
+        "title": "Tržby",
+        "desc": "Zarobené a očakávané, podľa mesiacov a vozidiel, s grafmi a tabuľkami.",
+        "icon": "chart"
+      },
+      {
+        "title": "Nástroje pre web",
+        "desc": "Widget dostupnosti, žiadosti o recenziu a export iCal.",
+        "icon": "widget"
+      },
+      {
+        "title": "Správy cez WhatsApp",
+        "desc": "Jedno ťuknutie otvorí WhatsApp s pripravenou správou.",
+        "icon": "message"
+      },
+      {
+        "title": "5 jazykov a sprievodca nastavením",
+        "desc": "Texty personálu sa prekladajú automaticky. Sprievodca vás prevedie nastavením.",
+        "icon": "globe"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Čo obsahuje balík Štandard?",
+        "a": "Všetko, čo potrebujete na riadenie flotily: operačný panel, časovú os rezervácií s ručnými rezerváciami a importmi, údaje o vozidlách, kontrolné zoznamy pri odovzdaní a vrátení s fotkami (vrátane expresného a dodatočného odovzdania), portál pre hostí s online check-inom, profily klientov, push notifikácie, roly v tíme, stránku tržieb, widget dostupnosti, žiadosti o recenziu, export iCal, správy cez WhatsApp jedným ťuknutím, 5 jazykov a sprievodcu nastavením. Každý plán obsahuje všetko."
+      },
+      {
+        "q": "Čo pridáva doplnok Online rezervácie?",
+        "a": "Widget na žiadosti o rezerváciu pre váš vlastný web s vašimi cenovými pravidlami: za noc alebo za deň, sezóny, minimálny počet nocí, doplnky a balíky, zľavy pre vracajúcich sa hostí, platba vopred alebo záloha. Hostia vo widgete prijmú vaše podmienky a vy potvrdíte alebo zamietnete v schránke žiadostí. Súčasťou sú aj ponuky e-mailom bývalým hosťom, meranie pre Google Analytics a Google Ads a prehľad „Žiadosti a zdroje“."
+      },
+      {
+        "q": "Čo pridáva doplnok Digitálne zmluvy?",
+        "a": "Zmluvy z vašich vlastných šablón vyplnené z rezervácie, podpis na tablete pri odovzdaní alebo na diaľku (papier stále funguje), balík dôkazov pre spory, balík na kontrolu právnikom a pravidlá pre vodičov s kontrolou dokladov. Text zmluvy a podmienok dodávate vy — CamperFlow poskytuje nástroje na podpis a dôkazy, nie právne dokumenty ani právne poradenstvo."
+      },
+      {
+        "q": "Čo je Komplet?",
+        "a": "Oba doplnky spolu — Online rezervácie a Digitálne zmluvy — o {percent} % lacnejšie, než keby ste ich kúpili samostatne. Rovnako ako pri doplnkoch, cena závisí od veľkosti plánu."
+      },
+      {
+        "q": "Ako funguje bezplatné vyskúšanie?",
+        "a": "Nové firmy vyskúšajú všetko {days} dní zadarmo: váš plán plus oba doplnky. Môžete si nastaviť flotilu a vybaviť skutočné rezervácie skôr, než sa rozhodnete."
+      },
+      {
+        "q": "Čo sa stane po skončení skúšobného obdobia?",
+        "a": "Plán si ponecháte. Doplnky sa vypnú, pokiaľ si ich nevyberiete, a ktorýkoľvek z nich — alebo Komplet — môžete pridať kedykoľvek neskôr."
+      },
+      {
+        "q": "Čo ak sa moja flotila rozrastie?",
+        "a": "Keď potrebujete viac vozidiel alebo zamestnancov, prejdite na vyšší plán. Vaše vozidlá, rezervácie, kontrolné zoznamy aj tím zostanú. Ceny doplnkov sa posunú spolu s plánom."
+      },
+      {
+        "q": "Je to dlhodobá zmluva?",
+        "a": "Nie. Fakturácia je mesačná a zrušiť môžete kedykoľvek. Všetky ceny sú bez DPH."
+      },
+      {
+        "q": "Nahrádza CamperFlow moju rezervačnú platformu?",
+        "a": "Nemusí. CamperFlow funguje popri vašom rezervačnom systéme — rezervácie importujete alebo synchronizujete kalendáre cez iCal. Ak radšej prijímate rezervácie priamo, doplnok Online rezervácie vám dá rezervačný widget na vlastný web."
+      }
+    ]
   },
   "contactForm": {
     "nameLabel": "Meno",
@@ -406,44 +602,44 @@
   "guestExperience": {
     "heroBadge": "Zážitok hostí",
     "heroHeadline": "Hostia prídu pripravení. Váš tím vybavuje menej hovorov.",
-    "heroSubheadline": "CamperFlow automaticky posiela každému hosťovi prehľadný portál — detaily vyzdvihnutia, príručku vozidla, núdzové kontakty a pokyny na vrátenie. Ešte predtým, ako musia pýtať.",
+    "heroSubheadline": "Každá rezervácia dostane zabezpečený odkaz pre hosťa — online check-in, informácie o ceste, zoznam vecí, návody k vozidlu, časy vyzdvihnutia a vrátenia a možnosť nahlásiť problém. Bez aplikácie, bez účtu.",
     "heroCta": "Rezervovať demo",
     "heroSecondary": "Pozrieť portál pre hostí",
-    "heroTrust": "Bez inštalácie aplikácie. Hostia pristupujú ku všetkému cez QR kód alebo priamy odkaz.",
+    "heroTrust": "Bez sťahovania aplikácie, bez účtu. Hostia otvoria všetko cez jeden zabezpečený odkaz.",
     "portalBadge": "Jasné informácie o rezervácii",
     "portalHeadline": "Hostia vedia, čo vyzdvihujú, kedy a kde.",
-    "portalBody": "Keď je rezervácia potvrdená, váš hosť automaticky dostane odkaz na informácie o ceste — čas vyzdvihnutia, detaily vozidla, čo so sebou priniesť a koho zavolať. Žiadne e-maily sem a tam. Žiadne správy 'kde mám ísť?' ráno v deň vyzdvihnutia.",
+    "portalBody": "Pošlite hosťovi jeho odkaz a má všetky informácie o ceste — čas a miesto vyzdvihnutia, vozidlo, čo si priniesť a komu zavolať. Žiadne e-maily tam a späť. Žiadne správy „kam mám ísť?“ ráno v deň vyzdvihnutia.",
     "portalCallout": "Vyzdvihnutie potvrdené",
     "workflowBadge": "Od potvrdenia po vrátenie",
     "workflowHeadline": "Profesionálny zážitok v každej fáze prenájmu.",
-    "workflowBody": "CamperFlow vytvorí pre každý prenájom portál hostí so značkou. Hostia ho otvoria pred vyzdvihnutím, používajú počas cesty a vrátia sa k nemu pre pokyny na vrátenie. Všetko na jednom mieste — nie roztrúsené v e-mailoch a WhatsApp správach.",
+    "workflowBody": "CamperFlow vytvorí stránku pre hosťa ku každému prenájmu. Hostia ju otvoria pred vyzdvihnutím, používajú počas cesty a vrátia sa k nej pri vrátení. Všetko na jednom mieste — nie roztrúsené v e-mailoch a správach na WhatsAppe.",
     "workflowCallout": "Sprievodca cestou aktívny",
     "stat0Value": "Jeden odkaz",
     "stat0Label": "na všetko, čo hosť počas prenájmu potrebuje",
-    "stat1Value": "Nula",
-    "stat1Label": "hovorov 'kde mám ísť?' v deň vyzdvihnutia",
-    "stat2Value": "Auto",
-    "stat2Label": "pripomienky odoslané pred vyzdvihnutím a vrátením",
-    "step0Title": "Rezervácia potvrdená — portál ide live",
-    "step0Desc": "Hneď ako je rezervácia potvrdená, vytvorí sa personalizovaný portál hostí. Čas vyzdvihnutia, vozidlo, miesto a všetko ostatné, čo hosť potrebuje — už v jeho doručenej pošte.",
+    "stat1Value": "Samoobslužne",
+    "stat1Label": "check-in a časové okná pred príchodom",
+    "stat2Value": "Jedno ťuknutie",
+    "stat2Label": "a hosťovi pošlete pripravenú správu cez WhatsApp",
+    "step0Title": "Rezervácia potvrdená — odkaz pre hosťa je pripravený",
+    "step0Desc": "Každá rezervácia má vlastnú zabezpečenú stránku pre hosťa. Čas vyzdvihnutia, vozidlo, miesto a všetko ostatné, čo hosť potrebuje — v jednom odkaze na odoslanie.",
     "step1Title": "Hostia prídu informovaní a pripravení",
-    "step1Desc": "Váš hosť otvorí portál pred cestou. Príručka vozidla, čo skontrolovať, núdzové kontakty. Vie, čo vyzdvihuje a čo ho čaká — ešte pred príchodom.",
-    "step2Title": "Pokyny na vrátenie doručené automaticky",
-    "step2Desc": "Pred koncom prenájmu dostane váš hosť pripomienku vrátenia s pokynmi na odovzdanie. Žiadne naháňanie, žiadny zmätok ohľadom procesu.",
+    "step1Desc": "Hostia sa prihlásia online, vyberú si čas vyzdvihnutia a prečítajú si návod k vozidlu a zoznam vecí. Vedia, čo si idú vyzdvihnúť, ešte pred príchodom.",
+    "step2Title": "Čas vrátenia a pokyny na jednom mieste",
+    "step2Desc": "Hostia si vyberú čas vrátenia a pokyny k vráteniu nájdu na tej istej stránke. Chcete im to pripomenúť? Pošlite pripravenú správu cez WhatsApp jedným ťuknutím.",
     "portalLabel": "Portál pre hostí",
-    "portalDesc": "Čistá, profesionálna stránka so všetkým, čo hosť potrebuje pre prenájom — detaily vyzdvihnutia, príručka vozidla, núdzové kontakty a pokyny na vrátenie. Prístupná cez QR kód alebo priamy odkaz.",
-    "remindersLabel": "Automatické pripomienky pre hostí",
-    "remindersDesc": "Potvrdenia pred vyzdvihnutím, pripomienky vrátenia a dôležité informácie o ceste sú odosielané automaticky — v správny moment, bez toho, aby si to niekto z vášho tímu musel pamätať.",
+    "portalDesc": "Prehľadná stránka so všetkým k prenájmu — check-in, údaje o vyzdvihnutí, návod k vozidlu, zoznam vecí, núdzové kontakty a pokyny k vráteniu. Otvára sa cez jeden zabezpečený odkaz.",
+    "remindersLabel": "Správy cez WhatsApp jedným ťuknutím",
+    "remindersDesc": "Správy pred príchodom, k vráteniu a so žiadosťou o recenziu sú pripravené — jedno ťuknutie otvorí WhatsApp s vyplneným textom a vy stlačíte odoslať.",
     "featuresBadge": "Čo hostia dostávajú",
-    "featuresHeadline": "Profesionálne, organizované, automatické.",
+    "featuresHeadline": "Profesionálne, prehľadne, pripravené skôr, než sa opýtajú.",
     "outcome0Title": "Informácie o vyzdvihnutí doručené vopred",
     "outcome0Desc": "Hostia dostanú čas vyzdvihnutia, detaily vozidla a miesto ešte predtým, ako sa spýtajú — čím sa eliminujú správy v deň vyzdvihnutia, ktoré prerušujú váš proces odovzdávania.",
     "outcome1Title": "Všetko na jednom organizovanom mieste",
     "outcome1Desc": "Príručka vozidla, núdzové kontakty, pokyny na vrátenie — všetko na jednej stránke, ku ktorej sa hosť môže počas prenájmu vrátiť. Nie ukryté v e-mailovom vlákne.",
-    "outcome2Title": "Pripomienky a sledovanie bez manuálnej práce",
-    "outcome2Desc": "Potvrdenie, pripomienka pred vyzdvihnutím a pokyny na vrátenie odchádzajú automaticky. Váš hosť je ošetrený — bez toho, aby váš tím musel naháňať alebo si pamätať.",
+    "outcome2Title": "Správy pripravené na jedno ťuknutie",
+    "outcome2Desc": "Správy pred príchodom, k vráteniu a so žiadosťou o recenziu sa otvoria vo WhatsAppe s vyplneným textom. O tom, čo sa odošle, rozhodujete vy.",
     "consistencyBadge": "Každý prenájom",
-    "consistencyHeadline": "Každý hosť dostane rovnaký profesionálny zážitok — automaticky.",
+    "consistencyHeadline": "Každý hosť dostane rovnako profesionálny zážitok.",
     "mobileBadge": "Bez stiahnutia aplikácie",
     "mobileHeadline": "Hostia ho otvoria na akomkoľvek telefóne. Bez prihlásenia.",
     "mobileBody": "Portál pre hostí je čistá webová stránka — žiadna aplikácia, žiadne nastavenie účtu, žiadne pokyny na dodržiavanie. Hostia ťuknú na odkaz a všetko je tam. Či sú doma pred cestou alebo stoja na parkovisku pri vyzdvihnutí.",
@@ -455,19 +651,78 @@
     "fewerCallsBody": "Väčšina hovorov v deň vyzdvihnutia kladie rovnaké tri otázky. CamperFlow odpovedá na ne v portáli hostí ešte predtým, ako siahnu po telefóne.",
     "fewerCallsList0": "Miesto vyzdvihnutia potvrdené vopred — žiadne 'kde presne ste?' ráno",
     "fewerCallsList1": "Detaily vozidla a čo priniesť zdieľané pred príchodom — žiadne prekvapenia pri odovzdaní",
-    "fewerCallsList2": "Pokyny na vrátenie doručené automaticky — hostia poznajú proces bez naháňania",
+    "fewerCallsList2": "Čas vrátenia a pokyny na stránke pre hosťa — hostia poznajú postup bez naháňania",
     "finalCtaBadge": "Rezervovať demo",
     "finalCtaHeadline": "Pozrite sa na zážitok hostí, ktorý by vaša flotila mohla poskytovať.",
     "finalCtaBody": "Rezervujte si 30-minútové demo. Prejdeme váš súčasný proces komunikácie s hosťami a ukážeme vám presne, ako to CamperFlow zvláda.",
     "finalCtaNote": "Žiadny záväzok. Žiadna prezentácia. Len skutočný pohľad na produkt.",
     "reviewBadge": "Následný kontakt po prenájme",
     "reviewHeadline": "Spokojní hostia sa stávajú hodnoteniami. Nespokojná spätná väzba zostane súkromná.",
-    "reviewBody": "CamperFlow pošle každému hosťovi po prenájme správu. Spokojní hostia sú nasmerovaní k verejnému hodnoteniu. Hostia so sťažnosťou pristanú najprv vo vašej schránke — skôr, ako ich spätná väzba dosiahne verejnú platformu.",
+    "reviewBody": "Po ceste pošlite žiadosť o recenziu jedným ťuknutím — WhatsApp sa otvorí s vašou správou a odkazom na recenzie Google. Hostia môžu tiež poslať spätnú väzbu súkromne zo svojej stránky, takže sťažnosti sa dostanú najprv k vám.",
     "review0Title": "Spokojní hostia sa stávajú hodnoteniami",
-    "review0Desc": "Hostia, ktorí mali skvelú skúsenosť, dostanú priamy podnet zdieľať ju verejne — na Google, Trustpilot alebo kdekoľvek zbierame hodnotenia.",
+    "review0Desc": "Pripravená žiadosť o recenziu s odkazom na vaše recenzie Google, odoslaná cez WhatsApp jedným ťuknutím.",
     "review1Title": "Nespokojná spätná väzba zostane súkromná",
-    "review1Desc": "Hostia so sťažnosťou pristanú najprv vo vašej schránke. Máte šancu reagovať skôr, ako sa frustrované hodnotenie objaví na verejnosti.",
-    "fewerCallsCallout": "Odosiela sa automaticky"
+    "review1Desc": "Hostia môžu poslať súkromnú spätnú väzbu zo svojej stránky. Máte šancu reagovať skôr, než sa objaví nahnevaná verejná recenzia.",
+    "fewerCallsCallout": "Pripravené na stránke pre hosťa",
+    "moreGroups": [
+      {
+        "badge": "Portál pre hostí",
+        "headline": "Všetko na stránke pre hosťa.",
+        "items": [
+          {
+            "title": "Online check-in",
+            "desc": "Hostia vyplnia svoje údaje pred príchodom.",
+            "icon": "checklist"
+          },
+          {
+            "title": "Čas vyzdvihnutia a vrátenia",
+            "desc": "Hostia si vyberú časové okná na vyzdvihnutie a vrátenie.",
+            "icon": "calendar"
+          },
+          {
+            "title": "Zoznam vecí a informácie o ceste",
+            "desc": "Čo si priniesť, kam ísť a čo ich čaká.",
+            "icon": "layers"
+          },
+          {
+            "title": "Návody a fotky vozidla",
+            "desc": "Ako používať vozidlo, ktoré dostanú, s fotkami.",
+            "icon": "compass"
+          },
+          {
+            "title": "Hlásenie problémov",
+            "desc": "Hostia nahlásia problémy z cesty s fotkami.",
+            "icon": "camera"
+          },
+          {
+            "title": "Doplnky a nová rezervácia",
+            "desc": "Hostia si pridajú doplnky a rezervujú ďalšiu cestu.",
+            "icon": "repeat"
+          }
+        ]
+      },
+      {
+        "badge": "Hostia a správy",
+        "headline": "Poznajte svojich hostí. Napíšte im jedným ťuknutím.",
+        "items": [
+          {
+            "title": "Profily klientov",
+            "desc": "História každého hosťa, odznak vracajúceho sa hosťa a príznak „nekontaktovať“.",
+            "icon": "user"
+          },
+          {
+            "title": "WhatsApp jedným ťuknutím",
+            "desc": "Jedno ťuknutie otvorí WhatsApp s pripravenou správou. Nejde o automatické odosielanie — odošlete ju vy.",
+            "icon": "message"
+          },
+          {
+            "title": "5 jazykov",
+            "desc": "Hostia vidia portál vo svojom jazyku. Texty, ktoré zadáva personál, napríklad názvy vozidiel a doplnkov, sa prekladajú automaticky.",
+            "icon": "globe"
+          }
+        ]
+      }
+    ]
   },
   "faqPage": {
     "heroBadge": "FAQ",
@@ -475,53 +730,145 @@
     "heroSubheadline": "Bežné otázky prevádzkovateľov pred začatím — zoradené podľa témy.",
     "heroCta": "Rezervovať demo",
     "heroTrust": "Nenašli ste odpoveď? Napíšte nám: info@camperflow.io",
-
-    "g0Badge": "Ceny a plány",
-    "g0Headline": "Žiadne funkčné úrovne. Žiadne viazanie.",
-    "g0q0": "Čo je zahrnuté v každom pláne?",
-    "g0a0": "Plný prevádzkový systém — neobmedzené rezervácie, digitálne kontrolné zoznamy, automatické pripomienky, sledovanie súladu, prístup k portálu pre hostí a zodpovednosť personálu. Žiadne funkčné úrovne. Rozdiel medzi plánmi je v kapacite vozidiel a personálu.",
-    "g0q1": "Čo sa stane, keď dosiahnem limit vozidiel?",
-    "g0a1": "Upgradujete na ďalší plán. Stačí pár klikov — bez straty dát, bez resetovania konfigurácie. História flotily, kontrolné zoznamy a účty zamestnancov sa prenesú automaticky.",
-    "g0q2": "Existuje dlhodobá zmluva?",
-    "g0a2": "Nie. Mesačné fakturovanie. Zrušenie kedykoľvek, bez otázok, bez poplatkov za odchod.",
-
-    "g1Badge": "Nastavenie a onboarding",
-    "g1Headline": "Začať trvá menej, než čakáte.",
-    "g1q0": "Ako dlho trvá nastavenie?",
-    "g1a0": "Väčšina prevádzkovateľov je plne operatívna do niekoľkých dní. Absolvujeme s vami vyhradenú nastavovaciu reláciu — vaša flotila, vaše kontrolné zoznamy, vaše pracovné postupy — aby ste nezostali sami s prázdnym nástrojom.",
-    "g1q1": "Pomáhate s nastavením, alebo je to samostatné?",
-    "g1a1": "Pomáhame. Nastavenie je riadená relácia s tímom CamperFlow. Spoločne vybudujeme štruktúru flotily, šablóny kontrolných zoznamov a prístupy pre personál — nie automatizovaný onboarding.",
-    "g1q2": "Nahrádza CamperFlow moju rezervačnú platformu?",
-    "g1a2": "Nie. CamperFlow je prevádzková vrstva, ktorá beží vedľa vášho existujúceho rezervačného systému. Rieši pripravenosť vozidiel, kontrolné zoznamy, súlad a odovzdávanie hostí — všetko, čo vaša rezervačná platforma nerieši. Váš rezervačný systém zostáva nezmenený.",
-
-    "g2Badge": "Funkcie a platforma",
-    "g2Headline": "Funguje na akomkoľvek zariadení. Bez stiahnutia aplikácie.",
-    "g2q0": "Ako personál používa CamperFlow pri odovzdaní?",
-    "g2a0": "Personál otvorí CamperFlow na akomkoľvek telefóne, tablete alebo notebooku — bez stiahnutia aplikácie. Nájde rezerváciu, otvorí priradený kontrolný zoznam a prechádza krok za krokom: odškrtáva položky, prikladá fotografie kde treba.",
-    "g2q1": "Čo hostia dostávajú?",
-    "g2a1": "Každá rezervácia generuje prehľadný portál s podrobnosťami o vyzdvihnutí, príručkou vozidla, núdzovými kontaktmi a pokynmi na vrátenie — prístupný cez QR kód alebo priamy odkaz. Bez stiahnutia aplikácie, bez konta.",
-    "g2q2": "Odosielajú sa pripomienky automaticky?",
-    "g2a2": "Áno. Potvrdenia pred vyzdvihnutím, pripomienky vrátenia a upozornenia na úlohy personálu odchádzajú automaticky v správny čas. Nič netreba manuálne spúšťať.",
-
-    "g3Badge": "Súkromie a dáta",
-    "g3Headline": "Vaše dáta zostávajú vaše.",
-    "g3q0": "Kto vlastní moje dáta?",
-    "g3a0": "Vy. Záznamy flotily, história kontrolných zoznamov, dáta hostí a informácie o rezerváciách sú vaše. CamperFlow ich nepredáva ani nezdieľa.",
-    "g3q1": "Čo sa stane s mojimi dátami, ak zruším predplatné?",
-    "g3a1": "Môžete exportovať záznamy kontrolných zoznamov, históriu vozidiel a údaje o rezerváciách pred zrušením. Nič sa neodstraňuje bez upozornenia.",
-
-    "g4Badge": "Podpora",
-    "g4Headline": "Sme tu, keď nás potrebujete.",
-    "g4q0": "Ako získam podporu?",
-    "g4a0": "Napíšte nám na info@camperflow.io — zvyčajne odpovieme do jedného pracovného dňa. Pre otázky o nastavení je najlepšie miesto vaša onboarding relácia.",
-    "g4q1": "Môžem sa s niekým porozprávať pred prihlásením?",
-    "g4a1": "Áno. Rezervujte si 30-minútové demo a prejdeme cez vašu flotilu, vaše súčasné nastavenie a to, či CamperFlow sedí. Bez záväzku, bez prezentácií.",
-
     "ctaBadge": "Stále máte otázky?",
     "ctaHeadline": "Nenašli ste, čo hľadáte?",
     "ctaBody": "Napíšte nám priamo alebo rezervujte 30-minútové demo. Odpovieme na každú otázku skôr, než sa k čomukoľvek zaviažete.",
     "ctaCta": "Rezervovať demo",
-    "ctaNote": "Alebo napíšte na info@camperflow.io — odpovieme do jedného pracovného dňa."
+    "ctaNote": "Alebo napíšte na info@camperflow.io — odpovieme do jedného pracovného dňa.",
+    "groups": [
+      {
+        "badge": "Ceny a plány",
+        "headline": "Jeden balík Štandard. Dva voliteľné doplnky.",
+        "items": [
+          {
+            "q": "Čo obsahuje každý plán?",
+            "a": "Kompletný balík Štandard: operačný panel, časovú os rezervácií, kontrolné zoznamy pri odovzdaní s fotkami, portál pre hostí s online check-inom, profily klientov, push notifikácie, roly v tíme, tržby, nástroje pre web, správy cez WhatsApp jedným ťuknutím, 5 jazykov a sprievodcu nastavením. Plány sa líšia len počtom vozidiel a zamestnancov."
+          },
+          {
+            "q": "Koľko stoja doplnky?",
+            "a": "Cena Online rezervácií a Digitálnych zmlúv závisí od veľkosti plánu — pozrite si tabuľku v cenníku. Komplet vám dá oba o {percent} % lacnejšie, než keby ste ich kúpili samostatne."
+          },
+          {
+            "q": "Ako funguje bezplatné vyskúšanie?",
+            "a": "Nové firmy vyskúšajú všetko {days} dní zadarmo: váš plán plus oba doplnky."
+          },
+          {
+            "q": "Čo sa stane po skončení skúšobného obdobia?",
+            "a": "Plán si ponecháte. Doplnky sa vypnú, pokiaľ si ich nevyberiete, a pridať ich môžete kedykoľvek neskôr."
+          },
+          {
+            "q": "Čo ak dosiahnem limit vozidiel?",
+            "a": "Prejdite na vyšší plán. Vaše vozidlá, rezervácie, kontrolné zoznamy aj tím zostanú. Ceny doplnkov sa posunú spolu s plánom."
+          },
+          {
+            "q": "Je to dlhodobá zmluva?",
+            "a": "Nie. Mesačná fakturácia, zrušenie kedykoľvek. Všetky ceny sú bez DPH."
+          }
+        ]
+      },
+      {
+        "badge": "Nastavenie a začiatok",
+        "headline": "Začať netrvá dlho.",
+        "items": [
+          {
+            "q": "Ako prebieha nastavenie?",
+            "a": "Sprievodca nastavením vás prevedie krok za krokom — vozidlá, tím, kontrolné zoznamy a informácie pre hostí — takže nestojíte pred prázdnym nástrojom. Ak sa zaseknete, napíšte nám e-mail."
+          },
+          {
+            "q": "Môžem si preniesť existujúce rezervácie?",
+            "a": "Áno. Importujte rezervácie zo súboru alebo iného systému, alebo synchronizujte kalendár každého vozidla cez iCal."
+          },
+          {
+            "q": "Nahrádza CamperFlow moju rezervačnú platformu?",
+            "a": "Nemusí. CamperFlow funguje popri vašom rezervačnom systéme. Ak radšej prijímate rezervácie priamo, doplnok Online rezervácie vám dá rezervačný widget na vlastný web."
+          }
+        ]
+      },
+      {
+        "badge": "Funkcie a platforma",
+        "headline": "Funguje na každom zariadení. Bez sťahovania aplikácie.",
+        "items": [
+          {
+            "q": "Ako personál používa CamperFlow pri odovzdaní?",
+            "a": "Personál otvorí CamperFlow na akomkoľvek telefóne, tablete alebo notebooku, nájde rezerváciu a prejde kontrolný zoznam krok za krokom, s fotkami tam, kde treba. Pre ponáhľajúcich sa hostí je expresné odovzdanie a ak sa nejaké zmeškalo, dá sa doplniť dodatočne. Dokončené kontrolné zoznamy sa uzamknú."
+          },
+          {
+            "q": "Čo dostanú hostia?",
+            "a": "Zabezpečený odkaz na svoju stránku — bez aplikácie, bez účtu. Prihlásia sa online, vyberú si čas vyzdvihnutia a vrátenia, prečítajú si informácie o ceste, zoznam vecí a návody k vozidlu a nahlásia problémy s fotkami."
+          },
+          {
+            "q": "Posiela CamperFlow správy cez WhatsApp automaticky?",
+            "a": "Nie. CamperFlow správu pripraví: jedno ťuknutie otvorí WhatsApp s hotovým textom a vy stlačíte odoslať. Nejde o automatické odosielanie ani o oficiálnu integráciu s WhatsAppom."
+          },
+          {
+            "q": "Dostane môj tím upozornenia?",
+            "a": "Áno. Push notifikácie chodia na telefóny personálu pri zmeškaných odovzdaniach, nových žiadostiach o rezerváciu, správach hostí a pripomienkach zmlúv a doplatkov."
+          },
+          {
+            "q": "Aké jazyky CamperFlow podporuje?",
+            "a": "Angličtinu, nemčinu, slovenčinu, poľštinu a češtinu. Texty, ktoré zadáva personál, napríklad názvy vozidiel a doplnkov, sa prekladajú automaticky."
+          }
+        ]
+      },
+      {
+        "badge": "Doplnky",
+        "headline": "Online rezervácie a Digitálne zmluvy.",
+        "items": [
+          {
+            "q": "Môžu hostia rezervovať priamo na mojom webe?",
+            "a": "S doplnkom Online rezervácie hostia pošlú žiadosť o rezerváciu cez widget na vašom vlastnom webe — s termínmi, doplnkami a cenou. Vy potvrdíte alebo zamietnete v schránke žiadostí."
+          },
+          {
+            "q": "Bude widget fungovať na mojom webe?",
+            "a": "Dá sa vložiť priamo do stránky alebo ako vyskakovacie tlačidlo, bočná záložka či plávajúce tlačidlo, na WordPress, Wix, Squarespace alebo čistom HTML. Správcovi webu môžete poslať aj zabezpečený odkaz platný 14 dní, ktorý obsahuje len nastavenie webu."
+          },
+          {
+            "q": "Poskytujete nájomnú zmluvu?",
+            "a": "Nie. Text zmluvy a podmienok dodávate vy. CamperFlow ho vyplní z rezervácie a poskytne nástroje na podpis a dôkazy. Neposkytujeme právne dokumenty ani právne poradenstvo — s balíkom na kontrolu právnikom ľahko pošlete zmluvu svojmu právnikovi."
+          },
+          {
+            "q": "Čo obsahuje balík dôkazov?",
+            "a": "Podpísanú zmluvu, kontrolné zoznamy, fotky a všetky hlásenia hostí k rezervácii, v jednom ZIP súbore."
+          }
+        ]
+      },
+      {
+        "badge": "Súkromie a dáta",
+        "headline": "Vaše dáta zostávajú vaše.",
+        "items": [
+          {
+            "q": "Komu patria moje dáta?",
+            "a": "Vám. Údaje o flotile, história kontrolných zoznamov, údaje hostí a rezervácie patria vám. CamperFlow ich nepredáva ani nezdieľa."
+          },
+          {
+            "q": "Sú moje dáta oddelené od iných firiem?",
+            "a": "Áno. CamperFlow je od začiatku postavený ako multi-tenant: dáta každej firmy sú oddelené od dát všetkých ostatných."
+          },
+          {
+            "q": "Čo sa deje s fotkami dokladov hostí?",
+            "a": "S Digitálnymi zmluvami sa fotky dokladov z kontroly dokladov po stanovenom čase automaticky vymažú."
+          },
+          {
+            "q": "Čo sa stane s mojimi dátami, ak zruším predplatné?",
+            "a": "Pred zrušením si môžete exportovať kontrolné zoznamy, históriu vozidiel a údaje o rezerváciách. Nič sa nevymaže bez upozornenia."
+          }
+        ]
+      },
+      {
+        "badge": "Podpora",
+        "headline": "Sme tu, keď nás potrebujete.",
+        "items": [
+          {
+            "q": "Ako získam podporu?",
+            "a": "Napíšte nám na info@camperflow.io — zvyčajne odpovieme do jedného pracovného dňa."
+          },
+          {
+            "q": "Môžem sa s niekým porozprávať pred registráciou?",
+            "a": "Áno. Rezervujte si 30-minútové demo a prejdeme vašu flotilu, súčasný postup a to, či je CamperFlow pre vás vhodný. Bez záväzkov, bez predajnej prezentácie."
+          }
+        ]
+      }
+    ]
   },
   "contactPage": {
     "heroBadge": "Rezervovať ukážku",
@@ -547,13 +894,13 @@
     "for2Title": "Nie ste si istí, či to sedí",
     "for2Desc": "Prinesie otázky. Budeme úprimní ohľadom toho, či CamperFlow dáva zmysel pre vaše nastavenie — a čo by riešil a čo nie.",
     "for3Title": "Pripravení začať",
-    "for3Desc": "Viete, čo chcete, a stačí vám vidieť nastavenie? Onboarding môžeme prejsť v rovnakom stretnutí.",
+    "for3Desc": "Viete, čo chcete, a potrebujete len vidieť nastavenie? Prejdeme ho v tom istom hovore.",
     "setupBadge": "Asistované nastavenie",
     "setupHeadline": "Nastavíme to s vami — nie samo-obslužný sprievodca.",
-    "setup0Title": "Dedikovaná relácia nastavenia",
-    "setup0Desc": "Štruktúru flotily, kontrolné zoznamy a pracovné postupy budujeme spoločne. Nezačínate s prázdnym listom.",
+    "setup0Title": "Sprievodca nastavením krok za krokom",
+    "setup0Desc": "CamperFlow vás prevedie vozidlami, tímom, kontrolnými zoznamami a informáciami pre hostí. Nezačínate od nuly.",
     "setup1Title": "Funguje vedľa vášho rezervačného systému",
-    "setup1Desc": "CamperFlow sa prepojí s vašou existujúcou rezervačnou platformou. Žiadna migrácia, žiadne prerušenie.",
+    "setup1Desc": "Importujte rezervácie zo súboru alebo iného systému, alebo synchronizujte kalendáre cez iCal. Bez narušenia prevádzky.",
     "setup2Title": "Funkčné do niekoľkých dní",
     "setup2Desc": "Personál používa CamperFlow na akomkoľvek telefóne, tablete alebo laptope. Bez sťahovania aplikácie. Bez IT projektu.",
     "setup3Title": "Mesačné fakturovanie",
@@ -578,62 +925,20 @@
     "faqTeaserBadge": "Pred kontaktovaním",
     "faqTeaserHeadline": "Rýchle odpovede na bežné otázky.",
     "faqTeaser0Q": "Nahrádza CamperFlow moju rezervačnú platformu?",
-    "faqTeaser0A": "Nie. Beží vedľa toho, čo už máte — a rieši pripravenosť vozidiel, kontrolné zoznamy, súlad a odovzdávanie hostí. Váš rezervačný systém zostáva nezmenený.",
+    "faqTeaser0A": "Nemusí. CamperFlow funguje popri tom, čo už používate. Ak radšej prijímate rezervácie priamo, doplnok Online rezervácie vám dá rezervačný widget na vlastný web.",
     "faqTeaser1Q": "Ako dlho trvá nastavenie?",
-    "faqTeaser1A": "Väčšina prevádzkovateľov je funkčná do niekoľkých dní. Absolvujeme s vami vyhradenú nastavovaciu reláciu — vaša flotila, vaše kontrolné zoznamy, vaše pracovné postupy. Nezačínate s prázdnym listom.",
+    "faqTeaser1A": "Sprievodca nastavením krok za krokom vás prevedie flotilou, kontrolnými zoznamami a informáciami pre hostí, takže nezačínate od nuly. Ak sa zaseknete, napíšte nám e-mail.",
     "faqTeaser2Q": "Existuje dlhodobá zmluva?",
     "faqTeaser2A": "Nie. Mesačné fakturovanie. Zrušenie kedykoľvek, bez poplatkov za odchod.",
     "faqTeaserCta": "Zobraziť všetky bežné otázky"
   },
   "featuresPage": {
     "heroBadge": "Kompletný prehľad funkcií",
-    "heroHeadline": "Všetky prevádzkové nástroje pre vašu flotilu, integrované.",
-    "heroSubheadline": "CamperFlow pokrýva celú prevádzku požičovne — pripravenosť vozidiel, digitálne kontrolné zoznamy, sledovanie súladu, odovzdávanie hostí, upomienky a ďalšie. Nie je to rezervačná platforma. Je to systém vytvorený špeciálne pre fungovanie požičovní.",
+    "heroHeadline": "Všetko, čo CamperFlow dokáže, na jednom mieste.",
+    "heroSubheadline": "Balík Štandard riadi vašu flotilu deň za dňom a je súčasťou každého plánu. Dva voliteľné doplnky prijímajú rezervácie na vašom vlastnom webe a nahrádzajú papierové zmluvy.",
     "heroCta": "Rezervovať demo",
     "heroSecondary": "Prezrieť funkcie",
-    "heroTrust": "Funguje vedľa vášho existujúceho rezervačného systému. Migrácia dát nie je potrebná.",
-    "group0Badge": "Základná prevádzka",
-    "group0Headline": "Prevádzková vrstva, ktorú váš rezervačný systém nikdy nemal.",
-    "cap0Title": "Prevádzková plocha",
-    "cap0Desc": "Živý prehľad každého nadchádzajúceho prenájmu: pripravenosť vozidla, nevybavené úlohy, blokátory súladu a akcie personálu — všetko na jednom mieste, kde váš tím môže reagovať pred odovzdaním.",
-    "cap1Title": "Digitálne kontrolné zoznamy",
-    "cap1Desc": "Riadené pracovné postupy pre prevzatie, vrátenie a prípravu vozidla. Povinné kroky sú vynútené. Fotografie priložené ku každému kroku. Každý kontrolný zoznam s časovou pečiatkou a trvalo uložený k rezervácii.",
-    "cap2Title": "Pripravenosť vozidla",
-    "cap2Desc": "Živý stav pripravenosti každého vozidla vo vašej flotile. Vedzte, čo je schválené, čo čaká a čo potrebuje pozornosť pred odovzdaním kľúčov.",
-    "group1Badge": "Hostia a komunikácia",
-    "group1Headline": "Profesionálne odovzdanie, zabezpečené automaticky.",
-    "cap3Title": "Zážitok hostí",
-    "cap3Desc": "Každá rezervácia generuje prehľadný portál pre hostí s podrobnosťami o prevzatí, príručkou k vozidlu, núdzovými kontaktmi a pokynmi na vrátenie. Prístupné cez QR kód alebo priamy odkaz. Bez stiahnutia aplikácie.",
-    "cap4Title": "Upomienky a komunikácia",
-    "cap4Desc": "Predbežné potvrdenia prevzatia, upomienky na vrátenie a upozornenia na úlohy personálu odosielané automaticky v správnom čase. Nikto vo vašom tíme si to nemusí pamätať.",
-    "group2Badge": "Súlad a riziko",
-    "group2Headline": "Nič nevyprší ani sa nezanedbá.",
-    "cap5Title": "Sledovanie súladu a exspirácií",
-    "cap5Desc": "Intervaly údržby, osvedčenia o spôsobilosti na jazdu, záručné podmienky a regulačné termíny pre každé vozidlo. Upozornenia pred vypršaním — nie keď niečo zlyhá pri odovzdaní.",
-    "cap6Title": "Sledovanie problémov a škôd",
-    "cap6Desc": "Personál zaznamená škody a defekty priamo na mieste, prepojené s vozidlom a prenájmom. Každý problém sledovaný od objavenia po vyriešenie — s časovo označeným auditným záznamom.",
-    "group3Badge": "Rezervácie a zodpovednosť",
-    "group3Headline": "Dáta prepojené s každým prenájmom, vozidlom aj osobou.",
-    "cap7Title": "Import a synchronizácia rezervácií",
-    "cap7Desc": "Prepojte svoju rezervačnú platformu a rezervácie sa importujú automaticky. Kontrolné zoznamy, kontroly pripravenosti a upomienky sa priložia bez manuálneho zadávania.",
-    "cap8Title": "Zodpovednosť personálu",
-    "cap8Desc": "Každá akcia zaznamenaná: kto vykonával ktorý kontrolný zoznam, kto nahlásil problém, kto podpísal pri odovzdaní. Kompletný auditný záznam ku každému vozidlu a prenájmu.",
-    "cap9Title": "Hodnotenia a spätná väzba",
-    "cap9Desc": "Zbierajte štruktúrovanú spätnú väzbu od hostí po prenájme. Sledujte spokojnosť v čase a odhaľte opakujúce sa problémy skôr, ako sa stanú vzorom.",
-    "group4Badge": "Rastové nástroje",
-    "group4Headline": "Budujte reputáciu. Zapĺňajte kalendár.",
-    "cap10Title": "Lievik hodnotení",
-    "cap10Desc": "Premieňajte spokojných hostí na hodnotenia. Zachytávajte nespokojnú spätnú väzbu skôr, ako sa stane verejným hodnotením.",
-    "cap11Title": "Kalendár dostupnosti",
-    "cap11Desc": "Pridajte na svoju webstránku živý kalendár dostupnosti a prijímajte dopyty priamo do vašej e-mailovej schránky.",
-    "group5Badge": "Obsah a nastavenie",
-    "group5Headline": "Hostiteľský portál za minúty, nie hodiny.",
-    "cap12Title": "Vstavaný asistent obsahu",
-    "cap12Desc": "Namiesto písania pokynov na vyzdvihnutie, vrátenie, FAQ a stránok pomoci od začiatku môže CamperFlow vygenerovať kompletný prvý návrh za vás. Jednoducho skontrolujte, upravte a publikujte.",
-    "cap13Title": "Automatický preklad",
-    "cap13Desc": "Vytvorte obsah vo svojom preferovanom jazyku a preložte ho jedným kliknutím do angličtiny, nemčiny, slovenčiny, poľštiny a češtiny. Pred uložením skontrolujte.",
-    "cap14Title": "Vygenerovať → Skontrolovať → Preložiť → Publikovať",
-    "cap14Desc": "Mnohí prevádzkovatelia požičovní trávia hodiny vytváraním informácií pre hostí. S CamperFlow môže nastavenie portálu trvať len niekoľko minút.",
+    "heroTrust": "Funguje popri vašom rezervačnom systéme — alebo s doplnkom Online rezervácie prijíma rezervácie sám.",
     "evidenceBadge": "V praxi",
     "evidenceHeadline": "Ako systém vyzerá v reálnom použití.",
     "evidence0Label": "Prevádzková plocha",
@@ -641,47 +946,272 @@
     "evidence1Label": "Digitálne kontrolné zoznamy",
     "evidence1Desc": "Každé prevzatie a vrátenie vedené krok za krokom. Povinné body sa nedajú obísť. Fotodokumentácia priložená ku každému kroku.",
     "evidence2Label": "Sledovanie súladu",
-    "evidence2Desc": "Dátumy údržby, exspiračné certifikáty a záručné podmienky pre každé vozidlo. Upozornenia pred vypršaním."
+    "evidence2Desc": "Dátumy údržby, exspiračné certifikáty a záručné podmienky pre každé vozidlo. Upozornenia pred vypršaním.",
+    "groups": [
+      {
+        "badge": "Štandard · Denná prevádzka",
+        "headline": "Vedzte, čo treba dnes urobiť.",
+        "items": [
+          {
+            "title": "Operačný panel",
+            "desc": "Dnešné vyzdvihnutia a vrátenia, čo mešká a čo treba urobiť — na jednej obrazovke, ktorá funguje aj na telefóne.",
+            "icon": "board"
+          },
+          {
+            "title": "Časová os rezervácií",
+            "desc": "Každé vozidlo a každá rezervácia na časovej osi. Rezervácie pridáte ručne s dohodnutou cenou.",
+            "icon": "timeline"
+          },
+          {
+            "title": "Importy a iCal",
+            "desc": "Importujte rezervácie zo súboru alebo iného systému, synchronizujte kalendáre vozidiel cez iCal a exportujte do iných kalendárov.",
+            "icon": "import"
+          },
+          {
+            "title": "Vozidlá",
+            "desc": "Údaje, história stavu a blokované termíny pre každé vozidlo, plus termíny kontrol označené pred vypršaním.",
+            "icon": "van"
+          },
+          {
+            "title": "Push notifikácie",
+            "desc": "Zmeškané odovzdania, nové žiadosti o rezerváciu, správy hostí a pripomienky zmlúv a doplatkov — na telefónoch personálu.",
+            "icon": "bell"
+          },
+          {
+            "title": "Tím a roly",
+            "desc": "Manažéri aj personál vidia to, čo potrebujú. Každá akcia je priradená osobe, ktorá ju urobila.",
+            "icon": "team"
+          }
+        ]
+      },
+      {
+        "badge": "Štandard · Odovzdania a dôkazy",
+        "headline": "Záznam o každom odovzdaní, ktorý sa neskôr nedá zmeniť.",
+        "items": [
+          {
+            "title": "Kontrolné zoznamy pri odovzdaní a vrátení",
+            "desc": "Kontrolné zoznamy krok za krokom s fotkami pre každé vyzdvihnutie a vrátenie. Povinné kroky sa nedajú preskočiť.",
+            "icon": "checklist"
+          },
+          {
+            "title": "Expresné odovzdanie",
+            "desc": "Kratšie odovzdanie, keď sa hosť ponáhľa — kľúčové kontroly sa aj tak urobia.",
+            "icon": "bolt"
+          },
+          {
+            "title": "Dodatočné odovzdanie",
+            "desc": "Odovzdanie sa zmeškalo? Doplňte ho dodatočne, aby bol záznam úplný.",
+            "icon": "rewind"
+          },
+          {
+            "title": "Záznamy o poškodení a stave",
+            "desc": "Poškodenia a stav zaznamenané s fotkami pri vozidle aj rezervácii.",
+            "icon": "camera"
+          },
+          {
+            "title": "Po dokončení uzamknuté",
+            "desc": "Dokončené kontrolné zoznamy sa uzamknú, takže dôkazy sa nedajú dodatočne zmeniť.",
+            "icon": "lock"
+          },
+          {
+            "title": "Funguje na každom telefóne",
+            "desc": "Personál vypĺňa kontrolné zoznamy v prehliadači na telefóne alebo tablete, so vstavaným fotoaparátom.",
+            "icon": "phone"
+          }
+        ]
+      },
+      {
+        "badge": "Štandard · Hostia",
+        "headline": "Hostia prídu pripravení. Viete, kto sú.",
+        "items": [
+          {
+            "title": "Portál pre hostí",
+            "desc": "Zabezpečený odkaz ku každej rezervácii — bez aplikácie, bez účtu. Informácie o ceste, zoznam vecí, návody a fotky vozidla.",
+            "icon": "portal"
+          },
+          {
+            "title": "Online check-in a časové okná",
+            "desc": "Hostia sa prihlásia online a vyberú si čas vyzdvihnutia a vrátenia.",
+            "icon": "calendar"
+          },
+          {
+            "title": "Hlásenie problémov",
+            "desc": "Hostia nahlásia problémy z cesty s fotkami. Doplnky a novú rezerváciu nájdu na tej istej stránke.",
+            "icon": "camera"
+          },
+          {
+            "title": "Profily klientov",
+            "desc": "História každého hosťa, odznak vracajúceho sa hosťa a príznak „nekontaktovať“.",
+            "icon": "user"
+          },
+          {
+            "title": "Správy cez WhatsApp jedným ťuknutím",
+            "desc": "Jedno ťuknutie otvorí WhatsApp s pripravenou správou. Odošlete ju vy — nič neodchádza automaticky.",
+            "icon": "message"
+          },
+          {
+            "title": "Žiadosti o recenziu",
+            "desc": "Po ceste požiadajte hostí o recenziu pripravenou správou s odkazom na vaše recenzie.",
+            "icon": "star"
+          }
+        ]
+      },
+      {
+        "badge": "Štandard · Podnikanie a nastavenie",
+        "headline": "Vidíte, čo zarábate. Rýchlo nastavené.",
+        "items": [
+          {
+            "title": "Tržby",
+            "desc": "Čo ste zarobili a čo vás čaká, podľa mesiacov a vozidiel, s grafmi a tabuľkami.",
+            "icon": "chart"
+          },
+          {
+            "title": "Widget dostupnosti",
+            "desc": "Zobrazte voľné termíny na svojom vlastnom webe.",
+            "icon": "widget"
+          },
+          {
+            "title": "5 jazykov",
+            "desc": "Angličtina, nemčina, slovenčina, poľština a čeština. Texty, ktoré zadáva personál, napríklad názvy vozidiel a doplnkov, sa prekladajú automaticky.",
+            "icon": "globe"
+          },
+          {
+            "title": "Asistent obsahu",
+            "desc": "Vytvorte prvý návrh pokynov k vyzdvihnutiu a vráteniu a častých otázok pre portál pre hostí, potom ho skontrolujte a upravte.",
+            "icon": "sparkle"
+          },
+          {
+            "title": "Sprievodca nastavením",
+            "desc": "Sprievodca krok za krokom prevedie novú firmu nastavením, takže nezačínate od nuly.",
+            "icon": "compass"
+          },
+          {
+            "title": "Vaše dáta oddelene",
+            "desc": "Od začiatku postavené ako multi-tenant: dáta každej firmy sú oddelené od dát všetkých ostatných.",
+            "icon": "shield"
+          }
+        ]
+      },
+      {
+        "badge": "Online rezervácie",
+        "tag": "Doplnok",
+        "headline": "Prijímajte rezervácie na vlastnom webe.",
+        "body": "Widget na žiadosti o rezerváciu s vašimi cenovými pravidlami. Hostia hneď vidia cenu; vy potvrdíte alebo zamietnete.",
+        "link": {
+          "label": "Preskúmať Online rezervácie",
+          "href": "/online-booking"
+        },
+        "items": [
+          {
+            "title": "Widget na žiadosti o rezerváciu",
+            "desc": "Hostia si vyberú termíny a doplnky, uvidia cenu a prijmú vaše podmienky. Vy potvrdíte alebo zamietnete v schránke žiadostí.",
+            "icon": "widget"
+          },
+          {
+            "title": "Cenový nástroj",
+            "desc": "Za noc alebo za deň, sezóny so sezónnym kalendárom, minimálny počet nocí, zľavy pre vracajúcich sa hostí, platba vopred alebo záloha.",
+            "icon": "tag"
+          },
+          {
+            "title": "Doplnky a balíky",
+            "desc": "Doplnky a balíky so skladom a pravidlami, aby ste nepredali, čo nemáte.",
+            "icon": "layers"
+          },
+          {
+            "title": "Vložte kamkoľvek",
+            "desc": "Priamo do stránky, vyskakovacie tlačidlo, bočná záložka alebo plávajúce tlačidlo. Vyberte vozidlá, farbu a jazyk.",
+            "icon": "code"
+          },
+          {
+            "title": "Reklamy a analytika",
+            "desc": "Udalosti z widgetu do Google Tag Manager, Analytics a Ads bez kódu a prehľad „Žiadosti a zdroje“.",
+            "icon": "target"
+          },
+          {
+            "title": "Ponuky e-mailom",
+            "desc": "Posielajte ponuky bývalým hosťom e-mailom.",
+            "icon": "mail"
+          }
+        ]
+      },
+      {
+        "badge": "Digitálne zmluvy",
+        "tag": "Doplnok",
+        "headline": "Zmluvy podpísané bez papiera.",
+        "body": "Vaša vlastná zmluva a podmienky, vyplnené z rezervácie. CamperFlow poskytuje nástroje na podpis a dôkazy — text zmluvy zostáva váš.",
+        "link": {
+          "label": "Preskúmať Digitálne zmluvy",
+          "href": "/contracts"
+        },
+        "items": [
+          {
+            "title": "Vaše vlastné šablóny",
+            "desc": "Zmluvy z vašich vlastných šablón, vyplnené z rezervácie.",
+            "icon": "doc"
+          },
+          {
+            "title": "Podpis",
+            "desc": "Na tablete pri odovzdaní alebo na diaľku. Papierová možnosť zostáva.",
+            "icon": "pen"
+          },
+          {
+            "title": "Balík dôkazov",
+            "desc": "Podpísaná zmluva, kontrolné zoznamy, fotky a hlásenia hostí v jednom ZIP súbore pre spory.",
+            "icon": "archive"
+          },
+          {
+            "title": "Balík na kontrolu právnikom",
+            "desc": "Pošlite zmluvu a podmienky svojmu právnikovi naraz.",
+            "icon": "scale"
+          },
+          {
+            "title": "Pravidlá pre vodičov a kontrola dokladov",
+            "desc": "Minimálny vek a roky vodičského preukazu, s výnimkou od manažéra. Fotky dokladov sa po stanovenom čase automaticky vymažú.",
+            "icon": "id"
+          }
+        ]
+      }
+    ]
   },
   "homeMid": {
     "opsBadge": "Operačný panel",
     "opsHeadline": "Keď je rušno, veci prepadajú cez prsty.",
-    "opsBody": "Vozidlá vychádzajú s otvorenými problémami. Lehoty súladu sa prehliadajú. Personál chvatne dokončuje odovzdania bez prehľadu o nedokončených úlohách. CamperFlow dáva celému tímu jeden prehľad — každý nadchádzajúci prenájom, každá otvorená úloha, stav pripravenosti každého vozidla — skôr, ako problémy vyplavú pri prebratí.",
-    "opsFeature0Label": "Živý stav pripravenosti flotily",
-    "opsFeature0Desc": "Vidíte, ktoré vozidlá sú pripravené, pripravujú sa alebo majú otvorené problémy pred ďalším odovzdaním.",
-    "opsFeature1Label": "Nadchádzajúce odovzdania",
-    "opsFeature1Desc": "Dnešné prevzatia a vrátenia s časom do odovzdania pre každú aktívnu rezerváciu.",
-    "opsFeature2Label": "Termíny súladu",
-    "opsFeature2Desc": "STK, termíny servisu, obnovenie poistenia — zobrazené skôr, ako sa stanú problémom.",
-    "opsFeature3Label": "Otvorené problémy a pripomienky",
-    "opsFeature3Desc": "Nič neprepadne. Každá nevybavená položka je sledovaná a priradená.",
+    "opsBody": "Vozidlá odchádzajú s otvorenými problémami. Termíny nepozorovane uplynú. Personál sa ponáhľa pri odovzdaní a nevie, čo ešte chýba. CamperFlow dáva celému tímu jeden panel — dnešné vyzdvihnutia a vrátenia, čo mešká a čo ešte treba urobiť — na akomkoľvek telefóne.",
+    "opsFeature0Label": "Dnešok na prvý pohľad",
+    "opsFeature0Desc": "Vyzdvihnutia, vrátenia a čo mešká, s časom do odovzdania pri každej rezervácii.",
+    "opsFeature1Label": "Pripravenosť vozidiel",
+    "opsFeature1Desc": "Uvidíte, ktoré vozidlá sú pripravené, pripravujú sa alebo sú blokované — pred ďalším vyzdvihnutím.",
+    "opsFeature2Label": "Termíny kontrol",
+    "opsFeature2Desc": "Termíny technických kontrol, servisu a poistenia pre každé vozidlo — označené skôr, než vypršia.",
+    "opsFeature3Label": "Push notifikácie",
+    "opsFeature3Desc": "Zmeškané odovzdania, nové žiadosti o rezerváciu a správy hostí prídu na telefón správnej osoby.",
     "opsLink": "Viac o prevádzke",
-    "opsCalendarPrefix": "K dispozícii aj:",
-    "opsCalendarName": "Kalendár dostupnosti",
-    "opsCalendarSuffix": "— pridajte živý widget na svoju webstránku a prijímajte dopyty priamo.",
+    "opsCalendarPrefix": "V cene je aj:",
+    "opsCalendarName": "Widget dostupnosti a export iCal",
+    "opsCalendarSuffix": "— zobrazte voľné termíny na svojom webe a posielajte rezervácie do iných kalendárov.",
     "checkBadge": "Kontrolné zoznamy a dôkazy",
     "checkHeadline": "Preskočený krok dnes sa zajtra stane sporným poškodením.",
-    "checkBody": "Bez záznamu o tom, čo bolo skontrolované a kedy, spor prehráte. CamperFlow vedie každé prevzatie a vrátenie krok za krokom — s fotodôkazmi s časovou pečiatkou pripojenými k rezervácii. Natrvalo.",
+    "checkBody": "Bez záznamu o tom, čo sa kedy skontrolovalo, spor prehráte. CamperFlow prevedie každé vyzdvihnutie a vrátenie krok za krokom, s fotkami uloženými pri rezervácii — a po dokončení kontrolný zoznam uzamkne.",
     "checkFeature0Label": "Riadené kontrolné zoznamy krok za krokom",
     "checkFeature0Desc": "Každé prevzatie a vrátenie postupuje podľa rovnakého štruktúrovaného procesu — bez ohľadu na to, kto je v smene.",
-    "checkFeature1Label": "Fotodôkazy s časovou pečiatkou",
-    "checkFeature1Desc": "Fotografie priradené ku každému kroku a každej rezervácii. Keď hosť spochybní poškodenie, máte záznam.",
-    "checkFeature2Label": "Konzistentné v celom tíme",
-    "checkFeature2Desc": "Noví zamestnanci postupujú rovnako ako skúsení. Bez skratiek, bez hádania.",
-    "checkFeature3Label": "Podpísané a trvalo uložené",
-    "checkFeature3Desc": "Každý kontrolný zoznam je po dokončení podpísaný a priradený k rezervácii — kedykoľvek dostupný.",
+    "checkFeature1Label": "Expresné a dodatočné odovzdanie",
+    "checkFeature1Desc": "Hosť sa ponáhľa? Použite expresné odovzdanie. Odovzdanie sa zmeškalo? Doplňte ho dodatočne — záznam zostane úplný.",
+    "checkFeature2Label": "Fotky, poškodenia a stav",
+    "checkFeature2Desc": "Fotky ku každému kroku a každej rezervácii. Poškodenia a stav zaznamenané pri vozidle.",
+    "checkFeature3Label": "Po dokončení uzamknuté",
+    "checkFeature3Desc": "Dokončené kontrolné zoznamy sa nedajú upraviť, takže dôkazy obstoja aj neskôr.",
     "checkLink": "Viac o kontrolných zoznamoch",
     "guestBadge": "Zážitok hostí",
     "guestHeadline": "Nepripravení hostia cítia medzery vo vašej prevádzke.",
-    "guestBody": "Keď hostia nevedia, kam ísť, čo si doniesť alebo ako prebieha vrátenie — váš tím za to platí hovormi, oneskoreniami a sťažnosťami. Brandovaný portál ku každej rezervácii im dá tieto informácie skôr, ako sa ich potrebujú pýtať.",
-    "guestFeature0Label": "Brandovaný rezervačný portál",
-    "guestFeature0Desc": "Každý hosť dostane vlastný portál s údajmi o rezervácii, príručkou vozidla a pokynmi na prevzatie.",
-    "guestFeature1Label": "Pokyny na prevzatie a vrátenie",
-    "guestFeature1Desc": "Hostia presne vedia, čo si doniesť, kam ísť a čo ich čaká — ešte pred príchodom.",
-    "guestFeature2Label": "Príručky špecifické pre vozidlo",
-    "guestFeature2Desc": "Obsluha dodávky, kľúčové funkcie, tipy — špecifické pre ich vozidlo, priradené k rezervácii.",
-    "guestFeature3Label": "Automatické pripomienky",
-    "guestFeature3Desc": "Hostia dostávajú včasné pripomienky pred prevzatím a vrátením, aby sa na žiadnej strane nič nezabudlo.",
+    "guestBody": "Keď hostia nevedia, kam ísť, čo si priniesť alebo ako prebieha vrátenie, váš tím to zaplatí telefonátmi a zdržaním. Každá rezervácia dostane zabezpečený odkaz pre hosťa — bez aplikácie, bez účtu — so všetkým, čo potrebuje, skôr než sa opýta.",
+    "guestFeature0Label": "Online check-in a časové okná",
+    "guestFeature0Desc": "Hostia sa prihlásia pred príchodom a vyberú si čas vyzdvihnutia a vrátenia.",
+    "guestFeature1Label": "Informácie o ceste a zoznam vecí",
+    "guestFeature1Desc": "Miesto vyzdvihnutia, čo si priniesť a čo ich čaká — na jednom mieste.",
+    "guestFeature2Label": "Návody a fotky vozidla",
+    "guestFeature2Desc": "Ako používať vozidlo — konkrétne to, ktoré dostanú.",
+    "guestFeature3Label": "Hlásenie problémov s fotkami",
+    "guestFeature3Desc": "Hostia nahlásia problém z cesty s fotkami a váš tím dostane push notifikáciu.",
     "guestLink": "Viac o zážitku hostí",
     "calloutReadyForPickup": "Pripravené na vyzdvihnutie",
     "calloutComplianceDue": "Termín súladu",
@@ -693,7 +1223,6 @@
     "heroSubheadline": "CamperFlow vznikol z reálneho prevádzkového problému — nie z produktovej hypotézy. Frustrácie, ktoré ho vytvorili, sú rovnaké, s akými váš tím čelí zakaždým, keď odovzdávanie nevyjde.",
     "heroCta": "Rezervovať demo",
     "heroSecondary": "Náš príbeh",
-
     "originBadge": "Ako to začalo",
     "originHeadline": "Prevádzka flotily nás naučila, čo rezervačným systémom chýba.",
     "originBody1": "Pred CamperFlow Kevin Marry — dopravný pilot — prevádzkoval Epic Vans, požičovňu karavanov. Rezervačný systém zvládal rezervácie dobre. No prevádzková stránka — pripravenosť vozidiel, termíny súladu, kontrolné zoznamy personálu, záznamy o odovzdaní — žila v tabuľkách, WhatsApp vláknach a inštitucionálnej pamäti.",
@@ -702,7 +1231,6 @@
     "founderName": "Kevin Marry",
     "founderRole": "Zakladateľ, CamperFlow · Dopravný pilot · Aktívny prevádzkovateľ Epic Vans",
     "founderQuote": "Vytvoril som nástroj, ktorý som potreboval a nikde inde nenašiel. Nie vymyslené problémy — presne tie trecie body, ktoré robili prevádzku flotily ťažšou, než musela byť.",
-
     "gapBadge": "Prečo rezervačné systémy nestačia",
     "gapHeadline": "Rezervácie sú vyriešené. Prevádzka nie.",
     "gapBody": "Rezervačné platformy sú výborné v tom, čo robia: prijímanie rezervácií, spracovanie platieb, správa dostupnosti. No zastavia sa pri potvrdení. Nevedia, či je vozidlo pripravené, ktoré termíny súladu vypršia, ani v akom stave sa vrátilo po poslednom prenájme.",
@@ -712,21 +1240,19 @@
     "gap1Desc": "Kto čo kedy skontroloval a čo zistil — to nežije vo vašej rezervačnej platforme. Keď sa niečo pokazí, nie je žiadny záznam, na ktorý by sa dalo pozrieť.",
     "gap2Title": "Sledovanie súladu",
     "gap2Desc": "Servisné intervaly, osvedčenia o technickej spôsobilosti, záručné podmienky — tieto bežia podľa vlastných termínov, nezávisle od rezervácií. Kým niečo nevyprší. Potom sa to stáva naliehavým.",
-
     "philosophyBadge": "Náš prístup",
     "philosophyHeadline": "Prevádzková disciplína nie je voliteľná v požičovni.",
     "philosophyBody1": "V prevádzke požičovne nie je konzistentnosť pekná vec navyše — je to to, čo zabraňuje sporu o škodu stať sa zdĺhavou hádkou, čo zabezpečuje, že vozidlo je vždy v stave, v akom bolo prenajané, a čo dáva personálu jasný postup bez ohľadu na skúsenosti.",
     "philosophyBody2": "CamperFlow je postavený na jednoduchej myšlienke: každý krok prenájmového cyklu — príprava, odovzdanie, vrátenie — by mal byť štruktúrovaný, zaznamenaný a zodpovedný. Nie kvôli vytváraniu byrokracie, ale preto, že neštruktúrované operácie vytvárajú reálne riziká.",
     "philosophyQuote": "Kontrolný zoznam existuje, aby sa skúsený zamestnanec nemusel spoliehať na pamäť a nový zamestnanec nemusel hádať.",
-
     "positionBadge": "Ako to zapadá",
-    "positionHeadline": "Funguje vedľa vášho súčasného rezervačného systému. Nenahrádza ho.",
-    "positionBody": "CamperFlow nie je rezervačná platforma. Je to prevádzková vrstva, ktorá funguje vedľa nej — akúkoľvek už používate. Rezervácie prúdia z vášho existujúceho systému; CamperFlow rieši všetko od tohto bodu: pripravenosť vozidiel, kontrolné zoznamy personálu, sledovanie súladu, portály hostí a kompletný záznam odovzdania.",
-    "positionNote": "Funguje s Checkfront, Rentman, Wheelbase a ďalšími.",
+    "positionHeadline": "Funguje popri vašom rezervačnom systéme — alebo rezervácie prijíma sám.",
+    "positionBody": "CamperFlow začal ako prevádzková vrstva popri rezervačnej platforme a stále tak funguje: rezervácie importujete alebo synchronizujete kalendáre z akéhokoľvek systému, ktorý používate. Ak radšej prijímate rezervácie priamo, doplnok Online rezervácie vám dá widget na žiadosti o rezerváciu na vlastný web.",
+    "positionNote": "Importujte rezervácie zo súboru alebo iného systému, alebo synchronizujte kalendáre cez iCal.",
     "position0Title": "Migrácia nie je potrebná",
-    "position0Desc": "Vaše existujúce rezervácie sa prepoja priamo. Žiadny export dát, žiadna paralelná prevádzková fáza, žiadne prerušenie spôsobu, akým prijímate rezervácie.",
+    "position0Desc": "Importujte existujúce rezervácie zo súboru alebo synchronizujte kalendár každého vozidla cez iCal. Bez narušenia toho, ako prijímate rezervácie.",
     "position1Title": "Personál funkčný v dňoch",
-    "position1Desc": "Akýkoľvek telefón, tablet alebo laptop. Bez sťahovania aplikácie. Krátka nastavovacia relácia a váš tím to používa pri ďalšej smene.",
+    "position1Desc": "Akýkoľvek telefón, tablet alebo notebook. Bez sťahovania aplikácie. Sprievodca nastavením krok za krokom pripraví váš tím na najbližšiu zmenu.",
     "position2Title": "Zostanete v kontrole",
     "position2Desc": "CamperFlow pridáva štruktúru vašej prevádzke bez toho, aby diktoval, ako ju riadite. Konfigurujte kontrolné zoznamy, položky súladu a pracovné toky podľa toho, ako vaša flotila skutočne funguje.",
     "ctaBadge": "Začnite",
@@ -735,5 +1261,418 @@
     "ctaPrimary": "Rezervovať demo",
     "ctaSecondary": "Zobraziť ceny",
     "ctaTrustNote": "Žiadny záväzok. Žiadna prezentácia. Len skutočný pohľad na produkt."
+  },
+  "meta": {
+    "homeTitle": "CamperFlow — softvér pre požičovne karavanov",
+    "homeDescription": "Riaďte svoju flotilu karavanov, prijímajte rezervácie na vlastnom webe a prejdite na digitálne zmluvy bez papiera. Operačný panel, kontrolné zoznamy pri odovzdaní s fotkami, portál pre hostí a tržby — v 5 jazykoch.",
+    "featuresTitle": "Funkcie",
+    "featuresDescription": "Všetko, čo CamperFlow dokáže: operačný panel, časová os rezervácií, kontrolné zoznamy pri odovzdaní s fotkami, portál pre hostí a tržby — plus voliteľné doplnky Online rezervácie a Digitálne zmluvy.",
+    "operationsTitle": "Operačný panel",
+    "operationsDescription": "Dnešné vyzdvihnutia a vrátenia, čo mešká a čo treba urobiť — jeden operačný panel pre vašu flotilu karavanov, na akomkoľvek telefóne, s push notifikáciami pre váš tím.",
+    "checklistsTitle": "Kontrolné zoznamy pri odovzdaní",
+    "checklistsDescription": "Kontrolné zoznamy pri odovzdaní a vrátení s fotkami, expresné a dodatočné odovzdanie, záznamy o poškodení a stave — po dokončení uzamknuté, aby sa dôkazy nedali zmeniť.",
+    "guestExperienceTitle": "Portál pre hostí",
+    "guestExperienceDescription": "Zabezpečený odkaz pre hosťa ku každej rezervácii: online check-in, informácie o ceste, zoznam vecí na zbalenie, návody k vozidlu, časy vyzdvihnutia a vrátenia a hlásenie problémov s fotkami. Bez aplikácie, bez účtu.",
+    "onlineBookingTitle": "Online rezervácie",
+    "onlineBookingDescription": "Widget na žiadosti o rezerváciu pre váš vlastný web s vašimi cenovými pravidlami — sezóny, minimálny počet nocí, doplnky, zálohy. Uvidíte, ktoré reklamy a kampane prinášajú žiadosti a rezervácie.",
+    "contractsTitle": "Digitálne zmluvy",
+    "contractsDescription": "Vaša vlastná zmluva, vyplnená z rezervácie a podpísaná na tablete alebo na diaľku, s balíkom dôkazov pre spory. Text zmluvy dodávate vy; CamperFlow poskytuje nástroje na podpis a dôkazy.",
+    "pricingTitle": "Cenník",
+    "pricingDescription": "Štyri plány podľa veľkosti flotily s kompletným balíkom Štandard, plus voliteľné doplnky Online rezervácie a Digitálne zmluvy. Bezplatné vyskúšanie všetkého. Mesačná fakturácia, zrušenie kedykoľvek.",
+    "faqTitle": "Časté otázky",
+    "faqDescription": "Odpovede o plánoch CamperFlow, doplnkoch, bezplatnom vyskúšaní, nastavení, portáli pre hostí, digitálnych zmluvách a vašich dátach.",
+    "aboutTitle": "O nás",
+    "aboutDescription": "CamperFlow vznikol priamo v prevádzke požičovne karavanov. Prečo sme ho vytvorili a ako zapadá do vášho podnikania.",
+    "contactTitle": "Kontakt",
+    "contactDescription": "Rezervujte si demo alebo sa nás opýtajte na CamperFlow."
+  },
+  "outcomes": {
+    "badge": "Čo CamperFlow robí",
+    "headline": "Tri úlohy. Jeden systém.",
+    "body": "Každý plán riadi vašu flotilu deň za dňom. Dva voliteľné doplnky prijímajú rezervácie na vašom vlastnom webe a nahrádzajú papierové zmluvy.",
+    "cards": [
+      {
+        "tag": "V každom pláne",
+        "title": "Riaďte flotilu",
+        "desc": "Vedzte, čo sa deje dnes, a majte záznam o každom odovzdaní.",
+        "bullets": [
+          "Operačný panel: dnešné vyzdvihnutia, vrátenia a čo mešká",
+          "Časová os rezervácií, ručné rezervácie a importy",
+          "Kontrolné zoznamy pri odovzdaní s fotkami, po dokončení uzamknuté",
+          "Portál pre hostí s online check-inom — bez aplikácie, bez účtu",
+          "Tržby podľa mesiacov a vozidiel"
+        ],
+        "link": "Pozrite všetko v balíku Štandard",
+        "icon": "board",
+        "href": "/features",
+        "addOn": false
+      },
+      {
+        "tag": "Doplnok",
+        "title": "Získajte rezervácie",
+        "desc": "Prijímajte žiadosti o rezerváciu na vlastnom webe, podľa vlastných cenových pravidiel.",
+        "bullets": [
+          "Widget na žiadosti o rezerváciu pre akýkoľvek web",
+          "Sezóny, minimálny počet nocí, doplnky a zálohy",
+          "Potvrdenie alebo zamietnutie v jednej schránke žiadostí",
+          "Uvidíte, ktoré reklamy a kampane prinášajú rezervácie"
+        ],
+        "link": "Preskúmať Online rezervácie",
+        "icon": "widget",
+        "href": "/online-booking",
+        "addOn": true
+      },
+      {
+        "tag": "Doplnok",
+        "title": "Bez papiera",
+        "desc": "Vaša vlastná zmluva, vyplnená z rezervácie a podpísaná bez papiera.",
+        "bullets": [
+          "Zmluvy z vašich vlastných šablón",
+          "Podpis na tablete pri odovzdaní alebo na diaľku",
+          "Balík dôkazov pre spory v jednom ZIP súbore",
+          "Pravidlá pre vodičov a kontrola dokladov"
+        ],
+        "link": "Preskúmať Digitálne zmluvy",
+        "icon": "pen",
+        "href": "/contracts",
+        "addOn": true
+      }
+    ]
+  },
+  "homeAddOns": {
+    "addOnTag": "Doplnok",
+    "booking": {
+      "badge": "Online rezervácie",
+      "headline": "Prijímajte žiadosti o rezerváciu na vlastnom webe.",
+      "body": "Hostia si vyberú termíny a doplnky a hneď vidia cenu. Vy potvrdíte alebo zamietnete v schránke žiadostí — nič nie je rezervované, kým to neodsúhlasíte.",
+      "features": [
+        {
+          "label": "Vaše cenové pravidlá",
+          "desc": "Za noc alebo za deň, sezóny, minimálny počet nocí, doplnky, balíky a zľavy pre vracajúcich sa hostí."
+        },
+        {
+          "label": "Funguje na akomkoľvek webe",
+          "desc": "Vložený priamo, ako vyskakovacie tlačidlo, bočná záložka alebo plávajúce tlačidlo — na WordPress, Wix, Squarespace alebo čistom HTML."
+        },
+        {
+          "label": "Vedzte, čo prinášajú vaše reklamy",
+          "desc": "Posielajte udalosti z widgetu do Google Analytics a Google Ads a sledujte, ktoré kampane prinášajú žiadosti a rezervácie."
+        }
+      ],
+      "link": "Preskúmať Online rezervácie",
+      "screenshotAlt": "Rezervačný widget CamperFlow na webe požičovne",
+      "screenshotPlaceholder": "Snímka obrazovky čoskoro: rezervačný widget"
+    },
+    "contracts": {
+      "badge": "Digitálne zmluvy",
+      "headline": "Zmluvy podpísané bez papiera — a dôkazy, keď ich potrebujete.",
+      "body": "CamperFlow vyplní vašu vlastnú zmluvu z rezervácie. Hosť podpíše na tablete pri odovzdaní alebo na diaľku. Ak príde spor, všetko máte v jednom stiahnutí.",
+      "features": [
+        {
+          "label": "Vaše vlastné šablóny",
+          "desc": "Text zmluvy a obchodných podmienok dodávate vy; CamperFlow doplní údaje z rezervácie."
+        },
+        {
+          "label": "Podpis pri odovzdaní alebo na diaľku",
+          "desc": "Na tablete pri vozidle alebo cez odkaz pred vyzdvihnutím. Papier zostáva ako možnosť."
+        },
+        {
+          "label": "Balík dôkazov",
+          "desc": "Podpísaná zmluva, kontrolné zoznamy, fotky a hlásenia hostí v jednom ZIP súbore."
+        }
+      ],
+      "link": "Preskúmať Digitálne zmluvy",
+      "screenshotAlt": "Hosť podpisuje nájomnú zmluvu na tablete v CamperFlow",
+      "screenshotPlaceholder": "Snímka obrazovky čoskoro: podpis zmluvy"
+    }
+  },
+  "addOnPages": {
+    "addOnTag": "Doplnok",
+    "heroCta": "Pozrieť ceny",
+    "heroSecondary": "Čo obsahuje",
+    "heroTrust": "Súčasť {days}-dňového bezplatného vyskúšania. Funguje s každým plánom.",
+    "screenshotsBadge": "V praxi",
+    "priceBadge": "Cena",
+    "priceBody": "Cena doplnku závisí od veľkosti plánu a pripočíta sa k cene plánu.",
+    "planUpTo": "do {vehicles} vozidiel",
+    "completeHint": "Chcete oba doplnky? S balíkom Komplet ušetríte {percent} %.",
+    "seeAllPrices": "Pozrieť všetky ceny",
+    "faqBadge": "Časté otázky",
+    "ctaBadge": "Vyskúšajte zadarmo",
+    "ctaBody": "Každá nová firma dostane {days} dní všetkého — váš plán plus oba doplnky.",
+    "ctaPrimary": "Pozrieť ceny",
+    "ctaSecondary": "Rezervovať demo"
+  },
+  "onlineBookingPage": {
+    "heroBadge": "Online rezervácie",
+    "heroHeadline": "Prijímajte žiadosti o rezerváciu na vlastnom webe.",
+    "heroSubheadline": "Widget na žiadosti o rezerváciu s vašimi cenovými pravidlami. Hostia si vyberú termíny a doplnky a uvidia cenu; vy potvrdíte alebo zamietnete. A uvidíte, ktoré reklamy a kampane prinášajú rezervácie.",
+    "groups": [
+      {
+        "badge": "Widget",
+        "headline": "Hostia vidia cenu. Rozhodujete vy.",
+        "items": [
+          {
+            "title": "Žiadosť o rezerváciu",
+            "desc": "Hostia si vyberú termíny a doplnky a hneď vidia cenu. Nič nie je rezervované, kým nepotvrdíte.",
+            "icon": "widget"
+          },
+          {
+            "title": "Schránka žiadostí",
+            "desc": "Každú žiadosť potvrdíte alebo zamietnete v jednej schránke, s push notifikáciou pri novej žiadosti.",
+            "icon": "mail"
+          },
+          {
+            "title": "Prijatie podmienok",
+            "desc": "Hostia prijmú vaše podmienky vo widgete ešte pred odoslaním žiadosti.",
+            "icon": "doc"
+          }
+        ]
+      },
+      {
+        "badge": "Cenový nástroj",
+        "headline": "Vaše ceny, vaše pravidlá.",
+        "items": [
+          {
+            "title": "Za noc alebo za deň",
+            "desc": "Vyberte si spôsob účtovania, s minimálnym počtom nocí.",
+            "icon": "tag"
+          },
+          {
+            "title": "Sezóny",
+            "desc": "Sezónne ceny nastavené v sezónnom kalendári.",
+            "icon": "calendar"
+          },
+          {
+            "title": "Doplnky a balíky",
+            "desc": "Doplnky a balíky so skladom a pravidlami.",
+            "icon": "layers"
+          },
+          {
+            "title": "Zľavy pre vracajúcich sa hostí",
+            "desc": "Odmeňte hostí, ktorí sa vracajú.",
+            "icon": "repeat"
+          },
+          {
+            "title": "Platba vopred alebo záloha",
+            "desc": "Požadujte celú sumu alebo zálohu.",
+            "icon": "euro"
+          },
+          {
+            "title": "Ponuky e-mailom",
+            "desc": "Posielajte ponuky bývalým hosťom e-mailom.",
+            "icon": "mail"
+          }
+        ]
+      },
+      {
+        "badge": "Na vašom webe",
+        "headline": "Hodí sa k webu, ktorý už máte.",
+        "items": [
+          {
+            "title": "Štyri spôsoby vloženia",
+            "desc": "Priamo do stránky, vyskakovacie tlačidlo, bočná záložka alebo plávajúce tlačidlo.",
+            "icon": "code"
+          },
+          {
+            "title": "Vaše vozidlá, farba a jazyk",
+            "desc": "Vyberte, ktoré vozidlá sa zobrazia, vašu farbu a jazyk widgetu.",
+            "icon": "van"
+          },
+          {
+            "title": "Akýkoľvek web",
+            "desc": "Funguje na WordPress, Wix, Squarespace alebo čistom HTML.",
+            "icon": "globe"
+          },
+          {
+            "title": "Poslať môjmu webmastrovi",
+            "desc": "Zabezpečený odkaz platný 14 dní, ktorý dá vášmu správcovi webu alebo reklám len nastavenie webu — bez prihlásenia.",
+            "icon": "link"
+          }
+        ]
+      },
+      {
+        "badge": "Reklamy a analytika",
+        "headline": "Uvidíte, ktoré reklamy prinášajú rezervácie.",
+        "items": [
+          {
+            "title": "Nástroje Google bez kódu",
+            "desc": "Udalosti z widgetu idú do Google Tag Manager, Google Analytics a konverzií Google Ads, vrátane hodnoty rezervácie.",
+            "icon": "target"
+          },
+          {
+            "title": "Odkiaľ prichádzajú žiadosti",
+            "desc": "Zaznamená zdroj každej žiadosti — Google Ads, Meta, kampane — až po súhlase s cookies.",
+            "icon": "compass"
+          },
+          {
+            "title": "Rezervácie späť do Google Ads",
+            "desc": "Exportujte potvrdené rezervácie späť do Google Ads.",
+            "icon": "import"
+          },
+          {
+            "title": "Prehľad „Žiadosti a zdroje“",
+            "desc": "Ktoré reklamy a kampane prinášajú žiadosti a rezervácie a akú hodnotu tieto rezervácie majú.",
+            "icon": "chart"
+          }
+        ]
+      }
+    ],
+    "screenshotsHeadline": "Ako vyzerajú Online rezervácie.",
+    "screenshots": [
+      {
+        "label": "Rezervačný widget",
+        "desc": "Vybrané termíny a doplnky, zobrazená cena — na ukážkovom webe.",
+        "placeholder": "Snímka obrazovky čoskoro: rezervačný widget"
+      },
+      {
+        "label": "Schránka žiadostí",
+        "desc": "Potvrďte alebo zamietnite prichádzajúce žiadosti.",
+        "placeholder": "Snímka obrazovky čoskoro: schránka žiadostí"
+      },
+      {
+        "label": "Sezónny kalendár",
+        "desc": "Sezónne ceny a minimálny počet nocí.",
+        "placeholder": "Snímka obrazovky čoskoro: sezónny kalendár"
+      },
+      {
+        "label": "Nastavenia vloženia",
+        "desc": "Priamo do stránky, vyskakovacie okno, bočná záložka alebo plávajúce tlačidlo.",
+        "placeholder": "Snímka obrazovky čoskoro: nastavenia vloženia"
+      },
+      {
+        "label": "Žiadosti a zdroje",
+        "desc": "Ktoré kampane prinášajú žiadosti a rezervácie.",
+        "placeholder": "Snímka obrazovky čoskoro: prehľad žiadostí a zdrojov"
+      }
+    ],
+    "priceHeadline": "Online rezervácie, cena podľa veľkosti plánu.",
+    "faq": [
+      {
+        "q": "Rezervujú hostia okamžite?",
+        "a": "Nie. Hostia pošlú žiadosť o rezerváciu s termínmi, doplnkami a cenou. Vy ju potvrdíte alebo zamietnete v schránke žiadostí."
+      },
+      {
+        "q": "Potrebujem na pridanie widgetu programátora?",
+        "a": "Nie. Kód na vloženie skopírujete do svojho webu. Ak sa o váš web stará niekto iný, pošlite mu zabezpečený odkaz platný 14 dní len s nastavením webu — bez prihlásenia."
+      },
+      {
+        "q": "Sleduje návštevníkov pred ich súhlasom?",
+        "a": "Nie. Odkiaľ žiadosti prichádzajú, sa zaznamená až po súhlase s cookies."
+      },
+      {
+        "q": "Môžem ho používať popri súčasnom rezervačnom systéme?",
+        "a": "Áno. Rezervácie z widgetu sú na tej istej časovej osi ako importované a ručné rezervácie."
+      }
+    ],
+    "ctaHeadline": "Pridajte rezervačný widget na svoj web."
+  },
+  "contractsPage": {
+    "heroBadge": "Digitálne zmluvy",
+    "heroHeadline": "Zmluvy podpísané bez papiera — a dôkazy, keď ich potrebujete.",
+    "heroSubheadline": "CamperFlow vyplní vašu vlastnú zmluvu z rezervácie. Hosť podpíše na tablete pri odovzdaní alebo na diaľku. Ak príde spor, všetko máte v jednom stiahnutí. Text zmluvy dodávate vy; CamperFlow poskytuje nástroje na podpis a dôkazy.",
+    "groups": [
+      {
+        "badge": "Zmluvy",
+        "headline": "Vaša zmluva, vyplnená z rezervácie.",
+        "items": [
+          {
+            "title": "Vaše vlastné šablóny",
+            "desc": "Text zmluvy a podmienok dodávate vy. CamperFlow doplní údaje z rezervácie.",
+            "icon": "doc"
+          },
+          {
+            "title": "Podpis na tablete alebo na diaľku",
+            "desc": "Pri odovzdaní na tablete alebo cez odkaz pred vyzdvihnutím.",
+            "icon": "pen"
+          },
+          {
+            "title": "Papier stále funguje",
+            "desc": "Pre niektorých hostí radšej papier? Papierová možnosť zostáva.",
+            "icon": "checklist"
+          }
+        ]
+      },
+      {
+        "badge": "Dôkazy",
+        "headline": "Všetko pre spor v jednom stiahnutí.",
+        "items": [
+          {
+            "title": "Balík dôkazov",
+            "desc": "Podpísaná zmluva, kontrolné zoznamy, fotky a hlásenia hostí v jednom ZIP súbore.",
+            "icon": "archive"
+          },
+          {
+            "title": "Balík na kontrolu právnikom",
+            "desc": "Pošlite zmluvu a podmienky svojmu právnikovi naraz.",
+            "icon": "scale"
+          },
+          {
+            "title": "Uzamknuté kontrolné zoznamy",
+            "desc": "Dokončené kontrolné zoznamy sa nedajú zmeniť, takže dôkazy obstoja.",
+            "icon": "lock"
+          }
+        ]
+      },
+      {
+        "badge": "Vodiči",
+        "headline": "Skontrolujte vodiča skôr, než odovzdáte kľúče.",
+        "items": [
+          {
+            "title": "Pravidlá pre vodičov",
+            "desc": "Minimálny vek a roky vodičského preukazu, s výnimkou od manažéra.",
+            "icon": "user"
+          },
+          {
+            "title": "Kontrola dokladov",
+            "desc": "Skontrolujte doklady vodiča v rámci odovzdania.",
+            "icon": "id"
+          },
+          {
+            "title": "Fotky dokladov sa automaticky vymažú",
+            "desc": "Fotky dokladov sa po stanovenom čase automaticky vymažú.",
+            "icon": "shield"
+          }
+        ]
+      }
+    ],
+    "screenshotsHeadline": "Ako vyzerajú Digitálne zmluvy.",
+    "screenshots": [
+      {
+        "label": "Podpis na tablete",
+        "desc": "Hosť podpisuje pri odovzdaní.",
+        "placeholder": "Snímka obrazovky čoskoro: podpis zmluvy"
+      },
+      {
+        "label": "Balík dôkazov",
+        "desc": "Zmluva, kontrolné zoznamy, fotky a hlásenia v jednom ZIP súbore.",
+        "placeholder": "Snímka obrazovky čoskoro: balík dôkazov"
+      },
+      {
+        "label": "Pravidlá pre vodičov",
+        "desc": "Vek, roky vodičského preukazu a kontrola dokladov.",
+        "placeholder": "Snímka obrazovky čoskoro: pravidlá pre vodičov"
+      }
+    ],
+    "priceHeadline": "Digitálne zmluvy, cena podľa veľkosti plánu.",
+    "faq": [
+      {
+        "q": "Poskytujete zmluvu?",
+        "a": "Nie. Text zmluvy a podmienok dodávate vy. CamperFlow ho vyplní z rezervácie a poskytne nástroje na podpis a dôkazy. Neposkytujeme právne dokumenty ani právne poradenstvo."
+      },
+      {
+        "q": "Môže ju skontrolovať môj právnik?",
+        "a": "Áno. Balík na kontrolu právnikom pošle zmluvu a podmienky vášmu právnikovi naraz."
+      },
+      {
+        "q": "Môžu hostia stále podpisovať na papieri?",
+        "a": "Áno. Papierová možnosť je stále k dispozícii."
+      },
+      {
+        "q": "Ako dlho sa uchovávajú fotky dokladov?",
+        "a": "Fotky dokladov z kontroly dokladov sa po stanovenom čase automaticky vymažú."
+      }
+    ],
+    "ctaHeadline": "Pri ďalšom odovzdaní bez papiera."
   }
 }

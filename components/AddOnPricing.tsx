@@ -1,0 +1,269 @@
+'use client';
+
+import {useState} from 'react';
+import CheckoutButton from '@/components/CheckoutButton';
+import {
+  PLANS,
+  CURRENCY_SYMBOL,
+  COMPLETE_SAVING_PERCENT,
+  packageTotal,
+  type PackageKey,
+  type PlanKey,
+} from '@/lib/pricing';
+
+export type AddOnPricingLabels = {
+  toggleLabel: string;
+  packages: Record<PackageKey, string>;
+  bestValue: string;
+  mostPopular: string;
+  perMonth: string;
+  vehiclesIncluded: string;
+  staffIncluded: string;
+  getStarted: string;
+  plans: Record<PlanKey, {name: string; desc: string}>;
+  standardIncluded: string[];
+  addOnIncluded: {booking: string; contracts: string};
+  planPriceNote: string;
+  addOnNote: string;
+  table: {
+    badge: string;
+    headline: string;
+    body: string;
+    plan: string;
+    booking: string;
+    contracts: string;
+    complete: string;
+    completeTotal: string; // contains {total}
+    save: string; // contains {percent}
+  };
+};
+
+const CS = CURRENCY_SYMBOL;
+const ORDER: PackageKey[] = ['standard', 'booking', 'contracts', 'complete'];
+
+function Check({bright, accent}: {bright: boolean; accent?: boolean}) {
+  return (
+    <svg
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="w-3.5 h-3.5 shrink-0 mt-[3px]"
+      style={{color: accent ? '#16a34a' : bright ? 'var(--blue-light)' : 'var(--blue-brand)'}}
+    >
+      <path d="M3 8l3.5 3.5L13 4" />
+    </svg>
+  );
+}
+
+export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
+  const [pkg, setPkg] = useState<PackageKey>('standard');
+  const showBooking = pkg === 'booking' || pkg === 'complete';
+  const showContracts = pkg === 'contracts' || pkg === 'complete';
+
+  return (
+    <div>
+      {/* Package toggle */}
+      <div data-reveal="" className="mb-8">
+        <div className="text-[12px] font-semibold uppercase tracking-widest mb-3" style={{color: 'var(--on-light-muted)'}}>
+          {labels.toggleLabel}
+        </div>
+        <div
+          role="radiogroup"
+          aria-label={labels.toggleLabel}
+          className="inline-flex flex-wrap gap-1 p-1 rounded-2xl border"
+          style={{backgroundColor: 'var(--surface-white)', borderColor: 'var(--border-light)'}}
+        >
+          {ORDER.map((key) => {
+            const active = pkg === key;
+            return (
+              <button
+                key={key}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                onClick={() => setPkg(key)}
+                className="relative px-4 py-2 rounded-xl text-[13px] font-semibold transition-colors"
+                style={
+                  active
+                    ? {backgroundColor: 'var(--blue-brand)', color: '#fff'}
+                    : {backgroundColor: 'transparent', color: 'var(--on-light-secondary)'}
+                }
+              >
+                {labels.packages[key]}
+                {key === 'complete' && (
+                  <span
+                    className="ml-2 px-1.5 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wide"
+                    style={{
+                      backgroundColor: active ? 'rgba(255,255,255,0.2)' : 'rgba(22,163,74,0.12)',
+                      color: active ? '#fff' : '#15803d',
+                    }}
+                  >
+                    {labels.bestValue}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+        <p className="mt-3 text-[13px]" style={{color: 'var(--on-light-muted)'}}>
+          {labels.addOnNote}
+        </p>
+      </div>
+
+      {/* Plan cards */}
+      <div data-reveal="" className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+        {PLANS.map((plan) => {
+          const dark = plan.popular;
+          const meta = labels.plans[plan.key];
+          const total = packageTotal(plan, pkg);
+          return (
+            <div
+              key={plan.key}
+              className="relative flex flex-col rounded-2xl border p-6"
+              style={{
+                backgroundColor: dark ? 'var(--navy-800)' : 'var(--surface-white)',
+                borderColor: dark ? 'var(--blue-brand)' : 'var(--border-light)',
+                boxShadow: dark
+                  ? '0 0 0 1px var(--blue-brand), 0 8px 32px rgba(37,99,235,0.12)'
+                  : '0 2px 12px rgba(15,23,42,0.04)',
+              }}
+            >
+              {dark && (
+                <div
+                  className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-[11px] font-semibold whitespace-nowrap"
+                  style={{backgroundColor: 'var(--blue-brand)', color: '#fff'}}
+                >
+                  {labels.mostPopular}
+                </div>
+              )}
+
+              <div className="mb-5">
+                <div
+                  className="text-[11px] font-semibold uppercase tracking-widest mb-3"
+                  style={{color: dark ? 'var(--blue-light)' : 'var(--blue-brand)'}}
+                >
+                  {meta.name}
+                </div>
+                <div className="flex items-baseline gap-1 mb-1">
+                  <span
+                    className="text-[34px] font-bold tracking-tight"
+                    style={{color: dark ? 'var(--text-primary)' : 'var(--on-light-primary)'}}
+                  >
+                    {CS}{total}
+                  </span>
+                  <span className="text-[13px]" style={{color: dark ? 'var(--text-muted)' : 'var(--on-light-muted)'}}>
+                    {labels.perMonth}
+                  </span>
+                </div>
+                {pkg !== 'standard' && (
+                  <div className="text-[12px] mb-1.5" style={{color: dark ? 'var(--text-muted)' : 'var(--on-light-muted)'}}>
+                    {labels.planPriceNote.replace('{price}', `${CS}${plan.price}`)}
+                  </div>
+                )}
+                <p className="text-[13px] leading-snug" style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-secondary)'}}>
+                  {meta.desc}
+                </p>
+              </div>
+
+              <div className="mb-4 pb-4 border-b" style={{borderColor: dark ? 'var(--border-subtle)' : 'var(--border-light)'}}>
+                <div className="flex items-start gap-2 text-[13px] mb-1.5" style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-primary)'}}>
+                  <Check bright={dark} />
+                  {plan.vehicles} {labels.vehiclesIncluded}
+                </div>
+                <div className="flex items-start gap-2 text-[13px]" style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-primary)'}}>
+                  <Check bright={dark} />
+                  {plan.staff} {labels.staffIncluded}
+                </div>
+              </div>
+
+              <ul className="flex-1 space-y-1.5 mb-5">
+                {labels.standardIncluded.map((feature) => (
+                  <li key={feature} className="flex items-start gap-2 text-[13px]" style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-secondary)'}}>
+                    <Check bright={dark} />
+                    {feature}
+                  </li>
+                ))}
+                {showBooking && (
+                  <li className="flex items-start gap-2 text-[13px] font-semibold" style={{color: dark ? 'var(--text-primary)' : 'var(--on-light-primary)'}}>
+                    <Check bright={dark} accent />
+                    {labels.addOnIncluded.booking}
+                  </li>
+                )}
+                {showContracts && (
+                  <li className="flex items-start gap-2 text-[13px] font-semibold" style={{color: dark ? 'var(--text-primary)' : 'var(--on-light-primary)'}}>
+                    <Check bright={dark} accent />
+                    {labels.addOnIncluded.contracts}
+                  </li>
+                )}
+              </ul>
+
+              <CheckoutButton plan={plan.key} dark={dark} label={labels.getStarted} />
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Add-on table */}
+      <div data-reveal="" className="mt-14">
+        <div className="max-w-2xl mb-6">
+          <div
+            className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
+            style={{backgroundColor: 'var(--surface-blue-pale)', borderColor: 'var(--border-blue-light)', color: 'var(--blue-brand)'}}
+          >
+            {labels.table.badge}
+          </div>
+          <h3 className="text-[22px] sm:text-[26px] font-bold tracking-tight leading-tight mb-2" style={{color: 'var(--on-light-primary)'}}>
+            {labels.table.headline}
+          </h3>
+          <p className="text-[15px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
+            {labels.table.body}
+          </p>
+        </div>
+
+        <div className="overflow-x-auto rounded-2xl border" style={{borderColor: 'var(--border-light)', backgroundColor: 'var(--surface-white)'}}>
+          <table className="w-full text-left text-[14px] min-w-[560px]">
+            <thead>
+              <tr style={{color: 'var(--on-light-muted)'}}>
+                <th className="px-5 py-3.5 text-[12px] font-semibold uppercase tracking-widest">{labels.table.plan}</th>
+                <th className="px-5 py-3.5 text-[12px] font-semibold uppercase tracking-widest">{labels.table.booking}</th>
+                <th className="px-5 py-3.5 text-[12px] font-semibold uppercase tracking-widest">{labels.table.contracts}</th>
+                <th
+                  className="px-5 py-3.5 text-[12px] font-semibold uppercase tracking-widest"
+                  style={{backgroundColor: 'rgba(22,163,74,0.08)', color: '#15803d'}}
+                >
+                  {labels.table.complete}
+                  <span className="ml-2 px-1.5 py-0.5 rounded-md text-[10px] font-bold" style={{backgroundColor: '#16a34a', color: '#fff'}}>
+                    {labels.table.save.replace('{percent}', String(COMPLETE_SAVING_PERCENT))}
+                  </span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {PLANS.map((plan) => (
+                <tr key={plan.key} style={{borderTop: '1px solid var(--border-light)'}}>
+                  <td className="px-5 py-3.5 font-semibold" style={{color: 'var(--on-light-primary)'}}>
+                    {labels.plans[plan.key].name}
+                    <span className="ml-2 font-normal text-[13px]" style={{color: 'var(--on-light-muted)'}}>
+                      {CS}{plan.price}{labels.perMonth}
+                    </span>
+                  </td>
+                  <td className="px-5 py-3.5" style={{color: 'var(--on-light-secondary)'}}>+{CS}{plan.addOns.booking}</td>
+                  <td className="px-5 py-3.5" style={{color: 'var(--on-light-secondary)'}}>+{CS}{plan.addOns.contracts}</td>
+                  <td className="px-5 py-3.5" style={{backgroundColor: 'rgba(22,163,74,0.05)'}}>
+                    <span className="font-semibold" style={{color: 'var(--on-light-primary)'}}>+{CS}{plan.complete}</span>
+                    <span className="ml-2 text-[13px]" style={{color: 'var(--on-light-muted)'}}>
+                      {labels.table.completeTotal.replace('{total}', `${CS}${packageTotal(plan, 'complete')}`)}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}

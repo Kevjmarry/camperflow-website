@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { Link } from '@/navigation';
 import { useTranslations } from 'next-intl';
 
 export default function ChecklistMomentSection() {
@@ -78,7 +79,7 @@ export default function ChecklistMomentSection() {
               ))}
             </div>
             <div className="mt-8">
-              <a
+              <Link
                 href="/checklists"
                 className="inline-flex items-center gap-1.5 text-[14px] font-semibold"
                 style={{ color: 'var(--blue-brand)' }}
@@ -87,7 +88,7 @@ export default function ChecklistMomentSection() {
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>
-              </a>
+              </Link>
             </div>
           </div>
 

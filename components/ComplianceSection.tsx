@@ -63,7 +63,7 @@ export default function ComplianceSection() {
             >
               <div className="w-2 h-2 rounded-full flex-shrink-0" style={{ backgroundColor: 'var(--danger-red)' }} />
               <span className="text-[13px] font-medium" style={{ color: '#991b1b' }}>
-                The red "Expired" badge you see above — CamperFlow catches that before your next rental goes out.
+                The red &ldquo;Expired&rdquo; badge you see above — CamperFlow catches that before your next rental goes out.
               </span>
             </div>
           </div>

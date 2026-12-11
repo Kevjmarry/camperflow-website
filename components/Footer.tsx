@@ -5,6 +5,8 @@ const productLinks = [
   {key: 'operations', href: '/operations'},
   {key: 'checklists', href: '/checklists'},
   {key: 'guestExperience', href: '/guest-experience'},
+  {key: 'onlineBooking', href: '/online-booking'},
+  {key: 'contracts', href: '/contracts'},
   {key: 'pricing', href: '/pricing'},
 ] as const;
 
