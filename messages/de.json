@@ -958,7 +958,7 @@
           },
           {
             "q": "Was passiert mit meinen Daten, wenn ich kündige?",
-            "a": "Sie können Ihre Checklisten, Fahrzeughistorie und Buchungsdaten vor der Kündigung exportieren. Nichts wird ohne Vorankündigung gelöscht."
+            "a": "Ein Administrator kann jederzeit alle Ihre Daten unter Firma → Erweitert → Meine Daten exportieren herunterladen. Nach Ende Ihres Abonnements bewahren wir Ihre Daten 90 Tage auf und löschen sie dann."
           }
         ]
       },
@@ -1763,7 +1763,7 @@
             "Unterstützung: Soweit zumutbar, unterstützen wir Sie bei Anfragen von Personen, die ihre Rechte ausüben, sowie bei Ihren Pflichten zu Sicherheit, Meldung von Datenschutzverletzungen und Datenschutz-Folgenabschätzung.",
             "Datenschutzverletzungen: Wir informieren Sie unverzüglich, nachdem uns eine Verletzung des Schutzes personenbezogener Daten bekannt wird, die Ihre Daten betrifft.",
             "Übermittlungen außerhalb der EU/des EWR erfolgen nur wie in unserer Datenschutzerklärung beschrieben, auf Grundlage eines Angemessenheitsbeschlusses oder der Standardvertragsklauseln der Europäischen Kommission.",
-            "Vertragsende: Wir löschen Ihre Daten wie unter „Beendigung“ beschrieben, sofern nicht EU-Recht oder slowakisches Recht eine Aufbewahrung verlangt. Vorher können Sie einen Export anfordern.",
+            "Vertragsende: Wir löschen Ihre Daten wie unter „Beendigung“ beschrieben, sofern nicht EU-Recht oder slowakisches Recht eine Aufbewahrung verlangt. Vorher kann ein Administrator unter Firma → Erweitert → Meine Daten exportieren eine Kopie herunterladen.",
             "Kontrollen: Wir stellen die Informationen bereit, die zum Nachweis dieser Pflichten nötig sind, und ermöglichen angemessene Kontrollen mit mindestens 30 Tagen Vorankündigung auf Ihre Kosten."
           ]
         },
@@ -1798,7 +1798,7 @@
           "h": "Beendigung",
           "p": [
             "Wir können ein Konto, das gegen diese Bedingungen verstößt oder nicht bezahlt wurde, sperren oder schließen – wo zumutbar, nachdem wir Sie vorher informiert haben.",
-            "Nach Ende Ihres Abonnements bewahren wir Ihre Daten 90 Tage auf, damit Sie zurückkehren oder unter {email} einen Export anfordern können. Danach löschen wir sie; Kopien in Backups werden innerhalb weiterer 30 Tage entfernt. Endet eine Testphase ohne Plan, bleibt das Konto bis zu 12 Monate eingeschränkt, und wir informieren Sie mindestens 30 Tage vor der Löschung per E-Mail. Daten, die wir gesetzlich aufbewahren müssen, etwa Rechnungen, bewahren wir so lange auf, wie das Gesetz es verlangt."
+            "Nach Ende Ihres Abonnements bewahren wir Ihre Daten 90 Tage auf, damit Sie zurückkehren können. In dieser Zeit können Sie sich weiterhin anmelden, und ein Administrator kann alle Ihre Daten unter Firma → Erweitert → Meine Daten exportieren herunterladen oder einen Export unter {email} anfordern. Danach löschen wir sie; Kopien in Backups werden innerhalb weiterer 30 Tage entfernt. Endet eine Testphase ohne Plan, bleibt das Konto bis zu 12 Monate eingeschränkt, und wir informieren Sie mindestens 30 Tage vor der Löschung per E-Mail. Daten, die wir gesetzlich aufbewahren müssen, etwa Rechnungen, bewahren wir so lange auf, wie das Gesetz es verlangt."
           ]
         },
         {

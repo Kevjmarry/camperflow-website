@@ -950,7 +950,7 @@
           },
           {
             "q": "What happens to my data if I cancel?",
-            "a": "You can export your checklist records, vehicle history and booking data before cancelling. Nothing is deleted without notice."
+            "a": "An admin can download all of your data at any time under Company → Advanced → Export my data. After your subscription ends, we keep your data for 90 days, then delete it."
           }
         ]
       },
@@ -1755,7 +1755,7 @@
             "Assistance: as far as we reasonably can, we help you respond to requests from people exercising their rights, and with your security, breach notification and data protection impact assessment obligations.",
             "Breaches: we tell you without undue delay after we become aware of a personal data breach affecting your data.",
             "Transfers outside the EU/EEA happen only as described in our Privacy Policy, under an adequacy decision or the European Commission's Standard Contractual Clauses.",
-            "End of the contract: we delete your data as described under “Ending the service”, unless EU or Slovak law requires us to keep it. You can ask for an export before then.",
+            "End of the contract: we delete your data as described under “Ending the service”, unless EU or Slovak law requires us to keep it. Before then, an admin can download a copy under Company → Advanced → Export my data.",
             "Audits: we make available the information needed to show we meet these obligations, and allow reasonable audits with at least 30 days' notice, at your cost."
           ]
         },
@@ -1790,7 +1790,7 @@
           "h": "Ending the service",
           "p": [
             "We may suspend or close an account that breaks these terms or hasn't been paid for, after telling you first where reasonable.",
-            "When your subscription ends, we keep your data for 90 days so you can come back or ask us for an export at {email}. After that we delete it; copies in backups are removed within a further 30 days. If a trial ends without a plan, we keep the account limited for up to 12 months and email you at least 30 days before we delete it. Data we must keep by law, such as invoices, is kept for as long as the law requires."
+            "When your subscription ends, we keep your data for 90 days so you can come back. You can still log in during that time, and an admin can download all of your data under Company → Advanced → Export my data, or ask us at {email}. After that we delete it; copies in backups are removed within a further 30 days. If a trial ends without a plan, we keep the account limited for up to 12 months and email you at least 30 days before we delete it. Data we must keep by law, such as invoices, is kept for as long as the law requires."
           ]
         },
         {
