@@ -18,7 +18,9 @@
     "contact": "Kontakt",
     "bookDemo": "Rezervovat demo",
     "onlineBooking": "Online rezervace",
-    "contracts": "Digitální smlouvy"
+    "contracts": "Digitální smlouvy",
+    "terms": "Podmínky",
+    "privacy": "Ochrana údajů"
   },
   "hero": {
     "headline": "Software pro provoz půjčovny obytných vozidel",
@@ -1285,7 +1287,11 @@
     "aboutTitle": "O nás",
     "aboutDescription": "CamperFlow vznikl přímo v provozu půjčovny karavanů. Proč jsme ho vytvořili a jak zapadá do vašeho podnikání.",
     "contactTitle": "Kontakt",
-    "contactDescription": "Rezervujte si demo nebo se nás zeptejte na CamperFlow."
+    "contactDescription": "Rezervujte si demo nebo se nás zeptejte na CamperFlow.",
+    "termsTitle": "Podmínky používání",
+    "termsDescription": "Podmínky používání CamperFlow: zkušební období, plány a platby, zrušení, vaše data a vaše povinnosti.",
+    "privacyTitle": "Zásady ochrany osobních údajů",
+    "privacyDescription": "Jaké osobní údaje CamperFlow shromažďuje, proč, jaké poskytovatele služeb používáme a jaká máte práva."
   },
   "outcomes": {
     "badge": "Co CamperFlow dělá",
@@ -1675,5 +1681,225 @@
       }
     ],
     "ctaHeadline": "Při dalším předání bez papíru."
+  },
+  "legal": {
+    "badge": "Právní informace",
+    "updated": "Poslední aktualizace: {updated}",
+    "address": "{street}, Slovensko",
+    "registration": "IČO {ico}, DIČ {vatId}, zapsaná v obchodním rejstříku Okresního soudu Trenčín, oddíl Sro, vložka č. {fileNo}",
+    "terms": {
+      "title": "Podmínky používání",
+      "intro": "Tyto podmínky platí, když se firma zaregistruje do CamperFlow a používá ho. Přečtěte si je spolu s našimi Zásadami ochrany osobních údajů.",
+      "sections": [
+        {
+          "h": "Kdo jsme",
+          "p": [
+            "CamperFlow poskytuje {company}, {address} ({registration}). Zastihnete nás na {email} nebo {phone}.",
+            "Orgán dozoru: Slovenská obchodní inspekce (Slovenská obchodná inšpekcia), Inšpektorát SOI pre Trenčiansky kraj, Hurbanova 59, 911 01 Trenčín, Slovensko."
+          ]
+        },
+        {
+          "h": "Pro koho je CamperFlow",
+          "p": [
+            "CamperFlow je software pro firmy, které pronajímají obytné vozy a jiná vozidla. Registrací potvrzujete, že ho používáte pro svou firmu a že za ni můžete tyto podmínky přijmout."
+          ]
+        },
+        {
+          "h": "Váš účet",
+          "p": [
+            "Zaregistrujete se s názvem firmy, e-mailovou adresou a heslem. Přihlašovací údaje chraňte a údaje v účtu udržujte správné. Odpovídáte za vše, co se ve vašem účtu děje, včetně toho, co dělají členové vašeho týmu s přístupem, který jim dáte."
+          ]
+        },
+        {
+          "h": "Bezplatné zkušební období",
+          "p": [
+            "Nové firmy mohou {days} dní používat vše zdarma včetně obou doplňků. Pro začátek nepotřebujete platební kartu.",
+            "Před koncem zkušebního období si v aplikaci vyberte plán a doplňky. Pokud si vyberete během zkušebního období, první platba se strhne v den, kdy zkušební období skončí. Pokud si do konce zkušebního období plán nevyberete, máte na to ještě {graceDays} dní. Poté budete dál vidět svá data a můžete dokončit probíhající pronájmy, ale přidávat rezervace, vozidla nebo pracovníky půjde až po výběru plánu."
+          ]
+        },
+        {
+          "h": "Plány, ceny a platby",
+          "p": [
+            "Plány a doplňky se účtují měsíčně podle cen na naší stránce s ceníkem. Ceny jsou bez DPH; DPH se připočítá tam, kde se uplatňuje.",
+            "Platíte kartou přes Stripe, našeho poskytovatele plateb. Úplné údaje o vaší kartě nedostáváme ani neukládáme. Každý měsíc se účtuje předem.",
+            "Pokud změníte plán nebo doplňky, změna platí hned a rozdíl za zbytek měsíce se doúčtuje nebo dobropisuje."
+          ]
+        },
+        {
+          "h": "Zrušení",
+          "p": [
+            "Předplatné můžete kdykoli zrušit ve svém účtu. Skončí na konci měsíce, který už máte zaplacený, a do té doby můžete CamperFlow dál používat."
+          ]
+        },
+        {
+          "h": "Vaše data",
+          "p": [
+            "Data, která do CamperFlow zadáte, zůstávají vaše. Používáme je jen k tomu, abychom vám poskytovali službu, jak popisují naše Zásady ochrany osobních údajů.",
+            "Když v CamperFlow ukládáte osobní údaje svých hostů a řidičů, rozhodujete vy, co se shromažďuje a proč, a my je zpracováváme vaším jménem.",
+            "Jak to děláme, upravuje níže uvedená smlouva o zpracování osobních údajů, jak vyžaduje článek 28 GDPR."
+          ]
+        },
+        {
+          "h": "Smlouva o zpracování osobních údajů",
+          "p": [
+            "Když pro vás zpracováváme osobní údaje, vy jste správce a my zpracovatel. Tento oddíl je naší smlouvou o zpracování osobních údajů podle článku 28 GDPR (nařízení (EU) 2016/679) a je součástí těchto podmínek."
+          ],
+          "items": [
+            "Předmět a doba: údaje, které do CamperFlow zadáte, zpracováváme jen proto, abychom vám poskytovali službu – rezervace, check-in, kontrolní seznamy, smlouvy, zprávy, přehledy a další funkce, které používáte –, a to po dobu existence vašeho účtu a poté až do jejich výmazu podle části „Ukončení služby“.",
+            "Subjekty a údaje: vaši hosté, řidiči a pracovníci. Údaje mohou zahrnovat jména, kontaktní údaje, adresy, data narození, údaje řidičského průkazu, fotografie dokladů totožnosti, podpisy, fotografie vozidel a škod, stav rezervací a plateb a zprávy.",
+            "Vaše pokyny: údaje zpracováváme jen na základě vašich doložených pokynů – těchto podmínek a způsobu, jakým CamperFlow nastavíte a používáte –, pokud právo EU nebo Slovenské republiky nevyžaduje jinak. Pokud se domníváme, že pokyn porušuje předpisy o ochraně údajů, upozorníme vás.",
+            "Mlčenlivost: každý, kdo na CamperFlow pracuje a má přístup k údajům, je vázán mlčenlivostí.",
+            "Bezpečnost: používáme vhodná technická a organizační opatření včetně šifrování při přenosu i uložení, přístupových práv podle rolí a oddělení údajů každé firmy od údajů jiných firem.",
+            "Fotografie dokladů totožnosti se automaticky vymažou po uplynutí lhůty, kterou nastavíte: 1 až 365 dní po pronájmu, výchozí je 30 dní.",
+            "Další zpracovatelé: souhlasíte, abychom využívali poskytovatele uvedené v našich Zásadách ochrany osobních údajů. Zavážeme je rovnocennými povinnostmi ochrany údajů. Nejméně 30 dní před přidáním nebo výměnou poskytovatele vás upozorníme; pokud vznesete námitku a nenajdeme řešení, můžete předplatné zrušit.",
+            "Součinnost: v přiměřeném rozsahu vám pomůžeme vyřizovat žádosti osob, které uplatňují svá práva, a plnit povinnosti týkající se bezpečnosti, ohlašování porušení zabezpečení a posouzení vlivu.",
+            "Porušení zabezpečení: bez zbytečného odkladu vás informujeme, jakmile se dozvíme o porušení zabezpečení osobních údajů, které se týká vašich údajů.",
+            "Předávání mimo EU/EHP probíhá jen tak, jak popisují naše Zásady ochrany osobních údajů, na základě rozhodnutí o odpovídající ochraně nebo standardních smluvních doložek Evropské komise.",
+            "Konec smlouvy: vaše údaje vymažeme podle části „Ukončení služby“, pokud je podle práva EU nebo Slovenské republiky nemusíme uchovávat. Předtím si můžete vyžádat jejich export.",
+            "Kontroly: poskytneme informace potřebné k doložení plnění těchto povinností a umožníme přiměřené kontroly s oznámením nejméně 30 dní předem na vaše náklady."
+          ]
+        },
+        {
+          "h": "Vaše povinnosti",
+          "items": [
+            "Používejte CamperFlow v souladu se zákonem a jen pro své vlastní půjčovní podnikání.",
+            "Ujistěte se, že smíte shromažďovat a používat osobní údaje svých hostů, řidičů a pracovníků, a informujte je, jak je používáte.",
+            "Smlouvy a podmínky: CamperFlow poskytuje nástroje k vyplnění a podpisu smluv a k uchování důkazů. Text smlouvy a podmínek dodáváte vy. Neposkytujeme právní dokumenty ani právní poradenství.",
+            "Zprávy přes WhatsApp: CamperFlow otevře WhatsApp s připravenou zprávou. Odešlete ji sami ze svého účtu WhatsApp.",
+            "Obsah z AI asistenta nebo z automatického překladu může obsahovat chyby. Před zveřejněním nebo odesláním ho zkontrolujte.",
+            "Nepokoušejte se CamperFlow narušit, přetížit ani obejít jeho zabezpečení a nepřistupujte k datům jiných firem."
+          ]
+        },
+        {
+          "h": "Dostupnost a změny",
+          "p": [
+            "Snažíme se, aby CamperFlow fungoval spolehlivě, ale nemůžeme zaručit, že bude vždy dostupný a bez chyb. Funkce můžeme časem vylepšit, změnit nebo odstranit.",
+            "Pokud tyto podmínky podstatně změníme, předem vás o tom informujeme e-mailem nebo v aplikaci."
+          ]
+        },
+        {
+          "h": "Odpovědnost",
+          "p": [
+            "Za škodu odpovídáme podle slovenského Obchodního zákoníku (Obchodný zákonník). Nic v těchto podmínkách neznamená vzdání se nároku na náhradu škody předem ani omezení odpovědnosti tam, kde to zákon nedovoluje.",
+            "Kromě škody způsobené úmyslně nebo hrubou nedbalostí je naše celková odpovědnost za všechny nároky ze smlouvy omezena na poplatky, které jste nám zaplatili za 12 měsíců před událostí, jež škodu způsobila, a na 100 eur, pokud jste dosud žádné poplatky nezaplatili. Odpovídáme jen za škodu, kterou bylo možné předvídat při uzavření smlouvy.",
+            "Neodpovídáme za škodu způsobenou vaším vlastním obsahem, smlouvami nebo pokyny, vašimi hosty nebo pracovníky, službami třetích stran, které s CamperFlow používáte (například WhatsApp, rezervační platformy nebo váš web), ani okolnostmi vylučujícími odpovědnost podle § 374 Obchodního zákoníku.",
+            "Za škodu, kterou nám způsobíte porušením těchto podmínek, odpovídáte vy, včetně nároků uplatněných vůči nám proto, že osobní údaje byly v CamperFlow zpracovávány bez právního základu na vaší straně."
+          ]
+        },
+        {
+          "h": "Ukončení služby",
+          "p": [
+            "Účet, který porušuje tyto podmínky nebo není zaplacen, můžeme pozastavit nebo zrušit – pokud je to rozumné, až po předchozím upozornění.",
+            "Po skončení předplatného uchováváme vaše údaje 90 dní, abyste se mohli vrátit nebo si na {email} vyžádat export. Poté je vymažeme; kopie v zálohách se odstraní do dalších 30 dní. Pokud zkušební období skončí bez plánu, účet ponecháme omezený nejvýše 12 měsíců a nejméně 30 dní před výmazem vám pošleme e-mail. Údaje, které musíme uchovávat ze zákona, například faktury, uchováváme tak dlouho, jak zákon vyžaduje."
+          ]
+        },
+        {
+          "h": "Rozhodné právo",
+          "p": [
+            "Tyto podmínky a smlouva se řídí právním řádem Slovenské republiky, zejména Obchodním zákoníkem (zákon č. 513/1991 Sb.). Spory rozhodují příslušné soudy Slovenské republiky."
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Dotazy k těmto podmínkám: {email}."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Zásady ochrany osobních údajů",
+      "intro": "Tyto zásady vysvětlují, jaké osobní údaje CamperFlow shromažďuje, proč a jaká máte práva.",
+      "sections": [
+        {
+          "h": "Kdo je správce",
+          "p": [
+            "Za osobní údaje popsané v těchto zásadách odpovídá {company}, {address} ({registration}). Kontakt: {email}."
+          ]
+        },
+        {
+          "h": "Na co se zásady vztahují",
+          "p": [
+            "Tyto zásady se vztahují na návštěvníky camperflow.io, na lidi, kteří nás kontaktují, a na firmy a členy týmů, kteří CamperFlow používají.",
+            "Půjčovny v CamperFlow spravují i údaje svých vlastních hostů a řidičů. Za tyto údaje odpovídá půjčovna a my je zpracováváme jejím jménem. Pokud jste host, s žádostmi o své údaje se obraťte na půjčovnu."
+          ]
+        },
+        {
+          "h": "Jaké údaje shromažďujeme",
+          "items": [
+            "Kontaktní formulář: vaše jméno, e-mailová adresa, velikost flotily a zpráva.",
+            "Účet: název firmy, vaše jméno, e-mailová adresa a heslo. Hesla ukládá náš poskytovatel přihlašování jen v chráněné (hashované) podobě.",
+            "Fakturace: váš plán, faktury a stav plateb. Údaje o kartě zpracovává Stripe; my je neukládáme.",
+            "Co zadáte do CamperFlow: například vozidla, rezervace, kontrolní seznamy, fotografie, smlouvy a zprávy.",
+            "Push notifikace: pokud je povolíte, technická adresa vašeho zařízení, abychom je mohli posílat.",
+            "Technické údaje: jako u každého webu naše servery zpracovávají vaši IP adresu a údaje o prohlížeči, aby web doručily a chránily."
+          ]
+        },
+        {
+          "h": "Proč je používáme",
+          "items": [
+            "Abychom odpověděli na váš dotaz a domluvili ukázku (opatření před uzavřením smlouvy nebo náš oprávněný zájem odpovídat na dotazy).",
+            "Abychom vám poskytovali CamperFlow na základě naší smlouvy, včetně zkušebního období, podpory a servisních e-mailů.",
+            "Abychom vám vystavovali faktury a uchovávali účetní záznamy, jak vyžaduje zákon.",
+            "Aby CamperFlow zůstal bezpečný a funkční (náš oprávněný zájem)."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Web nastavuje jeden soubor cookie, NEXT_LOCALE, který si pamatuje váš jazyk. Nepoužívá analytické ani reklamní cookies.",
+            "Aplikace používá cookies, které vás udrží přihlášené. Jsou nezbytné pro její fungování."
+          ]
+        },
+        {
+          "h": "Poskytovatelé služeb",
+          "p": [
+            "K provozu CamperFlow používáme tyto poskytovatele. Osobní údaje zpracovávají jen podle našich pokynů."
+          ],
+          "items": [
+            "Vercel – hosting webu a aplikace",
+            "Supabase – databáze, přihlašování a ukládání souborů (uloženo v Londýně, Spojené království)",
+            "Stripe – platby a faktury",
+            "Resend – odesílání e-mailů",
+            "OpenAI – AI asistent pro obsah a automatický překlad (text, který těmto funkcím pošlete)",
+            "Push služby prohlížečů (například Google, Apple nebo Mozilla) – doručování push notifikací"
+          ],
+          "after": [
+            "Kde se údaje ukládají a zpracovávají: naši databázi a soubory ukládá Supabase v Londýně, Spojené království (region AWS eu-west-2). EU uznala, že Spojené království poskytuje odpovídající úroveň ochrany (rozhodnutí o odpovídající ochraně platné do 27. prosince 2031). Aplikace a web běží na Vercelu, který zpracovává požadavky v USA, a také Stripe, Resend a OpenAI mohou zpracovávat údaje v USA. U těchto předávání se opíráme o rámec ochrany údajů EU–USA (Data Privacy Framework) nebo standardní smluvní doložky Evropské komise podle podmínek zpracování údajů jednotlivých poskytovatelů."
+          ]
+        },
+        {
+          "h": "Jak dlouho je uchováváme",
+          "items": [
+            "Zprávy z kontaktního formuláře: nejvýše 2 roky od našeho posledního kontaktu, pokud se nestanete zákazníkem.",
+            "Údaje účtu a aplikace: po dobu existence účtu, poté 90 dní; následně se vymažou a ze záloh se odstraní do dalších 30 dní (viz Podmínky používání).",
+            "Fotografie dokladů totožnosti uložené půjčovnami: automaticky se vymažou 1 až 365 dní po pronájmu podle nastavení půjčovny (výchozí je 30 dní).",
+            "Faktury a účetní záznamy: 10 let, jak vyžaduje slovenský zákon o účetnictví (zákon č. 431/2002 Z. z.) a zákon o DPH (zákon č. 222/2004 Z. z.).",
+            "Adresy pro push notifikace: dokud notifikace nevypnete nebo adresa nepřestane fungovat.",
+            "Záznamy serveru: jen krátce, jak je uchovává náš poskytovatel hostingu pro účely bezpečnosti a řešení problémů."
+          ]
+        },
+        {
+          "h": "Vaše práva",
+          "p": [
+            "Můžete nás požádat o přístup ke svým osobním údajům, jejich opravu, výmaz nebo přenos. Můžete také vznést námitku proti některým způsobům zpracování nebo požádat o jejich omezení. Napište na {email}.",
+            "Máte také právo podat stížnost u dozorového úřadu pro ochranu osobních údajů.",
+            "Naším dozorovým úřadem je Úřad pro ochranu osobních údajů Slovenské republiky (Úrad na ochranu osobných údajov Slovenskej republiky), Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. Stížnost můžete podat také u úřadu v zemi EU, kde žijete nebo pracujete."
+          ]
+        },
+        {
+          "h": "Změny",
+          "p": [
+            "Pokud tyto zásady změníme, aktualizujeme tuto stránku i datum nahoře."
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Dotazy k ochraně osobních údajů: {email}."
+          ]
+        }
+      ]
+    }
   }
 }

@@ -11,7 +11,9 @@ export type MetaKey =
   | 'pricing'
   | 'faq'
   | 'about'
-  | 'contact';
+  | 'contact'
+  | 'terms'
+  | 'privacy';
 
 /** Translated <title> and meta description for a page, from the `meta` namespace. */
 export async function pageMetadata(params: Promise<{locale: string}>, key: MetaKey): Promise<Metadata> {

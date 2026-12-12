@@ -18,7 +18,9 @@
     "contact": "Kontakt",
     "bookDemo": "Zarezerwuj demo",
     "onlineBooking": "Rezerwacje online",
-    "contracts": "Umowy cyfrowe"
+    "contracts": "Umowy cyfrowe",
+    "terms": "Regulamin",
+    "privacy": "Prywatność"
   },
   "hero": {
     "headline": "Oprogramowanie do obsługi wypożyczalni kamperów",
@@ -1285,7 +1287,11 @@
     "aboutTitle": "O nas",
     "aboutDescription": "CamperFlow powstał wewnątrz działającej wypożyczalni kamperów. Dlaczego go stworzyliśmy i jak pasuje do Twojej firmy.",
     "contactTitle": "Kontakt",
-    "contactDescription": "Zarezerwuj demo lub zadaj nam pytanie o CamperFlow."
+    "contactDescription": "Zarezerwuj demo lub zadaj nam pytanie o CamperFlow.",
+    "termsTitle": "Regulamin",
+    "termsDescription": "Zasady korzystania z CamperFlow: okres próbny, plany i płatności, rezygnacja, Twoje dane i obowiązki.",
+    "privacyTitle": "Polityka prywatności",
+    "privacyDescription": "Jakie dane osobowe zbiera CamperFlow, w jakim celu, z jakich dostawców korzystamy i jakie masz prawa."
   },
   "outcomes": {
     "badge": "Co robi CamperFlow",
@@ -1675,5 +1681,225 @@
       }
     ],
     "ctaHeadline": "Przy następnym wydaniu — bez papieru."
+  },
+  "legal": {
+    "badge": "Informacje prawne",
+    "updated": "Ostatnia aktualizacja: {updated}",
+    "address": "{street}, Słowacja",
+    "registration": "IČO (numer identyfikacyjny) {ico}, NIP UE {vatId}, wpisana do rejestru handlowego Sądu Rejonowego w Trenczynie, sekcja Sro, wpis nr {fileNo}",
+    "terms": {
+      "title": "Regulamin",
+      "intro": "Ten regulamin obowiązuje, gdy firma zakłada konto w CamperFlow i z niego korzysta. Przeczytaj go razem z naszą Polityką prywatności.",
+      "sections": [
+        {
+          "h": "Kim jesteśmy",
+          "p": [
+            "CamperFlow dostarcza {company}, {address} ({registration}). Możesz się z nami skontaktować pod adresem {email} lub numerem {phone}.",
+            "Organ nadzoru: Słowacka Inspekcja Handlowa (Slovenská obchodná inšpekcia), Inspektorat dla kraju trenczyńskiego, Hurbanova 59, 911 01 Trenčín, Słowacja."
+          ]
+        },
+        {
+          "h": "Dla kogo jest CamperFlow",
+          "p": [
+            "CamperFlow to oprogramowanie dla firm, które wynajmują kampery i inne pojazdy. Zakładając konto, potwierdzasz, że korzystasz z niego na potrzeby swojej firmy i możesz zaakceptować ten regulamin w jej imieniu."
+          ]
+        },
+        {
+          "h": "Twoje konto",
+          "p": [
+            "Konto zakładasz, podając nazwę firmy, adres e-mail i hasło. Chroń swoje dane logowania i dbaj o to, by dane na koncie były poprawne. Odpowiadasz za wszystko, co dzieje się na Twoim koncie, w tym za to, co członkowie Twojego zespołu robią z dostępem, który im przyznasz."
+          ]
+        },
+        {
+          "h": "Bezpłatny okres próbny",
+          "p": [
+            "Nowe firmy mogą przez {days} dni korzystać ze wszystkiego za darmo, łącznie z oboma dodatkami. Na start nie potrzebujesz karty płatniczej.",
+            "Przed końcem okresu próbnego wybierz w aplikacji plan i dodatki. Jeśli wybierzesz w trakcie okresu próbnego, pierwsza płatność zostanie pobrana w dniu jego zakończenia. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz swoje dane i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
+          ]
+        },
+        {
+          "h": "Plany, ceny i płatności",
+          "p": [
+            "Plany i dodatki są rozliczane miesięcznie według cen podanych na naszej stronie z cennikiem. Ceny są cenami netto; VAT jest doliczany tam, gdzie ma zastosowanie.",
+            "Płacisz kartą przez Stripe, naszego dostawcę płatności. Nie otrzymujemy ani nie przechowujemy pełnych danych Twojej karty. Każdy miesiąc jest opłacany z góry.",
+            "Jeśli zmienisz plan lub dodatki, zmiana obowiązuje od razu, a różnica za resztę miesiąca zostanie dopłacona lub zaliczona na poczet kolejnych płatności."
+          ]
+        },
+        {
+          "h": "Rezygnacja",
+          "p": [
+            "Możesz zrezygnować w dowolnym momencie na swoim koncie. Subskrypcja kończy się z końcem już opłaconego miesiąca i do tego czasu możesz dalej korzystać z CamperFlow."
+          ]
+        },
+        {
+          "h": "Twoje dane",
+          "p": [
+            "Dane, które wprowadzasz do CamperFlow, pozostają Twoje. Używamy ich wyłącznie do świadczenia usługi na Twoją rzecz, jak opisano w naszej Polityce prywatności.",
+            "Gdy przechowujesz w CamperFlow dane osobowe swoich gości i kierowców, to Ty decydujesz, jakie dane są zbierane i w jakim celu, a my przetwarzamy je w Twoim imieniu.",
+            "Zasady tego przetwarzania określa poniższa umowa powierzenia przetwarzania danych, zgodnie z art. 28 RODO."
+          ]
+        },
+        {
+          "h": "Umowa powierzenia przetwarzania danych osobowych",
+          "p": [
+            "Gdy przetwarzamy dane osobowe w Twoim imieniu, Ty jesteś administratorem, a my podmiotem przetwarzającym. Ta sekcja jest naszą umową powierzenia przetwarzania danych zgodnie z art. 28 RODO (rozporządzenie (UE) 2016/679) i stanowi część regulaminu."
+          ],
+          "items": [
+            "Przedmiot i czas trwania: dane, które wprowadzasz do CamperFlow, przetwarzamy wyłącznie w celu świadczenia usługi – rezerwacji, odprawy, list kontrolnych, umów, wiadomości, raportów i innych funkcji, z których korzystasz – przez cały czas istnienia Twojego konta, a następnie do ich usunięcia zgodnie z sekcją „Zakończenie świadczenia usługi”.",
+            "Osoby i dane: Twoi goście, kierowcy i pracownicy. Dane mogą obejmować imiona i nazwiska, dane kontaktowe, adresy, daty urodzenia, dane prawa jazdy, zdjęcia dokumentów tożsamości, podpisy, zdjęcia pojazdów i szkód, status rezerwacji i płatności oraz wiadomości.",
+            "Twoje polecenia: przetwarzamy dane wyłącznie na Twoje udokumentowane polecenie – zgodnie z tym regulaminem i sposobem, w jaki konfigurujesz CamperFlow i z niego korzystasz – chyba że prawo UE lub Słowacji wymaga inaczej. Poinformujemy Cię, jeśli uznamy, że polecenie narusza przepisy o ochronie danych.",
+            "Poufność: każdy, kto pracuje przy CamperFlow i ma dostęp do danych, jest zobowiązany do zachowania poufności.",
+            "Bezpieczeństwo: stosujemy odpowiednie środki techniczne i organizacyjne, w tym szyfrowanie podczas przesyłania i przechowywania, uprawnienia dostępu według ról oraz oddzielenie danych każdej firmy od danych innych firm.",
+            "Zdjęcia dokumentów tożsamości są usuwane automatycznie po upływie ustawionego przez Ciebie okresu: od 1 do 365 dni po wynajmie, domyślnie 30 dni.",
+            "Podprzetwarzający: zgadzasz się, abyśmy korzystali z dostawców wymienionych w naszej Polityce prywatności. Zobowiązujemy ich do równoważnych obowiązków w zakresie ochrony danych. Poinformujemy Cię co najmniej 30 dni przed dodaniem lub zmianą dostawcy; jeśli zgłosisz sprzeciw i nie znajdziemy rozwiązania, możesz zrezygnować.",
+            "Pomoc: w rozsądnym zakresie pomagamy Ci odpowiadać na żądania osób korzystających ze swoich praw oraz wywiązywać się z obowiązków dotyczących bezpieczeństwa, zgłaszania naruszeń i oceny skutków dla ochrony danych.",
+            "Naruszenia: informujemy Cię bez zbędnej zwłoki po stwierdzeniu naruszenia ochrony danych osobowych dotyczącego Twoich danych.",
+            "Przekazywanie danych poza UE/EOG odbywa się wyłącznie w sposób opisany w naszej Polityce prywatności, na podstawie decyzji stwierdzającej odpowiedni stopień ochrony lub standardowych klauzul umownych Komisji Europejskiej.",
+            "Koniec umowy: usuwamy Twoje dane zgodnie z sekcją „Zakończenie świadczenia usługi”, chyba że prawo UE lub Słowacji wymaga ich przechowywania. Wcześniej możesz poprosić o ich eksport.",
+            "Audyty: udostępniamy informacje niezbędne do wykazania, że wypełniamy te obowiązki, i umożliwiamy rozsądne audyty po co najmniej 30-dniowym uprzedzeniu, na Twój koszt."
+          ]
+        },
+        {
+          "h": "Twoje obowiązki",
+          "items": [
+            "Korzystaj z CamperFlow zgodnie z prawem i tylko na potrzeby własnej wypożyczalni.",
+            "Upewnij się, że możesz zbierać i wykorzystywać dane osobowe swoich gości, kierowców i pracowników, oraz poinformuj ich, jak z nich korzystasz.",
+            "Umowy i regulaminy: CamperFlow zapewnia narzędzia do wypełniania i podpisywania umów oraz przechowywania dowodów. Treść umowy i regulaminu dostarczasz sam. Nie dostarczamy dokumentów prawnych ani nie udzielamy porad prawnych.",
+            "Wiadomości WhatsApp: CamperFlow otwiera WhatsApp z gotową wiadomością. Wysyłasz ją sam ze swojego konta WhatsApp.",
+            "Treści z asystenta AI lub z automatycznego tłumaczenia mogą zawierać błędy. Sprawdź je przed opublikowaniem lub wysłaniem.",
+            "Nie próbuj zakłócać działania CamperFlow, przeciążać go ani obchodzić jego zabezpieczeń i nie uzyskuj dostępu do danych innych firm."
+          ]
+        },
+        {
+          "h": "Dostępność i zmiany",
+          "p": [
+            "Dbamy o to, by CamperFlow działał niezawodnie, ale nie możemy zagwarantować, że zawsze będzie dostępny i wolny od błędów. Z czasem możemy ulepszać, zmieniać lub usuwać funkcje.",
+            "Jeśli istotnie zmienimy ten regulamin, poinformujemy Cię o tym wcześniej e-mailem lub w aplikacji."
+          ]
+        },
+        {
+          "h": "Odpowiedzialność",
+          "p": [
+            "Odpowiadamy za szkodę zgodnie ze słowackim Kodeksem handlowym (Obchodný zákonník). Nic w tym regulaminie nie oznacza zrzeczenia się z góry prawa do odszkodowania ani ograniczenia odpowiedzialności tam, gdzie prawo na to nie pozwala.",
+            "Z wyjątkiem szkody wyrządzonej umyślnie lub wskutek rażącego niedbalstwa nasza łączna odpowiedzialność z tytułu wszystkich roszczeń wynikających z umowy jest ograniczona do opłat zapłaconych nam w ciągu 12 miesięcy przed zdarzeniem, które spowodowało szkodę, a jeśli nie zapłaciłeś jeszcze żadnych opłat – do 100 euro. Odpowiadamy tylko za szkodę, którą można było przewidzieć w chwili zawarcia umowy.",
+            "Nie odpowiadamy za szkodę spowodowaną Twoimi własnymi treściami, umowami lub poleceniami, Twoimi gośćmi lub pracownikami, usługami osób trzecich, z których korzystasz razem z CamperFlow (na przykład WhatsApp, platformy rezerwacyjne lub Twoja strona internetowa), ani okolicznościami wyłączającymi odpowiedzialność zgodnie z § 374 Kodeksu handlowego.",
+            "Ty odpowiadasz za szkodę, którą wyrządzisz nam, naruszając ten regulamin, w tym za roszczenia skierowane przeciwko nam z powodu przetwarzania danych osobowych w CamperFlow bez podstawy prawnej po Twojej stronie."
+          ]
+        },
+        {
+          "h": "Zakończenie świadczenia usługi",
+          "p": [
+            "Możemy zawiesić lub zamknąć konto, które narusza ten regulamin lub nie zostało opłacone – tam, gdzie to rozsądne, po wcześniejszym powiadomieniu.",
+            "Po zakończeniu subskrypcji przechowujemy Twoje dane przez 90 dni, abyś mógł wrócić lub poprosić o ich eksport pod adresem {email}. Następnie je usuwamy; kopie w kopiach zapasowych są usuwane w ciągu kolejnych 30 dni. Jeśli okres próbny zakończy się bez wyboru planu, konto pozostaje ograniczone przez maksymalnie 12 miesięcy, a co najmniej 30 dni przed usunięciem wyślemy Ci e-mail. Dane, które musimy przechowywać z mocy prawa, na przykład faktury, przechowujemy tak długo, jak wymaga tego prawo."
+          ]
+        },
+        {
+          "h": "Prawo właściwe",
+          "p": [
+            "Ten regulamin i umowa podlegają prawu Republiki Słowackiej, w szczególności Kodeksowi handlowemu (ustawa nr 513/1991 Zb.). Spory rozstrzygają właściwe sądy Republiki Słowackiej."
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Pytania dotyczące regulaminu: {email}."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Polityka prywatności",
+      "intro": "Ta polityka wyjaśnia, jakie dane osobowe zbiera CamperFlow, w jakim celu i jakie masz prawa.",
+      "sections": [
+        {
+          "h": "Kto jest administratorem",
+          "p": [
+            "Administratorem danych osobowych opisanych w tej polityce jest {company}, {address} ({registration}). Kontakt: {email}."
+          ]
+        },
+        {
+          "h": "Czego dotyczy ta polityka",
+          "p": [
+            "Ta polityka dotyczy osób odwiedzających camperflow.io, osób, które się z nami kontaktują, oraz firm i członków zespołów korzystających z CamperFlow.",
+            "Wypożyczalnie zarządzają w CamperFlow również danymi swoich gości i kierowców. Za te dane odpowiada wypożyczalnia, a my przetwarzamy je w jej imieniu. Jeśli jesteś gościem, w sprawie swoich danych skontaktuj się z wypożyczalnią."
+          ]
+        },
+        {
+          "h": "Jakie dane zbieramy",
+          "items": [
+            "Formularz kontaktowy: imię i nazwisko, adres e-mail, wielkość floty i wiadomość.",
+            "Konto: nazwa firmy, imię i nazwisko, adres e-mail i hasło. Hasła są przechowywane przez naszego dostawcę logowania wyłącznie w postaci zabezpieczonej (zahaszowanej).",
+            "Rozliczenia: Twój plan, faktury i status płatności. Danymi karty zajmuje się Stripe; my ich nie przechowujemy.",
+            "To, co wprowadzasz do CamperFlow: na przykład pojazdy, rezerwacje, listy kontrolne, zdjęcia, umowy i wiadomości.",
+            "Powiadomienia push: jeśli na nie zezwolisz, techniczny adres Twojego urządzenia, abyśmy mogli je wysyłać.",
+            "Dane techniczne: jak każda strona internetowa nasze serwery przetwarzają Twój adres IP i dane przeglądarki, aby wyświetlić stronę i zapewnić jej bezpieczeństwo."
+          ]
+        },
+        {
+          "h": "W jakim celu z nich korzystamy",
+          "items": [
+            "Aby odpowiedzieć na Twoje zapytanie i umówić prezentację (działania przed zawarciem umowy lub nasz prawnie uzasadniony interes w odpowiadaniu na zapytania).",
+            "Aby świadczyć usługę CamperFlow na podstawie umowy z Tobą, w tym okres próbny, wsparcie i e-maile serwisowe.",
+            "Aby wystawiać faktury i przechowywać dokumentację księgową, zgodnie z wymogami prawa.",
+            "Aby CamperFlow był bezpieczny i działał prawidłowo (nasz prawnie uzasadniony interes)."
+          ]
+        },
+        {
+          "h": "Pliki cookie",
+          "p": [
+            "Strona internetowa ustawia jeden plik cookie, NEXT_LOCALE, który zapamiętuje Twój język. Nie używa analitycznych ani reklamowych plików cookie.",
+            "Aplikacja używa plików cookie, które utrzymują Cię zalogowanym. Są niezbędne do jej działania."
+          ]
+        },
+        {
+          "h": "Dostawcy usług",
+          "p": [
+            "Korzystamy z tych dostawców, aby obsługiwać CamperFlow. Przetwarzają dane osobowe wyłącznie zgodnie z naszymi instrukcjami."
+          ],
+          "items": [
+            "Vercel – hosting strony internetowej i aplikacji",
+            "Supabase – baza danych, logowanie i przechowywanie plików (przechowywane w Londynie, Wielka Brytania)",
+            "Stripe – płatności i faktury",
+            "Resend – wysyłka e-maili",
+            "OpenAI – asystent treści AI i automatyczne tłumaczenie (tekst, który wysyłasz do tych funkcji)",
+            "Usługi push przeglądarek (na przykład Google, Apple lub Mozilla) – dostarczanie powiadomień push"
+          ],
+          "after": [
+            "Gdzie dane są przechowywane i przetwarzane: naszą bazę danych i pliki przechowuje Supabase w Londynie, Wielka Brytania (region AWS eu-west-2). UE uznała, że Wielka Brytania zapewnia odpowiedni stopień ochrony (decyzja stwierdzająca odpowiedni stopień ochrony, ważna do 27 grudnia 2031 r.). Aplikacja i strona internetowa działają na platformie Vercel, która przetwarza żądania w USA; również Stripe, Resend i OpenAI mogą przetwarzać dane w USA. W przypadku tych transferów opieramy się na ramach ochrony danych UE–USA (Data Privacy Framework) lub standardowych klauzulach umownych Komisji Europejskiej, zgodnie z warunkami przetwarzania danych poszczególnych dostawców."
+          ]
+        },
+        {
+          "h": "Jak długo przechowujemy dane",
+          "items": [
+            "Wiadomości z formularza kontaktowego: do 2 lat od naszego ostatniego kontaktu, chyba że zostaniesz klientem.",
+            "Dane konta i aplikacji: przez cały czas istnienia konta, a następnie przez 90 dni; potem są usuwane, a z kopii zapasowych w ciągu kolejnych 30 dni (zob. Regulamin).",
+            "Zdjęcia dokumentów tożsamości przechowywane przez wypożyczalnie: usuwane automatycznie od 1 do 365 dni po wynajmie, zgodnie z ustawieniem wypożyczalni (domyślnie 30 dni).",
+            "Faktury i dokumentacja księgowa: 10 lat, zgodnie ze słowacką ustawą o rachunkowości (ustawa nr 431/2002 Z. z.) i ustawą o VAT (ustawa nr 222/2004 Z. z.).",
+            "Adresy powiadomień push: do czasu wyłączenia powiadomień lub wygaśnięcia adresu.",
+            "Logi serwera: tylko przez krótki czas, tak jak przechowuje je nasz dostawca hostingu dla bezpieczeństwa i rozwiązywania problemów."
+          ]
+        },
+        {
+          "h": "Twoje prawa",
+          "p": [
+            "Możesz poprosić nas o dostęp do swoich danych osobowych, ich sprostowanie, usunięcie lub przeniesienie. Możesz też sprzeciwić się niektórym sposobom przetwarzania lub zażądać ich ograniczenia. Napisz na {email}.",
+            "Masz też prawo złożyć skargę do organu ochrony danych osobowych.",
+            "Naszym organem nadzorczym jest Urząd Ochrony Danych Osobowych Republiki Słowackiej (Úrad na ochranu osobných údajov Slovenskej republiky), Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. Skargę możesz też złożyć do organu w kraju UE, w którym mieszkasz lub pracujesz."
+          ]
+        },
+        {
+          "h": "Zmiany",
+          "p": [
+            "Jeśli zmienimy tę politykę, zaktualizujemy tę stronę i datę na górze."
+          ]
+        },
+        {
+          "h": "Kontakt",
+          "p": [
+            "Pytania dotyczące prywatności: {email}."
+          ]
+        }
+      ]
+    }
   }
 }

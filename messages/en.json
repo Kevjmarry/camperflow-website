@@ -18,7 +18,9 @@
     "contact": "Contact",
     "bookDemo": "Book a demo",
     "onlineBooking": "Online booking",
-    "contracts": "Digital contracts"
+    "contracts": "Digital contracts",
+    "terms": "Terms",
+    "privacy": "Privacy"
   },
   "hero": {
     "headline": "Software for camper rental operations",
@@ -1285,7 +1287,11 @@
     "aboutTitle": "About",
     "aboutDescription": "CamperFlow was built from inside a campervan rental operation. Why we built it and how it fits your business.",
     "contactTitle": "Contact",
-    "contactDescription": "Book a demo or ask a question about CamperFlow."
+    "contactDescription": "Book a demo or ask a question about CamperFlow.",
+    "termsTitle": "Terms of Service",
+    "termsDescription": "The terms for using CamperFlow: free trial, plans and payment, cancelling, your data and your responsibilities.",
+    "privacyTitle": "Privacy Policy",
+    "privacyDescription": "What personal data CamperFlow collects, why, which service providers we use, and your rights."
   },
   "outcomes": {
     "badge": "What CamperFlow does",
@@ -1675,5 +1681,225 @@
       }
     ],
     "ctaHeadline": "Go paperless at your next handover."
+  },
+  "legal": {
+    "badge": "Legal",
+    "updated": "Last updated: {updated}",
+    "address": "{street}, Slovakia",
+    "registration": "Company ID (IČO) {ico}, VAT ID {vatId}, registered in the Commercial Register of the District Court Trenčín, section Sro, file no. {fileNo}",
+    "terms": {
+      "title": "Terms of Service",
+      "intro": "These terms apply when a business signs up for and uses CamperFlow. Please read them together with our Privacy Policy.",
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "CamperFlow is provided by {company}, {address} ({registration}). You can reach us at {email} or {phone}.",
+            "Supervisory authority: Slovak Trade Inspection (Slovenská obchodná inšpekcia), Inspectorate for the Trenčín Region, Hurbanova 59, 911 01 Trenčín, Slovakia."
+          ]
+        },
+        {
+          "h": "Who CamperFlow is for",
+          "p": [
+            "CamperFlow is software for businesses that rent out campervans and other vehicles. By signing up, you confirm that you are using it for your business and that you may accept these terms for that business."
+          ]
+        },
+        {
+          "h": "Your account",
+          "p": [
+            "You sign up with your company name, email address and a password. Keep your login details safe and the information in your account correct. You are responsible for what happens in your account, including what your team members do with the access you give them."
+          ]
+        },
+        {
+          "h": "Free trial",
+          "p": [
+            "New companies can use everything free for {days} days, including both add-ons. No card is needed to start.",
+            "Before the trial ends, choose a plan and any add-ons in the app. If you choose during the trial, the first charge is on the day the trial ends. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see your data and finish trips under way, but adding bookings, vans or staff is paused until you choose a plan."
+          ]
+        },
+        {
+          "h": "Plans, prices and payment",
+          "p": [
+            "Plans and add-ons are billed monthly at the prices on our pricing page. Prices exclude VAT; VAT is added where it applies.",
+            "You pay by card through Stripe, our payment provider. We don't receive or store your full card details. Each month is charged in advance.",
+            "If you change your plan or add-ons, the change applies straight away and the difference for the rest of the month is charged or credited."
+          ]
+        },
+        {
+          "h": "Cancelling",
+          "p": [
+            "You can cancel any time from your account. Your subscription ends at the end of the month you've already paid for, and you can keep using CamperFlow until then."
+          ]
+        },
+        {
+          "h": "Your data",
+          "p": [
+            "The data you put into CamperFlow stays yours. We use it only to provide the service to you, as described in our Privacy Policy.",
+            "When you store your guests' and drivers' personal data in CamperFlow, you decide what is collected and why, and we process it on your behalf.",
+            "The data processing agreement below sets out how we do that, as Article 28 of the GDPR requires."
+          ]
+        },
+        {
+          "h": "Data processing agreement",
+          "p": [
+            "When we process personal data for you, you are the controller and we are the processor. This section is our data processing agreement under Article 28 of the GDPR (Regulation (EU) 2016/679) and forms part of these terms."
+          ],
+          "items": [
+            "Subject and duration: we process the data you put into CamperFlow only to provide the service to you — bookings, check-in, checklists, contracts, messages, reports and the other features you use — for as long as your account exists, and then until it is deleted as described under “Ending the service”.",
+            "People and data concerned: your guests, drivers and staff. The data can include names, contact details, addresses, dates of birth, driving licence details, ID document photos, signatures, vehicle and damage photos, booking and payment status, and messages.",
+            "Your instructions: we process the data only on your documented instructions — these terms and the way you set up and use CamperFlow — unless EU or Slovak law requires otherwise. We tell you if we believe an instruction breaks data protection law.",
+            "Confidentiality: everyone who works on CamperFlow with access to the data is bound to keep it confidential.",
+            "Security: we use appropriate technical and organisational measures, including encryption in transit and at rest, role-based access, and separation of each company's data from other companies' data.",
+            "ID document photos are deleted automatically after the retention period you set: 1 to 365 days after the trip, 30 days by default.",
+            "Sub-processors: you authorise us to use the providers listed in our Privacy Policy. We bind them to equivalent data protection obligations. We will tell you at least 30 days before we add or replace one; if you object and we can't resolve it, you can cancel.",
+            "Assistance: as far as we reasonably can, we help you respond to requests from people exercising their rights, and with your security, breach notification and data protection impact assessment obligations.",
+            "Breaches: we tell you without undue delay after we become aware of a personal data breach affecting your data.",
+            "Transfers outside the EU/EEA happen only as described in our Privacy Policy, under an adequacy decision or the European Commission's Standard Contractual Clauses.",
+            "End of the contract: we delete your data as described under “Ending the service”, unless EU or Slovak law requires us to keep it. You can ask for an export before then.",
+            "Audits: we make available the information needed to show we meet these obligations, and allow reasonable audits with at least 30 days' notice, at your cost."
+          ]
+        },
+        {
+          "h": "Your responsibilities",
+          "items": [
+            "Use CamperFlow lawfully, and only for your own rental business.",
+            "Make sure you may collect and use the personal data of your guests, drivers and staff, and tell them how you use it.",
+            "Contracts and terms: CamperFlow provides the tools for filling in and signing contracts and for keeping evidence. You supply your own contract and terms text. We don't provide legal documents or legal advice.",
+            "WhatsApp messages: CamperFlow opens WhatsApp with a message ready. You send it yourself from your own WhatsApp account.",
+            "Content made with the AI assistant or automatic translation can contain mistakes. Check it before you publish or send it.",
+            "Don't try to break, overload or get around the security of CamperFlow, and don't access other companies' data."
+          ]
+        },
+        {
+          "h": "Availability and changes",
+          "p": [
+            "We work to keep CamperFlow running reliably, but we can't promise it will always be available or free of errors. We may improve, change or remove features over time.",
+            "If we make important changes to these terms, we will tell you by email or in the app before they apply."
+          ]
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "We are liable for damage under the Slovak Commercial Code. Nothing in these terms waives a right to damages in advance, or limits liability where the law does not allow it.",
+            "Unless the damage was caused intentionally or through gross negligence, our total liability for all claims under the contract is limited to the fees you paid us in the 12 months before the event that caused the damage, and to 100 euros if you haven't paid any fees yet. We are liable only for damage that could have been foreseen when the contract was made.",
+            "We are not liable for damage caused by your own content, contracts or instructions, by your guests or staff, by third-party services you use with CamperFlow (such as WhatsApp, booking platforms or your website), or by circumstances excluding liability under § 374 of the Commercial Code.",
+            "You are liable for damage you cause us by breaking these terms, including claims made against us because personal data was processed in CamperFlow without a legal basis on your side."
+          ]
+        },
+        {
+          "h": "Ending the service",
+          "p": [
+            "We may suspend or close an account that breaks these terms or hasn't been paid for, after telling you first where reasonable.",
+            "When your subscription ends, we keep your data for 90 days so you can come back or ask us for an export at {email}. After that we delete it; copies in backups are removed within a further 30 days. If a trial ends without a plan, we keep the account limited for up to 12 months and email you at least 30 days before we delete it. Data we must keep by law, such as invoices, is kept for as long as the law requires."
+          ]
+        },
+        {
+          "h": "Governing law",
+          "p": [
+            "These terms and the contract are governed by the laws of the Slovak Republic, in particular the Commercial Code (Act No. 513/1991 Coll.). Disputes are decided by the competent courts of the Slovak Republic."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions about these terms: {email}."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This policy explains what personal data CamperFlow collects, why, and what your rights are.",
+      "sections": [
+        {
+          "h": "Who is responsible",
+          "p": [
+            "{company}, {address} ({registration}) is responsible for the personal data described here. Contact: {email}."
+          ]
+        },
+        {
+          "h": "What this policy covers",
+          "p": [
+            "This policy covers visitors to camperflow.io, people who contact us, and the businesses and team members who use CamperFlow.",
+            "Rental companies also use CamperFlow to manage their own guests' and drivers' data. For that data, the rental company is responsible and we process it on its behalf. If you are a guest, please contact the rental company about your data."
+          ]
+        },
+        {
+          "h": "What we collect",
+          "items": [
+            "Contact form: your name, email address, fleet size and message.",
+            "Account: your company name, your name, email address and password. Passwords are stored only in protected (hashed) form by our login provider.",
+            "Billing: your plan, invoices and payment status. Card details are handled by Stripe; we don't store them.",
+            "What you put into CamperFlow: for example vans, bookings, checklists, photos, contracts and messages.",
+            "Push notifications: if you allow them, a technical address for your device so we can send them.",
+            "Technical data: like any website, our servers process your IP address and browser details to deliver the site and keep it secure."
+          ]
+        },
+        {
+          "h": "Why we use it",
+          "items": [
+            "To reply to your enquiry and arrange a demo (steps before a contract, or our legitimate interest in answering enquiries).",
+            "To provide CamperFlow under our contract with you, including the free trial, support and service emails.",
+            "To bill you and keep accounting records, as the law requires.",
+            "To keep CamperFlow secure and working (our legitimate interest)."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "The website sets one cookie, NEXT_LOCALE, which remembers your language. It uses no analytics or advertising cookies.",
+            "The app uses cookies that keep you logged in. These are necessary for it to work."
+          ]
+        },
+        {
+          "h": "Service providers",
+          "p": [
+            "We use these providers to run CamperFlow. They process personal data only on our instructions."
+          ],
+          "items": [
+            "Vercel — hosting of the website and the app",
+            "Supabase — database, login and file storage (stored in London, United Kingdom)",
+            "Stripe — payments and invoices",
+            "Resend — sending emails",
+            "OpenAI — the AI content assistant and automatic translation (the text you send to these features)",
+            "Browser push services (for example Google, Apple or Mozilla) — delivering push notifications"
+          ],
+          "after": [
+            "Where data is stored and processed: our database and files are stored by Supabase in London, United Kingdom (AWS region eu-west-2). The EU has recognised the UK as providing adequate protection (adequacy decision, valid until 27 December 2031). The app and website run on Vercel, which processes requests in the United States, and Stripe, Resend and OpenAI may also process data in the United States. For these transfers we rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses, as set out in each provider's data processing terms."
+          ]
+        },
+        {
+          "h": "How long we keep it",
+          "items": [
+            "Contact form messages: up to 2 years after our last contact, unless you become a customer.",
+            "Account and app data: for as long as your account exists, then 90 days; after that it is deleted, and removed from backups within a further 30 days (see our Terms of Service).",
+            "ID document photos stored by rental companies: deleted automatically 1 to 365 days after the trip, as the rental company sets (30 days by default).",
+            "Invoices and accounting records: 10 years, as the Slovak Accounting Act (Act No. 431/2002 Coll.) and VAT Act (Act No. 222/2004 Coll.) require.",
+            "Push notification addresses: until you turn notifications off or the address stops working.",
+            "Server logs: only briefly, as kept by our hosting provider for security and troubleshooting."
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can ask us for access to your personal data, and to correct, delete or export it. You can also object to some uses or ask us to restrict them. Write to {email}.",
+            "You also have the right to complain to a data protection authority.",
+            "Our supervisory authority is the Office for Personal Data Protection of the Slovak Republic (Úrad na ochranu osobných údajov Slovenskej republiky), Galvaniho 7/B, 821 04 Bratislava, dataprotection.gov.sk. You can also complain to the authority in the EU country where you live or work."
+          ]
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "If we change this policy, we will update this page and the date at the top."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions about privacy: {email}."
+          ]
+        }
+      ]
+    }
   }
 }
