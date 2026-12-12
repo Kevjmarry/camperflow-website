@@ -853,7 +853,7 @@
           },
           {
             "q": "Čo sa stane s mojimi dátami, ak zruším predplatné?",
-            "a": "Pred zrušením si môžete exportovať kontrolné zoznamy, históriu vozidiel a údaje o rezerváciách. Nič sa nevymaže bez upozornenia."
+            "a": "Administrátor si môže kedykoľvek stiahnuť všetky vaše údaje v časti Spoločnosť → Rozšírené → Exportovať moje údaje. Po skončení predplatného uchovávame vaše údaje 90 dní a potom ich vymažeme."
           }
         ]
       },
@@ -1755,7 +1755,7 @@
             "Súčinnosť: v primeranom rozsahu vám pomôžeme vybavovať žiadosti osôb, ktoré uplatňujú svoje práva, a plniť povinnosti týkajúce sa bezpečnosti, oznamovania porušení ochrany údajov a posúdenia vplyvu.",
             "Porušenie ochrany údajov: bez zbytočného odkladu vás informujeme, keď sa dozvieme o porušení ochrany osobných údajov, ktoré sa týka vašich údajov.",
             "Prenosy mimo EÚ/EHP prebiehajú len tak, ako to popisujú naše Zásady ochrany osobných údajov, na základe rozhodnutia o primeranosti alebo štandardných zmluvných doložiek Európskej komisie.",
-            "Koniec zmluvy: vaše údaje vymažeme podľa časti „Ukončenie služby“, pokiaľ ich podľa práva EÚ alebo Slovenskej republiky nemusíme uchovávať. Predtým si môžete vyžiadať ich export.",
+            "Koniec zmluvy: vaše údaje vymažeme podľa časti „Ukončenie služby“, pokiaľ ich podľa práva EÚ alebo Slovenskej republiky nemusíme uchovávať. Predtým si ich administrátor môže stiahnuť v časti Spoločnosť → Rozšírené → Exportovať moje údaje.",
             "Kontroly: poskytneme informácie potrebné na preukázanie plnenia týchto povinností a umožníme primerané kontroly s oznámením najmenej 30 dní vopred na vaše náklady."
           ]
         },
@@ -1790,7 +1790,7 @@
           "h": "Ukončenie služby",
           "p": [
             "Účet, ktorý porušuje tieto podmienky alebo nie je zaplatený, môžeme pozastaviť alebo zrušiť – ak je to rozumné, až po predchádzajúcom upozornení.",
-            "Po skončení predplatného uchovávame vaše údaje 90 dní, aby ste sa mohli vrátiť alebo si na {email} vyžiadať export. Potom ich vymažeme; kópie v zálohách sa odstránia do ďalších 30 dní. Ak skúšobné obdobie skončí bez plánu, účet ponecháme obmedzený najviac 12 mesiacov a najmenej 30 dní pred vymazaním vám pošleme e-mail. Údaje, ktoré musíme uchovávať zo zákona, napríklad faktúry, uchovávame tak dlho, ako to zákon vyžaduje."
+            "Po skončení predplatného uchovávame vaše údaje 90 dní, aby ste sa mohli vrátiť. Počas tejto doby sa môžete naďalej prihlásiť a administrátor si môže stiahnuť všetky vaše údaje v časti Spoločnosť → Rozšírené → Exportovať moje údaje alebo si export vyžiadať na {email}. Potom ich vymažeme; kópie v zálohách sa odstránia do ďalších 30 dní. Ak skúšobné obdobie skončí bez plánu, účet ponecháme obmedzený najviac 12 mesiacov a najmenej 30 dní pred vymazaním vám pošleme e-mail. Údaje, ktoré musíme uchovávať zo zákona, napríklad faktúry, uchovávame tak dlho, ako to zákon vyžaduje."
           ]
         },
         {

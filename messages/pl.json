@@ -950,7 +950,7 @@
           },
           {
             "q": "Co dzieje się z moimi danymi, jeśli zrezygnuję?",
-            "a": "Przed rezygnacją możesz wyeksportować listy kontrolne, historię pojazdów i dane rezerwacji. Nic nie zostanie usunięte bez powiadomienia."
+            "a": "Administrator może w każdej chwili pobrać wszystkie Twoje dane w sekcji Firma → Zaawansowane → Eksportuj moje dane. Po zakończeniu subskrypcji przechowujemy Twoje dane przez 90 dni, a następnie je usuwamy."
           }
         ]
       },
@@ -1755,7 +1755,7 @@
             "Pomoc: w rozsądnym zakresie pomagamy Ci odpowiadać na żądania osób korzystających ze swoich praw oraz wywiązywać się z obowiązków dotyczących bezpieczeństwa, zgłaszania naruszeń i oceny skutków dla ochrony danych.",
             "Naruszenia: informujemy Cię bez zbędnej zwłoki po stwierdzeniu naruszenia ochrony danych osobowych dotyczącego Twoich danych.",
             "Przekazywanie danych poza UE/EOG odbywa się wyłącznie w sposób opisany w naszej Polityce prywatności, na podstawie decyzji stwierdzającej odpowiedni stopień ochrony lub standardowych klauzul umownych Komisji Europejskiej.",
-            "Koniec umowy: usuwamy Twoje dane zgodnie z sekcją „Zakończenie świadczenia usługi”, chyba że prawo UE lub Słowacji wymaga ich przechowywania. Wcześniej możesz poprosić o ich eksport.",
+            "Koniec umowy: usuwamy Twoje dane zgodnie z sekcją „Zakończenie świadczenia usługi”, chyba że prawo UE lub Słowacji wymaga ich przechowywania. Wcześniej administrator może pobrać ich kopię w sekcji Firma → Zaawansowane → Eksportuj moje dane.",
             "Audyty: udostępniamy informacje niezbędne do wykazania, że wypełniamy te obowiązki, i umożliwiamy rozsądne audyty po co najmniej 30-dniowym uprzedzeniu, na Twój koszt."
           ]
         },
@@ -1790,7 +1790,7 @@
           "h": "Zakończenie świadczenia usługi",
           "p": [
             "Możemy zawiesić lub zamknąć konto, które narusza ten regulamin lub nie zostało opłacone – tam, gdzie to rozsądne, po wcześniejszym powiadomieniu.",
-            "Po zakończeniu subskrypcji przechowujemy Twoje dane przez 90 dni, abyś mógł wrócić lub poprosić o ich eksport pod adresem {email}. Następnie je usuwamy; kopie w kopiach zapasowych są usuwane w ciągu kolejnych 30 dni. Jeśli okres próbny zakończy się bez wyboru planu, konto pozostaje ograniczone przez maksymalnie 12 miesięcy, a co najmniej 30 dni przed usunięciem wyślemy Ci e-mail. Dane, które musimy przechowywać z mocy prawa, na przykład faktury, przechowujemy tak długo, jak wymaga tego prawo."
+            "Po zakończeniu subskrypcji przechowujemy Twoje dane przez 90 dni, abyś mógł wrócić. W tym czasie nadal możesz się logować, a administrator może pobrać wszystkie Twoje dane w sekcji Firma → Zaawansowane → Eksportuj moje dane lub poprosić o eksport pod adresem {email}. Następnie je usuwamy; kopie w kopiach zapasowych są usuwane w ciągu kolejnych 30 dni. Jeśli okres próbny zakończy się bez wyboru planu, konto pozostaje ograniczone przez maksymalnie 12 miesięcy, a co najmniej 30 dni przed usunięciem wyślemy Ci e-mail. Dane, które musimy przechowywać z mocy prawa, na przykład faktury, przechowujemy tak długo, jak wymaga tego prawo."
           ]
         },
         {
