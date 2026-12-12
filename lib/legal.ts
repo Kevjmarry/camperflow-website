@@ -14,7 +14,7 @@ export const LEGAL_DETAILS = {
   fileNo: '28265/R',
   email: 'info@camperflow.io',
   // Required on the site by the Slovak e-commerce act (zákon č. 22/2004 Z. z., § 4 ods. 1 písm. c).
-  phone: '[TODO: phone number]',
+  phone: '+421 903 663 136',
 };
 
 /** The date these pages take effect (shown as "Last updated"), formatted per language on the page. */
