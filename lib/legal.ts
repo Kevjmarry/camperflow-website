@@ -18,7 +18,7 @@ export const LEGAL_DETAILS = {
 };
 
 /** The date these pages take effect (shown as "Last updated"), formatted per language on the page. */
-export const LEGAL_EFFECTIVE_DATE = '2026-12-11';
+export const LEGAL_EFFECTIVE_DATE = '2026-12-12';
 
 /** Paragraphs written as {todo:key} in the messages render as a TODO box with this text. */
 export const LEGAL_TODOS: Record<string, string> = {};
