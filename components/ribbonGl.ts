@@ -9,7 +9,7 @@
  * Motion: the curve sways slowly, small waves travel down it, and a twist rolls along
  * its length, so the band narrows, flips to its lighter back side and widens again,
  * like a strip of silk. Colours: brand blue → cyan on the front, periwinkle on the back,
- * a moving sheen, a soft outer glow and a thin cyan strand beside it.
+ * a moving sheen and a soft outer glow. One ribbon only.
  */
 
 const VERTEX = `
@@ -80,19 +80,11 @@ void main() {
   float theta = y * 0.017 - t * 0.42;
   vec4 band = strand(d, halfW, theta, 0.5);
 
-  // Thin cyan strand running beside it, slightly out of step.
-  float t2 = t * 1.12 + 3.0;
-  float cx2 = centre(y, t2) + 3.2;
-  float slope2 = (centre(y + 0.5, t2) - centre(y - 0.5, t2)) * sx / sy;
-  float d2 = (x - cx2) * sx / sqrt(1.0 + slope2 * slope2);
-  vec4 thin = strand(d2, halfW * 0.28, y * 0.021 - t * 0.5 + 1.3, 0.42);
-
   // Soft atmosphere around the band.
   float g = 0.11 * exp(-pow(d / (halfW * 2.6), 2.0));
   vec4 glow = vec4(vec3(0.055, 0.647, 0.914) * g, g);
 
-  vec4 col = band + thin * (1.0 - band.a);
-  col = col + glow * (1.0 - col.a);
+  vec4 col = band + glow * (1.0 - band.a);
   gl_FragColor = col * fade;
 }
 `;
