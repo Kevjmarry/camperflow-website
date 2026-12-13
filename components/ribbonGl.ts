@@ -69,7 +69,9 @@ void main() {
   float t = uTime;
   float sx = uPage.z / 100.0;                 // px per width unit
   float sy = uPage.w / 1000.0;                // px per height unit
-  float halfW = clamp(uPage.z * 0.06, 28.0 * uDpr, 112.0 * uDpr);
+  // Narrower on phones: 3.5% of the page width below 480 px, 6% from 900 px up, blended between.
+  float cssW = uPage.z / uDpr;
+  float halfW = clamp(cssW * mix(0.035, 0.06, smoothstep(480.0, 900.0, cssW)), 12.0, 112.0) * uDpr;
 
   // Main band: perpendicular distance to the curve, so it keeps its width on the slopes.
   float cx = centre(y, t);
