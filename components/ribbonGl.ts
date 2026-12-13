@@ -69,7 +69,7 @@ void main() {
   float t = uTime;
   float sx = uPage.z / 100.0;                 // px per width unit
   float sy = uPage.w / 1000.0;                // px per height unit
-  float halfW = clamp(uPage.z * 0.03, 14.0 * uDpr, 56.0 * uDpr);
+  float halfW = clamp(uPage.z * 0.06, 28.0 * uDpr, 112.0 * uDpr);
 
   // Main band: perpendicular distance to the curve, so it keeps its width on the slopes.
   float cx = centre(y, t);
