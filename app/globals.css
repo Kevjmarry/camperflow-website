@@ -232,7 +232,21 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
+  transition: opacity 0.8s ease;
 }
+
+/* Flowing WebGL ribbon (components/ribbonGl.ts): fixed to the viewport, it draws the part
+ * of the page's ribbon that is on screen. It fades in over the SVG fallback once it runs. */
+.ribbon-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+.ribbon-root[data-live] .ribbon-canvas { opacity: 1; }
+.ribbon-root[data-live] .ribbon-svg { opacity: 0; visibility: hidden; transition: opacity 0.8s ease, visibility 0s 0.8s; }
 
 /* === Ribbon path animations ========================================
  *

@@ -1,6 +1,18 @@
+'use client';
+
+import { useEffect, useRef } from 'react';
+import { createRibbon } from './ribbonGl';
+
 interface Props {
   className?: string;
 }
+
+/*
+ * The ribbon flows: a WebGL canvas (ribbonGl.ts) draws it moving and twisting, on the same
+ * path as the SVG below. The SVG stays as the fallback for browsers without WebGL and is
+ * cross-faded out once the canvas has drawn (data-live on the root, see globals.css).
+ * With "reduce motion" set, the canvas draws one still frame and only redraws on scroll.
+ */
 
 /*
  * Full-page sinusoidal ribbon — viewBox 0 0 100 1000, preserveAspectRatio="none".
@@ -28,8 +40,61 @@ interface Props {
  */
 
 export default function AnimatedRibbon({ className = '' }: Props) {
+  const rootRef = useRef<HTMLDivElement>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const root = rootRef.current;
+    const canvas = canvasRef.current;
+    // The ribbon spans the page it sits in (the root is absolute, inset 0, in the page wrapper).
+    const page = root?.parentElement;
+    if (!root || !canvas || !page) return;
+    const ribbon = createRibbon(canvas, page);
+    if (!ribbon) return; // no WebGL: the SVG stays
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const start = performance.now();
+    let raf = 0;
+
+    const tick = (now: number) => {
+      ribbon.draw((now - start) / 1000);
+      raf = requestAnimationFrame(tick);
+    };
+    const still = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => ribbon.draw(0));
+    };
+    const run = () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener('scroll', still);
+      window.removeEventListener('resize', still);
+      if (reduce.matches) {
+        window.addEventListener('scroll', still, { passive: true });
+        window.addEventListener('resize', still);
+        still();
+      } else {
+        raf = requestAnimationFrame(tick);
+      }
+    };
+
+    ribbon.draw(0);
+    root.dataset.live = '';
+    run();
+    reduce.addEventListener('change', run);
+
+    return () => {
+      cancelAnimationFrame(raf);
+      reduce.removeEventListener('change', run);
+      window.removeEventListener('scroll', still);
+      window.removeEventListener('resize', still);
+      delete root.dataset.live;
+      ribbon.dispose();
+    };
+  }, []);
+
   return (
-    <div aria-hidden="true" className={`ribbon-root ${className}`}>
+    <div ref={rootRef} aria-hidden="true" className={`ribbon-root ${className}`}>
+      <canvas ref={canvasRef} className="ribbon-canvas" />
       <svg
         className="ribbon-svg"
         viewBox="0 0 100 1000"
