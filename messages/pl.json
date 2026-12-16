@@ -626,6 +626,7 @@
     "heroSubheadline": "Jeden pakiet Standard w każdym planie — cena zależy od wielkości floty. Rezerwacje online lub umowy cyfrowe dodasz, gdy będą potrzebne.",
     "heroCta": "Zobacz plany",
     "heroSecondary": "Częste pytania",
+    "calcLink": "Ile płacisz prowizji? Policz to",
     "heroTrust": "Bez długoterminowych umów. Rezygnacja w dowolnym momencie.",
     "plansBadge": "Plany",
     "plansHeadline": "Jeden pakiet Standard. Dwa opcjonalne dodatki.",
@@ -1901,5 +1902,34 @@
         }
       ]
     }
+  },
+  "calculator": {
+    "badge": "Kalkulator prowizji",
+    "headline": "Ile Ci zostaje?",
+    "intro": "Platformy pobierają prowizję od każdej rezerwacji, którą Ci przynoszą. CamperFlow to stała miesięczna cena, bez prowizji od rezerwacji. Wpisz własne liczby i zobacz różnicę.",
+    "formLabel": "Twoje liczby",
+    "vans": "Liczba pojazdów",
+    "price": "Średnia cena za noc",
+    "nights": "Zarezerwowane noce na pojazd rocznie",
+    "nightsHelp": "np. 90 = około 3 miesiące",
+    "share": "Udział rezerwacji przez platformy obecnie",
+    "commission": "Prowizja platformy",
+    "commissionHelp": "Sprawdź swoją umowę. Platformy zwykle pobierają procent od każdej rezerwacji.",
+    "addOnsLegend": "Dodatki CamperFlow",
+    "bookingHelp": "Własny widżet rezerwacji, dzięki któremu goście rezerwują bezpośrednio u Ciebie, a nie przez platformę.",
+    "contractsHelp": "Opcjonalnie: umowy cyfrowe i pakiet dowodowy.",
+    "resultCommission": "Prowizja, którą płacisz rocznie",
+    "resultCamperflow": "CamperFlow rocznie",
+    "resultKeep": "Zostaje Ci rocznie",
+    "resultDifference": "Różnica rocznie",
+    "negative": "Przy tej wielkości prowizja kosztuje mniej niż CamperFlow.",
+    "planUsed": "Użyty plan: {plan} ({price}/miesiąc netto)",
+    "contactPlan": "Więcej niż {max} pojazdów: skontaktuj się z nami, a wspólnie dobierzemy plan.",
+    "contactValue": "Skontaktuj się z nami",
+    "contactCta": "Skontaktuj się z nami",
+    "note": "To tylko szacunek. Zakłada, że rezerwacje, które dziś dostajesz przez platformy, będą przychodzić przez Twoją własną stronę. Ceny netto (bez VAT).",
+    "srSummary": "Prowizja {commission} rocznie. CamperFlow {camperflow} rocznie. Zostaje Ci {keep} rocznie.",
+    "srNegative": "Prowizja {commission} rocznie. CamperFlow {camperflow} rocznie. Przy tej wielkości prowizja kosztuje mniej niż CamperFlow.",
+    "srContact": "Prowizja {commission} rocznie. Przy więcej niż {max} pojazdach skontaktuj się z nami w sprawie planu."
   }
 }

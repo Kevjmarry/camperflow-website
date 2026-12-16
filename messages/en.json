@@ -626,6 +626,7 @@
     "heroSubheadline": "One standard package in every plan — the price follows your fleet size. Add online booking or digital contracts when you need them.",
     "heroCta": "See the plans",
     "heroSecondary": "Common questions",
+    "calcLink": "How much commission do you pay? Work it out",
     "heroTrust": "No long-term contracts. Cancel any time.",
     "plansBadge": "Plans",
     "plansHeadline": "One standard package. Two optional add-ons.",
@@ -1901,5 +1902,34 @@
         }
       ]
     }
+  },
+  "calculator": {
+    "badge": "Commission calculator",
+    "headline": "How much do you keep?",
+    "intro": "Platforms take a commission on every booking they bring you. CamperFlow is a flat monthly price, with no commission on bookings. Put in your own numbers to see the difference.",
+    "formLabel": "Your numbers",
+    "vans": "Number of vans",
+    "price": "Average price per night",
+    "nights": "Booked nights per van per year",
+    "nightsHelp": "e.g. 90 = about 3 months",
+    "share": "Bookings through platforms today",
+    "commission": "Platform commission",
+    "commissionHelp": "Check your own contract. Platforms usually take a percentage of each booking.",
+    "addOnsLegend": "CamperFlow add-ons",
+    "bookingHelp": "Your own booking widget, so guests can book with you directly instead of through a platform.",
+    "contractsHelp": "Optional: digital contracts and evidence package.",
+    "resultCommission": "Commission you pay per year",
+    "resultCamperflow": "CamperFlow per year",
+    "resultKeep": "You keep per year",
+    "resultDifference": "Difference per year",
+    "negative": "At this size, commission costs less than CamperFlow.",
+    "planUsed": "Plan used: {plan} ({price}/month excl. VAT)",
+    "contactPlan": "More than {max} vans: contact us and we'll work out a plan with you.",
+    "contactValue": "Contact us",
+    "contactCta": "Contact us",
+    "note": "Estimate only. Assumes the bookings you now get through platforms come through your own website instead. Prices excl. VAT.",
+    "srSummary": "Commission {commission} per year. CamperFlow {camperflow} per year. You keep {keep} per year.",
+    "srNegative": "Commission {commission} per year. CamperFlow {camperflow} per year. At this size, commission costs less than CamperFlow.",
+    "srContact": "Commission {commission} per year. For more than {max} vans, contact us for a plan."
   }
 }

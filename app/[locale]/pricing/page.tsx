@@ -8,6 +8,7 @@ import ScrollObserver from '@/components/ScrollObserver';
 import PricingFAQAccordion from '@/components/PricingFAQAccordion';
 import AddOnPricing, {type AddOnPricingLabels} from '@/components/AddOnPricing';
 import CapIcon from '@/components/CapIcon';
+import CommissionCalculator from '@/components/CommissionCalculator';
 import {TRIAL_DAYS, COMPLETE_SAVING_PERCENT, fillFaq} from '@/lib/pricing';
 import {pageMetadata} from '@/lib/metadata';
 
@@ -25,6 +26,7 @@ function TickIcon() {
 
 export default async function PricingPage() {
   const t = await getTranslations('pricingPage');
+  const tc = await getTranslations('calculator');
 
   const labels: AddOnPricingLabels = {
     toggleLabel: t('toggleLabel'),
@@ -231,6 +233,17 @@ export default async function PricingPage() {
                 {t('heroTrust')}
               </p>
 
+              <a
+                href="#calculator"
+                className="mt-4 inline-flex items-center gap-1.5 text-[14px] font-semibold hover:underline"
+                style={{color: 'var(--blue-brand)'}}
+              >
+                {t('calcLink')}
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5" aria-hidden="true">
+                  <path d="M8 3v10M3 8l5 5 5-5" />
+                </svg>
+              </a>
+
             </div>
           </div>
         </section>
@@ -283,6 +296,37 @@ export default async function PricingPage() {
             <p className="mt-6 text-[13px] text-center" style={{color: 'var(--on-light-muted)'}}>
               {t('plansFootnote')}
             </p>
+
+          </div>
+        </section>
+
+        {/* ── 2b. Commission calculator ────────────────────────────── */}
+        <section id="calculator" className="py-16 lg:py-24 scroll-mt-20">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div data-reveal="" className="max-w-2xl mb-10">
+              <div
+                className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
+                style={{
+                  backgroundColor: 'var(--surface-blue-pale)',
+                  borderColor: 'var(--border-blue-light)',
+                  color: 'var(--blue-brand)',
+                }}
+              >
+                {tc('badge')}
+              </div>
+              <h2
+                className="text-[26px] sm:text-[32px] font-bold tracking-tight leading-tight mb-3"
+                style={{color: 'var(--on-light-primary)'}}
+              >
+                {tc('headline')}
+              </h2>
+              <p className="text-[16px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
+                {tc('intro')}
+              </p>
+            </div>
+
+            <CommissionCalculator />
 
           </div>
         </section>

@@ -385,6 +385,7 @@
     "heroSubheadline": "Jeden balík Štandard v každom pláne — cena závisí od veľkosti flotily. Online rezervácie alebo digitálne zmluvy pridáte, keď ich budete potrebovať.",
     "heroCta": "Pozrieť plány",
     "heroSecondary": "Časté otázky",
+    "calcLink": "Koľko platíte na províziách? Vypočítajte si to",
     "heroTrust": "Žiadne dlhodobé zmluvy. Zrušenie kedykoľvek.",
     "plansBadge": "Plány",
     "plansHeadline": "Jeden balík Štandard. Dva voliteľné doplnky.",
@@ -1901,5 +1902,34 @@
         }
       ]
     }
+  },
+  "calculator": {
+    "badge": "Kalkulačka provízií",
+    "headline": "Koľko vám zostane?",
+    "intro": "Platformy si z každej rezervácie, ktorú vám prinesú, berú províziu. CamperFlow má pevnú mesačnú cenu bez provízie z rezervácií. Zadajte svoje vlastné čísla a uvidíte rozdiel.",
+    "formLabel": "Vaše čísla",
+    "vans": "Počet vozidiel",
+    "price": "Priemerná cena za noc",
+    "nights": "Rezervované noci na vozidlo za rok",
+    "nightsHelp": "napr. 90 = približne 3 mesiace",
+    "share": "Podiel rezervácií cez platformy dnes",
+    "commission": "Provízia platformy",
+    "commissionHelp": "Pozrite si svoju zmluvu. Platformy si zvyčajne berú percento z každej rezervácie.",
+    "addOnsLegend": "Doplnky CamperFlow",
+    "bookingHelp": "Vlastný rezervačný widget, aby si hostia rezervovali priamo u vás, nie cez platformu.",
+    "contractsHelp": "Voliteľné: digitálne zmluvy a balík dôkazov.",
+    "resultCommission": "Provízie, ktoré platíte za rok",
+    "resultCamperflow": "CamperFlow za rok",
+    "resultKeep": "Zostane vám za rok",
+    "resultDifference": "Rozdiel za rok",
+    "negative": "Pri tejto veľkosti vás provízie stoja menej ako CamperFlow.",
+    "planUsed": "Použitý plán: {plan} ({price}/mesiac bez DPH)",
+    "contactPlan": "Viac ako {max} vozidiel: kontaktujte nás a spolu nájdeme vhodný plán.",
+    "contactValue": "Kontaktujte nás",
+    "contactCta": "Kontaktujte nás",
+    "note": "Iba odhad. Predpokladá, že rezervácie, ktoré dnes získavate cez platformy, prídu namiesto toho cez váš vlastný web. Ceny bez DPH.",
+    "srSummary": "Provízie {commission} za rok. CamperFlow {camperflow} za rok. Zostane vám {keep} za rok.",
+    "srNegative": "Provízie {commission} za rok. CamperFlow {camperflow} za rok. Pri tejto veľkosti vás provízie stoja menej ako CamperFlow.",
+    "srContact": "Provízie {commission} za rok. Pri viac ako {max} vozidlách nás kontaktujte kvôli plánu."
   }
 }
