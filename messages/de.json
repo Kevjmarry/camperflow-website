@@ -630,6 +630,7 @@
     "heroSubheadline": "Ein Standard-Paket in jedem Plan — der Preis richtet sich nach Ihrer Flottengröße. Online-Buchung oder digitale Verträge kommen dazu, wenn Sie sie brauchen.",
     "heroCta": "Pläne ansehen",
     "heroSecondary": "Häufige Fragen",
+    "calcLink": "Wie viel Provision zahlen Sie? Rechnen Sie nach",
     "heroTrust": "Keine langfristigen Verträge. Jederzeit kündbar.",
     "plansBadge": "Pläne",
     "plansHeadline": "Ein Standard-Paket. Zwei optionale Add-ons.",
@@ -1909,5 +1910,34 @@
         }
       ]
     }
+  },
+  "calculator": {
+    "badge": "Provisionsrechner",
+    "headline": "Wie viel bleibt Ihnen?",
+    "intro": "Plattformen verlangen für jede vermittelte Buchung eine Provision. CamperFlow kostet einen festen Monatspreis, ohne Provision auf Buchungen. Geben Sie Ihre eigenen Zahlen ein und sehen Sie den Unterschied.",
+    "formLabel": "Ihre Zahlen",
+    "vans": "Anzahl Fahrzeuge",
+    "price": "Durchschnittlicher Preis pro Nacht",
+    "nights": "Gebuchte Nächte pro Fahrzeug und Jahr",
+    "nightsHelp": "z. B. 90 = etwa 3 Monate",
+    "share": "Anteil der Buchungen über Plattformen heute",
+    "commission": "Plattform-Provision",
+    "commissionHelp": "Prüfen Sie Ihren eigenen Vertrag. Plattformen nehmen meist einen Prozentsatz jeder Buchung.",
+    "addOnsLegend": "CamperFlow-Add-ons",
+    "bookingHelp": "Ihr eigenes Buchungswidget, damit Gäste direkt bei Ihnen buchen statt über eine Plattform.",
+    "contractsHelp": "Optional: digitale Verträge und Beweispaket.",
+    "resultCommission": "Provision, die Sie pro Jahr zahlen",
+    "resultCamperflow": "CamperFlow pro Jahr",
+    "resultKeep": "Ihnen bleiben pro Jahr",
+    "resultDifference": "Differenz pro Jahr",
+    "negative": "Bei dieser Größe kostet die Provision weniger als CamperFlow.",
+    "planUsed": "Gerechneter Plan: {plan} ({price}/Monat zzgl. MwSt.)",
+    "contactPlan": "Mehr als {max} Fahrzeuge: Kontaktieren Sie uns, wir finden gemeinsam einen passenden Plan.",
+    "contactValue": "Kontaktieren Sie uns",
+    "contactCta": "Kontakt aufnehmen",
+    "note": "Nur eine Schätzung. Angenommen wird, dass die Buchungen, die Sie heute über Plattformen erhalten, stattdessen über Ihre eigene Website kommen. Preise zzgl. MwSt.",
+    "srSummary": "Provision {commission} pro Jahr. CamperFlow {camperflow} pro Jahr. Ihnen bleiben {keep} pro Jahr.",
+    "srNegative": "Provision {commission} pro Jahr. CamperFlow {camperflow} pro Jahr. Bei dieser Größe kostet die Provision weniger als CamperFlow.",
+    "srContact": "Provision {commission} pro Jahr. Für mehr als {max} Fahrzeuge kontaktieren Sie uns für einen Plan."
   }
 }
