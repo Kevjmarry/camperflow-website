@@ -49,7 +49,7 @@ export default function LocalePage() {
 
         {/* ── 8. Add-on: Online booking ──────────────────────────────── */}
         {/* TODO(screenshot): booking widget on a sample website — pass src/width/height when ready */}
-        <AddOnMomentSection which="booking" href="/online-booking" url="online-booking" />
+        <AddOnMomentSection which="booking" href="/online-booking" url="online-booking" calcLink />
 
         {/* ── 9. Add-on: Digital contracts ───────────────────────────── */}
         {/* TODO(screenshot): contract signing on a tablet — pass src/width/height when ready */}
