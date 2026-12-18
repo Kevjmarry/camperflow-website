@@ -11,16 +11,19 @@ type Props = {
   url: string;
   /** Put the screenshot on the left. */
   reverse?: boolean;
+  /** Add a second link to the commission calculator on the pricing page. */
+  calcLink?: boolean;
   src?: string;
   width?: number;
   height?: number;
 };
 
 /** Homepage moment section for an add-on. Same layout as the Operations/Checklist moments. */
-export default function AddOnMomentSection({which, href, url, reverse, src, width, height}: Props) {
+export default function AddOnMomentSection({which, href, url, reverse, calcLink, src, width, height}: Props) {
   const t = useTranslations(`homeAddOns.${which}`);
   const tShared = useTranslations('homeAddOns');
   const tCommon = useTranslations('common');
+  const tPricing = useTranslations('pricingPage');
   const features = t.raw('features') as Feature[];
 
   return (
@@ -63,13 +66,21 @@ export default function AddOnMomentSection({which, href, url, reverse, src, widt
                 </div>
               ))}
             </div>
-            <div className="mt-8">
+            <div className="mt-8 flex flex-col items-start gap-3">
               <Link href={href} className="inline-flex items-center gap-1.5 text-[14px] font-semibold" style={{color: 'var(--blue-brand)'}}>
                 {t('link')}
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
                   <path d="M3 8h10M8 3l5 5-5 5" />
                 </svg>
               </Link>
+              {calcLink && (
+                <Link href="/pricing#calculator" className="inline-flex items-center gap-1.5 text-[14px] font-semibold" style={{color: 'var(--blue-brand)'}}>
+                  {tPricing('calcLink')}
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
+                    <path d="M3 8h10M8 3l5 5-5 5" />
+                  </svg>
+                </Link>
+              )}
             </div>
           </div>
 
