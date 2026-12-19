@@ -17,6 +17,8 @@ export type AddOnPricingLabels = {
   bestValue: string;
   mostPopular: string;
   perMonth: string;
+  /** "+ VAT" after the monthly price. */
+  plusVat: string;
   vehiclesIncluded: string;
   staffIncluded: string;
   startTrial: string;
@@ -156,7 +158,7 @@ export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
                     {CS}{total}
                   </span>
                   <span className="text-[13px]" style={{color: dark ? 'var(--text-muted)' : 'var(--on-light-muted)'}}>
-                    {labels.perMonth}
+                    {labels.perMonth} {labels.plusVat}
                   </span>
                 </div>
                 {pkg !== 'standard' && (

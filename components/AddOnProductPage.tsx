@@ -128,7 +128,7 @@ export default async function AddOnProductPage({namespace, addOn, className, scr
                     <span className="text-[26px] font-bold tracking-tight" style={{color: 'var(--on-light-primary)'}}>
                       +{CURRENCY_SYMBOL}{plan.addOns[addOn]}
                     </span>
-                    <span className="text-[13px]" style={{color: 'var(--on-light-muted)'}}>{tPricing('perMonth')}</span>
+                    <span className="text-[13px]" style={{color: 'var(--on-light-muted)'}}>{tPricing('perMonth')} {tPricing('plusVat')}</span>
                   </div>
                   <div className="text-[12px] mt-1" style={{color: 'var(--on-light-muted)'}}>
                     {tShared('planUpTo', {vehicles: plan.vehicles})}

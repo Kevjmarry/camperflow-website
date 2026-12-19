@@ -39,6 +39,7 @@ export default async function PricingPage() {
     bestValue: t('bestValue'),
     mostPopular: t('mostPopular'),
     perMonth: t('perMonth'),
+    plusVat: t('plusVat'),
     vehiclesIncluded: t('vehiclesIncluded'),
     staffIncluded: t('staffIncluded'),
     startTrial: t('startTrial', {days: TRIAL_DAYS}),
