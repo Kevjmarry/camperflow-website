@@ -570,6 +570,7 @@
     "mostPopular": "Nejoblíbenější",
     "perMonth": "/měs.",
     "plusVat": "+ DPH",
+    "perYear": "/rok",
     "vehiclesIncluded": "vozidel v plánu",
     "staffIncluded": "pracovníků v plánu",
     "bookDemo": "Rezervovat demo",
@@ -593,13 +594,13 @@
     "setup2Title": "Váš tým je v provozu za dny",
     "setup2Desc": "Personál přistupuje k CamperFlow z libovolného telefonu, tabletu nebo notebooku. Bez stahování aplikace. Bez IT projektu. Bez tréninkového týdne.",
     "setup3Title": "Žádné dlouhodobé závazky",
-    "setup3Desc": "Měsíční fakturace. Zrušte kdykoli. Žádné poplatky za odchod, žádné závazné smlouvy.",
+    "setup3Desc": "Platíte měsíčně nebo ročně. Zrušte kdykoli; přístup vám zůstane do konce zaplaceného období. Žádné poplatky za odchod.",
     "faqBadge": "FAQ",
     "faqHeadline": "Časté dotazy.",
     "outcome0": "Balíček Standard v každém plánu",
     "outcome1": "{days} dní všeho zdarma",
     "outcome2": "Žádné poplatky za rezervaci",
-    "plansFootnote": "Všechny ceny bez DPH. Měsíční fakturace. Zrušení kdykoli.",
+    "plansFootnote": "Všechny ceny bez DPH. Měsíční nebo roční fakturace. Zrušení kdykoli.",
     "includedBadge": "Standard — v každém plánu",
     "includedHeadline": "Každý plán. Kompletní balíček Standard.",
     "includedSubheadline": "Starter i Pro umí totéž. Rozdíl je jen v tom, kolik vozidel a pracovníků spravujete.",
@@ -619,6 +620,11 @@
     "finalCtaBody": "Rezervujte 30minutové demo. Projdeme vaši flotilu, vaše stávající nastavení a ukážeme přesně, jak CamperFlow zajišťuje váš provoz.",
     "finalCtaNote": "Žádná dlouhodobá smlouva. Zrušení kdykoli. Žádné poplatky za rezervaci.",
     "toggleLabel": "Zobrazit ceny s",
+    "billingLabel": "Fakturace",
+    "billingMonthly": "Měsíčně",
+    "billingYearly": "Ročně",
+    "yearlyBadge": "{freeMonths} měsíce zdarma",
+    "yearlyNote": "Zaplatíte {paidMonths} měsíců, máte 12",
     "pkgStandard": "Standard",
     "pkgBooking": "+ Online rezervace",
     "pkgContracts": "+ Digitální smlouvy",
@@ -754,7 +760,11 @@
       },
       {
         "q": "Je to dlouhodobá smlouva?",
-        "a": "Ne. Fakturace je měsíční a zrušit můžete kdykoli. Všechny ceny jsou bez DPH."
+        "a": "Ne. Platíte měsíčně, nebo ročně a {freeMonths} měsíce máte zdarma. Zrušit můžete kdykoli: plán běží do konce zaplaceného měsíce nebo roku a zbytek se nevrací. Všechny ceny jsou bez DPH."
+      },
+      {
+        "q": "Můžu platit ročně?",
+        "a": "Ano. Roční plán stojí tolik co {paidMonths} měsíců, takže {freeMonths} měsíce máte zdarma, i s doplňky. Mezi měsíční a roční platbou můžete kdykoli přepnout v aplikaci v části Váš plán. Změna platí hned a nevyužitá část aktuálního období se vám dobropisuje. Roční platbu si můžete vybrat i během bezplatného zkušebního období; první platba se i tak strhne až v den, kdy zkušební období skončí. 30 dní před obnovením ročního plánu vám pošleme e-mail."
       },
       {
         "q": "Nahrazuje CamperFlow mou rezervační platformu?",
@@ -800,7 +810,11 @@
           },
           {
             "q": "Je to dlouhodobá smlouva?",
-            "a": "Ne. Měsíční fakturace, zrušení kdykoli. Všechny ceny jsou bez DPH."
+            "a": "Ne. Platíte měsíčně, nebo ročně a {freeMonths} měsíce máte zdarma. Zrušit můžete kdykoli: plán běží do konce zaplaceného měsíce nebo roku a zbytek se nevrací. Všechny ceny jsou bez DPH."
+          },
+          {
+            "q": "Můžu platit ročně?",
+            "a": "Ano. Roční plán stojí tolik co {paidMonths} měsíců, takže {freeMonths} měsíce máte zdarma, i s doplňky. Mezi měsíční a roční platbou můžete kdykoli přepnout v aplikaci v části Váš plán. Změna platí hned a nevyužitá část aktuálního období se vám dobropisuje. Roční platbu si můžete vybrat i během bezplatného zkušebního období; první platba se i tak strhne až v den, kdy zkušební období skončí. 30 dní před obnovením ročního plánu vám pošleme e-mail."
           }
         ]
       },
@@ -941,7 +955,7 @@
     "setup1Desc": "Importujte rezervace ze souboru nebo jiného systému, nebo synchronizujte kalendáře přes iCal. Bez narušení provozu.",
     "setup2Title": "V provozu za dny",
     "setup2Desc": "Personál přistupuje k CamperFlow na libovolném telefonu, tabletu nebo notebooku. Bez stahování aplikace. Bez IT projektu.",
-    "setup3Title": "Měsíční fakturace",
+    "setup3Title": "Měsíční nebo roční fakturace",
     "setup3Desc": "Žádná dlouhodobá smlouva. Zrušte kdykoli. Žádné poplatky za odchod.",
     "contactBadge": "Ozvěte se",
     "contactHeadline": "Pošlete zprávu a ozveme se.",
@@ -967,7 +981,7 @@
     "faqTeaser1Q": "Jak dlouho trvá nastavení?",
     "faqTeaser1A": "Průvodce nastavením krok za krokem vás provede flotilou, kontrolními seznamy a informacemi pro hosty, takže nezačínáte od nuly. Když se zaseknete, napište nám e-mail.",
     "faqTeaser2Q": "Je tu dlouhodobá smlouva?",
-    "faqTeaser2A": "Ne. Měsíční fakturace. Zrušte kdykoli, bez poplatků za odchod.",
+    "faqTeaser2A": "Ne. Platíte měsíčně nebo ročně. Zrušte kdykoli, bez poplatků za odchod.",
     "faqTeaserCta": "Zobrazit všechny časté dotazy"
   },
   "contactForm": {
@@ -1219,7 +1233,7 @@
     "contractsTitle": "Digitální smlouvy",
     "contractsDescription": "Vaše vlastní smlouva, vyplněná z rezervace a podepsaná na tabletu nebo na dálku, s balíčkem důkazů pro spory. Text smlouvy dodáváte vy; CamperFlow poskytuje nástroje pro podpis a důkazy.",
     "pricingTitle": "Ceník",
-    "pricingDescription": "Čtyři plány podle velikosti flotily s kompletním balíčkem Standard, plus volitelné doplňky Online rezervace a Digitální smlouvy. Bezplatné vyzkoušení všeho. Měsíční fakturace, zrušení kdykoli.",
+    "pricingDescription": "Čtyři plány podle velikosti flotily s kompletním balíčkem Standard, plus volitelné doplňky Online rezervace a Digitální smlouvy. Bezplatné vyzkoušení všeho. Měsíční nebo roční fakturace, zrušení kdykoli.",
     "faqTitle": "Časté dotazy",
     "faqDescription": "Odpovědi o plánech CamperFlow, doplňcích, bezplatném vyzkoušení, nastavení, portálu pro hosty, digitálních smlouvách a vašich datech.",
     "aboutTitle": "O nás",
@@ -1652,21 +1666,21 @@
           "h": "Bezplatné zkušební období",
           "p": [
             "Nové firmy mohou {days} dní používat vše zdarma včetně obou doplňků. Pro začátek nepotřebujete platební kartu.",
-            "Před koncem zkušebního období si v aplikaci vyberte plán a doplňky. Pokud si vyberete během zkušebního období, první platba se strhne v den, kdy zkušební období skončí. Pokud si do konce zkušebního období plán nevyberete, máte na to ještě {graceDays} dní. Poté budete dál vidět svá data a můžete dokončit probíhající pronájmy, ale přidávat rezervace, vozidla nebo pracovníky půjde až po výběru plánu."
+            "Před koncem zkušebního období si v aplikaci vyberte plán, doplňky a měsíční nebo roční platbu. Pokud si vyberete během zkušebního období, první platba se strhne v den, kdy zkušební období skončí. Pokud si do konce zkušebního období plán nevyberete, máte na to ještě {graceDays} dní. Poté budete dál vidět svá data a můžete dokončit probíhající pronájmy, ale přidávat rezervace, vozidla nebo pracovníky půjde až po výběru plánu."
           ]
         },
         {
           "h": "Plány, ceny a platby",
           "p": [
-            "Plány a doplňky se účtují měsíčně podle cen na naší stránce s ceníkem. Ceny jsou bez DPH; DPH se připočítá tam, kde se uplatňuje.",
-            "Platíte kartou přes Stripe, našeho poskytovatele plateb. Úplné údaje o vaší kartě nedostáváme ani neukládáme. Každý měsíc se účtuje předem.",
-            "Pokud změníte plán nebo doplňky, změna platí hned a rozdíl za zbytek měsíce se doúčtuje nebo dobropisuje."
+            "Plány a doplňky můžete platit měsíčně nebo ročně podle cen na naší stránce s ceníkem. Roční plán stojí {paidMonths}násobek měsíční ceny. Ceny jsou bez DPH; DPH se připočítá tam, kde se uplatňuje.",
+            "Platíte kartou přes Stripe, našeho poskytovatele plateb. Úplné údaje o vaší kartě nedostáváme ani neukládáme. Každý měsíc nebo rok se účtuje předem. 30 dní před obnovením ročního plánu vám pošleme e-mail.",
+            "Přechod na větší plán nebo přidání doplňku platí hned a rozdíl za zbytek aktuálního měsíce nebo roku se hned doúčtuje. Přechod na menší plán nebo odebrání doplňku také platí hned a nevyužitá částka se započte do dalších faktur. Přepnutí mezi měsíční a roční platbou platí hned: ten den začne nové zúčtovací období a nevyužitá část předchozího se dobropisuje."
           ]
         },
         {
           "h": "Zrušení",
           "p": [
-            "Předplatné můžete kdykoli zrušit ve svém účtu. Skončí na konci měsíce, který už máte zaplacený, a do té doby můžete CamperFlow dál používat."
+            "Předplatné můžete kdykoli zrušit ve svém účtu. Skončí na konci měsíce nebo roku, který už máte zaplacený, a do té doby můžete CamperFlow dál používat. Zbytek zaplaceného měsíce nebo roku nevracíme."
           ]
         },
         {

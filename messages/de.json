@@ -570,6 +570,7 @@
     "mostPopular": "Am beliebtesten",
     "perMonth": "/Monat",
     "plusVat": "zzgl. MwSt.",
+    "perYear": "/Jahr",
     "vehiclesIncluded": "Fahrzeuge enthalten",
     "staffIncluded": "Mitarbeiter enthalten",
     "bookDemo": "Demo buchen",
@@ -597,13 +598,13 @@
     "setup2Title": "Ihr Team ist in Tagen betriebsbereit",
     "setup2Desc": "Mitarbeiter greifen von jedem Smartphone, Tablet oder Laptop auf CamperFlow zu. Kein App-Download. Kein IT-Projekt. Keine Schulungswoche.",
     "setup3Title": "Keine langfristige Verpflichtung",
-    "setup3Desc": "Monatliche Abrechnung. Jederzeit kündbar. Keine Austrittsgebühren, keine Vertragsbindung.",
+    "setup3Desc": "Monatlich oder jährlich zahlen. Jederzeit kündbar; Sie behalten den Zugang bis zum Ende des bezahlten Zeitraums. Keine Austrittsgebühren.",
     "faqBadge": "FAQ",
     "faqHeadline": "Häufige Fragen.",
     "outcome0": "Standard-Paket in jedem Plan",
     "outcome1": "{days} Tage alles kostenlos testen",
     "outcome2": "Keine Gebühren pro Buchung",
-    "plansFootnote": "Alle Preise zzgl. MwSt. Monatliche Abrechnung. Jederzeit kündbar.",
+    "plansFootnote": "Alle Preise zzgl. MwSt. Monatliche oder jährliche Abrechnung. Jederzeit kündbar.",
     "includedBadge": "Standard — in jedem Plan",
     "includedHeadline": "Jeder Plan. Das komplette Standard-Paket.",
     "includedSubheadline": "Starter und Pro können dasselbe. Der Unterschied ist, wie viele Fahrzeuge und Mitarbeiter Sie verwalten.",
@@ -623,6 +624,11 @@
     "finalCtaBody": "Buchen Sie eine 30-minütige Demo. Wir gehen durch Ihre Flotte, Ihr aktuelles Setup und zeigen Ihnen genau, wie CamperFlow Ihren Betrieb handhabt.",
     "finalCtaNote": "Kein langfristiger Vertrag. Jederzeit kündbar. Keine Gebühren pro Buchung.",
     "toggleLabel": "Preise anzeigen mit",
+    "billingLabel": "Abrechnung",
+    "billingMonthly": "Monatlich",
+    "billingYearly": "Jährlich",
+    "yearlyBadge": "{freeMonths} Monate gratis",
+    "yearlyNote": "{paidMonths} Monate zahlen, 12 nutzen",
     "pkgStandard": "Standard",
     "pkgBooking": "+ Online-Buchung",
     "pkgContracts": "+ Digitale Verträge",
@@ -758,7 +764,11 @@
       },
       {
         "q": "Gibt es einen langfristigen Vertrag?",
-        "a": "Nein. Die Abrechnung erfolgt monatlich, und Sie können jederzeit kündigen. Alle Preise zzgl. MwSt."
+        "a": "Nein. Zahlen Sie monatlich oder jährlich – bei jährlicher Zahlung sind {freeMonths} Monate gratis. Sie können jederzeit kündigen: Ihr Plan läuft bis zum Ende des bezahlten Monats bzw. Jahres, der Rest wird nicht erstattet. Alle Preise zzgl. MwSt."
+      },
+      {
+        "q": "Kann ich jährlich zahlen?",
+        "a": "Ja. Ein Jahresplan kostet so viel wie {paidMonths} Monate – Sie bekommen also {freeMonths} Monate gratis, Add-ons inklusive. Sie können in der App unter „Ihr Tarif“ jederzeit zwischen monatlicher und jährlicher Zahlung wechseln. Der Wechsel gilt sofort, und der nicht genutzte Teil des laufenden Zeitraums wird gutgeschrieben. Auch während der kostenlosen Testphase können Sie jährlich wählen; die erste Abbuchung erfolgt trotzdem erst an dem Tag, an dem die Testphase endet. 30 Tage vor der Verlängerung eines Jahresplans erhalten Sie eine E-Mail von uns."
       },
       {
         "q": "Ersetzt CamperFlow meine Buchungsplattform?",
@@ -804,7 +814,11 @@
           },
           {
             "q": "Gibt es einen langfristigen Vertrag?",
-            "a": "Nein. Monatliche Abrechnung, jederzeit kündbar. Alle Preise zzgl. MwSt."
+            "a": "Nein. Zahlen Sie monatlich oder jährlich – bei jährlicher Zahlung sind {freeMonths} Monate gratis. Sie können jederzeit kündigen: Ihr Plan läuft bis zum Ende des bezahlten Monats bzw. Jahres, der Rest wird nicht erstattet. Alle Preise zzgl. MwSt."
+          },
+          {
+            "q": "Kann ich jährlich zahlen?",
+            "a": "Ja. Ein Jahresplan kostet so viel wie {paidMonths} Monate – Sie bekommen also {freeMonths} Monate gratis, Add-ons inklusive. Sie können in der App unter „Ihr Tarif“ jederzeit zwischen monatlicher und jährlicher Zahlung wechseln. Der Wechsel gilt sofort, und der nicht genutzte Teil des laufenden Zeitraums wird gutgeschrieben. Auch während der kostenlosen Testphase können Sie jährlich wählen; die erste Abbuchung erfolgt trotzdem erst an dem Tag, an dem die Testphase endet. 30 Tage vor der Verlängerung eines Jahresplans erhalten Sie eine E-Mail von uns."
           }
         ]
       },
@@ -945,7 +959,7 @@
     "setup1Desc": "Buchungen aus einer Datei oder einem anderen System importieren oder Kalender per iCal synchronisieren. Ohne Unterbrechung.",
     "setup2Title": "In Tagen betriebsbereit",
     "setup2Desc": "Mitarbeiter nutzen CamperFlow auf jedem Telefon, Tablet oder Laptop. Kein App-Download. Kein IT-Projekt.",
-    "setup3Title": "Monatliche Abrechnung",
+    "setup3Title": "Monatliche oder jährliche Abrechnung",
     "setup3Desc": "Kein Langzeitvertrag. Jederzeit kündbar. Keine Austrittsgebühren.",
     "contactBadge": "Kontakt aufnehmen",
     "contactHeadline": "Schicken Sie eine Nachricht und wir melden uns.",
@@ -971,7 +985,7 @@
     "faqTeaser1Q": "Wie lange dauert die Einrichtung?",
     "faqTeaser1A": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch Flotte, Checklisten und Gästeinformationen, sodass Sie nicht bei null starten. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail.",
     "faqTeaser2Q": "Gibt es einen Langzeitvertrag?",
-    "faqTeaser2A": "Nein. Monatliche Abrechnung. Jederzeit kündbar, ohne Austrittsgebühren.",
+    "faqTeaser2A": "Nein. Monatlich oder jährlich zahlen. Jederzeit kündbar, ohne Austrittsgebühren.",
     "faqTeaserCta": "Alle häufigen Fragen ansehen"
   },
   "contactForm": {
@@ -1223,7 +1237,7 @@
     "contractsTitle": "Digitale Verträge",
     "contractsDescription": "Ihr eigener Vertrag, aus der Buchung ausgefüllt und auf einem Tablet oder aus der Ferne unterschrieben, mit einem Beweispaket für Streitfälle. Den Vertragstext liefern Sie; CamperFlow stellt die Werkzeuge für Unterschrift und Nachweise bereit.",
     "pricingTitle": "Preise",
-    "pricingDescription": "Vier Pläne nach Flottengröße mit dem kompletten Standard-Paket, plus die optionalen Add-ons Online-Buchung und Digitale Verträge. Kostenlose Testphase für alles. Monatliche Abrechnung, jederzeit kündbar.",
+    "pricingDescription": "Vier Pläne nach Flottengröße mit dem kompletten Standard-Paket, plus die optionalen Add-ons Online-Buchung und Digitale Verträge. Kostenlose Testphase für alles. Monatliche oder jährliche Abrechnung, jederzeit kündbar.",
     "faqTitle": "FAQ",
     "faqDescription": "Antworten zu CamperFlow-Plänen, Add-ons, der kostenlosen Testphase, Einrichtung, Gästeportal, digitalen Verträgen und Ihren Daten.",
     "aboutTitle": "Über uns",
@@ -1656,21 +1670,21 @@
           "h": "Kostenlose Testphase",
           "p": [
             "Neue Unternehmen können {days} Tage lang alles kostenlos nutzen, einschließlich beider Add-ons. Für den Start ist keine Karte nötig.",
-            "Wählen Sie vor Ende der Testphase in der App einen Plan und die gewünschten Add-ons. Wenn Sie während der Testphase wählen, erfolgt die erste Abbuchung an dem Tag, an dem die Testphase endet. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin Ihre Daten und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
+            "Wählen Sie vor Ende der Testphase in der App einen Plan, die gewünschten Add-ons und monatliche oder jährliche Zahlung. Wenn Sie während der Testphase wählen, erfolgt die erste Abbuchung an dem Tag, an dem die Testphase endet. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin Ihre Daten und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
           ]
         },
         {
           "h": "Pläne, Preise und Zahlung",
           "p": [
-            "Pläne und Add-ons werden monatlich zu den Preisen auf unserer Preisseite abgerechnet. Die Preise verstehen sich zzgl. MwSt.; die MwSt. wird hinzugefügt, wo sie anfällt.",
-            "Sie zahlen per Karte über Stripe, unseren Zahlungsanbieter. Ihre vollständigen Kartendaten erhalten oder speichern wir nicht. Jeder Monat wird im Voraus abgerechnet.",
-            "Wenn Sie Ihren Plan oder Ihre Add-ons ändern, gilt die Änderung sofort; die Differenz für den Rest des Monats wird abgebucht oder gutgeschrieben."
+            "Pläne und Add-ons können Sie monatlich oder jährlich zu den Preisen auf unserer Preisseite bezahlen. Ein Jahresplan kostet das {paidMonths}-Fache des Monatspreises. Die Preise verstehen sich zzgl. MwSt.; die MwSt. wird hinzugefügt, wo sie anfällt.",
+            "Sie zahlen per Karte über Stripe, unseren Zahlungsanbieter. Ihre vollständigen Kartendaten erhalten oder speichern wir nicht. Jeder Monat bzw. jedes Jahr wird im Voraus abgerechnet. 30 Tage vor der Verlängerung eines Jahresplans informieren wir Sie per E-Mail.",
+            "Wechseln Sie zu einem größeren Plan oder fügen Sie ein Add-on hinzu, gilt die Änderung sofort, und die Differenz für den Rest des laufenden Monats bzw. Jahres wird sofort abgebucht. Wechseln Sie zu einem kleineren Plan oder entfernen Sie ein Add-on, gilt die Änderung ebenfalls sofort, und der nicht genutzte Betrag wird mit späteren Rechnungen verrechnet. Ein Wechsel zwischen monatlicher und jährlicher Zahlung gilt sofort: Am selben Tag beginnt ein neuer Abrechnungszeitraum, und der nicht genutzte Teil des bisherigen wird gutgeschrieben."
           ]
         },
         {
           "h": "Kündigung",
           "p": [
-            "Sie können jederzeit in Ihrem Konto kündigen. Ihr Abonnement endet am Ende des bereits bezahlten Monats, und bis dahin können Sie CamperFlow weiter nutzen."
+            "Sie können jederzeit in Ihrem Konto kündigen. Ihr Abonnement endet am Ende des bereits bezahlten Monats bzw. Jahres, und bis dahin können Sie CamperFlow weiter nutzen. Den Rest eines bezahlten Monats oder Jahres erstatten wir nicht."
           ]
         },
         {

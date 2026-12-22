@@ -570,6 +570,7 @@
     "mostPopular": "Most popular",
     "perMonth": "/mo",
     "plusVat": "+ VAT",
+    "perYear": "/yr",
     "vehiclesIncluded": "vehicles included",
     "staffIncluded": "staff included",
     "bookDemo": "Book a demo",
@@ -593,13 +594,13 @@
     "setup2Title": "Your team is operational in days",
     "setup2Desc": "Staff access CamperFlow from any phone, tablet, or laptop. No app download. No IT project. No training week.",
     "setup3Title": "No long-term commitment",
-    "setup3Desc": "Month-to-month billing. Cancel anytime. No exit fees, no locked-in contracts.",
+    "setup3Desc": "Pay monthly or yearly. Cancel any time; you keep access until the end of the period you've paid for. No exit fees.",
     "faqBadge": "FAQ",
     "faqHeadline": "Common questions.",
     "outcome0": "Standard package in every plan",
     "outcome1": "{days}-day free trial of everything",
     "outcome2": "No per-booking fees",
-    "plansFootnote": "All prices exclude VAT. Billed monthly. Cancel any time.",
+    "plansFootnote": "All prices exclude VAT. Billed monthly or yearly. Cancel any time.",
     "includedBadge": "Standard — every plan",
     "includedHeadline": "Every plan. The full Standard package.",
     "includedSubheadline": "Starter and Pro do the same things. The difference is how many vans and staff you manage.",
@@ -619,6 +620,11 @@
     "finalCtaBody": "Book a 30-minute demo. We'll walk through your fleet, your current setup, and show you exactly how CamperFlow handles your operation.",
     "finalCtaNote": "No long-term contract. Cancel any time. No per-booking fees.",
     "toggleLabel": "Show prices with",
+    "billingLabel": "Billing",
+    "billingMonthly": "Monthly",
+    "billingYearly": "Yearly",
+    "yearlyBadge": "{freeMonths} months free",
+    "yearlyNote": "Pay for {paidMonths} months, get 12",
     "pkgStandard": "Standard",
     "pkgBooking": "+ Online booking",
     "pkgContracts": "+ Digital contracts",
@@ -754,7 +760,11 @@
       },
       {
         "q": "Is there a long-term contract?",
-        "a": "No. Billing is monthly and you can cancel any time. All prices exclude VAT."
+        "a": "No. Pay monthly, or pay yearly and get {freeMonths} months free. You can cancel any time: your plan runs to the end of the month or year you've paid for, and the rest isn't refunded. All prices exclude VAT."
+      },
+      {
+        "q": "Can I pay yearly?",
+        "a": "Yes. A yearly plan costs the same as {paidMonths} months, so you get {freeMonths} months free, add-ons included. You can switch between monthly and yearly at any time in the app, under Your plan. The switch applies straight away, and the unused part of your current period is credited. You can also choose yearly during the free trial; the first charge is still on the day the trial ends. We email you 30 days before a yearly plan renews."
       },
       {
         "q": "Does CamperFlow replace my booking platform?",
@@ -800,7 +810,11 @@
           },
           {
             "q": "Is there a long-term contract?",
-            "a": "No. Monthly billing, cancel any time. All prices exclude VAT."
+            "a": "No. Pay monthly, or pay yearly and get {freeMonths} months free. You can cancel any time: your plan runs to the end of the month or year you've paid for, and the rest isn't refunded. All prices exclude VAT."
+          },
+          {
+            "q": "Can I pay yearly?",
+            "a": "Yes. A yearly plan costs the same as {paidMonths} months, so you get {freeMonths} months free, add-ons included. You can switch between monthly and yearly at any time in the app, under Your plan. The switch applies straight away, and the unused part of your current period is credited. You can also choose yearly during the free trial; the first charge is still on the day the trial ends. We email you 30 days before a yearly plan renews."
           }
         ]
       },
@@ -941,7 +955,7 @@
     "setup1Desc": "Import bookings from a file or another system, or sync calendars by iCal. No disruption.",
     "setup2Title": "Operational in days",
     "setup2Desc": "Staff access CamperFlow on any phone, tablet, or laptop. No app download. No IT project.",
-    "setup3Title": "Month-to-month billing",
+    "setup3Title": "Monthly or yearly billing",
     "setup3Desc": "No long-term contract. Cancel anytime. No exit fees.",
     "contactBadge": "Get in touch",
     "contactHeadline": "Send a message and we'll get back to you.",
@@ -967,7 +981,7 @@
     "faqTeaser1Q": "How long does setup take?",
     "faqTeaser1A": "A step-by-step setup guide walks you through your fleet, checklists and guest information, so you don't start from a blank page. If you get stuck, email us.",
     "faqTeaser2Q": "Is there a long-term contract?",
-    "faqTeaser2A": "No. Month-to-month billing. Cancel anytime, no exit fees.",
+    "faqTeaser2A": "No. Pay monthly or yearly. Cancel any time, no exit fees.",
     "faqTeaserCta": "See all common questions"
   },
   "contactForm": {
@@ -1219,7 +1233,7 @@
     "contractsTitle": "Digital contracts",
     "contractsDescription": "Your own contract, filled in from the booking and signed on a tablet or remotely, with an evidence package for disputes. You supply the contract text; CamperFlow provides the signing and evidence tools.",
     "pricingTitle": "Pricing",
-    "pricingDescription": "Four plans by fleet size with the full Standard package, plus optional Online booking and Digital contracts add-ons. Free trial of everything. Monthly billing, cancel any time.",
+    "pricingDescription": "Four plans by fleet size with the full Standard package, plus optional Online booking and Digital contracts add-ons. Free trial of everything. Monthly or yearly billing, cancel any time.",
     "faqTitle": "FAQ",
     "faqDescription": "Answers about CamperFlow plans, add-ons, the free trial, setup, the guest portal, digital contracts and your data.",
     "aboutTitle": "About",
@@ -1652,21 +1666,21 @@
           "h": "Free trial",
           "p": [
             "New companies can use everything free for {days} days, including both add-ons. No card is needed to start.",
-            "Before the trial ends, choose a plan and any add-ons in the app. If you choose during the trial, the first charge is on the day the trial ends. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see your data and finish trips under way, but adding bookings, vans or staff is paused until you choose a plan."
+            "Before the trial ends, choose a plan, any add-ons, and monthly or yearly billing in the app. If you choose during the trial, the first charge is on the day the trial ends. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see your data and finish trips under way, but adding bookings, vans or staff is paused until you choose a plan."
           ]
         },
         {
           "h": "Plans, prices and payment",
           "p": [
-            "Plans and add-ons are billed monthly at the prices on our pricing page. Prices exclude VAT; VAT is added where it applies.",
-            "You pay by card through Stripe, our payment provider. We don't receive or store your full card details. Each month is charged in advance.",
-            "If you change your plan or add-ons, the change applies straight away and the difference for the rest of the month is charged or credited."
+            "You can pay for plans and add-ons monthly or yearly, at the prices on our pricing page. A yearly plan costs {paidMonths} times the monthly price. Prices exclude VAT; VAT is added where it applies.",
+            "You pay by card through Stripe, our payment provider. We don't receive or store your full card details. Each month or year is charged in advance. We email you 30 days before a yearly plan renews.",
+            "Moving to a bigger plan or adding an add-on applies straight away, and the difference for the rest of the current month or year is charged straight away. Moving to a smaller plan or removing an add-on also applies straight away, and the unused amount is credited against your later invoices. Switching between monthly and yearly billing applies straight away: a new billing period starts that day, and the unused part of the old one is credited."
           ]
         },
         {
           "h": "Cancelling",
           "p": [
-            "You can cancel any time from your account. Your subscription ends at the end of the month you've already paid for, and you can keep using CamperFlow until then."
+            "You can cancel any time from your account. Your subscription ends at the end of the month or year you've already paid for, and you can keep using CamperFlow until then. We don't refund the rest of a month or year you've paid for."
           ]
         },
         {

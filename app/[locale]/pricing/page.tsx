@@ -30,6 +30,13 @@ export default async function PricingPage() {
 
   const labels: AddOnPricingLabels = {
     toggleLabel: t('toggleLabel'),
+    billing: {
+      label: t('billingLabel'),
+      monthly: t('billingMonthly'),
+      yearly: t('billingYearly'),
+      badge: t.raw('yearlyBadge') as string,
+      note: t.raw('yearlyNote') as string,
+    },
     packages: {
       standard: t('pkgStandard'),
       booking: t('pkgBooking'),
@@ -39,6 +46,7 @@ export default async function PricingPage() {
     bestValue: t('bestValue'),
     mostPopular: t('mostPopular'),
     perMonth: t('perMonth'),
+    perYear: t('perYear'),
     plusVat: t('plusVat'),
     vehiclesIncluded: t('vehiclesIncluded'),
     staffIncluded: t('staffIncluded'),

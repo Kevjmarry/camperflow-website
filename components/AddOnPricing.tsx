@@ -1,22 +1,29 @@
 'use client';
 
 import {useState} from 'react';
+import {useLocale} from 'next-intl';
 import TrialButton from '@/components/TrialButton';
 import {
   PLANS,
   CURRENCY_SYMBOL,
   COMPLETE_SAVING_PERCENT,
+  YEARLY_MONTHS_PAID,
+  YEARLY_FREE_MONTHS,
+  billedAmount,
   packageTotal,
+  type Billing,
   type PackageKey,
   type PlanKey,
 } from '@/lib/pricing';
 
 export type AddOnPricingLabels = {
   toggleLabel: string;
+  billing: {label: string; monthly: string; yearly: string; badge: string; note: string};
   packages: Record<PackageKey, string>;
   bestValue: string;
   mostPopular: string;
   perMonth: string;
+  perYear: string;
   /** "+ VAT" after the monthly price. */
   plusVat: string;
   vehiclesIncluded: string;
@@ -63,11 +70,62 @@ function Check({bright, accent}: {bright: boolean; accent?: boolean}) {
 
 export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
   const [pkg, setPkg] = useState<PackageKey>('standard');
+  const [billing, setBilling] = useState<Billing>('monthly');
+  const yearly = billing === 'yearly';
+  const fmt = new Intl.NumberFormat(useLocale(), {maximumFractionDigits: 0});
+  /** A monthly amount as shown: billed for the chosen period, with the currency symbol. */
+  const money = (monthly: number) => `${CS}${fmt.format(billedAmount(monthly, billing))}`;
+  const per = yearly ? labels.perYear : labels.perMonth;
   const showBooking = pkg === 'booking' || pkg === 'complete';
   const showContracts = pkg === 'contracts' || pkg === 'complete';
 
   return (
     <div>
+      {/* Billing period */}
+      <div data-reveal="" className="mb-6">
+        <div className="text-[12px] font-semibold uppercase tracking-widest mb-3" style={{color: 'var(--on-light-muted)'}}>
+          {labels.billing.label}
+        </div>
+        <div
+          role="radiogroup"
+          aria-label={labels.billing.label}
+          className="inline-flex flex-wrap gap-1 p-1 rounded-2xl border"
+          style={{backgroundColor: 'var(--surface-white)', borderColor: 'var(--border-light)'}}
+        >
+          {(['monthly', 'yearly'] as const).map((key) => {
+            const active = billing === key;
+            return (
+              <button
+                key={key}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                onClick={() => setBilling(key)}
+                className="relative px-4 py-2 rounded-xl text-[13px] font-semibold transition-colors"
+                style={
+                  active
+                    ? {backgroundColor: 'var(--blue-brand)', color: '#fff'}
+                    : {backgroundColor: 'transparent', color: 'var(--on-light-secondary)'}
+                }
+              >
+                {labels.billing[key]}
+                {key === 'yearly' && (
+                  <span
+                    className="ml-2 px-1.5 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wide"
+                    style={{
+                      backgroundColor: active ? 'rgba(255,255,255,0.2)' : 'rgba(22,163,74,0.12)',
+                      color: active ? '#fff' : '#15803d',
+                    }}
+                  >
+                    {labels.billing.badge.replace('{freeMonths}', String(YEARLY_FREE_MONTHS))}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       {/* Package toggle */}
       <div data-reveal="" className="mb-8">
         <div className="text-[12px] font-semibold uppercase tracking-widest mb-3" style={{color: 'var(--on-light-muted)'}}>
@@ -155,15 +213,20 @@ export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
                     className="text-[34px] font-bold tracking-tight"
                     style={{color: dark ? 'var(--text-primary)' : 'var(--on-light-primary)'}}
                   >
-                    {CS}{total}
+                    {money(total)}
                   </span>
                   <span className="text-[13px]" style={{color: dark ? 'var(--text-muted)' : 'var(--on-light-muted)'}}>
-                    {labels.perMonth} {labels.plusVat}
+                    {per} {labels.plusVat}
                   </span>
                 </div>
                 {pkg !== 'standard' && (
                   <div className="text-[12px] mb-1.5" style={{color: dark ? 'var(--text-muted)' : 'var(--on-light-muted)'}}>
-                    {labels.planPriceNote.replace('{price}', `${CS}${plan.price}`)}
+                    {labels.planPriceNote.replace('{price}', money(plan.price))}
+                  </div>
+                )}
+                {yearly && (
+                  <div className="text-[12px] mb-1.5 font-semibold" style={{color: dark ? '#4ade80' : '#15803d'}}>
+                    {labels.billing.note.replace('{paidMonths}', String(YEARLY_MONTHS_PAID))}
                   </div>
                 )}
                 <p className="text-[13px] leading-snug" style={{color: dark ? 'var(--text-secondary)' : 'var(--on-light-secondary)'}}>
@@ -254,15 +317,15 @@ export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
                   <td className="px-5 py-3.5 font-semibold" style={{color: 'var(--on-light-primary)'}}>
                     {labels.plans[plan.key].name}
                     <span className="ml-2 font-normal text-[13px]" style={{color: 'var(--on-light-muted)'}}>
-                      {CS}{plan.price}{labels.perMonth}
+                      {money(plan.price)}{per}
                     </span>
                   </td>
-                  <td className="px-5 py-3.5" style={{color: 'var(--on-light-secondary)'}}>+{CS}{plan.addOns.booking}</td>
-                  <td className="px-5 py-3.5" style={{color: 'var(--on-light-secondary)'}}>+{CS}{plan.addOns.contracts}</td>
+                  <td className="px-5 py-3.5" style={{color: 'var(--on-light-secondary)'}}>+{money(plan.addOns.booking)}</td>
+                  <td className="px-5 py-3.5" style={{color: 'var(--on-light-secondary)'}}>+{money(plan.addOns.contracts)}</td>
                   <td className="px-5 py-3.5" style={{backgroundColor: 'rgba(22,163,74,0.05)'}}>
-                    <span className="font-semibold" style={{color: 'var(--on-light-primary)'}}>+{CS}{plan.complete}</span>
+                    <span className="font-semibold" style={{color: 'var(--on-light-primary)'}}>+{money(plan.complete)}</span>
                     <span className="ml-2 text-[13px]" style={{color: 'var(--on-light-muted)'}}>
-                      {labels.table.completeTotal.replace('{total}', `${CS}${packageTotal(plan, 'complete')}`)}
+                      {labels.table.completeTotal.replace('{total}', money(packageTotal(plan, 'complete')))}
                     </span>
                   </td>
                 </tr>

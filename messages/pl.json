@@ -570,6 +570,7 @@
     "mostPopular": "Najpopularniejszy",
     "perMonth": "/mies.",
     "plusVat": "+ VAT",
+    "perYear": "/rok",
     "vehiclesIncluded": "pojazdów w planie",
     "staffIncluded": "pracowników w planie",
     "bookDemo": "Zarezerwuj demo",
@@ -593,13 +594,13 @@
     "setup2Title": "Twój zespół jest operacyjny w ciągu dni",
     "setup2Desc": "Personel uzyskuje dostęp do CamperFlow z dowolnego telefonu, tabletu lub laptopa. Bez pobierania aplikacji. Bez projektu IT. Bez tygodnia szkoleń.",
     "setup3Title": "Żadnych długoterminowych zobowiązań",
-    "setup3Desc": "Rozliczenia miesięczne. Anuluj w dowolnym momencie. Żadnych opłat za wyjście, żadnych wiążących umów.",
+    "setup3Desc": "Płacisz miesięcznie lub rocznie. Rezygnujesz w dowolnym momencie; dostęp masz do końca opłaconego okresu. Żadnych opłat za wyjście.",
     "faqBadge": "FAQ",
     "faqHeadline": "Częste pytania.",
     "outcome0": "Pakiet Standard w każdym planie",
     "outcome1": "{days} dni wszystkiego za darmo",
     "outcome2": "Bez opłat od rezerwacji",
-    "plansFootnote": "Wszystkie ceny netto (bez VAT). Rozliczenie miesięczne. Rezygnacja w dowolnym momencie.",
+    "plansFootnote": "Wszystkie ceny netto (bez VAT). Rozliczenie miesięczne lub roczne. Rezygnacja w dowolnym momencie.",
     "includedBadge": "Standard — w każdym planie",
     "includedHeadline": "Każdy plan. Pełny pakiet Standard.",
     "includedSubheadline": "Starter i Pro potrafią to samo. Różnica to liczba pojazdów i pracowników, którymi zarządzasz.",
@@ -619,6 +620,11 @@
     "finalCtaBody": "Zarezerwuj 30-minutowe demo. Przejdziemy przez Twoją flotę, Twoje obecne ustawienia i pokażemy dokładnie, jak CamperFlow obsługuje Twoją operację.",
     "finalCtaNote": "Bez długoterminowej umowy. Rezygnacja w dowolnym momencie. Bez opłat od rezerwacji.",
     "toggleLabel": "Pokaż ceny z",
+    "billingLabel": "Rozliczenie",
+    "billingMonthly": "Miesięcznie",
+    "billingYearly": "Rocznie",
+    "yearlyBadge": "{freeMonths} miesiące gratis",
+    "yearlyNote": "Płacisz za {paidMonths} miesięcy, masz 12",
     "pkgStandard": "Standard",
     "pkgBooking": "+ Rezerwacje online",
     "pkgContracts": "+ Umowy cyfrowe",
@@ -754,7 +760,11 @@
       },
       {
         "q": "Czy to umowa długoterminowa?",
-        "a": "Nie. Rozliczenie jest miesięczne i możesz zrezygnować w dowolnym momencie. Wszystkie ceny są netto (bez VAT)."
+        "a": "Nie. Płacisz miesięcznie albo rocznie – wtedy {freeMonths} miesiące masz gratis. Możesz zrezygnować w dowolnym momencie: plan działa do końca opłaconego miesiąca lub roku, a pozostała kwota nie jest zwracana. Wszystkie ceny są netto (bez VAT)."
+      },
+      {
+        "q": "Czy mogę płacić rocznie?",
+        "a": "Tak. Plan roczny kosztuje tyle co {paidMonths} miesięcy, więc {freeMonths} miesiące masz gratis, również dla dodatków. Między płatnością miesięczną a roczną możesz przełączyć się w dowolnym momencie w aplikacji, w sekcji Twój plan. Zmiana obowiązuje od razu, a niewykorzystana część bieżącego okresu zostanie zaliczona na poczet kolejnych płatności. Płatność roczną możesz wybrać także w trakcie bezpłatnego okresu próbnego; pierwsza płatność i tak zostanie pobrana dopiero w dniu jego zakończenia. 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail."
       },
       {
         "q": "Czy CamperFlow zastępuje moją platformę rezerwacyjną?",
@@ -800,7 +810,11 @@
           },
           {
             "q": "Czy to umowa długoterminowa?",
-            "a": "Nie. Rozliczenie miesięczne, rezygnacja w dowolnym momencie. Wszystkie ceny są netto (bez VAT)."
+            "a": "Nie. Płacisz miesięcznie albo rocznie – wtedy {freeMonths} miesiące masz gratis. Możesz zrezygnować w dowolnym momencie: plan działa do końca opłaconego miesiąca lub roku, a pozostała kwota nie jest zwracana. Wszystkie ceny są netto (bez VAT)."
+          },
+          {
+            "q": "Czy mogę płacić rocznie?",
+            "a": "Tak. Plan roczny kosztuje tyle co {paidMonths} miesięcy, więc {freeMonths} miesiące masz gratis, również dla dodatków. Między płatnością miesięczną a roczną możesz przełączyć się w dowolnym momencie w aplikacji, w sekcji Twój plan. Zmiana obowiązuje od razu, a niewykorzystana część bieżącego okresu zostanie zaliczona na poczet kolejnych płatności. Płatność roczną możesz wybrać także w trakcie bezpłatnego okresu próbnego; pierwsza płatność i tak zostanie pobrana dopiero w dniu jego zakończenia. 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail."
           }
         ]
       },
@@ -941,7 +955,7 @@
     "setup1Desc": "Importuj rezerwacje z pliku lub innego systemu albo synchronizuj kalendarze przez iCal. Bez zakłóceń.",
     "setup2Title": "Operacyjny w ciągu dni",
     "setup2Desc": "Personel uzyskuje dostęp do CamperFlow na dowolnym telefonie, tablecie lub laptopie. Bez pobierania aplikacji. Bez projektu IT.",
-    "setup3Title": "Rozliczenia miesięczne",
+    "setup3Title": "Rozliczenia miesięczne lub roczne",
     "setup3Desc": "Żadnych długoterminowych umów. Anuluj w dowolnym momencie. Żadnych opłat za wyjście.",
     "contactBadge": "Skontaktuj się",
     "contactHeadline": "Wyślij wiadomość, a odpiszemy.",
@@ -967,7 +981,7 @@
     "faqTeaser1Q": "Jak długo trwa konfiguracja?",
     "faqTeaser1A": "Przewodnik konfiguracji krok po kroku prowadzi Cię przez flotę, listy kontrolne i informacje dla gości, więc nie zaczynasz od zera. Jeśli utkniesz, napisz do nas e-mail.",
     "faqTeaser2Q": "Czy jest długoterminowa umowa?",
-    "faqTeaser2A": "Nie. Rozliczenia miesięczne. Anuluj w dowolnym momencie, bez opłat za wyjście.",
+    "faqTeaser2A": "Nie. Płacisz miesięcznie lub rocznie. Anuluj w dowolnym momencie, bez opłat za wyjście.",
     "faqTeaserCta": "Zobacz wszystkie częste pytania"
   },
   "contactForm": {
@@ -1219,7 +1233,7 @@
     "contractsTitle": "Umowy cyfrowe",
     "contractsDescription": "Twoja własna umowa, wypełniona danymi z rezerwacji i podpisana na tablecie lub zdalnie, z pakietem dowodowym na wypadek sporu. Treść umowy dostarczasz Ty; CamperFlow zapewnia narzędzia do podpisu i dowodów.",
     "pricingTitle": "Cennik",
-    "pricingDescription": "Cztery plany według wielkości floty z pełnym pakietem Standard, plus opcjonalne dodatki Rezerwacje online i Umowy cyfrowe. Bezpłatny okres próbny wszystkiego. Rozliczenie miesięczne, rezygnacja w dowolnym momencie.",
+    "pricingDescription": "Cztery plany według wielkości floty z pełnym pakietem Standard, plus opcjonalne dodatki Rezerwacje online i Umowy cyfrowe. Bezpłatny okres próbny wszystkiego. Rozliczenie miesięczne lub roczne, rezygnacja w dowolnym momencie.",
     "faqTitle": "FAQ",
     "faqDescription": "Odpowiedzi na pytania o plany CamperFlow, dodatki, bezpłatny okres próbny, konfigurację, portal gościa, umowy cyfrowe i Twoje dane.",
     "aboutTitle": "O nas",
@@ -1652,21 +1666,21 @@
           "h": "Bezpłatny okres próbny",
           "p": [
             "Nowe firmy mogą przez {days} dni korzystać ze wszystkiego za darmo, łącznie z oboma dodatkami. Na start nie potrzebujesz karty płatniczej.",
-            "Przed końcem okresu próbnego wybierz w aplikacji plan i dodatki. Jeśli wybierzesz w trakcie okresu próbnego, pierwsza płatność zostanie pobrana w dniu jego zakończenia. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz swoje dane i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
+            "Przed końcem okresu próbnego wybierz w aplikacji plan, dodatki oraz płatność miesięczną lub roczną. Jeśli wybierzesz w trakcie okresu próbnego, pierwsza płatność zostanie pobrana w dniu jego zakończenia. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz swoje dane i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
           ]
         },
         {
           "h": "Plany, ceny i płatności",
           "p": [
-            "Plany i dodatki są rozliczane miesięcznie według cen podanych na naszej stronie z cennikiem. Ceny są cenami netto; VAT jest doliczany tam, gdzie ma zastosowanie.",
-            "Płacisz kartą przez Stripe, naszego dostawcę płatności. Nie otrzymujemy ani nie przechowujemy pełnych danych Twojej karty. Każdy miesiąc jest opłacany z góry.",
-            "Jeśli zmienisz plan lub dodatki, zmiana obowiązuje od razu, a różnica za resztę miesiąca zostanie dopłacona lub zaliczona na poczet kolejnych płatności."
+            "Za plany i dodatki możesz płacić miesięcznie lub rocznie, według cen podanych na naszej stronie z cennikiem. Plan roczny kosztuje {paidMonths}-krotność ceny miesięcznej. Ceny są cenami netto; VAT jest doliczany tam, gdzie ma zastosowanie.",
+            "Płacisz kartą przez Stripe, naszego dostawcę płatności. Nie otrzymujemy ani nie przechowujemy pełnych danych Twojej karty. Każdy miesiąc lub rok jest opłacany z góry. 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail.",
+            "Przejście na większy plan lub dodanie dodatku obowiązuje od razu, a różnica za resztę bieżącego miesiąca lub roku jest pobierana od razu. Przejście na mniejszy plan lub usunięcie dodatku również obowiązuje od razu, a niewykorzystana kwota zostanie zaliczona na poczet kolejnych faktur. Zmiana między płatnością miesięczną a roczną obowiązuje od razu: tego dnia zaczyna się nowy okres rozliczeniowy, a niewykorzystana część poprzedniego zostanie zaliczona na poczet płatności."
           ]
         },
         {
           "h": "Rezygnacja",
           "p": [
-            "Możesz zrezygnować w dowolnym momencie na swoim koncie. Subskrypcja kończy się z końcem już opłaconego miesiąca i do tego czasu możesz dalej korzystać z CamperFlow."
+            "Możesz zrezygnować w dowolnym momencie na swoim koncie. Subskrypcja kończy się z końcem już opłaconego miesiąca lub roku i do tego czasu możesz dalej korzystać z CamperFlow. Nie zwracamy pieniędzy za pozostałą część opłaconego miesiąca lub roku."
           ]
         },
         {
