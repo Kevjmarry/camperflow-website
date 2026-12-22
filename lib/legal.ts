@@ -18,14 +18,14 @@ export const LEGAL_DETAILS = {
 };
 
 /** The date these pages take effect (shown as "Last updated"), formatted per language on the page. */
-export const LEGAL_EFFECTIVE_DATE = '2026-12-12';
+export const LEGAL_EFFECTIVE_DATE = '2026-12-22';
 
 /** Paragraphs written as {todo:key} in the messages render as a TODO box with this text. */
 export const LEGAL_TODOS: Record<string, string> = {};
 
 export type LegalSection = {h: string; p?: string[]; items?: string[]; after?: string[]};
 
-/** Fills {key} tokens from vars, then {days} and {graceDays}. */
+/** Fills {key} tokens from vars, then the pricing tokens ({days}, {graceDays}, {paidMonths}…). */
 export function fillLegal(text: string, vars: Record<string, string>): string {
   let out = fillPricingTokens(text);
   for (const [key, value] of Object.entries(vars)) out = out.replaceAll(`{${key}}`, value);

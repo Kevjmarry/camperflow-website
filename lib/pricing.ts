@@ -1,4 +1,5 @@
-// Single source of truth for marketing-site prices (launch prices, EUR, excl. VAT, monthly).
+// Single source of truth for marketing-site prices (launch prices, EUR, excl. VAT, monthly;
+// yearly = YEARLY_MONTHS_PAID × monthly).
 // Change prices here only.
 
 export type PlanKey = 'starter' | 'core' | 'growth' | 'pro';
@@ -23,11 +24,21 @@ export const PLANS: Plan[] = [
   {key: 'pro',     price: 119, vehicles: 30, staff: 30, popular: false, addOns: {booking: 59, contracts: 45}, complete: 83},
 ];
 
-export const TRIAL_DAYS = 30;
+export const TRIAL_DAYS = 60;
 /** Days after the trial to choose a plan before adding bookings, vans and staff pauses (the app's GRACE_DAYS). */
 export const GRACE_DAYS = 7;
 export const COMPLETE_SAVING_PERCENT = 20;
 export const CURRENCY_SYMBOL = '€';
+/** Yearly billing: pay for this many months, get 12 (the app charges exactly this × the monthly total). */
+export const YEARLY_MONTHS_PAID = 10;
+export const YEARLY_FREE_MONTHS = 12 - YEARLY_MONTHS_PAID;
+
+export type Billing = 'monthly' | 'yearly';
+
+/** A monthly amount as billed: unchanged for monthly, YEARLY_MONTHS_PAID × for yearly. */
+export function billedAmount(monthly: number, billing: Billing): number {
+  return billing === 'yearly' ? monthly * YEARLY_MONTHS_PAID : monthly;
+}
 
 /** Extra monthly cost of a package on top of the plan price. */
 export function packageExtra(plan: Plan, pkg: PackageKey): number {
@@ -42,14 +53,16 @@ export function packageTotal(plan: Plan, pkg: PackageKey): number {
 }
 
 /**
- * Fills {days}, {graceDays} and {percent} in copy that is read with t.raw (FAQ arrays), so the
+ * Fills {days}, {graceDays}, {percent}, {paidMonths} and {freeMonths} in copy that is read with t.raw (FAQ arrays), so the
  * numbers in the text always follow the constants above.
  */
 export function fillPricingTokens(text: string): string {
   return text
     .replaceAll('{days}', String(TRIAL_DAYS))
     .replaceAll('{graceDays}', String(GRACE_DAYS))
-    .replaceAll('{percent}', String(COMPLETE_SAVING_PERCENT));
+    .replaceAll('{percent}', String(COMPLETE_SAVING_PERCENT))
+    .replaceAll('{paidMonths}', String(YEARLY_MONTHS_PAID))
+    .replaceAll('{freeMonths}', String(YEARLY_FREE_MONTHS));
 }
 
 export function fillFaq<T extends {q: string; a: string}>(items: T[]): T[] {
