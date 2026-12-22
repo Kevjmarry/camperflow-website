@@ -523,7 +523,7 @@
       },
       {
         "q": "Môžem platiť ročne?",
-        "a": "Áno. Ročný plán stojí toľko ako {paidMonths} mesiacov, takže {freeMonths} mesiace máte zadarmo, aj s doplnkami. Medzi mesačnou a ročnou platbou môžete kedykoľvek prepnúť v aplikácii v časti Váš plán. Zmena platí hneď a nevyužitá časť aktuálneho obdobia sa vám dobropisuje. Ročnú platbu si môžete vybrať aj počas bezplatného skúšobného obdobia; prvá platba sa aj tak strhne až v deň, keď skúšobné obdobie skončí. 30 dní pred obnovením ročného plánu vám pošleme e-mail."
+        "a": "Áno. Ročný plán stojí toľko ako {paidMonths} mesiacov, takže {freeMonths} mesiace máte zadarmo, aj s doplnkami. Medzi mesačnou a ročnou platbou môžete kedykoľvek prepnúť v aplikácii v časti Váš plán. Zmena platí hneď a nevyužitá časť aktuálneho obdobia sa vám dobropisuje. Ročnú platbu si môžete vybrať aj počas bezplatného skúšobného obdobia; prvá platba sa strhne v deň, keď skúšobné obdobie skončí (ak zostávajú menej ako 2 dni, hneď). 30 dní pred obnovením ročného plánu vám pošleme e-mail."
       },
       {
         "q": "Nahrádza CamperFlow moju rezervačnú platformu?",
@@ -717,7 +717,7 @@
           },
           {
             "q": "Môžem platiť ročne?",
-            "a": "Áno. Ročný plán stojí toľko ako {paidMonths} mesiacov, takže {freeMonths} mesiace máte zadarmo, aj s doplnkami. Medzi mesačnou a ročnou platbou môžete kedykoľvek prepnúť v aplikácii v časti Váš plán. Zmena platí hneď a nevyužitá časť aktuálneho obdobia sa vám dobropisuje. Ročnú platbu si môžete vybrať aj počas bezplatného skúšobného obdobia; prvá platba sa aj tak strhne až v deň, keď skúšobné obdobie skončí. 30 dní pred obnovením ročného plánu vám pošleme e-mail."
+            "a": "Áno. Ročný plán stojí toľko ako {paidMonths} mesiacov, takže {freeMonths} mesiace máte zadarmo, aj s doplnkami. Medzi mesačnou a ročnou platbou môžete kedykoľvek prepnúť v aplikácii v časti Váš plán. Zmena platí hneď a nevyužitá časť aktuálneho obdobia sa vám dobropisuje. Ročnú platbu si môžete vybrať aj počas bezplatného skúšobného obdobia; prvá platba sa strhne v deň, keď skúšobné obdobie skončí (ak zostávajú menej ako 2 dni, hneď). 30 dní pred obnovením ročného plánu vám pošleme e-mail."
           }
         ]
       },
@@ -1666,7 +1666,7 @@
           "h": "Bezplatné skúšobné obdobie",
           "p": [
             "Nové firmy môžu {days} dní používať všetko zadarmo vrátane oboch doplnkov. Na začiatok nepotrebujete platobnú kartu.",
-            "Pred koncom skúšobného obdobia si v aplikácii vyberte plán, doplnky a mesačnú alebo ročnú platbu. Ak si vyberiete počas skúšobného obdobia, prvá platba sa strhne v deň, keď skúšobné obdobie skončí. Ak si do konca skúšobného obdobia plán nevyberiete, máte na to ešte {graceDays} dní. Potom budete stále vidieť svoje údaje a môžete dokončiť prebiehajúce prenájmy, no pridávať rezervácie, vozidlá či zamestnancov budete môcť až po výbere plánu."
+            "Pred koncom skúšobného obdobia si v aplikácii vyberte plán, doplnky a mesačnú alebo ročnú platbu. Ak si vyberiete počas skúšobného obdobia, prvá platba sa strhne v deň, keď skúšobné obdobie skončí. Ak zo skúšobného obdobia zostávajú menej ako 2 dni, strhne sa v deň, keď si vyberiete. Ak si do konca skúšobného obdobia plán nevyberiete, máte na to ešte {graceDays} dní. Potom budete stále vidieť svoje údaje a môžete dokončiť prebiehajúce prenájmy, no pridávať rezervácie, vozidlá či zamestnancov budete môcť až po výbere plánu."
           ]
         },
         {

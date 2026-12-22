@@ -764,7 +764,7 @@
       },
       {
         "q": "Can I pay yearly?",
-        "a": "Yes. A yearly plan costs the same as {paidMonths} months, so you get {freeMonths} months free, add-ons included. You can switch between monthly and yearly at any time in the app, under Your plan. The switch applies straight away, and the unused part of your current period is credited. You can also choose yearly during the free trial; the first charge is still on the day the trial ends. We email you 30 days before a yearly plan renews."
+        "a": "Yes. A yearly plan costs the same as {paidMonths} months, so you get {freeMonths} months free, add-ons included. You can switch between monthly and yearly at any time in the app, under Your plan. The switch applies straight away, and the unused part of your current period is credited. You can also choose yearly during the free trial; the first charge is on the day the trial ends (or straight away if fewer than 2 days are left). We email you 30 days before a yearly plan renews."
       },
       {
         "q": "Does CamperFlow replace my booking platform?",
@@ -814,7 +814,7 @@
           },
           {
             "q": "Can I pay yearly?",
-            "a": "Yes. A yearly plan costs the same as {paidMonths} months, so you get {freeMonths} months free, add-ons included. You can switch between monthly and yearly at any time in the app, under Your plan. The switch applies straight away, and the unused part of your current period is credited. You can also choose yearly during the free trial; the first charge is still on the day the trial ends. We email you 30 days before a yearly plan renews."
+            "a": "Yes. A yearly plan costs the same as {paidMonths} months, so you get {freeMonths} months free, add-ons included. You can switch between monthly and yearly at any time in the app, under Your plan. The switch applies straight away, and the unused part of your current period is credited. You can also choose yearly during the free trial; the first charge is on the day the trial ends (or straight away if fewer than 2 days are left). We email you 30 days before a yearly plan renews."
           }
         ]
       },
@@ -1666,7 +1666,7 @@
           "h": "Free trial",
           "p": [
             "New companies can use everything free for {days} days, including both add-ons. No card is needed to start.",
-            "Before the trial ends, choose a plan, any add-ons, and monthly or yearly billing in the app. If you choose during the trial, the first charge is on the day the trial ends. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see your data and finish trips under way, but adding bookings, vans or staff is paused until you choose a plan."
+            "Before the trial ends, choose a plan, any add-ons, and monthly or yearly billing in the app. If you choose during the trial, the first charge is on the day the trial ends. If fewer than 2 days of the trial are left, it's charged on the day you choose. If you haven't chosen a plan when the trial ends, you have {graceDays} more days to choose one. After that you can still see your data and finish trips under way, but adding bookings, vans or staff is paused until you choose a plan."
           ]
         },
         {

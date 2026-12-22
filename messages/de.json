@@ -768,7 +768,7 @@
       },
       {
         "q": "Kann ich jährlich zahlen?",
-        "a": "Ja. Ein Jahresplan kostet so viel wie {paidMonths} Monate – Sie bekommen also {freeMonths} Monate gratis, Add-ons inklusive. Sie können in der App unter „Ihr Tarif“ jederzeit zwischen monatlicher und jährlicher Zahlung wechseln. Der Wechsel gilt sofort, und der nicht genutzte Teil des laufenden Zeitraums wird gutgeschrieben. Auch während der kostenlosen Testphase können Sie jährlich wählen; die erste Abbuchung erfolgt trotzdem erst an dem Tag, an dem die Testphase endet. 30 Tage vor der Verlängerung eines Jahresplans erhalten Sie eine E-Mail von uns."
+        "a": "Ja. Ein Jahresplan kostet so viel wie {paidMonths} Monate – Sie bekommen also {freeMonths} Monate gratis, Add-ons inklusive. Sie können in der App unter „Ihr Tarif“ jederzeit zwischen monatlicher und jährlicher Zahlung wechseln. Der Wechsel gilt sofort, und der nicht genutzte Teil des laufenden Zeitraums wird gutgeschrieben. Auch während der kostenlosen Testphase können Sie jährlich wählen; die erste Abbuchung erfolgt an dem Tag, an dem die Testphase endet (bei weniger als 2 verbleibenden Tagen sofort). 30 Tage vor der Verlängerung eines Jahresplans erhalten Sie eine E-Mail von uns."
       },
       {
         "q": "Ersetzt CamperFlow meine Buchungsplattform?",
@@ -818,7 +818,7 @@
           },
           {
             "q": "Kann ich jährlich zahlen?",
-            "a": "Ja. Ein Jahresplan kostet so viel wie {paidMonths} Monate – Sie bekommen also {freeMonths} Monate gratis, Add-ons inklusive. Sie können in der App unter „Ihr Tarif“ jederzeit zwischen monatlicher und jährlicher Zahlung wechseln. Der Wechsel gilt sofort, und der nicht genutzte Teil des laufenden Zeitraums wird gutgeschrieben. Auch während der kostenlosen Testphase können Sie jährlich wählen; die erste Abbuchung erfolgt trotzdem erst an dem Tag, an dem die Testphase endet. 30 Tage vor der Verlängerung eines Jahresplans erhalten Sie eine E-Mail von uns."
+            "a": "Ja. Ein Jahresplan kostet so viel wie {paidMonths} Monate – Sie bekommen also {freeMonths} Monate gratis, Add-ons inklusive. Sie können in der App unter „Ihr Tarif“ jederzeit zwischen monatlicher und jährlicher Zahlung wechseln. Der Wechsel gilt sofort, und der nicht genutzte Teil des laufenden Zeitraums wird gutgeschrieben. Auch während der kostenlosen Testphase können Sie jährlich wählen; die erste Abbuchung erfolgt an dem Tag, an dem die Testphase endet (bei weniger als 2 verbleibenden Tagen sofort). 30 Tage vor der Verlängerung eines Jahresplans erhalten Sie eine E-Mail von uns."
           }
         ]
       },
@@ -1670,7 +1670,7 @@
           "h": "Kostenlose Testphase",
           "p": [
             "Neue Unternehmen können {days} Tage lang alles kostenlos nutzen, einschließlich beider Add-ons. Für den Start ist keine Karte nötig.",
-            "Wählen Sie vor Ende der Testphase in der App einen Plan, die gewünschten Add-ons und monatliche oder jährliche Zahlung. Wenn Sie während der Testphase wählen, erfolgt die erste Abbuchung an dem Tag, an dem die Testphase endet. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin Ihre Daten und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
+            "Wählen Sie vor Ende der Testphase in der App einen Plan, die gewünschten Add-ons und monatliche oder jährliche Zahlung. Wenn Sie während der Testphase wählen, erfolgt die erste Abbuchung an dem Tag, an dem die Testphase endet. Sind von der Testphase weniger als 2 Tage übrig, erfolgt sie an dem Tag, an dem Sie wählen. Haben Sie am Ende der Testphase noch keinen Plan gewählt, bleiben Ihnen weitere {graceDays} Tage dafür. Danach sehen Sie weiterhin Ihre Daten und können laufende Mieten abschließen, aber neue Buchungen, Fahrzeuge oder Mitarbeiter können Sie erst wieder hinzufügen, wenn Sie einen Plan gewählt haben."
           ]
         },
         {

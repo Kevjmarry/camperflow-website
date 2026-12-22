@@ -764,7 +764,7 @@
       },
       {
         "q": "Czy mogę płacić rocznie?",
-        "a": "Tak. Plan roczny kosztuje tyle co {paidMonths} miesięcy, więc {freeMonths} miesiące masz gratis, również dla dodatków. Między płatnością miesięczną a roczną możesz przełączyć się w dowolnym momencie w aplikacji, w sekcji Twój plan. Zmiana obowiązuje od razu, a niewykorzystana część bieżącego okresu zostanie zaliczona na poczet kolejnych płatności. Płatność roczną możesz wybrać także w trakcie bezpłatnego okresu próbnego; pierwsza płatność i tak zostanie pobrana dopiero w dniu jego zakończenia. 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail."
+        "a": "Tak. Plan roczny kosztuje tyle co {paidMonths} miesięcy, więc {freeMonths} miesiące masz gratis, również dla dodatków. Między płatnością miesięczną a roczną możesz przełączyć się w dowolnym momencie w aplikacji, w sekcji Twój plan. Zmiana obowiązuje od razu, a niewykorzystana część bieżącego okresu zostanie zaliczona na poczet kolejnych płatności. Płatność roczną możesz wybrać także w trakcie bezpłatnego okresu próbnego; pierwsza płatność zostanie pobrana w dniu jego zakończenia (jeśli zostały mniej niż 2 dni – od razu). 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail."
       },
       {
         "q": "Czy CamperFlow zastępuje moją platformę rezerwacyjną?",
@@ -814,7 +814,7 @@
           },
           {
             "q": "Czy mogę płacić rocznie?",
-            "a": "Tak. Plan roczny kosztuje tyle co {paidMonths} miesięcy, więc {freeMonths} miesiące masz gratis, również dla dodatków. Między płatnością miesięczną a roczną możesz przełączyć się w dowolnym momencie w aplikacji, w sekcji Twój plan. Zmiana obowiązuje od razu, a niewykorzystana część bieżącego okresu zostanie zaliczona na poczet kolejnych płatności. Płatność roczną możesz wybrać także w trakcie bezpłatnego okresu próbnego; pierwsza płatność i tak zostanie pobrana dopiero w dniu jego zakończenia. 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail."
+            "a": "Tak. Plan roczny kosztuje tyle co {paidMonths} miesięcy, więc {freeMonths} miesiące masz gratis, również dla dodatków. Między płatnością miesięczną a roczną możesz przełączyć się w dowolnym momencie w aplikacji, w sekcji Twój plan. Zmiana obowiązuje od razu, a niewykorzystana część bieżącego okresu zostanie zaliczona na poczet kolejnych płatności. Płatność roczną możesz wybrać także w trakcie bezpłatnego okresu próbnego; pierwsza płatność zostanie pobrana w dniu jego zakończenia (jeśli zostały mniej niż 2 dni – od razu). 30 dni przed odnowieniem planu rocznego wyślemy Ci e-mail."
           }
         ]
       },
@@ -1666,7 +1666,7 @@
           "h": "Bezpłatny okres próbny",
           "p": [
             "Nowe firmy mogą przez {days} dni korzystać ze wszystkiego za darmo, łącznie z oboma dodatkami. Na start nie potrzebujesz karty płatniczej.",
-            "Przed końcem okresu próbnego wybierz w aplikacji plan, dodatki oraz płatność miesięczną lub roczną. Jeśli wybierzesz w trakcie okresu próbnego, pierwsza płatność zostanie pobrana w dniu jego zakończenia. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz swoje dane i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
+            "Przed końcem okresu próbnego wybierz w aplikacji plan, dodatki oraz płatność miesięczną lub roczną. Jeśli wybierzesz w trakcie okresu próbnego, pierwsza płatność zostanie pobrana w dniu jego zakończenia. Jeśli do końca okresu próbnego zostały mniej niż 2 dni, zostanie pobrana w dniu wyboru. Jeśli do końca okresu próbnego nie wybierzesz planu, masz na to jeszcze {graceDays} dni. Potem nadal widzisz swoje dane i możesz dokończyć trwające wynajmy, ale dodawanie rezerwacji, pojazdów lub pracowników będzie możliwe dopiero po wybraniu planu."
           ]
         },
         {
