@@ -1378,7 +1378,7 @@
           },
           {
             "title": "Schránka žiadostí",
-            "desc": "Každú žiadosť potvrdíte alebo zamietnete v jednej schránke, s push notifikáciou pri novej žiadosti.",
+            "desc": "Každú žiadosť potvrdíte alebo zamietnete v jednej schránke, s push notifikáciou pri novej žiadosti. Žiadosť drží termíny tak dlho, ako si nastavíte (24 hodín až 7 dní), a kým neodpoviete, je vidieť na vašej časovej osi.",
             "icon": "mail"
           },
           {
@@ -1404,7 +1404,7 @@
           },
           {
             "title": "Doplnky a balíky",
-            "desc": "Doplnky a balíky so skladom a pravidlami.",
+            "desc": "Doplnky a balíky so skladom a pravidlami a s fotkami, ktoré si hostia otvoria vo widgete.",
             "icon": "layers"
           },
           {

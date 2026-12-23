@@ -1378,7 +1378,7 @@
           },
           {
             "title": "Skrzynka zapytań",
-            "desc": "Potwierdzaj lub odrzucaj każde zapytanie w jednej skrzynce, z powiadomieniem push o nowym zapytaniu.",
+            "desc": "Potwierdzaj lub odrzucaj każde zapytanie w jednej skrzynce, z powiadomieniem push o nowym zapytaniu. Zapytanie blokuje terminy tak długo, jak ustawisz (od 24 godzin do 7 dni), i jest widoczne na Twojej osi czasu, dopóki nie odpowiesz.",
             "icon": "mail"
           },
           {
@@ -1404,7 +1404,7 @@
           },
           {
             "title": "Dodatki i pakiety",
-            "desc": "Dodatki i pakiety ze stanem magazynowym i zasadami.",
+            "desc": "Dodatki i pakiety ze stanem magazynowym i zasadami oraz zdjęciami, które goście otworzą w widżecie.",
             "icon": "layers"
           },
           {

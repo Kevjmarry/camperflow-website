@@ -1382,7 +1382,7 @@
           },
           {
             "title": "Anfragen-Postfach",
-            "desc": "Jede Anfrage in einem Postfach bestätigen oder ablehnen, mit Push-Benachrichtigung, wenn eine neue eingeht.",
+            "desc": "Jede Anfrage in einem Postfach bestätigen oder ablehnen, mit Push-Benachrichtigung, wenn eine neue eingeht. Eine Anfrage hält die Termine so lange, wie Sie festlegen (24 Stunden bis 7 Tage), und erscheint in Ihrer Zeitleiste, bis Sie antworten.",
             "icon": "mail"
           },
           {
@@ -1408,7 +1408,7 @@
           },
           {
             "title": "Extras und Pakete",
-            "desc": "Extras und Pakete mit Bestand und Regeln.",
+            "desc": "Extras und Pakete mit Bestand und Regeln sowie Fotos, die Gäste im Widget öffnen können.",
             "icon": "layers"
           },
           {
