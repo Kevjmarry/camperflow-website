@@ -1874,7 +1874,7 @@
     "resultKeep": "You keep per year",
     "resultDifference": "Difference per year",
     "negative": "At this size, commission costs less than CamperFlow.",
-    "planUsed": "Plan used: {plan} ({price}/month excl. VAT)",
+    "planUsed": "Plan used: {plan}, billed yearly ({price}/year excl. VAT, {freeMonths} months free)",
     "contactPlan": "More than {max} vans: contact us and we'll work out a plan with you.",
     "contactValue": "Contact us",
     "contactCta": "Contact us",

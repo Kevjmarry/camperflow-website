@@ -3,7 +3,7 @@
 // Prices come from lib/pricing.ts and are passed in, so the calculator never disagrees
 // with the pricing page.
 
-import type {Plan} from './pricing';
+import {billedAmount, type Plan} from './pricing.ts';
 
 export type CalcInput = {
   vans: number;
@@ -24,6 +24,7 @@ export type CalcResult = {
   /** Null above the biggest plan: "Contact us". */
   plan: Plan | null;
   monthly: number | null;
+  /** Billed yearly: pay YEARLY_MONTHS_PAID months, get 12. */
   camperflowPerYear: number | null;
   /** Commission per year − CamperFlow per year. Negative when commission costs less. */
   keep: number | null;
@@ -87,6 +88,6 @@ export function calculate(plans: Plan[], raw: CalcInput): CalcResult {
     return {revenue, platformRevenue, commissionPerYear, plan: null, monthly: null, camperflowPerYear: null, keep: null};
   }
   const monthly = plan.price + addOnsMonthly(plan, input.booking, input.contracts);
-  const camperflowPerYear = monthly * 12;
+  const camperflowPerYear = billedAmount(monthly, 'yearly');
   return {revenue, platformRevenue, commissionPerYear, plan, monthly, camperflowPerYear, keep: commissionPerYear - camperflowPerYear};
 }
