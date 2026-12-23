@@ -1379,7 +1379,7 @@
           {
             "icon": "mail",
             "title": "Requests inbox",
-            "desc": "Confirm or decline every request from one inbox, with a push notification when a new one comes in."
+            "desc": "Confirm or decline every request from one inbox, with a push notification when a new one comes in. A request holds the dates for as long as you choose (24 hours to 7 days) and shows on your timeline until you answer."
           },
           {
             "icon": "doc",
@@ -1405,7 +1405,7 @@
           {
             "icon": "layers",
             "title": "Extras and packages",
-            "desc": "Extras and packages with stock and rules."
+            "desc": "Extras and packages with stock and rules, and photos guests can open in the widget."
           },
           {
             "icon": "repeat",
