@@ -1,6 +1,6 @@
 'use client';
 
-import {useState, useTransition, useRef, useEffect} from 'react';
+import {useState, useTransition, useRef, useEffect, useSyncExternalStore} from 'react';
 import Image from 'next/image';
 import {useTranslations} from 'next-intl';
 import {useLocale} from 'next-intl';
@@ -32,6 +32,21 @@ const topLinks = [
   {key: 'contact', href: '/contact'},
 ] as const;
 
+// Christmas logo, 21 Dec to 3 Jan (Europe/Bratislava), the same dates as the snow in the CF app.
+// Checked in the browser so a cached page can't keep the wrong logo. ?snow=on / ?snow=off forces it.
+// To remove: delete this function, noSubscribe, the christmas line in Navbar, and public/screenshots/logo-christmas.png.
+function christmasLogoActive(now: Date): boolean {
+  const force = new URLSearchParams(window.location.search).get('snow');
+  if (force === 'on') return true;
+  if (force === 'off') return false;
+  const parts = new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Bratislava', month: 'numeric', day: 'numeric'}).formatToParts(now);
+  const month = Number(parts.find((p) => p.type === 'month')?.value);
+  const day = Number(parts.find((p) => p.type === 'day')?.value);
+  return (month === 12 && day >= 21) || (month === 1 && day <= 3);
+}
+
+const noSubscribe = () => () => {};
+
 export default function Navbar() {
   const t = useTranslations('nav');
   const locale = useLocale();
@@ -42,6 +57,8 @@ export default function Navbar() {
   const [langOpen, setLangOpen] = useState(false);
   const [isPending, startTransition] = useTransition();
   const langRef = useRef<HTMLDivElement>(null);
+  // Server render and first paint use the normal logo; the browser then checks the date.
+  const christmas = useSyncExternalStore(noSubscribe, () => christmasLogoActive(new Date()), () => false);
 
   function switchLocale(next: string) {
     if (next === locale) return;
@@ -78,7 +95,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 flex-shrink-0">
             <Image
-              src="/screenshots/logo.png"
+              src={christmas ? '/screenshots/logo-christmas.png' : '/screenshots/logo.png'}
               alt="CamperFlow"
               width={28}
               height={28}
