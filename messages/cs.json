@@ -1874,7 +1874,7 @@
     "resultKeep": "Zůstane vám za rok",
     "resultDifference": "Rozdíl za rok",
     "negative": "Při této velikosti vás provize stojí méně než CamperFlow.",
-    "planUsed": "Použitý plán: {plan} ({price}/měsíc bez DPH)",
+    "planUsed": "Použitý plán: {plan}, roční platba ({price}/rok bez DPH, {freeMonths} měsíce zdarma)",
     "contactPlan": "Více než {max} vozidel: kontaktujte nás a společně najdeme vhodný plán.",
     "contactValue": "Kontaktujte nás",
     "contactCta": "Kontaktujte nás",

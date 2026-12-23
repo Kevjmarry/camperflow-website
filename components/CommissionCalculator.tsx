@@ -4,7 +4,7 @@ import {useEffect, useId, useMemo, useState} from 'react';
 import {useLocale, useTranslations} from 'next-intl';
 import {Link} from '@/navigation';
 import TrialButton from '@/components/TrialButton';
-import {PLANS, TRIAL_DAYS, CURRENCY_SYMBOL} from '@/lib/pricing';
+import {PLANS, TRIAL_DAYS, CURRENCY_SYMBOL, YEARLY_FREE_MONTHS} from '@/lib/pricing';
 import {DEFAULTS, LIMITS, calculate, sanitize, type CalcInput} from '@/lib/calculator';
 
 type NumField = 'vans' | 'pricePerNight' | 'nightsPerVan' | 'platformShare' | 'commission';
@@ -207,8 +207,8 @@ export default function CommissionCalculator() {
         </dl>
 
         <p className="mt-4 text-[13.5px]" style={{color: 'var(--on-light-secondary)'}}>
-          {r.plan && r.monthly !== null
-            ? t('planUsed', {plan: planLabel, price: fmt(r.monthly)})
+          {r.plan && r.camperflowPerYear !== null
+            ? t('planUsed', {plan: planLabel, price: fmt(r.camperflowPerYear), freeMonths: YEARLY_FREE_MONTHS})
             : t('contactPlan', {max: MAX_VANS_IN_PLANS})}
         </p>
 

@@ -29,23 +29,23 @@ test('defaults: 5 vans, €120, 90 nights, 60% through platforms at 15%', () => 
   assert.equal(r.commissionPerYear, 4860);
   assert.equal(r.plan?.key, 'core');
   assert.equal(r.monthly, 74); // Core €49 + Online booking €25
-  assert.equal(r.camperflowPerYear, 888);
-  assert.equal(r.keep, 3972);
+  assert.equal(r.camperflowPerYear, 740); // billed yearly: 10 × €74
+  assert.equal(r.keep, 4120);
 });
 
 test('both add-ons use the Complete bundle price', () => {
   const r = calculate(PLANS, {...DEFAULTS, vans: 12, contracts: true});
   assert.equal(r.plan?.key, 'growth');
   assert.equal(r.monthly, 79 + 54);
-  assert.equal(r.camperflowPerYear, (79 + 54) * 12);
+  assert.equal(r.camperflowPerYear, (79 + 54) * 10);
 });
 
 test('negative case: commission costs less than CamperFlow', () => {
   const r = calculate(PLANS, {...DEFAULTS, vans: 1, pricePerNight: 50, nightsPerVan: 30, platformShare: 20, commission: 10});
   assert.equal(r.commissionPerYear, 30);
-  assert.equal(r.camperflowPerYear, (29 + 15) * 12);
+  assert.equal(r.camperflowPerYear, (29 + 15) * 10);
   assert.ok(r.keep !== null && r.keep < 0);
-  assert.equal(r.keep, 30 - 528);
+  assert.equal(r.keep, 30 - 440);
 });
 
 test('above 30 vans: commission is still shown, CamperFlow is "Contact us"', () => {

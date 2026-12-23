@@ -1878,7 +1878,7 @@
     "resultKeep": "Ihnen bleiben pro Jahr",
     "resultDifference": "Differenz pro Jahr",
     "negative": "Bei dieser Größe kostet die Provision weniger als CamperFlow.",
-    "planUsed": "Gerechneter Plan: {plan} ({price}/Monat zzgl. MwSt.)",
+    "planUsed": "Gerechneter Plan: {plan}, jährliche Zahlung ({price}/Jahr zzgl. MwSt., {freeMonths} Monate gratis)",
     "contactPlan": "Mehr als {max} Fahrzeuge: Kontaktieren Sie uns, wir finden gemeinsam einen passenden Plan.",
     "contactValue": "Kontaktieren Sie uns",
     "contactCta": "Kontakt aufnehmen",
