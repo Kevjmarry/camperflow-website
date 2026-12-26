@@ -66,7 +66,7 @@ export default function CapabilityGroups({
                   key={ci}
                   data-reveal=""
                   data-reveal-delay={String((ci % 3) + 1)}
-                  className="rounded-2xl border p-5"
+                  className="spot-card rounded-2xl border p-5"
                   style={{
                     borderColor: 'var(--border-light)',
                     backgroundColor: 'var(--surface-white)',

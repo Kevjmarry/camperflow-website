@@ -81,7 +81,7 @@ export default function Navbar() {
 
   return (
     <header
-      className="fixed top-0 left-0 right-0 z-50 border-b"
+      className="site-nav fixed top-0 left-0 right-0 z-50 border-b"
       style={{
         backgroundColor: 'rgba(248, 250, 252, 0.82)',
         borderColor: 'rgba(14, 30, 54, 0.07)',
