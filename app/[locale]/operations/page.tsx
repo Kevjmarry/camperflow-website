@@ -533,7 +533,7 @@ export default async function OperationsPage() {
                   key={card.title}
                   data-reveal=""
                   data-reveal-delay={String(i + 1) as '1' | '2' | '3'}
-                  className="rounded-2xl border p-6"
+                  className="spot-card rounded-2xl border p-6"
                   style={{
                     borderColor: 'var(--border-light)',
                     backgroundColor: 'var(--surface-white)',
