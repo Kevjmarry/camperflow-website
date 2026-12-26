@@ -495,7 +495,7 @@
       },
       {
         "q": "Čo pridáva doplnok Online rezervácie?",
-        "a": "Widget na žiadosti o rezerváciu pre váš vlastný web s vašimi cenovými pravidlami: za noc alebo za deň, sezóny, minimálny počet nocí, doplnky a balíky, zľavy pre vracajúcich sa hostí, platba vopred alebo záloha. Hostia vo widgete prijmú vaše podmienky a vy potvrdíte alebo zamietnete v schránke žiadostí. Súčasťou sú aj ponuky e-mailom bývalým hosťom, meranie pre Google Analytics a Google Ads a prehľad „Žiadosti a zdroje“."
+        "a": "Widget na žiadosti o rezerváciu pre váš vlastný web s vašimi cenovými pravidlami: za noc alebo za deň, sezóny, minimálny počet nocí, doplnky a balíky, zľavy pre vracajúcich sa hostí, platba vopred alebo záloha. Hostia vo widgete prijmú vaše podmienky a vy potvrdíte alebo zamietnete v schránke žiadostí. Súčasťou sú aj ponuky e-mailom bývalým hosťom, meranie pre Google Analytics a Google Ads a prehľad „Žiadosti a zdroje“. Voliteľne môžete zapnúť okamžitú rezerváciu: záloha kartou rezerváciu hneď potvrdí."
       },
       {
         "q": "Čo pridáva doplnok Digitálne zmluvy?",
@@ -727,7 +727,7 @@
         "items": [
           {
             "q": "Ako prebieha nastavenie?",
-            "a": "Sprievodca nastavením vás prevedie krok za krokom — vozidlá, tím, kontrolné zoznamy a informácie pre hostí — takže nestojíte pred prázdnym nástrojom. Ak sa zaseknete, napíšte nám e-mail."
+            "a": "Sprievodca nastavením vás prevedie krok za krokom — vozidlá, tím, kontrolné zoznamy a informácie pre hostí — takže nestojíte pred prázdnym nástrojom. Ak sa zaseknete, napíšte nám e-mail. Sprievodcovia na hlavných stránkach ukážu novým zamestnancom, kde čo nájdu."
           },
           {
             "q": "Môžem si preniesť existujúce rezervácie?",
@@ -771,7 +771,7 @@
         "items": [
           {
             "q": "Môžu hostia rezervovať priamo na mojom webe?",
-            "a": "S doplnkom Online rezervácie hostia pošlú žiadosť o rezerváciu cez widget na vašom vlastnom webe — s termínmi, doplnkami a cenou. Vy potvrdíte alebo zamietnete v schránke žiadostí."
+            "a": "S doplnkom Online rezervácie hostia pošlú žiadosť o rezerváciu cez widget na vašom vlastnom webe — s termínmi, doplnkami a cenou. Vy potvrdíte alebo zamietnete v schránke žiadostí. Alebo zapnite okamžitú rezerváciu: záloha kartou rezerváciu hneď potvrdí."
           },
           {
             "q": "Bude widget fungovať na mojom webe?",
@@ -1037,7 +1037,7 @@
           },
           {
             "title": "Sprievodca nastavením",
-            "desc": "Sprievodca krok za krokom prevedie novú firmu nastavením, takže nezačínate od nuly.",
+            "desc": "Sprievodca krok za krokom prevedie novú firmu nastavením a sprievodcovia na hlavných stránkach ukážu novým zamestnancom, kde čo nájdu.",
             "icon": "compass"
           },
           {
@@ -1059,7 +1059,7 @@
         "items": [
           {
             "title": "Widget na žiadosti o rezerváciu",
-            "desc": "Hostia si vyberú termíny a doplnky, uvidia cenu a prijmú vaše podmienky. Vy potvrdíte alebo zamietnete v schránke žiadostí.",
+            "desc": "Hostia si vyberú termíny a doplnky, uvidia cenu a prijmú vaše podmienky. Vy potvrdíte alebo zamietnete v schránke žiadostí. Alebo zapnite okamžitú rezerváciu: záloha kartou rezerváciu hneď potvrdí.",
             "icon": "widget"
           },
           {
@@ -1303,7 +1303,7 @@
     "booking": {
       "badge": "Online rezervácie",
       "headline": "Prijímajte žiadosti o rezerváciu na vlastnom webe.",
-      "body": "Hostia si vyberú termíny a doplnky a hneď vidia cenu. Vy potvrdíte alebo zamietnete v schránke žiadostí — nič nie je rezervované, kým to neodsúhlasíte.",
+      "body": "Hostia si vyberú termíny a doplnky a hneď vidia cenu. Vy potvrdíte alebo zamietnete v schránke žiadostí — nič nie je rezervované, kým to neodsúhlasíte. Alebo zapnite okamžitú rezerváciu: záloha kartou rezerváciu hneď potvrdí.",
       "features": [
         {
           "label": "Vaše cenové pravidlá",
@@ -1377,6 +1377,11 @@
             "icon": "widget"
           },
           {
+            "icon": "bolt",
+            "title": "Okamžitá rezervácia (voliteľné)",
+            "desc": "Pri vozidlách, ktoré si vyberiete, hostia zaplatia zálohu kartou a rezervácia je hneď potvrdená. Cez váš vlastný účet Stripe."
+          },
+          {
             "title": "Schránka žiadostí",
             "desc": "Každú žiadosť potvrdíte alebo zamietnete v jednej schránke, s push notifikáciou pri novej žiadosti. Žiadosť drží termíny tak dlho, ako si nastavíte (24 hodín až 7 dní), a kým neodpoviete, je vidieť na vašej časovej osi.",
             "icon": "mail"
@@ -1385,6 +1390,11 @@
             "title": "Prijatie podmienok",
             "desc": "Hostia prijmú vaše podmienky vo widgete ešte pred odoslaním žiadosti.",
             "icon": "doc"
+          },
+          {
+            "icon": "id",
+            "title": "Rýchly formulár žiadosti",
+            "desc": "Jedno ťuknutie na deň vyzdvihnutia vyberie vašu minimálnu dĺžku prenájmu. Formulár počas písania nájde adresu hosťa a podľa IČO doplní údaje slovenských a českých firiem."
           }
         ]
       },
@@ -1414,7 +1424,7 @@
           },
           {
             "title": "Platba vopred alebo záloha",
-            "desc": "Požadujte celú sumu alebo zálohu.",
+            "desc": "Žiadajte celú sumu alebo zálohu, ak chcete, s vlastnou sumou pre každé vozidlo. Hostia, ktorí platia pri vyzdvihnutí, naskenujú platobný QR kód na telefóne zamestnanca.",
             "icon": "euro"
           },
           {
@@ -1509,7 +1519,7 @@
     "faq": [
       {
         "q": "Rezervujú hostia okamžite?",
-        "a": "Nie. Hostia pošlú žiadosť o rezerváciu s termínmi, doplnkami a cenou. Vy ju potvrdíte alebo zamietnete v schránke žiadostí."
+        "a": "Štandardne nie: hostia pošlú žiadosť o rezerváciu s termínmi, doplnkami a cenou a vy ju v schránke Žiadosti potvrdíte alebo zamietnete. Ak pripojíte vlastný účet Stripe, môžete zapnúť okamžitú rezerváciu pre všetky alebo vybrané vozidlá: hosť zaplatí zálohu kartou a rezervácia je hneď potvrdená."
       },
       {
         "q": "Potrebujem na pridanie widgetu programátora?",
