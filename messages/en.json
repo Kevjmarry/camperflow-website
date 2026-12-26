@@ -466,7 +466,7 @@
           {
             "icon": "compass",
             "title": "Setup guide",
-            "desc": "A step-by-step guide walks a new company through setup, so you don't start from a blank page."
+            "desc": "A step-by-step guide walks a new company through setup, and guided tours on the main pages show new staff around."
           },
           {
             "icon": "shield",
@@ -488,7 +488,7 @@
           {
             "icon": "widget",
             "title": "Request-to-book widget",
-            "desc": "Guests pick dates and extras, see the price and accept your terms. You confirm or decline from the Requests inbox."
+            "desc": "Guests pick dates and extras, see the price and accept your terms. You confirm or decline from the Requests inbox. Or turn on instant booking: a card deposit confirms the booking straight away."
           },
           {
             "icon": "tag",
@@ -736,7 +736,7 @@
       },
       {
         "q": "What does Online booking add?",
-        "a": "A request-to-book widget for your own website, priced by your own rules: per night or per day, seasons, minimum nights, extras and packages, return-guest discounts, full payment or deposit. Guests accept your terms in the widget and you confirm or decline from the Requests inbox. It also includes email offers to past guests, Google Analytics and Google Ads tracking, and the Requests & sources report."
+        "a": "A request-to-book widget for your own website, priced by your own rules: per night or per day, seasons, minimum nights, extras and packages, return-guest discounts, full payment or deposit. Guests accept your terms in the widget and you confirm or decline from the Requests inbox. It also includes email offers to past guests, Google Analytics and Google Ads tracking, and the Requests & sources report. Instant booking is optional: a card deposit confirms the booking straight away."
       },
       {
         "q": "What does Digital contracts add?",
@@ -824,7 +824,7 @@
         "items": [
           {
             "q": "How does setup work?",
-            "a": "A step-by-step setup guide walks you through it — vans, team, checklists and guest information — so you're not facing a blank tool. If you get stuck, email us."
+            "a": "A step-by-step setup guide walks you through it — vans, team, checklists and guest information — so you're not facing a blank tool. If you get stuck, email us. Guided tours on the main pages show new staff where everything is."
           },
           {
             "q": "Can I bring my existing bookings?",
@@ -868,7 +868,7 @@
         "items": [
           {
             "q": "Can guests book directly on my website?",
-            "a": "With the Online booking add-on, guests send a booking request from a widget on your own website — dates, extras and the price included. You confirm or decline from the Requests inbox."
+            "a": "With the Online booking add-on, guests send a booking request from a widget on your own website — dates, extras and the price included. You confirm or decline from the Requests inbox. Or turn on instant booking: a card deposit confirms the booking straight away."
           },
           {
             "q": "Will the widget work on my website?",
@@ -1303,7 +1303,7 @@
     "booking": {
       "badge": "Online booking",
       "headline": "Take booking requests on your own website.",
-      "body": "Guests pick dates and extras and see the price straight away. You confirm or decline from the Requests inbox — nothing is booked until you say so.",
+      "body": "Guests pick dates and extras and see the price straight away. You confirm or decline from the Requests inbox — nothing is booked until you say so. Or turn on instant booking: a card deposit confirms the booking straight away.",
       "features": [
         {
           "label": "Your pricing rules",
@@ -1377,6 +1377,11 @@
             "desc": "Guests pick dates and extras and see the price straight away. Nothing is booked until you confirm."
           },
           {
+            "icon": "bolt",
+            "title": "Instant booking (optional)",
+            "desc": "For the vans you choose, guests pay a deposit by card and the booking is confirmed straight away. Uses your own Stripe account."
+          },
+          {
             "icon": "mail",
             "title": "Requests inbox",
             "desc": "Confirm or decline every request from one inbox, with a push notification when a new one comes in. A request holds the dates for as long as you choose (24 hours to 7 days) and shows on your timeline until you answer."
@@ -1385,6 +1390,11 @@
             "icon": "doc",
             "title": "Terms acceptance",
             "desc": "Guests accept your terms in the widget before they send the request."
+          },
+          {
+            "icon": "id",
+            "title": "Quick request form",
+            "desc": "One tap on a pickup day picks your minimum stay. The form finds the guest's address as they type and fills in Slovak and Czech company details from the IČO."
           }
         ]
       },
@@ -1415,7 +1425,7 @@
           {
             "icon": "euro",
             "title": "Full payment or deposit",
-            "desc": "Ask for the full amount or a deposit."
+            "desc": "Ask for the full amount or a deposit, with its own amount for each van if you like. Guests who pay at pickup can scan a payment QR code on the staff phone."
           },
           {
             "icon": "mail",
@@ -1509,7 +1519,7 @@
     "faq": [
       {
         "q": "Do guests book instantly?",
-        "a": "No. Guests send a booking request with their dates, extras and the price. You confirm or decline it from the Requests inbox."
+        "a": "By default, no: guests send a booking request with their dates, extras and the price, and you confirm or decline it from the Requests inbox. If you connect your own Stripe account, you can turn on instant booking for all or chosen vans: the guest pays a deposit by card and the booking is confirmed straight away."
       },
       {
         "q": "Do I need a developer to add the widget?",

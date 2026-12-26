@@ -465,7 +465,7 @@
           },
           {
             "title": "Einrichtungsassistent",
-            "desc": "Ein Schritt-für-Schritt-Leitfaden führt ein neues Unternehmen durch die Einrichtung — Sie starten nicht bei null.",
+            "desc": "Eine Schritt-für-Schritt-Anleitung führt ein neues Unternehmen durch die Einrichtung, und geführte Touren auf den wichtigsten Seiten zeigen neuen Mitarbeitern alles.",
             "icon": "compass"
           },
           {
@@ -487,7 +487,7 @@
         "items": [
           {
             "title": "Buchungsanfrage-Widget",
-            "desc": "Gäste wählen Termine und Extras, sehen den Preis und akzeptieren Ihre Bedingungen. Sie bestätigen oder lehnen im Anfragen-Postfach ab.",
+            "desc": "Gäste wählen Termine und Extras, sehen den Preis und akzeptieren Ihre Bedingungen. Sie bestätigen oder lehnen im Anfragen-Postfach ab. Oder Sie schalten die Sofortbuchung ein: Eine Anzahlung per Karte bestätigt die Buchung sofort.",
             "icon": "widget"
           },
           {
@@ -740,7 +740,7 @@
       },
       {
         "q": "Was bringt das Add-on Online-Buchung?",
-        "a": "Ein Buchungsanfrage-Widget für Ihre eigene Website mit Ihren eigenen Preisregeln: pro Nacht oder pro Tag, Saisons, Mindestnächte, Extras und Pakete, Stammgast-Rabatte, Vollzahlung oder Anzahlung. Gäste akzeptieren Ihre Bedingungen im Widget, und Sie bestätigen oder lehnen im Anfragen-Postfach ab. Dazu kommen E-Mail-Angebote an frühere Gäste, Tracking für Google Analytics und Google Ads sowie der Bericht „Anfragen & Quellen“."
+        "a": "Ein Buchungsanfrage-Widget für Ihre eigene Website mit Ihren eigenen Preisregeln: pro Nacht oder pro Tag, Saisons, Mindestnächte, Extras und Pakete, Stammgast-Rabatte, Vollzahlung oder Anzahlung. Gäste akzeptieren Ihre Bedingungen im Widget, und Sie bestätigen oder lehnen im Anfragen-Postfach ab. Dazu kommen E-Mail-Angebote an frühere Gäste, Tracking für Google Analytics und Google Ads sowie der Bericht „Anfragen & Quellen“. Optional gibt es die Sofortbuchung: Eine Anzahlung per Karte bestätigt die Buchung sofort."
       },
       {
         "q": "Was bringt das Add-on Digitale Verträge?",
@@ -828,7 +828,7 @@
         "items": [
           {
             "q": "Wie funktioniert die Einrichtung?",
-            "a": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch alles — Fahrzeuge, Team, Checklisten und Gästeinformationen —, sodass Sie nicht vor einem leeren Werkzeug sitzen. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail."
+            "a": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch alles — Fahrzeuge, Team, Checklisten und Gästeinformationen —, sodass Sie nicht vor einem leeren Werkzeug sitzen. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail. Geführte Touren auf den wichtigsten Seiten zeigen neuen Mitarbeitern, wo alles ist."
           },
           {
             "q": "Kann ich meine bestehenden Buchungen mitnehmen?",
@@ -872,7 +872,7 @@
         "items": [
           {
             "q": "Können Gäste direkt auf meiner Website buchen?",
-            "a": "Mit dem Add-on Online-Buchung senden Gäste über ein Widget auf Ihrer eigenen Website eine Buchungsanfrage — mit Terminen, Extras und Preis. Sie bestätigen oder lehnen im Anfragen-Postfach ab."
+            "a": "Mit dem Add-on Online-Buchung senden Gäste über ein Widget auf Ihrer eigenen Website eine Buchungsanfrage — mit Terminen, Extras und Preis. Sie bestätigen oder lehnen im Anfragen-Postfach ab. Oder Sie schalten die Sofortbuchung ein: Eine Anzahlung per Karte bestätigt die Buchung sofort."
           },
           {
             "q": "Funktioniert das Widget auf meiner Website?",
@@ -1307,7 +1307,7 @@
     "booking": {
       "badge": "Online-Buchung",
       "headline": "Buchungsanfragen auf Ihrer eigenen Website.",
-      "body": "Gäste wählen Termine und Extras und sehen sofort den Preis. Sie bestätigen oder lehnen im Anfragen-Postfach ab — gebucht ist erst, wenn Sie zusagen.",
+      "body": "Gäste wählen Termine und Extras und sehen sofort den Preis. Sie bestätigen oder lehnen im Anfragen-Postfach ab — gebucht ist erst, wenn Sie zusagen. Oder Sie schalten die Sofortbuchung ein: Eine Anzahlung per Karte bestätigt die Buchung sofort.",
       "features": [
         {
           "label": "Ihre Preisregeln",
@@ -1381,6 +1381,11 @@
             "icon": "widget"
           },
           {
+            "icon": "bolt",
+            "title": "Sofortbuchung (optional)",
+            "desc": "Für die Fahrzeuge Ihrer Wahl zahlen Gäste eine Anzahlung per Karte und die Buchung ist sofort bestätigt. Über Ihr eigenes Stripe-Konto."
+          },
+          {
             "title": "Anfragen-Postfach",
             "desc": "Jede Anfrage in einem Postfach bestätigen oder ablehnen, mit Push-Benachrichtigung, wenn eine neue eingeht. Eine Anfrage hält die Termine so lange, wie Sie festlegen (24 Stunden bis 7 Tage), und erscheint in Ihrer Zeitleiste, bis Sie antworten.",
             "icon": "mail"
@@ -1389,6 +1394,11 @@
             "title": "Akzeptanz der Bedingungen",
             "desc": "Gäste akzeptieren Ihre Bedingungen im Widget, bevor sie die Anfrage senden.",
             "icon": "doc"
+          },
+          {
+            "icon": "id",
+            "title": "Schnelles Anfrageformular",
+            "desc": "Ein Tipp auf den Abholtag wählt Ihre Mindestmietdauer. Das Formular findet die Adresse des Gastes beim Tippen und füllt slowakische und tschechische Firmendaten anhand der IČO aus."
           }
         ]
       },
@@ -1418,7 +1428,7 @@
           },
           {
             "title": "Vollzahlung oder Anzahlung",
-            "desc": "Verlangen Sie den vollen Betrag oder eine Anzahlung.",
+            "desc": "Verlangen Sie den vollen Betrag oder eine Anzahlung, auf Wunsch mit eigenem Betrag pro Fahrzeug. Gäste, die bei der Abholung zahlen, scannen einen Zahlungs-QR-Code auf dem Handy des Mitarbeiters.",
             "icon": "euro"
           },
           {
@@ -1513,7 +1523,7 @@
     "faq": [
       {
         "q": "Buchen Gäste sofort?",
-        "a": "Nein. Gäste senden eine Buchungsanfrage mit Terminen, Extras und Preis. Sie bestätigen oder lehnen sie im Anfragen-Postfach ab."
+        "a": "Standardmäßig nein: Gäste senden eine Buchungsanfrage mit ihren Daten, Extras und dem Preis, und Sie bestätigen oder lehnen sie im Anfragen-Postfach ab. Wenn Sie Ihr eigenes Stripe-Konto verbinden, können Sie die Sofortbuchung für alle oder ausgewählte Fahrzeuge einschalten: Der Gast zahlt eine Anzahlung per Karte und die Buchung ist sofort bestätigt."
       },
       {
         "q": "Brauche ich einen Entwickler, um das Widget einzubinden?",
