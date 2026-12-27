@@ -128,7 +128,7 @@
     "remindersList0": "Zmeškaná předání a opožděná vrácení",
     "remindersList1": "Nové žádosti o rezervaci a žádosti, které brzy vyprší",
     "remindersList2": "Zprávy hostů a hlášení problémů",
-    "remindersList3": "Nepodepsané smlouvy, splatné doplatky a termíny kontrol",
+    "remindersList3": "Nepodepsané smlouvy, splatné doplatky, přijaté nebo opožděné platby a termíny kontrol",
     "readinessSectionBadge": "Připravenost vozidla",
     "readinessSectionHeadline": "Stavy amber a červený odhaleny před převzetím.",
     "readinessSectionBody": "Každé vozidlo ve flotile má aktuální stav připravenosti. Vozidla s otevřenými problémy, prošlými položkami shody nebo neúplnými předpřípravnými kontrolami jsou jasně označena — aby nic nevyjelo ve stavu, ve kterém by nemělo.",
@@ -182,13 +182,18 @@
           },
           {
             "title": "Tým a role",
-            "desc": "Manažeři a personál, každý s přístupem, který potřebuje.",
+            "desc": "Manažeři a personál, každý s přístupem, který potřebuje. Zaměstnanci mohou v aplikaci požádat o volno.",
             "icon": "team"
           },
           {
             "title": "Profily klientů",
             "desc": "Historie každého hosta, odznak vracejícího se hosta a příznak „nekontaktovat“.",
             "icon": "user"
+          },
+          {
+            "icon": "phone",
+            "title": "Funguje i bez signálu",
+            "desc": "Přehled provozu a dnešní kontrolní seznamy se na tabletu otevřou i bez připojení."
           }
         ]
       }
@@ -245,7 +250,7 @@
     "returnBadge": "Vrácení a reset",
     "returnHeadline": "Kontrolní seznamy vrácení uzavírají smyčku každého pronájmu.",
     "returnBody": "Když se vozidlo vrátí, kontrolní seznam vrácení provede stejný strukturovaný proces jako převzetí. Personál prochází každý krok — stav vozidla, hladina paliva, kilometrový stav, čistota — než lze rezervaci uzavřít.",
-    "returnList0": "Kontrolní seznam vrácení spuštěn automaticky, když se otevře okno vrácení",
+    "returnList0": "Kontrolní seznam vrácení je připravený u rezervace, když se vozidlo vrátí",
     "returnList1": "Poškození a závady zaznamenány k rezervaci — ne v samostatné poznámce",
     "returnList2": "Stav připravenosti vozidla se aktualizuje po dokončení — zařazeno do fronty na čištění nebo schváleno pro další pronájem",
     "returnCallout": "Vrácení probíhá",
@@ -1096,7 +1101,7 @@
           },
           {
             "title": "Hlášení problémů",
-            "desc": "Hosté nahlásí problémy z cesty s fotkami.",
+            "desc": "Hosté nahlásí problémy z cesty s fotkami. Mohou vám také oznámit vrácení mimo otevírací dobu nebo nahlásit ztracenou věc.",
             "icon": "camera"
           },
           {
@@ -1181,7 +1186,7 @@
     "heroSecondary": "Náš příběh",
     "originBadge": "Jak to začalo",
     "originHeadline": "Provoz flotily nás naučil, co rezervačním systémům chybí.",
-    "originBody1": "Před CamperFlow Kevin Marry — komerční pilot — provozoval Epic Vans, půjčovnu obytných vozidel. Rezervační systém zvládal rezervace dobře. Ale provozní stránka — připravenost vozidel, termíny shody, kontrolní seznamy personálu, záznamy o předání — žila v tabulkách, vláknech WhatsAppu a institucionální paměti.",
+    "originBody1": "Kevin Marry — komerční pilot — provozuje Epic Vans, půjčovnu obytných vozidel. Před CamperFlow rezervační systém zvládal rezervace dobře. Ale provozní stránka — připravenost vozidel, termíny shody, kontrolní seznamy personálu, záznamy o předání — žila v tabulkách, vláknech WhatsAppu a institucionální paměti.",
     "originBody2": "Každé ráno začínalo stejnými otázkami: která vozidla jsou skutečně připravena? Které kontroly jsou hotovy? Co zbývá udělat před dalším převzetím? Odpovědi byly rozptýleny mezi nástroji a lidmi. Jediný způsob, jak je zjistit, bylo se zeptat.",
     "originBody3": "CamperFlow je nástroj, který měl existovat. Ne generická platforma s přídavky pro pronájem — systém postavený specificky kolem toho, jak půjčovna skutečně funguje, od potvrzení rezervace po vrácení vozidla.",
     "founderName": "Kevin Marry",
@@ -1407,6 +1412,11 @@
             "title": "Za noc nebo za den",
             "desc": "Vyberte si způsob účtování, s minimálním počtem nocí.",
             "icon": "tag"
+          },
+          {
+            "icon": "scale",
+            "title": "Pravidla kilometrů a zálohy",
+            "desc": "Limit kilometrů pro každé vozidlo a sezónu nebo neomezené km, a záloha, která může záviset na zemi hosta."
           },
           {
             "title": "Sezóny",
@@ -1830,10 +1840,13 @@
             "Stripe – platby a faktury",
             "Resend – odesílání e-mailů",
             "OpenAI – AI asistent pro obsah a automatický překlad (text, který těmto funkcím pošlete)",
-            "Push služby prohlížečů (například Google, Apple nebo Mozilla) – doručování push notifikací"
+            "Push služby prohlížečů (například Google, Apple nebo Mozilla) – doručování push notifikací",
+            "Sentry — hlášení chyb, abychom poruchy rychle opravili (nastaveno tak, aby neposílalo osobní údaje)",
+            "Photon od komoot (Německo) — navrhuje adresy, když host píše svou adresu v rezervačním formuláři"
           ],
           "after": [
-            "Kde se údaje ukládají a zpracovávají: naši databázi a soubory ukládá Supabase v Londýně, Spojené království (region AWS eu-west-2). EU uznala, že Spojené království poskytuje odpovídající úroveň ochrany (rozhodnutí o odpovídající ochraně platné do 27. prosince 2031). Aplikace a web běží na Vercelu, který zpracovává požadavky v USA, a také Stripe, Resend a OpenAI mohou zpracovávat údaje v USA. U těchto předávání se opíráme o rámec ochrany údajů EU–USA (Data Privacy Framework) nebo standardní smluvní doložky Evropské komise podle podmínek zpracování údajů jednotlivých poskytovatelů."
+            "Kde se údaje ukládají a zpracovávají: naši databázi a soubory ukládá Supabase v Londýně, Spojené království (region AWS eu-west-2). EU uznala, že Spojené království poskytuje odpovídající úroveň ochrany (rozhodnutí o odpovídající ochraně platné do 27. prosince 2031). Aplikace a web běží na Vercelu, který zpracovává požadavky v USA, a také Stripe, Resend, OpenAI a Sentry mohou zpracovávat údaje v USA. U těchto předávání se opíráme o rámec ochrany údajů EU–USA (Data Privacy Framework) nebo standardní smluvní doložky Evropské komise podle podmínek zpracování údajů jednotlivých poskytovatelů.",
+            "Když host v rezervačním formuláři hledá svou firmu, IČO nebo název se ověří ve veřejných rejstřících firem Slovenska (RPO) a České republiky (ARES)."
           ]
         },
         {

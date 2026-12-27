@@ -128,7 +128,7 @@
     "remindersList0": "Pominięte wydania i spóźnione zwroty",
     "remindersList1": "Nowe zapytania o rezerwację i zapytania, które zaraz wygasną",
     "remindersList2": "Wiadomości od gości i zgłoszenia problemów",
-    "remindersList3": "Niepodpisane umowy, należne dopłaty i terminy przeglądów",
+    "remindersList3": "Niepodpisane umowy, należne dopłaty, otrzymane lub zaległe płatności i terminy przeglądów",
     "readinessSectionBadge": "Gotowość pojazdu",
     "readinessSectionHeadline": "Stany amber i czerwony wykryte przed odbiorem.",
     "readinessSectionBody": "Każdy pojazd w Twojej flocie ma aktualny status gotowości. Pojazdy z otwartymi problemami, wygasłymi pozycjami zgodności lub niekompletnymi kontrolami przygotowania są wyraźnie oznaczane — żeby nic nie wyjechało w stanie, w jakim nie powinno.",
@@ -182,13 +182,18 @@
           },
           {
             "title": "Zespół i role",
-            "desc": "Menedżerowie i personel, każdy z dostępem, którego potrzebuje.",
+            "desc": "Menedżerowie i personel, każdy z dostępem, którego potrzebuje. Pracownicy mogą poprosić o wolne w aplikacji.",
             "icon": "team"
           },
           {
             "title": "Profile klientów",
             "desc": "Historia każdego gościa, odznaka powracającego gościa i oznaczenie „nie kontaktować”.",
             "icon": "user"
+          },
+          {
+            "icon": "phone",
+            "title": "Działa bez zasięgu",
+            "desc": "Tablica operacyjna i dzisiejsze listy kontrolne otwierają się na tablecie nawet bez połączenia."
           }
         ]
       }
@@ -245,7 +250,7 @@
     "returnBadge": "Zwrot i reset",
     "returnHeadline": "Listy kontrolne zwrotu zamykają pętlę każdego wynajmu.",
     "returnBody": "Gdy pojazd wraca, lista kontrolna zwrotu przeprowadza ten sam ustrukturyzowany proces co odbiór. Personel przechodzi przez każdy krok — stan pojazdu, poziom paliwa, przebieg, czystość — zanim rezerwacja zostanie zamknięta.",
-    "returnList0": "Lista kontrolna zwrotu uruchamiana automatycznie, gdy otwiera się okno zwrotu",
+    "returnList0": "Lista kontrolna zwrotu czeka przy rezerwacji, gdy pojazd wraca",
     "returnList1": "Uszkodzenia i defekty rejestrowane przy rezerwacji — nie w osobnej notatce",
     "returnList2": "Status gotowości pojazdu aktualizuje się po ukończeniu — w kolejce do czyszczenia lub zatwierdzony do następnego wynajmu",
     "returnCallout": "Zwrot w trakcie",
@@ -1096,7 +1101,7 @@
           },
           {
             "title": "Zgłaszanie problemów",
-            "desc": "Goście zgłaszają problemy z trasy ze zdjęciami.",
+            "desc": "Goście zgłaszają problemy z trasy ze zdjęciami. Mogą też zgłosić zwrot poza godzinami otwarcia lub zgubioną rzecz.",
             "icon": "camera"
           },
           {
@@ -1181,7 +1186,7 @@
     "heroSecondary": "Nasza historia",
     "originBadge": "Jak to się zaczęło",
     "originHeadline": "Prowadzenie floty nauczyło nas, czego brakuje systemom rezerwacji.",
-    "originBody1": "Przed CamperFlow Kevin Marry — pilot komercyjny — prowadził Epic Vans, operację wynajmu kampervanów. System rezerwacji obsługiwał rezerwacje dobrze. Ale strona operacyjna — gotowość pojazdów, terminy zgodności, listy kontrolne personelu, rekordy przekazań — żyła w arkuszach kalkulacyjnych, wątkach WhatsApp i pamięci instytucjonalnej.",
+    "originBody1": "Kevin Marry — pilot komercyjny — prowadzi Epic Vans, wypożyczalnię kamperów. Przed CamperFlow system rezerwacji obsługiwał rezerwacje dobrze. Ale strona operacyjna — gotowość pojazdów, terminy zgodności, listy kontrolne personelu, rekordy przekazań — żyła w arkuszach kalkulacyjnych, wątkach WhatsApp i pamięci instytucjonalnej.",
     "originBody2": "Każdy poranek zaczynał się od tych samych pytań: które pojazdy są faktycznie gotowe? Które kontrole są wykonane? Co jest jeszcze do zrobienia przed następnym odbiorem? Odpowiedzi były rozproszone w narzędziach i ludziach. Jedynym sposobem na poznanie ich było pytanie.",
     "originBody3": "CamperFlow to narzędzie, które powinno istnieć. Nie generyczna platforma z nakładkami do wynajmu — system zbudowany specjalnie wokół tego, jak operacja wynajmu faktycznie działa, od potwierdzenia rezerwacji do zwrotu pojazdu.",
     "founderName": "Kevin Marry",
@@ -1407,6 +1412,11 @@
             "title": "Za noc lub za dzień",
             "desc": "Wybierz sposób rozliczania, z minimalną liczbą nocy.",
             "icon": "tag"
+          },
+          {
+            "icon": "scale",
+            "title": "Zasady kilometrów i kaucji",
+            "desc": "Limit kilometrów dla każdego pojazdu i sezonu lub bez limitu, oraz kaucja zależna od kraju gościa."
           },
           {
             "title": "Sezony",
@@ -1830,10 +1840,13 @@
             "Stripe – płatności i faktury",
             "Resend – wysyłka e-maili",
             "OpenAI – asystent treści AI i automatyczne tłumaczenie (tekst, który wysyłasz do tych funkcji)",
-            "Usługi push przeglądarek (na przykład Google, Apple lub Mozilla) – dostarczanie powiadomień push"
+            "Usługi push przeglądarek (na przykład Google, Apple lub Mozilla) – dostarczanie powiadomień push",
+            "Sentry — powiadomienia o błędach, abyśmy mogli szybko naprawiać usterki (skonfigurowane tak, by nie wysyłać danych osobowych)",
+            "Photon od komoot (Niemcy) — podpowiada adresy, gdy gość wpisuje swój adres w formularzu rezerwacji"
           ],
           "after": [
-            "Gdzie dane są przechowywane i przetwarzane: naszą bazę danych i pliki przechowuje Supabase w Londynie, Wielka Brytania (region AWS eu-west-2). UE uznała, że Wielka Brytania zapewnia odpowiedni stopień ochrony (decyzja stwierdzająca odpowiedni stopień ochrony, ważna do 27 grudnia 2031 r.). Aplikacja i strona internetowa działają na platformie Vercel, która przetwarza żądania w USA; również Stripe, Resend i OpenAI mogą przetwarzać dane w USA. W przypadku tych transferów opieramy się na ramach ochrony danych UE–USA (Data Privacy Framework) lub standardowych klauzulach umownych Komisji Europejskiej, zgodnie z warunkami przetwarzania danych poszczególnych dostawców."
+            "Gdzie dane są przechowywane i przetwarzane: naszą bazę danych i pliki przechowuje Supabase w Londynie, Wielka Brytania (region AWS eu-west-2). UE uznała, że Wielka Brytania zapewnia odpowiedni stopień ochrony (decyzja stwierdzająca odpowiedni stopień ochrony, ważna do 27 grudnia 2031 r.). Aplikacja i strona internetowa działają na platformie Vercel, która przetwarza żądania w USA; również Stripe, Resend, OpenAI i Sentry mogą przetwarzać dane w USA. W przypadku tych transferów opieramy się na ramach ochrony danych UE–USA (Data Privacy Framework) lub standardowych klauzulach umownych Komisji Europejskiej, zgodnie z warunkami przetwarzania danych poszczególnych dostawców.",
+            "Gdy gość szuka swojej firmy w formularzu rezerwacji, numer firmy (IČO) lub nazwa są sprawdzane w publicznych rejestrach firm Słowacji (RPO) i Czech (ARES)."
           ]
         },
         {

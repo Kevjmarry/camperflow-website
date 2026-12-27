@@ -51,7 +51,7 @@ export default async function LegalPage({page}: {page: 'terms' | 'privacy'}) {
               {tLegal('badge')}
             </div>
             <h1
-              className="text-[36px] sm:text-[44px] font-bold leading-[1.1] tracking-tight mb-4"
+              className="text-[36px] sm:text-[44px] font-bold leading-[1.1] tracking-tight mb-4 hyphens-auto [overflow-wrap:anywhere]"
               style={{color: 'var(--on-light-primary)'}}
             >
               {t('title')}
