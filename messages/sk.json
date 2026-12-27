@@ -1911,5 +1911,226 @@
     "srSummary": "Provízie {commission} za rok. CamperFlow {camperflow} za rok. Zostane vám {keep} za rok.",
     "srNegative": "Provízie {commission} za rok. CamperFlow {camperflow} za rok. Pri tejto veľkosti vás provízie stoja menej ako CamperFlow.",
     "srContact": "Provízie {commission} za rok. Pri viac ako {max} vozidlách nás kontaktujte kvôli plánu."
+  },
+  "landing": {
+    "vehicles": {
+      "campervan": "Požičovne obytných dodávok",
+      "motorhome": "Požičovne obytných áut",
+      "caravan": "Požičovne obytných prívesov"
+    },
+    "shared": {
+      "footerHeading": "Softvér pre",
+      "othersHeading": "CamperFlow pre iné flotily",
+      "heroTrust": "Vyskúšajte všetko {days} dní zadarmo. Bez platobnej karty.",
+      "core": {
+        "badge": "Čo robí",
+        "headline": "Všetko medzi rezerváciou a vrátením",
+        "items": [
+          {
+            "icon": "board",
+            "title": "Operačný panel",
+            "desc": "Dnešné vyzdvihnutia a vrátenia, otvorené problémy a všetko, čo mešká, na jednej obrazovke pre celý tím."
+          },
+          {
+            "icon": "timeline",
+            "title": "Časová os rezervácií",
+            "desc": "Každá rezervácia podľa vozidla na jednej časovej osi. Importujte rezervácie zo súboru alebo iného systému a synchronizujte kalendáre cez iCal."
+          },
+          {
+            "icon": "checklist",
+            "title": "Kontrolné zoznamy s fotkami",
+            "desc": "Tím prechádza pri každom odovzdaní a vrátení rovnaký kontrolný zoznam na akomkoľvek telefóne. Dokončené zoznamy sa uzamknú, takže každý záznam zostane taký, aký bol."
+          },
+          {
+            "icon": "shield",
+            "title": "Termíny kontrol a poistenia",
+            "desc": "Termíny technickej kontroly, servisu a poistenia pre každé vozidlo, označené pred vypršaním."
+          },
+          {
+            "icon": "portal",
+            "title": "Portál pre hostí",
+            "desc": "Každá rezervácia dostane zabezpečený odkaz pre hosťa: online check-in, časy vyzdvihnutia a vrátenia, informácie o ceste a návody. Bez aplikácie, bez účtu."
+          },
+          {
+            "icon": "phone",
+            "title": "Funguje aj bez signálu",
+            "desc": "Operačný panel a dnešné kontrolné zoznamy sa na tablete otvoria aj bez pripojenia."
+          }
+        ]
+      },
+      "coreLink": "Všetky funkcie",
+      "addOns": {
+        "badge": "Doplnky",
+        "headline": "Prijímajte rezervácie a pracujte bez papierov, keď budete pripravení",
+        "body": "Oba doplnky sú súčasťou bezplatnej skúšobnej doby.",
+        "items": [
+          {
+            "icon": "widget",
+            "title": "Online rezervácie",
+            "desc": "Rezervačný widget na vašom webe s vašimi cenami, sezónami a doplnkami. Žiadosti potvrdíte zo schránky, alebo s vlastným účtom Stripe zapnete okamžitú rezerváciu so zálohou kartou."
+          },
+          {
+            "icon": "pen",
+            "title": "Digitálne zmluvy",
+            "desc": "Zmluvy z vašich vlastných šablón, vyplnené z rezervácie a podpísané hosťom pri odovzdaní. Text zmluvy dodáte vy; CamperFlow zabezpečí podpis a dôkazy."
+          }
+        ]
+      },
+      "addOnsLink": "Porovnať plány a doplnky",
+      "pricingBadge": "Ceny",
+      "pricingHeadline": "Od {price} mesačne",
+      "pricingBody": "Plány pre {minVehicles} až {maxVehicles} vozidiel, ceny bez DPH. Vyskúšajte všetko {days} dní zadarmo, váš plán plus oba doplnky. Bez platobnej karty.",
+      "pricingLink": "Pozrieť ceny",
+      "faqBadge": "Otázky"
+    },
+    "pages": {
+      "campervan": {
+        "metaTitle": "Softvér pre požičovne obytných dodávok",
+        "metaDescription": "Softvér pre požičovne obytných dodávok: operačný panel, kontrolné zoznamy s fotkami, portál pre hostí, online rezervácie a digitálne zmluvy. {days} dní zadarmo.",
+        "heroBadge": "Softvér pre požičovne obytných dodávok",
+        "heroHeadline": "Softvér pre požičovne obytných dodávok",
+        "heroBody": "CamperFlow riadi každodennú prevádzku požičovne obytných dodávok: vyzdvihnutia a vrátenia, kontrolné zoznamy pri odovzdaní s fotkami, termíny kontrol a portál pre hostí ku každej rezervácii. Vytvoril ho zakladateľ Epic Vans, požičovne obytných dodávok.",
+        "problems": {
+          "badge": "Pre obytné dodávky",
+          "headline": "Krátke cesty, rýchle striedanie, hostia bez skúseností",
+          "items": [
+            {
+              "icon": "repeat",
+              "title": "Rýchle striedanie",
+              "desc": "Keď sa dodávka ráno vráti a poobede ide znova von, panel ukáže dnešné vrátenia a vyzdvihnutia vedľa seba. Tím vie, čo urobiť ako prvé."
+            },
+            {
+              "icon": "camera",
+              "title": "Fotky pri každom odovzdaní",
+              "desc": "Fotky stavu pri vyzdvihnutí a vrátení, uložené v uzamknutom kontrolnom zozname. Otázku poškodenia vyriešite dôkazmi, nie spomienkami."
+            },
+            {
+              "icon": "compass",
+              "title": "Pripravení hostia",
+              "desc": "Hostia na prvej ceste obytnou dodávkou si pred vyzdvihnutím prečítajú váš návod k vozidlu a zoznam vecí v portáli pre hostí."
+            }
+          ]
+        },
+        "faqHeadline": "Softvér pre požičovne obytných dodávok: časté otázky",
+        "faq": [
+          {
+            "q": "Musím nahradiť svoj rezervačný systém?",
+            "a": "Nie. CamperFlow funguje popri rezervačnom systéme, ktorý už používate: rezervácie importujete alebo synchronizujete kalendáre cez iCal. Ak chcete prijímať rezervácie na vlastnom webe, zvládne to doplnok Online rezervácie."
+          },
+          {
+            "q": "Pre akú veľkú flotilu je určený?",
+            "a": "Plány pokrývajú {minVehicles} až {maxVehicles} vozidiel, pre malú požičovňu aj pre rastúcu."
+          },
+          {
+            "q": "Môže ho tím používať na telefóne?",
+            "a": "Áno. Funguje na každom telefóne či tablete, bez sťahovania aplikácie. Operačný panel a dnešné kontrolné zoznamy sa otvoria aj bez pripojenia."
+          },
+          {
+            "q": "Dá sa vyskúšať zadarmo?",
+            "a": "Áno. {days} dní so všetkým, váš plán plus oba doplnky. Bez platobnej karty."
+          }
+        ],
+        "ctaHeadline": "Celá požičovňa na jednom mieste",
+        "ctaBody": "Vyskúšajte CamperFlow {days} dní zadarmo alebo si rezervujte demo a všetko vám ukážeme."
+      },
+      "motorhome": {
+        "metaTitle": "Softvér pre požičovne obytných áut",
+        "metaDescription": "Softvér pre požičovne obytných áut a karavanov: kontrolné zoznamy s fotkami, termíny kontrol a poistenia, portál pre hostí, online rezervácie a digitálne zmluvy. {days} dní zadarmo.",
+        "heroBadge": "Softvér pre požičovne obytných áut",
+        "heroHeadline": "Softvér pre požičovne obytných áut",
+        "heroBody": "Pri odovzdaní obytného auta je toho veľa na kontrolu. CamperFlow dá vášmu tímu kontrolný zoznam s fotkami pre každý krok, stráži termíny kontrol a poistenia a každému hosťovi dá portál s online check-inom a vašimi návodmi k vozidlu.",
+        "problems": {
+          "badge": "Pre obytné autá",
+          "headline": "Väčšie vozidlo, viac kontrol",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Váš zoznam, vaše vozidlá",
+              "desc": "Postavte kontrolný zoznam pri odovzdaní a vrátení podľa svojich obytných áut: obytná časť, plyn, voda, markíza, nosič bicyklov. Tím prejde zakaždým rovnaké kroky."
+            },
+            {
+              "icon": "camera",
+              "title": "Dôkazy pri každom vrátení",
+              "desc": "Stav paliva, stav kilometrov, stav vozidla a fotky sa zaznamenajú pri vrátení a po dokončení zoznamu sa uzamknú."
+            },
+            {
+              "icon": "scale",
+              "title": "Pravidlá kilometrov a zálohy",
+              "desc": "S doplnkom Online rezervácie nastavíte limit kilometrov pre každé vozidlo a sezónu, alebo neobmedzené km, a zálohu, ktorá môže závisieť od krajiny hosťa."
+            }
+          ]
+        },
+        "faqHeadline": "Softvér pre požičovne obytných áut: časté otázky",
+        "faq": [
+          {
+            "q": "Funguje CamperFlow s mojím rezervačným systémom?",
+            "a": "Áno. Ponechajte si svoj rezervačný systém a rezervácie importujte alebo synchronizujte kalendáre cez iCal. Alebo prijímajte rezervácie na vlastnom webe s doplnkom Online rezervácie."
+          },
+          {
+            "q": "Zvládne sezónne ceny?",
+            "a": "Áno, s doplnkom Online rezervácie: sezóny so sezónnym kalendárom, minimálny počet nocí, ceny za noc alebo za deň, doplnky a zľavy pre vracajúcich sa hostí."
+          },
+          {
+            "q": "Stráži technické kontroly a poistenie?",
+            "a": "Áno. Každé vozidlo má svoje termíny technickej kontroly, servisu a poistenia a CamperFlow ich označí pred vypršaním."
+          },
+          {
+            "q": "Dá sa vyskúšať zadarmo?",
+            "a": "Áno. {days} dní so všetkým, váš plán plus oba doplnky. Bez platobnej karty."
+          }
+        ],
+        "ctaHeadline": "Každé odovzdanie obytného auta rovnakým postupom",
+        "ctaBody": "Vyskúšajte CamperFlow {days} dní zadarmo alebo si rezervujte demo a všetko vám ukážeme."
+      },
+      "caravan": {
+        "metaTitle": "Softvér pre požičovne obytných prívesov",
+        "metaDescription": "Softvér pre požičovne obytných prívesov (karavanov): kontrolné zoznamy s fotkami, termíny kontrol a poistenia, portál pre hostí a online rezervácie. {days} dní zadarmo.",
+        "heroBadge": "Softvér pre požičovne obytných prívesov",
+        "heroHeadline": "Softvér pre požičovne obytných prívesov",
+        "heroBody": "Keď si hosť ťahá obytný príves sám, na odovzdaní záleží. CamperFlow dá vášmu tímu kontrolný zoznam s fotkami, stráži termíny kontrol a poistenia každého prívesu a každému hosťovi dá portál s online check-inom a vašimi návodmi.",
+        "problems": {
+          "badge": "Pre obytné prívesy",
+          "headline": "Odovzdania, pri ktorých ťahá hosť",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Kontrolný zoznam na ťahanie",
+              "desc": "Napíšte si vlastný zoznam: ťažné zariadenie, svetlá, pneumatiky, oporné koliesko, plyn a voda. Tím prejde pri každom odovzdaní rovnaké kroky."
+            },
+            {
+              "icon": "camera",
+              "title": "Fotky skôr, než opustí dvor",
+              "desc": "Fotky stavu pri vyzdvihnutí a vrátení, uložené v uzamknutom kontrolnom zozname. Viete ukázať, ako príves vyzeral."
+            },
+            {
+              "icon": "compass",
+              "title": "Hostia vedia, čo ich čaká",
+              "desc": "Návod na ťahanie a zoznam vecí dajte do portálu pre hostí, aby si ich hostia prečítali pred príchodom."
+            }
+          ]
+        },
+        "faqHeadline": "Softvér pre požičovne obytných prívesov: časté otázky",
+        "faq": [
+          {
+            "q": "Je CamperFlow len pre obytné autá a dodávky?",
+            "a": "Nie. Prívesy pridáte do flotily ako každé iné vozidlo, každý s vlastnými termínmi kontrol a poistenia, a napíšete kontrolné zoznamy, ktoré sa hodia na prívesy."
+          },
+          {
+            "q": "Musím nahradiť svoj rezervačný systém?",
+            "a": "Nie. CamperFlow funguje popri rezervačnom systéme, ktorý už používate: rezervácie importujete alebo synchronizujete kalendáre cez iCal. Ak chcete prijímať rezervácie na vlastnom webe, zvládne to doplnok Online rezervácie."
+          },
+          {
+            "q": "Môžu si hostia rezervovať moje prívesy na mojom webe?",
+            "a": "Áno, s doplnkom Online rezervácie: ceny za noc alebo za deň, sezóny, doplnky a záloha, na vašom vlastnom webe."
+          },
+          {
+            "q": "Dá sa vyskúšať zadarmo?",
+            "a": "Áno. {days} dní so všetkým, váš plán plus oba doplnky. Bez platobnej karty."
+          }
+        ],
+        "ctaHeadline": "Odovzdanie prívesu zakaždým poriadne",
+        "ctaBody": "Vyskúšajte CamperFlow {days} dní zadarmo alebo si rezervujte demo a všetko vám ukážeme."
+      }
+    }
   }
 }

@@ -1911,5 +1911,276 @@
     "srSummary": "Commission {commission} per year. CamperFlow {camperflow} per year. You keep {keep} per year.",
     "srNegative": "Commission {commission} per year. CamperFlow {camperflow} per year. At this size, commission costs less than CamperFlow.",
     "srContact": "Commission {commission} per year. For more than {max} vans, contact us for a plan."
+  },
+  "landing": {
+    "vehicles": {
+      "campervan": "Campervan rentals",
+      "motorhome": "Motorhome rentals",
+      "caravan": "Caravan rentals",
+      "rv": "RV rentals"
+    },
+    "shared": {
+      "footerHeading": "Software for",
+      "othersHeading": "CamperFlow for other fleets",
+      "heroTrust": "{days}-day free trial with everything included. No card needed.",
+      "core": {
+        "badge": "What it does",
+        "headline": "Everything between the booking and the return",
+        "items": [
+          {
+            "icon": "board",
+            "title": "Operations board",
+            "desc": "Today's pickups and returns, open issues and anything late, on one screen for the whole team."
+          },
+          {
+            "icon": "timeline",
+            "title": "Booking timeline",
+            "desc": "Every booking per vehicle on one timeline. Import bookings from a file or another system and sync calendars by iCal."
+          },
+          {
+            "icon": "checklist",
+            "title": "Checklists with photos",
+            "desc": "Staff follow the same handover and return checklist on any phone. Completed checklists are locked, so every record stays as it was."
+          },
+          {
+            "icon": "shield",
+            "title": "Inspection and insurance dates",
+            "desc": "Inspection, service and insurance dates per vehicle, flagged before they lapse."
+          },
+          {
+            "icon": "portal",
+            "title": "Guest portal",
+            "desc": "Every booking gets a secure guest link: online check-in, pickup and return slots, trip info and guides. No app, no account."
+          },
+          {
+            "icon": "phone",
+            "title": "Works without signal",
+            "desc": "The operations board and today's checklists open on a tablet even with no connection."
+          }
+        ]
+      },
+      "coreLink": "See all features",
+      "addOns": {
+        "badge": "Add-ons",
+        "headline": "Take bookings and go paperless when you're ready",
+        "body": "Both add-ons are included in the free trial.",
+        "items": [
+          {
+            "icon": "widget",
+            "title": "Online booking",
+            "desc": "A booking widget on your own website with your prices, seasons and extras. Confirm requests from your inbox or, with your own Stripe account, turn on instant booking with a card deposit."
+          },
+          {
+            "icon": "pen",
+            "title": "Digital contracts",
+            "desc": "Contracts from your own templates, filled in from the booking and signed by the guest at handover. You supply the contract text; CamperFlow provides the signing and the evidence."
+          }
+        ]
+      },
+      "addOnsLink": "Compare plans and add-ons",
+      "pricingBadge": "Pricing",
+      "pricingHeadline": "From {price} a month",
+      "pricingBody": "Plans for {minVehicles} to {maxVehicles} vehicles, prices excl. VAT. Try everything free for {days} days, your plan plus both add-ons. No card needed.",
+      "pricingLink": "See pricing",
+      "faqBadge": "Questions"
+    },
+    "pages": {
+      "campervan": {
+        "metaTitle": "Campervan rental software",
+        "metaDescription": "Software for campervan rental companies: operations board, handover checklists with photos, guest portal, online booking and digital contracts. {days}-day free trial.",
+        "heroBadge": "Campervan rental software",
+        "heroHeadline": "Software for campervan rental companies",
+        "heroBody": "CamperFlow runs the day-to-day of a campervan rental: pickups and returns, handover checklists with photos, inspection dates and a guest portal for every booking. Built by the founder of Epic Vans, a campervan rental company.",
+        "problems": {
+          "badge": "Built for campervans",
+          "headline": "Short trips, quick turnarounds, guests new to vans",
+          "items": [
+            {
+              "icon": "repeat",
+              "title": "Quick turnarounds",
+              "desc": "When a van comes back in the morning and goes out again in the afternoon, the board shows today's returns and pickups side by side, so the team knows what to do first."
+            },
+            {
+              "icon": "camera",
+              "title": "Photos at every handover",
+              "desc": "Condition photos at pickup and return, saved in a locked checklist. A damage question gets settled with evidence, not memory."
+            },
+            {
+              "icon": "compass",
+              "title": "Guests who arrive prepared",
+              "desc": "First-time campervan guests read your van guide and packing list in the guest portal before pickup."
+            }
+          ]
+        },
+        "faqHeadline": "Campervan rental software: common questions",
+        "faq": [
+          {
+            "q": "Do I have to replace my booking system?",
+            "a": "No. CamperFlow works alongside the booking system you already use: import bookings or sync calendars by iCal. If you'd like to take bookings on your own website, the Online booking add-on does that too."
+          },
+          {
+            "q": "What fleet size is it for?",
+            "a": "Plans cover {minVehicles} to {maxVehicles} vehicles, so it suits a small campervan rental as well as a growing one."
+          },
+          {
+            "q": "Can staff use it on their phones?",
+            "a": "Yes. It works on any phone or tablet, with no app download. The operations board and today's checklists open even with no connection."
+          },
+          {
+            "q": "Is there a free trial?",
+            "a": "Yes. {days} days with everything included, your plan plus both add-ons. No card needed."
+          }
+        ],
+        "ctaHeadline": "Run your campervan rental from one place",
+        "ctaBody": "Try CamperFlow free for {days} days, or book a demo and we'll show you around."
+      },
+      "motorhome": {
+        "metaTitle": "Motorhome rental software",
+        "metaDescription": "Software for motorhome rental companies: handover checklists with photos, inspection and insurance dates, guest portal, online booking and digital contracts. {days}-day free trial.",
+        "heroBadge": "Motorhome rental software",
+        "heroHeadline": "Software for motorhome rental companies",
+        "heroBody": "A motorhome handover has a lot to check. CamperFlow gives your team a checklist with photos for every step, keeps track of inspection and insurance dates, and gives every guest a portal with online check-in and your vehicle guides.",
+        "problems": {
+          "badge": "Built for motorhomes",
+          "headline": "More vehicle, more to check",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Your checklist, your vehicles",
+              "desc": "Build the handover and return checklist around your motorhomes: living area, gas, water, awning, bike rack. Staff follow the same steps every time."
+            },
+            {
+              "icon": "camera",
+              "title": "Evidence at every return",
+              "desc": "Fuel level, mileage, condition and photos are recorded at return and locked once the checklist is complete."
+            },
+            {
+              "icon": "scale",
+              "title": "Km and deposit rules",
+              "desc": "With Online booking, set a km allowance per vehicle and season, or unlimited km, and a deposit that can depend on the guest's country."
+            }
+          ]
+        },
+        "faqHeadline": "Motorhome rental software: common questions",
+        "faq": [
+          {
+            "q": "Does CamperFlow work with my booking system?",
+            "a": "Yes. Keep the booking system you have and import bookings or sync calendars by iCal. Or use the Online booking add-on to take bookings on your own website."
+          },
+          {
+            "q": "Can it handle seasonal prices?",
+            "a": "Yes, with the Online booking add-on: seasons with a season calendar, minimum nights, prices per night or per day, extras and return-guest discounts."
+          },
+          {
+            "q": "Does it keep track of inspections and insurance?",
+            "a": "Yes. Each vehicle has its inspection, service and insurance dates, and CamperFlow flags them before they lapse."
+          },
+          {
+            "q": "Is there a free trial?",
+            "a": "Yes. {days} days with everything included, your plan plus both add-ons. No card needed."
+          }
+        ],
+        "ctaHeadline": "Every motorhome handover, done the same way",
+        "ctaBody": "Try CamperFlow free for {days} days, or book a demo and we'll show you around."
+      },
+      "caravan": {
+        "metaTitle": "Caravan rental software",
+        "metaDescription": "Software for caravan rental companies: handover checklists with photos, inspection and insurance dates, guest portal and online booking. {days}-day free trial.",
+        "heroBadge": "Caravan rental software",
+        "heroHeadline": "Software for caravan rental companies",
+        "heroBody": "When your guests tow the caravan themselves, the handover matters. CamperFlow gives your team a handover checklist with photos, keeps track of inspection and insurance dates for every caravan, and gives each guest a portal with online check-in and your guides.",
+        "problems": {
+          "badge": "Built for caravans",
+          "headline": "Handovers where the guest does the towing",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "A handover checklist for towing",
+              "desc": "Write your own checklist: hitch, lights, tyres, jockey wheel, gas and water. Staff go through the same steps at every handover."
+            },
+            {
+              "icon": "camera",
+              "title": "Photos before it leaves the yard",
+              "desc": "Condition photos at pickup and return, saved in a locked checklist, so you can show what the caravan looked like."
+            },
+            {
+              "icon": "compass",
+              "title": "Guests who know what to expect",
+              "desc": "Put your towing guide and packing list in the guest portal, so guests read them before they arrive."
+            }
+          ]
+        },
+        "faqHeadline": "Caravan rental software: common questions",
+        "faq": [
+          {
+            "q": "Is CamperFlow only for motorhomes and campervans?",
+            "a": "No. You add caravans to your fleet like any other vehicle, each with its own inspection and insurance dates, and write checklists that fit towed caravans."
+          },
+          {
+            "q": "Do I have to replace my booking system?",
+            "a": "No. CamperFlow works alongside the booking system you already use: import bookings or sync calendars by iCal. If you'd like to take bookings on your own website, the Online booking add-on does that too."
+          },
+          {
+            "q": "Can guests book my caravans on my website?",
+            "a": "Yes, with the Online booking add-on: prices per night or per day, seasons, extras and deposits, on your own website."
+          },
+          {
+            "q": "Is there a free trial?",
+            "a": "Yes. {days} days with everything included, your plan plus both add-ons. No card needed."
+          }
+        ],
+        "ctaHeadline": "Caravan handovers, done properly every time",
+        "ctaBody": "Try CamperFlow free for {days} days, or book a demo and we'll show you around."
+      },
+      "rv": {
+        "metaTitle": "RV rental software",
+        "metaDescription": "Software for RV rental companies: operations board, walkthrough checklists with photos, guest portal, online booking and digital rental agreements. {days}-day free trial.",
+        "heroBadge": "RV rental software",
+        "heroHeadline": "Software for RV rental companies",
+        "heroBody": "Whether you call them RVs, motorhomes or camper vans, CamperFlow runs the day-to-day: pickups and returns, walkthrough checklists with photos, inspection and insurance dates, and a guest portal for every booking.",
+        "problems": {
+          "badge": "Built for RV rentals",
+          "headline": "Walkthroughs, orientation and paperwork",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Walkthroughs with photos",
+              "desc": "Your pre-trip and return walkthrough as a checklist on any phone, with photos. Completed checklists are locked."
+            },
+            {
+              "icon": "compass",
+              "title": "Orientation before pickup",
+              "desc": "Guests read your RV guide and packing list in the guest portal before they arrive."
+            },
+            {
+              "icon": "pen",
+              "title": "Paperless rental agreements",
+              "desc": "With Digital contracts, guests sign your rental agreement at pickup. You supply the agreement text."
+            }
+          ]
+        },
+        "faqHeadline": "RV rental software: common questions",
+        "faq": [
+          {
+            "q": "Do I have to replace my booking system?",
+            "a": "No. CamperFlow works alongside the booking system you already use: import bookings or sync calendars by iCal. If you'd like to take bookings on your own website, the Online booking add-on does that too."
+          },
+          {
+            "q": "What currency are the prices in?",
+            "a": "Euros. Plans start at {price} a month for up to {minVehicles} vehicles."
+          },
+          {
+            "q": "Which languages does CamperFlow support?",
+            "a": "English, German, Slovak, Polish and Czech."
+          },
+          {
+            "q": "Is there a free trial?",
+            "a": "Yes. {days} days with everything included, your plan plus both add-ons. No card needed."
+          }
+        ],
+        "ctaHeadline": "Run your RV rental from one place",
+        "ctaBody": "Try CamperFlow free for {days} days, or book a demo and we'll show you around."
+      }
+    }
   }
 }
