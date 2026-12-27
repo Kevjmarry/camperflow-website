@@ -1819,13 +1819,16 @@
             "To reply to your enquiry and arrange a demo (steps before a contract, or our legitimate interest in answering enquiries).",
             "To provide CamperFlow under our contract with you, including the free trial, support and service emails.",
             "To bill you and keep accounting records, as the law requires.",
-            "To keep CamperFlow secure and working (our legitimate interest)."
+            "To keep CamperFlow secure and working (our legitimate interest).",
+            "To measure how visitors use this website with Google Analytics, only if you accept analytics cookies (your consent). You can withdraw your consent at any time under Cookie settings in the website footer."
           ]
         },
         {
           "h": "Cookies",
           "p": [
-            "The website sets one cookie, NEXT_LOCALE, which remembers your language. It uses no analytics or advertising cookies.",
+            "The website sets one cookie, NEXT_LOCALE, which remembers your language.",
+            "Only if you accept analytics cookies, Google Analytics sets the cookies _ga and _ga_* (kept for up to 2 years) to measure how the website is used, for example which pages are visited, the type of device and browser, and the approximate location. We use no advertising cookies, and we don't allow Google to use this data for advertising.",
+            "Your choice is stored in your browser (local storage, not a cookie) for 6 months; after that we ask again. You can change it at any time under Cookie settings in the website footer. If you withdraw your consent, Analytics stops and the _ga cookies are deleted.",
             "The app uses cookies that keep you logged in. These are necessary for it to work."
           ]
         },
@@ -1842,10 +1845,11 @@
             "OpenAI — the AI content assistant and automatic translation (the text you send to these features)",
             "Browser push services (for example Google, Apple or Mozilla) — delivering push notifications",
             "Sentry — error alerts, so we can fix faults quickly (set up to send no personal data)",
-            "Photon by komoot (Germany) — suggests addresses while a guest types theirs in the booking form"
+            "Photon by komoot (Germany) — suggests addresses while a guest types theirs in the booking form",
+            "Google Analytics (Google Ireland Limited, Ireland) — measuring how the website is used, only with your consent"
           ],
           "after": [
-            "Where data is stored and processed: our database and files are stored by Supabase in London, United Kingdom (AWS region eu-west-2). The EU has recognised the UK as providing adequate protection (adequacy decision, valid until 27 December 2031). The app and website run on Vercel, which processes requests in the United States, and Stripe, Resend, OpenAI and Sentry may also process data in the United States. For these transfers we rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses, as set out in each provider's data processing terms.",
+            "Where data is stored and processed: our database and files are stored by Supabase in London, United Kingdom (AWS region eu-west-2). The EU has recognised the UK as providing adequate protection (adequacy decision, valid until 27 December 2031). The app and website run on Vercel, which processes requests in the United States, and Stripe, Resend, OpenAI, Sentry and Google (for Google Analytics) may also process data in the United States. For these transfers we rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses, as set out in each provider's data processing terms.",
             "When a guest looks up their company in the booking form, the company ID or name is checked in the public company registers of Slovakia (RPO) and the Czech Republic (ARES)."
           ]
         },
@@ -1857,7 +1861,8 @@
             "ID document photos stored by rental companies: deleted automatically 1 to 365 days after the trip, as the rental company sets (30 days by default).",
             "Invoices and accounting records: 10 years, as the Slovak Accounting Act (Act No. 431/2002 Coll.) and VAT Act (Act No. 222/2004 Coll.) require.",
             "Push notification addresses: until you turn notifications off or the address stops working.",
-            "Server logs: only briefly, as kept by our hosting provider for security and troubleshooting."
+            "Server logs: only briefly, as kept by our hosting provider for security and troubleshooting.",
+            "Google Analytics data: for the retention period set in our Google Analytics account, at most 14 months."
           ]
         },
         {
@@ -2473,5 +2478,13 @@
         "ctaBody": "{days} days free with everything included, no card needed. Or book a demo and we'll show you around."
       }
     }
+  },
+  "consent": {
+    "label": "Cookie choice",
+    "text": "We'd like to use Google Analytics cookies to understand how visitors use this website. They are only set if you accept, and you can change your choice at any time under Cookie settings.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Cookie settings",
+    "privacy": "Privacy Policy"
   }
 }

@@ -212,9 +212,9 @@ export default function CommissionCalculator() {
             : t('contactPlan', {max: MAX_VANS_IN_PLANS})}
         </p>
 
-        <div className="mt-5">
+        <div className="mt-5" data-cta-location="calculator">
           {r.plan ? (
-            <TrialButton plan={r.plan.key} dark label={tp('startTrial', {days: TRIAL_DAYS})} />
+            <TrialButton plan={r.plan.key} dark label={tp('startTrial', {days: TRIAL_DAYS})} location="calculator" />
           ) : (
             <Link
               href="/contact"

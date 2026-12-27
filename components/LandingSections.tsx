@@ -23,7 +23,7 @@ export function SectionBadge({children}: {children: React.ReactNode}) {
 export async function LandingPricing({trialHref, trialLabel}: {trialHref: string; trialLabel: string}) {
   const t = await getTranslations('landing.shared');
   return (
-    <section className="py-14 lg:py-20">
+    <section className="py-14 lg:py-20" data-cta-location="pricing_box">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div
           data-reveal=""

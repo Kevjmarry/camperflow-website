@@ -1819,13 +1819,16 @@
             "Aby odpowiedzieć na Twoje zapytanie i umówić prezentację (działania przed zawarciem umowy lub nasz prawnie uzasadniony interes w odpowiadaniu na zapytania).",
             "Aby świadczyć usługę CamperFlow na podstawie umowy z Tobą, w tym okres próbny, wsparcie i e-maile serwisowe.",
             "Aby wystawiać faktury i przechowywać dokumentację księgową, zgodnie z wymogami prawa.",
-            "Aby CamperFlow był bezpieczny i działał prawidłowo (nasz prawnie uzasadniony interes)."
+            "Aby CamperFlow był bezpieczny i działał prawidłowo (nasz prawnie uzasadniony interes).",
+            "Aby mierzyć za pomocą Google Analytics, jak odwiedzający korzystają z tej strony, tylko jeśli zaakceptujesz analityczne pliki cookie (Twoja zgoda). Zgodę możesz wycofać w każdej chwili w „Ustawieniach plików cookie” w stopce strony."
           ]
         },
         {
           "h": "Pliki cookie",
           "p": [
-            "Strona internetowa ustawia jeden plik cookie, NEXT_LOCALE, który zapamiętuje Twój język. Nie używa analitycznych ani reklamowych plików cookie.",
+            "Strona internetowa ustawia jeden plik cookie, NEXT_LOCALE, który zapamiętuje Twój język.",
+            "Tylko jeśli zaakceptujesz analityczne pliki cookie, Google Analytics ustawia pliki cookie _ga i _ga_* (przechowywane do 2 lat), aby mierzyć, jak korzysta się ze strony, na przykład które podstrony są odwiedzane, rodzaj urządzenia i przeglądarki oraz przybliżoną lokalizację. Nie używamy reklamowych plików cookie i nie pozwalamy Google wykorzystywać tych danych do reklam.",
+            "Twój wybór jest zapisywany w przeglądarce (pamięć lokalna, nie plik cookie) na 6 miesięcy; potem zapytamy ponownie. Możesz go zmienić w każdej chwili w „Ustawieniach plików cookie” w stopce strony. Jeśli wycofasz zgodę, Analytics zostanie zatrzymany, a pliki cookie _ga usunięte.",
             "Aplikacja używa plików cookie, które utrzymują Cię zalogowanym. Są niezbędne do jej działania."
           ]
         },
@@ -1842,10 +1845,11 @@
             "OpenAI – asystent treści AI i automatyczne tłumaczenie (tekst, który wysyłasz do tych funkcji)",
             "Usługi push przeglądarek (na przykład Google, Apple lub Mozilla) – dostarczanie powiadomień push",
             "Sentry — powiadomienia o błędach, abyśmy mogli szybko naprawiać usterki (skonfigurowane tak, by nie wysyłać danych osobowych)",
-            "Photon od komoot (Niemcy) — podpowiada adresy, gdy gość wpisuje swój adres w formularzu rezerwacji"
+            "Photon od komoot (Niemcy) — podpowiada adresy, gdy gość wpisuje swój adres w formularzu rezerwacji",
+            "Google Analytics (Google Ireland Limited, Irlandia) — mierzenie korzystania ze strony, tylko za Twoją zgodą"
           ],
           "after": [
-            "Gdzie dane są przechowywane i przetwarzane: naszą bazę danych i pliki przechowuje Supabase w Londynie, Wielka Brytania (region AWS eu-west-2). UE uznała, że Wielka Brytania zapewnia odpowiedni stopień ochrony (decyzja stwierdzająca odpowiedni stopień ochrony, ważna do 27 grudnia 2031 r.). Aplikacja i strona internetowa działają na platformie Vercel, która przetwarza żądania w USA; również Stripe, Resend, OpenAI i Sentry mogą przetwarzać dane w USA. W przypadku tych transferów opieramy się na ramach ochrony danych UE–USA (Data Privacy Framework) lub standardowych klauzulach umownych Komisji Europejskiej, zgodnie z warunkami przetwarzania danych poszczególnych dostawców.",
+            "Gdzie dane są przechowywane i przetwarzane: naszą bazę danych i pliki przechowuje Supabase w Londynie, Wielka Brytania (region AWS eu-west-2). UE uznała, że Wielka Brytania zapewnia odpowiedni stopień ochrony (decyzja stwierdzająca odpowiedni stopień ochrony, ważna do 27 grudnia 2031 r.). Aplikacja i strona internetowa działają na platformie Vercel, która przetwarza żądania w USA; również Stripe, Resend, OpenAI, Sentry i Google (w ramach Google Analytics) mogą przetwarzać dane w USA. W przypadku tych transferów opieramy się na ramach ochrony danych UE–USA (Data Privacy Framework) lub standardowych klauzulach umownych Komisji Europejskiej, zgodnie z warunkami przetwarzania danych poszczególnych dostawców.",
             "Gdy gość szuka swojej firmy w formularzu rezerwacji, numer firmy (IČO) lub nazwa są sprawdzane w publicznych rejestrach firm Słowacji (RPO) i Czech (ARES)."
           ]
         },
@@ -1857,7 +1861,8 @@
             "Zdjęcia dokumentów tożsamości przechowywane przez wypożyczalnie: usuwane automatycznie od 1 do 365 dni po wynajmie, zgodnie z ustawieniem wypożyczalni (domyślnie 30 dni).",
             "Faktury i dokumentacja księgowa: 10 lat, zgodnie ze słowacką ustawą o rachunkowości (ustawa nr 431/2002 Z. z.) i ustawą o VAT (ustawa nr 222/2004 Z. z.).",
             "Adresy powiadomień push: do czasu wyłączenia powiadomień lub wygaśnięcia adresu.",
-            "Logi serwera: tylko przez krótki czas, tak jak przechowuje je nasz dostawca hostingu dla bezpieczeństwa i rozwiązywania problemów."
+            "Logi serwera: tylko przez krótki czas, tak jak przechowuje je nasz dostawca hostingu dla bezpieczeństwa i rozwiązywania problemów.",
+            "Dane Google Analytics: przez okres przechowywania ustawiony na naszym koncie Google Analytics, maksymalnie 14 miesięcy."
           ]
         },
         {
@@ -2132,5 +2137,13 @@
         "ctaBody": "Wypróbuj CamperFlow za darmo przez {days} dni albo zarezerwuj demo, a wszystko Ci pokażemy."
       }
     }
+  },
+  "consent": {
+    "label": "Wybór plików cookie",
+    "text": "Chcielibyśmy używać plików cookie Google Analytics, aby zrozumieć, jak odwiedzający korzystają z tej strony. Zostaną ustawione tylko wtedy, gdy wyrazisz zgodę, a swój wybór możesz zmienić w każdej chwili w Ustawieniach plików cookie.",
+    "accept": "Akceptuję",
+    "reject": "Odrzucam",
+    "settings": "Ustawienia plików cookie",
+    "privacy": "Polityka prywatności"
   }
 }

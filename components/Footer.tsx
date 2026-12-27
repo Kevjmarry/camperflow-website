@@ -2,6 +2,8 @@ import {useLocale, useTranslations} from 'next-intl';
 import {Link} from '@/navigation';
 import {compareKeysFor, hasGuides, landingSlug, vehicleKeysFor} from '@/lib/seo';
 import {GUIDES_UI} from '@/lib/guides/ui';
+import {analyticsId} from '@/lib/analytics';
+import CookieSettingsButton from '@/components/CookieSettingsButton';
 
 const productLinks = [
   {key: 'operations', href: '/operations'},
@@ -25,6 +27,9 @@ export default function Footer() {
   const tCommon = useTranslations('common');
   const tLanding = useTranslations('landing');
   const locale = useLocale();
+  const tConsent = useTranslations('consent');
+  // "Cookie settings" only where the cookie banner exists (the live site).
+  const analyticsOn = Boolean(analyticsId());
   // The keyword landing pages that exist in this language (RV is English only).
   const landingLinks = vehicleKeysFor(locale).map((key) => ({key, href: `/${landingSlug(key, locale)}`}));
   // Comparison pages ("Womoplus alternative"), English and German only.
@@ -146,6 +151,11 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              {analyticsOn && (
+                <li>
+                  <CookieSettingsButton label={tConsent('settings')} />
+                </li>
+              )}
             </ul>
           </div>
 
