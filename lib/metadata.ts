@@ -1,7 +1,20 @@
 import type {Metadata} from 'next';
 import {getTranslations} from 'next-intl/server';
 import {fillLandingTokens} from '@/lib/pricing';
-import {OG_LOCALES, landingAlternates, landingUrl, languageAlternates, pageUrl, type LandingKey} from '@/lib/seo';
+import {
+  OG_LOCALES,
+  guideAlternates,
+  guideUrl,
+  guidesIndexUrl,
+  landingAlternates,
+  landingUrl,
+  languageAlternates,
+  pageUrl,
+  type GuideKey,
+  type LandingKey,
+} from '@/lib/seo';
+import {GUIDES} from '@/lib/guides';
+import {GUIDES_UI} from '@/lib/guides/ui';
 
 export type MetaKey =
   | 'features'
@@ -66,6 +79,53 @@ export async function landingMetadata(locale: string, key: LandingKey): Promise<
       title: `${title} | CamperFlow`,
       description,
       locale: OG_LOCALES[locale],
+      images: [image],
+    },
+    twitter: {card: 'summary_large_image', images: [image]},
+  };
+}
+
+/** The guides overview page (/en/guides, /de/guides). */
+export function guidesIndexMetadata(locale: 'en' | 'de'): Metadata {
+  const ui = GUIDES_UI[locale];
+  const url = guidesIndexUrl(locale);
+  const image = {url: `/${locale}/opengraph-image`, width: 1200, height: 630, alt: 'CamperFlow'};
+  return {
+    title: ui.indexMetaTitle,
+    description: ui.indexDescription,
+    alternates: {canonical: url, languages: guideAlternates()},
+    openGraph: {
+      type: 'website',
+      siteName: 'CamperFlow',
+      url,
+      title: `${ui.indexMetaTitle} | CamperFlow`,
+      description: ui.indexDescription,
+      locale: OG_LOCALES[locale],
+      images: [image],
+    },
+    twitter: {card: 'summary_large_image', images: [image]},
+  };
+}
+
+/** One guide: an article, with its published and updated dates. */
+export function guideMetadata(locale: 'en' | 'de', key: GuideKey): Metadata {
+  const entry = GUIDES[key];
+  const g = entry[locale];
+  const url = guideUrl(locale, key);
+  const image = {url: `/${locale}/opengraph-image`, width: 1200, height: 630, alt: 'CamperFlow'};
+  return {
+    title: g.metaTitle,
+    description: g.description,
+    alternates: {canonical: url, languages: guideAlternates(key)},
+    openGraph: {
+      type: 'article',
+      siteName: 'CamperFlow',
+      url,
+      title: `${g.metaTitle} | CamperFlow`,
+      description: g.description,
+      locale: OG_LOCALES[locale],
+      publishedTime: entry.published,
+      modifiedTime: entry.updated,
       images: [image],
     },
     twitter: {card: 'summary_large_image', images: [image]},
