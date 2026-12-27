@@ -118,7 +118,7 @@ export default async function AddOnProductPage({namespace, addOn, className, scr
               {PLANS.map((plan) => (
                 <div
                   key={plan.key}
-                  className="rounded-2xl border p-5"
+                  className="spot-card rounded-2xl border p-5"
                   style={{borderColor: 'var(--border-light)', backgroundColor: 'var(--surface-white)', boxShadow: '0 2px 12px rgba(15,23,42,0.04)'}}
                 >
                   <div className="text-[11px] font-semibold uppercase tracking-widest mb-2" style={{color: 'var(--blue-brand)'}}>

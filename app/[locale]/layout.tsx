@@ -3,6 +3,7 @@ import {Geist, Geist_Mono} from 'next/font/google';
 import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, getTranslations} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
+import SiteEffects from '@/components/SiteEffects';
 import '../globals.css';
 
 const geistSans = Geist({
@@ -50,6 +51,7 @@ export default async function LocaleLayout({
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider messages={messages}>
           {children}
+          <SiteEffects />
         </NextIntlClientProvider>
       </body>
     </html>

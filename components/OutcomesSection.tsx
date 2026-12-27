@@ -42,7 +42,7 @@ export default function OutcomesSection() {
               key={card.title}
               data-reveal=""
               data-reveal-delay={String(i + 1)}
-              className="flex flex-col rounded-2xl border p-6"
+              className="spot-card flex flex-col rounded-2xl border p-6"
               style={{
                 backgroundColor: 'var(--surface-white)',
                 borderColor: 'var(--border-light)',

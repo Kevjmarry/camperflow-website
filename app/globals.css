@@ -41,8 +41,10 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
@@ -295,3 +297,95 @@ body {
   .rp--rim   { animation: rp-edge  6.7s ease-in-out alternate-reverse infinite; animation-delay: -2.2s; }
 }
 
+
+/* === Site effects (components/SiteEffects.tsx) ====================== */
+/* Navbar: a soft shadow once the page is scrolled. */
+.site-nav {
+  transition: box-shadow 0.25s ease;
+}
+[data-scrolled] .site-nav {
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.07);
+}
+
+/* Cards: a glow on the border and inside that follows the mouse, and a small lift.
+   Mouse only; touch screens and reduced motion get the plain card. */
+@media (hover: hover) and (pointer: fine) {
+  .spot-card {
+    position: relative;
+  }
+  .spot-card::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(37, 99, 235, 0.55), transparent 70%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+  }
+  .spot-card:hover::before {
+    opacity: 1;
+  }
+  .spot-card:hover {
+    background-image: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(37, 99, 235, 0.05), transparent 70%);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .spot-card {
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+  }
+  /* Revealed cards keep their staggered fade-in; only the hover itself starts without delay. */
+  .spot-card:hover,
+  .scroll-reveal-ready [data-reveal].revealed.spot-card:hover {
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+    transition-delay: 0s;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08) !important;
+  }
+}
+
+/* Back to top: bottom right, after about two screens. */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 40;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #2563eb;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s 0.2s, background-color 0.2s ease;
+  cursor: pointer;
+}
+.back-to-top[data-visible] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s, background-color 0.2s ease;
+}
+.back-to-top:hover {
+  background: #1d4ed8;
+}
+.back-to-top:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top,
+  .back-to-top[data-visible] {
+    transform: none;
+    transition: none;
+  }
+}
