@@ -11,6 +11,7 @@ import {
   languageAlternates,
   pageUrl,
   type GuideKey,
+  type GuideLocale,
   type LandingKey,
 } from '@/lib/seo';
 import {GUIDES} from '@/lib/guides';
@@ -85,8 +86,8 @@ export async function landingMetadata(locale: string, key: LandingKey): Promise<
   };
 }
 
-/** The guides overview page (/en/guides, /de/guides). */
-export function guidesIndexMetadata(locale: 'en' | 'de'): Metadata {
+/** The guides overview page (/en/guides, /de/guides, ...). */
+export function guidesIndexMetadata(locale: GuideLocale): Metadata {
   const ui = GUIDES_UI[locale];
   const url = guidesIndexUrl(locale);
   const image = {url: `/${locale}/opengraph-image`, width: 1200, height: 630, alt: 'CamperFlow'};
@@ -108,7 +109,7 @@ export function guidesIndexMetadata(locale: 'en' | 'de'): Metadata {
 }
 
 /** One guide: an article, with its published and updated dates. */
-export function guideMetadata(locale: 'en' | 'de', key: GuideKey): Metadata {
+export function guideMetadata(locale: GuideLocale, key: GuideKey): Metadata {
   const entry = GUIDES[key];
   const g = entry[locale];
   const url = guideUrl(locale, key);

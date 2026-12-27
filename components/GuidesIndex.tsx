@@ -4,17 +4,17 @@ import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
 import {GUIDES, readMinutes} from '@/lib/guides';
 import {GUIDES_UI} from '@/lib/guides/ui';
-import {GUIDE_KEYS, guideSlug} from '@/lib/seo';
+import {GUIDE_KEYS, guideSlug, type GuideLocale} from '@/lib/seo';
 
 /** The guides overview: one card per guide. */
-export default function GuidesIndex({locale}: {locale: 'en' | 'de'}) {
+export default function GuidesIndex({locale}: {locale: GuideLocale}) {
   const ui = GUIDES_UI[locale];
   return (
     <div className="relative" style={{background: '#f8fafc'}}>
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-[32px] sm:text-[44px] font-bold leading-[1.1] tracking-tight mb-4 max-w-3xl hyphens-auto break-words" style={{color: 'var(--on-light-primary)'}}>
+          <h1 className="text-[32px] sm:text-[44px] font-bold leading-[1.1] tracking-tight mb-4 max-w-3xl hyphens-auto sm:hyphens-manual break-words" style={{color: 'var(--on-light-primary)'}}>
             {ui.indexTitle}
           </h1>
           <p className="text-[18px] leading-relaxed mb-10 max-w-2xl" style={{color: 'var(--on-light-secondary)'}}>{ui.indexIntro}</p>

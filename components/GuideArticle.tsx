@@ -7,12 +7,14 @@ import {GUIDES, headingId, readMinutes} from '@/lib/guides';
 import {GUIDES_UI} from '@/lib/guides/ui';
 import type {GuideBlock} from '@/lib/guides/types';
 import {TRIAL_DAYS, fillLandingTokens as fill} from '@/lib/pricing';
-import {GUIDE_KEYS, SITE_URL, guideSlug, guideUrl, guidesIndexUrl, landingSlug, type GuideKey} from '@/lib/seo';
+import {GUIDE_KEYS, SITE_URL, guideSlug, guideUrl, guidesIndexUrl, landingSlug, type GuideKey, type GuideLocale} from '@/lib/seo';
 
 const textColor = {color: 'var(--on-light-secondary)'};
 
-function formatDate(iso: string, locale: 'en' | 'de'): string {
-  return new Intl.DateTimeFormat(locale === 'de' ? 'de-DE' : 'en-GB', {day: 'numeric', month: 'long', year: 'numeric'}).format(new Date(iso));
+const DATE_LOCALES: Record<GuideLocale, string> = {en: 'en-GB', de: 'de-DE', sk: 'sk-SK', pl: 'pl-PL', cs: 'cs-CZ'};
+
+function formatDate(iso: string, locale: GuideLocale): string {
+  return new Intl.DateTimeFormat(DATE_LOCALES[locale], {day: 'numeric', month: 'long', year: 'numeric'}).format(new Date(iso));
 }
 
 function Block({block, tipLabel}: {block: GuideBlock; tipLabel: string}) {
@@ -68,7 +70,7 @@ function Block({block, tipLabel}: {block: GuideBlock; tipLabel: string}) {
 }
 
 /** One guide: breadcrumbs, title, contents, body, closing box, more guides, article structured data. */
-export default async function GuideArticle({guideKey, locale}: {guideKey: GuideKey; locale: 'en' | 'de'}) {
+export default async function GuideArticle({guideKey, locale}: {guideKey: GuideKey; locale: GuideLocale}) {
   const entry = GUIDES[guideKey];
   const g = entry[locale];
   const ui = GUIDES_UI[locale];
@@ -119,7 +121,7 @@ export default async function GuideArticle({guideKey, locale}: {guideKey: GuideK
             <Link href="/guides" className="hover:underline">{ui.guides}</Link>
           </nav>
 
-          <h1 className="text-[32px] sm:text-[42px] font-bold leading-[1.12] tracking-tight mb-5 hyphens-auto break-words" style={{color: 'var(--on-light-primary)'}}>
+          <h1 className="text-[32px] sm:text-[42px] font-bold leading-[1.12] tracking-tight mb-5 hyphens-auto sm:hyphens-manual break-words" style={{color: 'var(--on-light-primary)'}}>
             {g.title}
           </h1>
           <p className="text-[13px] mb-6" style={{color: 'var(--on-light-muted)'}}>

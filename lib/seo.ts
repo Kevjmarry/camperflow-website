@@ -143,35 +143,55 @@ export function landingAlternates(key: LandingKey): Record<string, string> {
 }
 
 /**
- * Guides (long-form articles), English and German only. Each language has its own address
- * under /guides; the text lives in lib/guides/.
+ * Guides (long-form articles), in all 5 languages. Each language has its own address under
+ * /guides; the text lives in lib/guides/ (English and German) and lib/guides/translations/.
  */
-export const GUIDE_LOCALES = ['en', 'de'] as const;
+export const GUIDE_LOCALES = ['en', 'de', 'sk', 'pl', 'cs'] as const;
+
+export type GuideLocale = (typeof GUIDE_LOCALES)[number];
 
 export const GUIDE_PAGES = {
   handoverChecklist: {
     en: 'campervan-handover-checklist',
     de: 'wohnmobil-uebergabe-checkliste',
+    sk: 'kontrolny-zoznam-odovzdania-obytnej-dodavky',
+    pl: 'lista-kontrolna-wydania-kampera',
+    cs: 'kontrolni-seznam-predani-obytne-dodavky',
   },
   damageEvidence: {
     en: 'documenting-damage-on-rental-campervans',
     de: 'schaeden-am-wohnmobil-dokumentieren',
+    sk: 'dokumentovanie-skod-na-obytnej-dodavke',
+    pl: 'dokumentowanie-uszkodzen-kampera',
+    cs: 'dokumentace-poskozeni-obytne-dodavky',
   },
   guestPreparation: {
     en: 'what-to-send-campervan-guests-before-pickup',
     de: 'was-mietgaeste-vor-der-abholung-brauchen',
+    sk: 'co-poslat-hostom-pred-vyzdvihnutim-obytnej-dodavky',
+    pl: 'co-wyslac-gosciom-przed-odbiorem-kampera',
+    cs: 'co-poslat-hostum-pred-vyzvednutim-obytne-dodavky',
   },
   turnaround: {
     en: 'campervan-turnaround-between-rentals',
     de: 'wohnmobil-aufbereitung-zwischen-vermietungen',
+    sk: 'priprava-obytnej-dodavky-medzi-prenajmami',
+    pl: 'przygotowanie-kampera-miedzy-wynajmami',
+    cs: 'priprava-obytne-dodavky-mezi-pronajmy',
   },
   seasonStart: {
     en: 'campervan-rental-season-start-checklist',
     de: 'saisonstart-checkliste-wohnmobilvermietung',
+    sk: 'kontrolny-zoznam-pred-sezonou-pozicovne-obytnych-aut',
+    pl: 'lista-kontrolna-przed-sezonem-wypozyczalni-kamperow',
+    cs: 'kontrolni-seznam-pred-sezonou-pujcovny-obytnych-vozu',
   },
   directBookings: {
     en: 'direct-bookings-campervan-rental',
     de: 'direktbuchungen-wohnmobilvermietung',
+    sk: 'priame-rezervacie-pozicovna-obytnych-dodavok',
+    pl: 'rezerwacje-bezposrednie-wypozyczalnia-kamperow',
+    cs: 'prime-rezervace-pujcovna-obytnych-dodavek',
   },
 } as const satisfies Record<string, Record<(typeof GUIDE_LOCALES)[number], string>>;
 
@@ -199,7 +219,7 @@ export function guideUrl(locale: string, key: GuideKey): string {
   return `${SITE_URL}/${locale}/guides/${guideSlug(key, locale)}`;
 }
 
-/** hreflang links for the guides overview or one guide: English and German; x-default is English. */
+/** hreflang links for the guides overview or one guide: every guide language; x-default is English. */
 export function guideAlternates(key?: GuideKey): Record<string, string> {
   const url = (locale: string) => (key ? guideUrl(locale, key) : guidesIndexUrl(locale));
   const languages: Record<string, string> = {};
