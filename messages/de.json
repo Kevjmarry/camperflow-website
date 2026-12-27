@@ -128,7 +128,7 @@
     "remindersList0": "Verpasste Übergaben und überfällige Rückgaben",
     "remindersList1": "Neue Buchungsanfragen und Anfragen kurz vor Ablauf",
     "remindersList2": "Gästenachrichten und Problemmeldungen",
-    "remindersList3": "Nicht unterschriebene Verträge, offene Restzahlungen und Prüftermine",
+    "remindersList3": "Nicht unterschriebene Verträge, offene Restzahlungen, eingegangene oder überfällige Zahlungen und Prüftermine",
     "readinessSectionBadge": "Fahrzeugbereitschaft",
     "readinessSectionHeadline": "Gelbe und rote Status vor der Abholung sichtbar.",
     "readinessSectionBody": "Jedes Fahrzeug in Ihrer Flotte hat einen Live-Bereitschaftsstatus. Fahrzeuge mit offenen Problemen, abgelaufenen Compliance-Einträgen oder unvollständigen Vorbereitungsprüfungen werden klar markiert.",
@@ -182,13 +182,18 @@
           },
           {
             "title": "Team und Rollen",
-            "desc": "Manager und Mitarbeiter, jeweils mit den Rechten, die sie brauchen.",
+            "desc": "Manager und Mitarbeiter, jeweils mit den Rechten, die sie brauchen. Mitarbeiter können in der App Urlaub beantragen.",
             "icon": "team"
           },
           {
             "title": "Kundenprofile",
             "desc": "Historie pro Gast, ein Stammgast-Abzeichen und eine Nicht-kontaktieren-Markierung.",
             "icon": "user"
+          },
+          {
+            "icon": "phone",
+            "title": "Funktioniert ohne Netz",
+            "desc": "Das Operations-Board und die heutigen Checklisten öffnen sich auf dem Tablet auch ohne Verbindung."
           }
         ]
       }
@@ -245,7 +250,7 @@
     "returnBadge": "Rückgabe & Reset",
     "returnHeadline": "Rückgabechecklisten schließen den Kreis bei jedem Verleih.",
     "returnBody": "Wenn ein Fahrzeug zurückkommt, führt die Rückgabecheckliste denselben strukturierten Prozess durch wie bei der Abholung. Mitarbeiter arbeiten jeden Schritt ab — Fahrzeugzustand, Tankstand, Kilometerstand, Sauberkeit — bevor die Buchung abgeschlossen werden kann.",
-    "returnList0": "Rückgabecheckliste automatisch ausgelöst, wenn das Rückgabefenster öffnet",
+    "returnList0": "Rückgabecheckliste liegt bei der Buchung bereit, wenn das Fahrzeug zurückkommt",
     "returnList1": "Schäden und Defekte gegen die Buchung protokolliert — nicht in einer separaten Notiz",
     "returnList2": "Fahrzeugbereitschaftsstatus aktualisiert sich bei Abschluss — für Reinigung eingeplant oder für den nächsten Verleih freigegeben",
     "returnCallout": "Rückgabe läuft",
@@ -1100,7 +1105,7 @@
           },
           {
             "title": "Problemmeldungen",
-            "desc": "Gäste melden Probleme unterwegs mit Fotos.",
+            "desc": "Gäste melden Probleme unterwegs mit Fotos. Sie können auch eine Rückgabe außerhalb der Öffnungszeiten ankündigen oder einen verlorenen Gegenstand melden.",
             "icon": "camera"
           },
           {
@@ -1185,7 +1190,7 @@
     "heroSecondary": "Unsere Geschichte",
     "originBadge": "Wie alles begann",
     "originHeadline": "Wir haben gelernt, was Buchungssysteme vermissen lassen — indem wir eine Flotte betrieben haben.",
-    "originBody1": "Vor CamperFlow betrieb Kevin Marry — Verkehrspilot — Epic Vans, einen Campervermietungsbetrieb. Das Buchungssystem verwaltete Reservierungen problemlos. Aber die operative Seite — Fahrzeugbereitschaft, Compliance-Fristen, Mitarbeiter-Checklisten, Übergabeprotokolle — lebte in Tabellen, WhatsApp-Threads und institutionellem Gedächtnis.",
+    "originBody1": "Kevin Marry — Verkehrspilot — betreibt Epic Vans, einen Campervermietungsbetrieb. Vor CamperFlow verwaltete das Buchungssystem Reservierungen problemlos. Aber die operative Seite — Fahrzeugbereitschaft, Compliance-Fristen, Mitarbeiter-Checklisten, Übergabeprotokolle — lebte in Tabellen, WhatsApp-Threads und institutionellem Gedächtnis.",
     "originBody2": "Jeden Morgen begannen dieselben Fragen: Welche Fahrzeuge sind wirklich bereit? Welche Checks sind erledigt? Was steht noch aus, bevor die nächste Abholung stattfindet? Die Antworten waren über Tools und Personen verteilt. Der einzige Weg, es zu wissen, war, herumzufragen.",
     "originBody3": "CamperFlow ist das Tool, das hätte existieren sollen. Keine generische Plattform mit angehängten Vermietungs-Add-ons — ein System, das spezifisch darum gebaut ist, wie ein Verleihbetrieb wirklich funktioniert, von der bestätigten Buchung bis zur Fahrzeugrückgabe.",
     "founderName": "Kevin Marry",
@@ -1411,6 +1416,11 @@
             "title": "Pro Nacht oder pro Tag",
             "desc": "Wählen Sie, wie Sie abrechnen, mit Mindestnächten.",
             "icon": "tag"
+          },
+          {
+            "icon": "scale",
+            "title": "Kilometer- und Kautionsregeln",
+            "desc": "Freikilometer pro Fahrzeug und Saison oder unbegrenzt, und eine Kaution, die vom Herkunftsland des Gastes abhängen kann."
           },
           {
             "title": "Saisons",
@@ -1834,10 +1844,13 @@
             "Stripe – Zahlungen und Rechnungen",
             "Resend – Versand von E-Mails",
             "OpenAI – KI-Inhaltsassistent und automatische Übersetzung (der Text, den Sie an diese Funktionen senden)",
-            "Push-Dienste der Browser (zum Beispiel Google, Apple oder Mozilla) – Zustellung von Push-Benachrichtigungen"
+            "Push-Dienste der Browser (zum Beispiel Google, Apple oder Mozilla) – Zustellung von Push-Benachrichtigungen",
+            "Sentry — Fehlermeldungen, damit wir Fehler schnell beheben können (so eingerichtet, dass keine personenbezogenen Daten gesendet werden)",
+            "Photon von komoot (Deutschland) — schlägt Adressen vor, während ein Gast seine Adresse im Buchungsformular eingibt"
           ],
           "after": [
-            "Wo Daten gespeichert und verarbeitet werden: Unsere Datenbank und Dateien speichert Supabase in London, Vereinigtes Königreich (AWS-Region eu-west-2). Die EU hat das Vereinigte Königreich als Land mit angemessenem Datenschutzniveau anerkannt (Angemessenheitsbeschluss, gültig bis 27. Dezember 2031). Die App und die Website laufen bei Vercel, das Anfragen in den USA verarbeitet; auch Stripe, Resend und OpenAI können Daten in den USA verarbeiten. Für diese Übermittlungen stützen wir uns auf das EU-US Data Privacy Framework oder die Standardvertragsklauseln der Europäischen Kommission, wie in den Datenverarbeitungsbedingungen des jeweiligen Anbieters festgelegt."
+            "Wo Daten gespeichert und verarbeitet werden: Unsere Datenbank und Dateien speichert Supabase in London, Vereinigtes Königreich (AWS-Region eu-west-2). Die EU hat das Vereinigte Königreich als Land mit angemessenem Datenschutzniveau anerkannt (Angemessenheitsbeschluss, gültig bis 27. Dezember 2031). Die App und die Website laufen bei Vercel, das Anfragen in den USA verarbeitet; auch Stripe, Resend, OpenAI und Sentry können Daten in den USA verarbeiten. Für diese Übermittlungen stützen wir uns auf das EU-US Data Privacy Framework oder die Standardvertragsklauseln der Europäischen Kommission, wie in den Datenverarbeitungsbedingungen des jeweiligen Anbieters festgelegt.",
+            "Wenn ein Gast im Buchungsformular seine Firma sucht, werden die Firmennummer (IČO) oder der Name in den öffentlichen Handelsregistern der Slowakei (RPO) und der Tschechischen Republik (ARES) abgefragt."
           ]
         },
         {

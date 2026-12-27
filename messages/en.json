@@ -128,7 +128,7 @@
     "remindersList0": "Missed handovers and overdue returns",
     "remindersList1": "New booking requests, and requests about to expire",
     "remindersList2": "Guest messages and problem reports",
-    "remindersList3": "Unsigned contracts, balances due and compliance dates",
+    "remindersList3": "Unsigned contracts, balances due, payments received or overdue, and compliance dates",
     "readinessSectionBadge": "Vehicle readiness",
     "readinessSectionHeadline": "Amber and red states surfaced before pickup.",
     "readinessSectionBody": "Every vehicle in your fleet has a live readiness status. Vehicles with open issues, expired compliance items, or incomplete prep checks are flagged clearly — so nothing leaves in a state it shouldn't.",
@@ -183,12 +183,17 @@
           {
             "icon": "team",
             "title": "Team and roles",
-            "desc": "Managers and staff, each with the access they need."
+            "desc": "Managers and staff, each with the access they need. Staff can ask for time off in the app."
           },
           {
             "icon": "user",
             "title": "Client profiles",
             "desc": "History per guest, a return-guest badge and a do-not-contact flag."
+          },
+          {
+            "icon": "phone",
+            "title": "Works without signal",
+            "desc": "The operations board and today's checklists open on a tablet even with no connection."
           }
         ]
       }
@@ -245,7 +250,7 @@
     "returnBadge": "Return & reset",
     "returnHeadline": "Return checklists close the loop on every rental.",
     "returnBody": "When a vehicle comes back, the return checklist runs the same structured process as pickup. Staff work through every step — vehicle condition, fuel level, mileage, cleanliness — before the booking can be closed out.",
-    "returnList0": "Return checklist triggered automatically when the return window opens",
+    "returnList0": "Return checklist ready on the booking when the van comes back",
     "returnList1": "Damage and defects logged against the booking — not in a separate note",
     "returnList2": "Vehicle readiness status updates on completion — queued for cleaning or cleared for the next rental",
     "returnCallout": "Return in progress",
@@ -1097,7 +1102,7 @@
           {
             "icon": "camera",
             "title": "Problem reports",
-            "desc": "Guests report problems from the road with photos."
+            "desc": "Guests report problems from the road with photos. They can also tell you about an out-of-hours return or report a lost item."
           },
           {
             "icon": "repeat",
@@ -1181,7 +1186,7 @@
     "heroSecondary": "Our story",
     "originBadge": "How it started",
     "originHeadline": "Running a fleet taught us what booking systems miss.",
-    "originBody1": "Before CamperFlow, Kevin Marry — a commercial pilot — ran Epic Vans, a campervan rental operation. The booking system handled reservations fine. But the operational side — vehicle readiness, compliance deadlines, staff checklists, handover records — lived in spreadsheets, WhatsApp threads, and institutional memory.",
+    "originBody1": "Kevin Marry — a commercial pilot — runs Epic Vans, a campervan rental operation. Before CamperFlow, the booking system handled reservations fine. But the operational side — vehicle readiness, compliance deadlines, staff checklists, handover records — lived in spreadsheets, WhatsApp threads, and institutional memory.",
     "originBody2": "Every morning started with the same questions: which vehicles are actually ready? Which checks are done? What's still pending before the next pickup? The answers were scattered across tools and people. The only way to know was to ask around.",
     "originBody3": "CamperFlow is the tool that should have existed. Not a generic platform with rental add-ons bolted on — a system built specifically around how a rental operation actually works, from booking confirmed to vehicle returned.",
     "founderName": "Kevin Marry",
@@ -1407,6 +1412,11 @@
             "icon": "tag",
             "title": "Per night or per day",
             "desc": "Choose how you charge, with minimum nights."
+          },
+          {
+            "icon": "scale",
+            "title": "Km allowance and deposit rules",
+            "desc": "A km allowance per van and season, or unlimited km, and a deposit that can depend on the guest's country."
           },
           {
             "icon": "calendar",
@@ -1830,10 +1840,13 @@
             "Stripe — payments and invoices",
             "Resend — sending emails",
             "OpenAI — the AI content assistant and automatic translation (the text you send to these features)",
-            "Browser push services (for example Google, Apple or Mozilla) — delivering push notifications"
+            "Browser push services (for example Google, Apple or Mozilla) — delivering push notifications",
+            "Sentry — error alerts, so we can fix faults quickly (set up to send no personal data)",
+            "Photon by komoot (Germany) — suggests addresses while a guest types theirs in the booking form"
           ],
           "after": [
-            "Where data is stored and processed: our database and files are stored by Supabase in London, United Kingdom (AWS region eu-west-2). The EU has recognised the UK as providing adequate protection (adequacy decision, valid until 27 December 2031). The app and website run on Vercel, which processes requests in the United States, and Stripe, Resend and OpenAI may also process data in the United States. For these transfers we rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses, as set out in each provider's data processing terms."
+            "Where data is stored and processed: our database and files are stored by Supabase in London, United Kingdom (AWS region eu-west-2). The EU has recognised the UK as providing adequate protection (adequacy decision, valid until 27 December 2031). The app and website run on Vercel, which processes requests in the United States, and Stripe, Resend, OpenAI and Sentry may also process data in the United States. For these transfers we rely on the EU–US Data Privacy Framework or the European Commission's Standard Contractual Clauses, as set out in each provider's data processing terms.",
+            "When a guest looks up their company in the booking form, the company ID or name is checked in the public company registers of Slovakia (RPO) and the Czech Republic (ARES)."
           ]
         },
         {
