@@ -1431,6 +1431,11 @@
             "icon": "mail",
             "title": "Email offers",
             "desc": "Send offers to past guests by email."
+          },
+          {
+            "icon": "tag",
+            "title": "Gift vouchers",
+            "desc": "Guests buy gift vouchers straight from your booking widget, with the terms in their own language, and redeem them when they book."
           }
         ]
       },

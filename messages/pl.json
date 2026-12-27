@@ -1431,6 +1431,11 @@
             "title": "Oferty e-mailem",
             "desc": "Wysyłaj oferty byłym gościom e-mailem.",
             "icon": "mail"
+          },
+          {
+            "icon": "tag",
+            "title": "Bony podarunkowe",
+            "desc": "Goście kupują bony podarunkowe prosto w Twoim widżecie rezerwacji, z warunkami w swoim języku, i wykorzystują je przy rezerwacji."
           }
         ]
       },

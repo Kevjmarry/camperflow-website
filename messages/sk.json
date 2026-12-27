@@ -1431,6 +1431,11 @@
             "title": "Ponuky e-mailom",
             "desc": "Posielajte ponuky bývalým hosťom e-mailom.",
             "icon": "mail"
+          },
+          {
+            "icon": "tag",
+            "title": "Darčekové poukážky",
+            "desc": "Hostia si kúpia darčekové poukážky priamo vo vašom rezervačnom widgete, s podmienkami vo svojom jazyku, a uplatnia ich pri rezervácii."
           }
         ]
       },

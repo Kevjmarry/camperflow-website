@@ -1435,6 +1435,11 @@
             "title": "E-Mail-Angebote",
             "desc": "Angebote per E-Mail an frühere Gäste senden.",
             "icon": "mail"
+          },
+          {
+            "icon": "tag",
+            "title": "Geschenkgutscheine",
+            "desc": "Gäste kaufen Geschenkgutscheine direkt in Ihrem Buchungs-Widget, mit den Bedingungen in ihrer Sprache, und lösen sie bei der Buchung ein."
           }
         ]
       },
