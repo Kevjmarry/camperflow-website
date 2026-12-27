@@ -1,0 +1,36 @@
+// Labels around the guides (overview page, breadcrumbs, dates). English and German only, like the guides.
+
+export const GUIDES_UI = {
+  en: {
+    home: 'Home',
+    guides: 'Guides',
+    indexTitle: 'Guides for campervan and motorhome rental companies',
+    indexMetaTitle: 'Guides for campervan rental companies',
+    indexDescription: 'Practical guides for campervan and motorhome rental companies: handover checklists, documenting damage, preparing guests and more.',
+    indexIntro: 'Practical guides for running a campervan or motorhome rental: handovers, damage, guests and the day-to-day work in between.',
+    updated: 'Updated {date}',
+    minRead: '{n} min read',
+    by: 'By CamperFlow',
+    contents: 'Contents',
+    tip: 'Tip',
+    more: 'More guides',
+    read: 'Read the guide',
+    seeHow: 'See how CamperFlow works',
+  },
+  de: {
+    home: 'Startseite',
+    guides: 'Ratgeber',
+    indexTitle: 'Ratgeber für Camper- und Wohnmobilvermietungen',
+    indexMetaTitle: 'Ratgeber für Wohnmobilvermieter',
+    indexDescription: 'Praktische Ratgeber für Camper- und Wohnmobilvermietungen: Übergabe-Checklisten, Schäden dokumentieren, Gäste vorbereiten und mehr.',
+    indexIntro: 'Praktische Ratgeber für den Alltag einer Camper- oder Wohnmobilvermietung: Übergaben, Schäden, Gäste und alles dazwischen.',
+    updated: 'Aktualisiert am {date}',
+    minRead: '{n} Min. Lesezeit',
+    by: 'Von CamperFlow',
+    contents: 'Inhalt',
+    tip: 'Tipp',
+    more: 'Weitere Ratgeber',
+    read: 'Zum Ratgeber',
+    seeHow: 'So funktioniert CamperFlow',
+  },
+} as const;

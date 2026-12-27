@@ -5,7 +5,7 @@ import Image from 'next/image';
 import {useTranslations} from 'next-intl';
 import {useLocale} from 'next-intl';
 import {usePathname, useRouter} from '@/navigation';
-import {landingPathIn} from '@/lib/seo';
+import {pathInLocale} from '@/lib/seo';
 import {Link} from '@/navigation';
 import {routing} from '@/i18n/routing';
 
@@ -65,8 +65,8 @@ export default function Navbar() {
     if (next === locale) return;
     setLangOpen(false);
     startTransition(() => {
-      // Landing pages have a different address in each language (lib/seo.ts).
-      router.replace(landingPathIn(pathname, locale, next) ?? pathname, {locale: next});
+      // Landing, comparison and guide pages have a different address in each language (lib/seo.ts).
+      router.replace(pathInLocale(pathname, locale, next) ?? pathname, {locale: next});
     });
   }
 

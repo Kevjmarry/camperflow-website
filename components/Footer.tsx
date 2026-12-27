@@ -1,6 +1,7 @@
 import {useLocale, useTranslations} from 'next-intl';
 import {Link} from '@/navigation';
-import {compareKeysFor, landingSlug, vehicleKeysFor} from '@/lib/seo';
+import {compareKeysFor, hasGuides, landingSlug, vehicleKeysFor} from '@/lib/seo';
+import {GUIDES_UI} from '@/lib/guides/ui';
 
 const productLinks = [
   {key: 'operations', href: '/operations'},
@@ -123,6 +124,17 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              {hasGuides(locale) && (
+                <li>
+                  <Link
+                    href="/guides"
+                    className="text-[13px] hover:text-[#0f172a] transition-colors"
+                    style={{color: '#475569'}}
+                  >
+                    {GUIDES_UI[locale].guides}
+                  </Link>
+                </li>
+              )}
               {compareLinks.map(({key, href}) => (
                 <li key={href}>
                   <Link

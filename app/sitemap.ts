@@ -3,6 +3,11 @@ import {routing} from '@/i18n/routing';
 import {
   PAGES,
   LANDING_KEYS,
+  GUIDE_KEYS,
+  GUIDE_LOCALES,
+  guideAlternates,
+  guideUrl,
+  guidesIndexUrl,
   landingAlternates,
   landingSlug,
   landingUrl,
@@ -33,5 +38,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: {languages: landingAlternates(key)},
       })),
   );
-  return [...pages, ...landing];
+  // Guides: the overview and each guide, English and German only.
+  const guides = GUIDE_LOCALES.flatMap((locale) => [
+    {url: guidesIndexUrl(locale), changeFrequency: 'weekly' as const, priority: 0.6, alternates: {languages: guideAlternates()}},
+    ...GUIDE_KEYS.map((key) => ({
+      url: guideUrl(locale, key),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+      alternates: {languages: guideAlternates(key)},
+    })),
+  ]);
+  return [...pages, ...landing, ...guides];
 }

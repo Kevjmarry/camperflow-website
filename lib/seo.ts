@@ -142,8 +142,73 @@ export function landingAlternates(key: LandingKey): Record<string, string> {
   return languages;
 }
 
-/** The same landing page in another language (or its fallback), as a path without the language. */
-export function landingPathIn(pathname: string, from: string, to: string): string | undefined {
+/**
+ * Guides (long-form articles), English and German only. Each language has its own address
+ * under /guides; the text lives in lib/guides/.
+ */
+export const GUIDE_LOCALES = ['en', 'de'] as const;
+
+export const GUIDE_PAGES = {
+  handoverChecklist: {
+    en: 'campervan-handover-checklist',
+    de: 'wohnmobil-uebergabe-checkliste',
+  },
+  damageEvidence: {
+    en: 'documenting-damage-on-rental-campervans',
+    de: 'schaeden-am-wohnmobil-dokumentieren',
+  },
+  guestPreparation: {
+    en: 'what-to-send-campervan-guests-before-pickup',
+    de: 'was-mietgaeste-vor-der-abholung-brauchen',
+  },
+} as const satisfies Record<string, Record<(typeof GUIDE_LOCALES)[number], string>>;
+
+export type GuideKey = keyof typeof GUIDE_PAGES;
+
+export const GUIDE_KEYS = Object.keys(GUIDE_PAGES) as GuideKey[];
+
+export function hasGuides(locale: string): locale is (typeof GUIDE_LOCALES)[number] {
+  return (GUIDE_LOCALES as readonly string[]).includes(locale);
+}
+
+export function guideSlug(key: GuideKey, locale: string): string | undefined {
+  return hasGuides(locale) ? GUIDE_PAGES[key][locale] : undefined;
+}
+
+export function findGuide(locale: string, slug: string): GuideKey | undefined {
+  return GUIDE_KEYS.find((key) => guideSlug(key, locale) === slug);
+}
+
+export function guidesIndexUrl(locale: string): string {
+  return `${SITE_URL}/${locale}/guides`;
+}
+
+export function guideUrl(locale: string, key: GuideKey): string {
+  return `${SITE_URL}/${locale}/guides/${guideSlug(key, locale)}`;
+}
+
+/** hreflang links for the guides overview or one guide: English and German; x-default is English. */
+export function guideAlternates(key?: GuideKey): Record<string, string> {
+  const url = (locale: string) => (key ? guideUrl(locale, key) : guidesIndexUrl(locale));
+  const languages: Record<string, string> = {};
+  for (const locale of GUIDE_LOCALES) languages[locale] = url(locale);
+  languages['x-default'] = url('en');
+  return languages;
+}
+
+/**
+ * For the language switcher: the same page in another language when its address differs by
+ * language (landing, comparison and guide pages), as a path without the language. A page with no
+ * version in that language goes to its fallback or to the home page. Undefined = same path.
+ */
+export function pathInLocale(pathname: string, from: string, to: string): string | undefined {
+  if (pathname === '/guides') return hasGuides(to) ? '/guides' : '/';
+  const guide = pathname.match(/^\/guides\/([^/]+)$/);
+  if (guide) {
+    const key = findGuide(from, guide[1]);
+    const slug = key && guideSlug(key, to);
+    return slug ? `/guides/${slug}` : hasGuides(to) ? '/guides' : '/';
+  }
   const key = findLanding(from, pathname.replace(/^\//, ''));
   if (!key) return undefined;
   const target = landingSlug(key, to) ? key : LANDING_FALLBACK[key];
