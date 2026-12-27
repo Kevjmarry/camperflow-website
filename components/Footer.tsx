@@ -1,6 +1,6 @@
 import {useLocale, useTranslations} from 'next-intl';
 import {Link} from '@/navigation';
-import {landingKeysFor, landingSlug} from '@/lib/seo';
+import {compareKeysFor, landingSlug, vehicleKeysFor} from '@/lib/seo';
 
 const productLinks = [
   {key: 'operations', href: '/operations'},
@@ -25,7 +25,9 @@ export default function Footer() {
   const tLanding = useTranslations('landing');
   const locale = useLocale();
   // The keyword landing pages that exist in this language (RV is English only).
-  const landingLinks = landingKeysFor(locale).map((key) => ({key, href: `/${landingSlug(key, locale)}`}));
+  const landingLinks = vehicleKeysFor(locale).map((key) => ({key, href: `/${landingSlug(key, locale)}`}));
+  // Comparison pages ("Womoplus alternative"), English and German only.
+  const compareLinks = compareKeysFor(locale).map((key) => ({key, href: `/${landingSlug(key, locale)}`}));
   return (
     <footer
       style={{
@@ -118,6 +120,17 @@ export default function Footer() {
                     style={{color: '#475569'}}
                   >
                     {t(key)}
+                  </Link>
+                </li>
+              ))}
+              {compareLinks.map(({key, href}) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    className="text-[13px] hover:text-[#0f172a] transition-colors"
+                    style={{color: '#475569'}}
+                  >
+                    {tLanding(`pages.${key}.footerLabel`)}
                   </Link>
                 </li>
               ))}

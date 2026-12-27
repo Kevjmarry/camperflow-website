@@ -68,3 +68,16 @@ export function fillPricingTokens(text: string): string {
 export function fillFaq<T extends {q: string; a: string}>(items: T[]): T[] {
   return items.map((item) => ({...item, q: fillPricingTokens(item.q), a: fillPricingTokens(item.a)}));
 }
+
+/**
+ * fillPricingTokens plus {price} (the cheapest plan, e.g. "€29") and {minVehicles}/{maxVehicles}
+ * (the smallest and largest plan's vehicle limits), for landing and comparison pages read with t.raw.
+ */
+export function fillLandingTokens(text: string): string {
+  const prices = PLANS.map((p) => p.price);
+  const vehicles = PLANS.map((p) => p.vehicles);
+  return fillPricingTokens(text)
+    .replaceAll('{price}', `${CURRENCY_SYMBOL}${Math.min(...prices)}`)
+    .replaceAll('{minVehicles}', String(Math.min(...vehicles)))
+    .replaceAll('{maxVehicles}', String(Math.max(...vehicles)));
+}

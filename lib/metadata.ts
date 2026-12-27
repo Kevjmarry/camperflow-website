@@ -1,6 +1,6 @@
 import type {Metadata} from 'next';
 import {getTranslations} from 'next-intl/server';
-import {fillPricingTokens} from '@/lib/pricing';
+import {fillLandingTokens} from '@/lib/pricing';
 import {OG_LOCALES, landingAlternates, landingUrl, languageAlternates, pageUrl, type LandingKey} from '@/lib/seo';
 
 export type MetaKey =
@@ -52,7 +52,7 @@ export async function pageMetadata(params: Promise<{locale: string}>, key: MetaK
 export async function landingMetadata(locale: string, key: LandingKey): Promise<Metadata> {
   const t = await getTranslations({locale, namespace: `landing.pages.${key}`});
   const title = t('metaTitle');
-  const description = fillPricingTokens(t.raw('metaDescription') as string);
+  const description = fillLandingTokens(t.raw('metaDescription') as string);
   const url = landingUrl(locale, key);
   const image = {url: `/${locale}/opengraph-image`, width: 1200, height: 630, alt: 'CamperFlow'};
   return {

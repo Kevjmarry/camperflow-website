@@ -77,11 +77,22 @@ export const LANDING_PAGES = {
   rv: {
     en: 'rv-rental-software',
   },
+  // Comparison page: English and German only (Womoplus sells mainly in Germany).
+  womoplus: {
+    en: 'womoplus-alternative',
+    de: 'womoplus-alternative',
+  },
 } as const satisfies Record<string, Partial<Record<string, string>>>;
 
 export type LandingKey = keyof typeof LANDING_PAGES;
 
 export const LANDING_KEYS = Object.keys(LANDING_PAGES) as LandingKey[];
+
+/** The vehicle-type pages, shown in the footer's "Software for" column and linked from each other. */
+export const VEHICLE_KEYS: LandingKey[] = ['campervan', 'motorhome', 'caravan', 'rv'];
+
+/** Comparison pages ("Womoplus alternative"). */
+export const COMPARE_KEYS: LandingKey[] = ['womoplus'];
 
 /** Where the language switcher sends a page that has no version in the chosen language. */
 export const LANDING_FALLBACK: Partial<Record<LandingKey, LandingKey>> = {rv: 'motorhome'};
@@ -93,6 +104,16 @@ export function landingSlug(key: LandingKey, locale: string): string | undefined
 /** The landing pages that exist in a language, in display order. */
 export function landingKeysFor(locale: string): LandingKey[] {
   return LANDING_KEYS.filter((key) => landingSlug(key, locale));
+}
+
+/** The vehicle-type pages that exist in a language. */
+export function vehicleKeysFor(locale: string): LandingKey[] {
+  return VEHICLE_KEYS.filter((key) => landingSlug(key, locale));
+}
+
+/** The comparison pages that exist in a language. */
+export function compareKeysFor(locale: string): LandingKey[] {
+  return COMPARE_KEYS.filter((key) => landingSlug(key, locale));
 }
 
 export function findLanding(locale: string, slug: string): LandingKey | undefined {
