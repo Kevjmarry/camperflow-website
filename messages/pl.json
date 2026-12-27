@@ -1926,6 +1926,7 @@
     "shared": {
       "footerHeading": "Oprogramowanie dla",
       "othersHeading": "CamperFlow dla innych flot",
+      "fleetsHeading": "CamperFlow dla Twojej floty",
       "heroTrust": "Wypróbuj wszystko za darmo przez {days} dni. Bez karty płatniczej.",
       "core": {
         "badge": "Co robi",
