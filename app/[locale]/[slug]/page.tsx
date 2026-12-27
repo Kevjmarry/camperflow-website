@@ -1,9 +1,10 @@
 import {notFound} from 'next/navigation';
 import LandingPage from '@/components/LandingPage';
+import ComparePage from '@/components/ComparePage';
 import {landingMetadata} from '@/lib/metadata';
 import {findLanding, landingKeysFor, landingSlug} from '@/lib/seo';
 
-// Keyword landing pages ("motorhome rental software" and so on). Each language has its own
+// Keyword landing pages ("motorhome rental software" and so on) and comparison pages ("Womoplus alternative"). Each language has its own
 // addresses, listed in LANDING_PAGES in lib/seo.ts; any other address here is a 404.
 export const dynamicParams = false;
 
@@ -24,5 +25,6 @@ export default async function Page({params}: {params: Params}) {
   const {locale, slug} = await params;
   const key = findLanding(locale, slug);
   if (!key) notFound();
+  if (key === 'womoplus') return <ComparePage pageKey={key} locale={locale} />;
   return <LandingPage pageKey={key} locale={locale} />;
 }

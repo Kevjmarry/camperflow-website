@@ -2180,6 +2180,103 @@
         ],
         "ctaHeadline": "Run your RV rental from one place",
         "ctaBody": "Try CamperFlow free for {days} days, or book a demo and we'll show you around."
+      },
+      "womoplus": {
+        "footerLabel": "Womoplus alternative",
+        "metaTitle": "Womoplus alternative",
+        "metaDescription": "Looking for a Womoplus alternative? CamperFlow is software for campervan and motorhome rentals, with published prices from {price} a month and a {days}-day free trial.",
+        "heroBadge": "Womoplus alternative",
+        "heroHeadline": "A Womoplus alternative with published prices and a free trial",
+        "heroBody": "CamperFlow is software for campervan and motorhome rental companies: an operations board, handover checklists with photos and a guest portal for every booking, plus optional online booking and digital contracts. Prices start at {price} a month, and you can try everything free for {days} days.",
+        "tableBadge": "Side by side",
+        "tableHeadline": "Womoplus and CamperFlow at a glance",
+        "themName": "Womoplus",
+        "rows": [
+          {
+            "label": "Prices",
+            "them": "Not published. Quoted individually, based on fleet size, locations and features.",
+            "us": "Published: from {price} a month excl. VAT, with plans for {minVehicles} to {maxVehicles} vehicles."
+          },
+          {
+            "label": "Free trial",
+            "them": "A personal demo.",
+            "us": "{days} days with everything included. No card needed."
+          },
+          {
+            "label": "Getting started",
+            "them": "Ready in 1 to 4 weeks, according to Womoplus.",
+            "us": "Sign up online and follow the setup guide."
+          },
+          {
+            "label": "Languages",
+            "them": "German, English, Italian and Dutch.",
+            "us": "English, German, Slovak, Polish and Czech, for staff and guests."
+          },
+          {
+            "label": "How it runs",
+            "them": "In the browser. The handover app is a web app.",
+            "us": "In the browser on any phone, tablet or computer. No app download."
+          },
+          {
+            "label": "Company",
+            "them": "neorentsolutions GmbH and ebene fünf GmbH, Bamberg area, Germany.",
+            "us": "Epic Travel s. r. o., Slovakia."
+          }
+        ],
+        "tableNote": "Womoplus information is taken from womoplus.de and was checked on 27 December 2026. Products change, so check their website for the latest details. Womoplus is a brand of its owners; CamperFlow is not connected with it.",
+        "suitsThem": {
+          "badge": "Being fair",
+          "headline": "When Womoplus may suit you better",
+          "body": "Every rental company is different. Based on what Womoplus says on its website, it may be the better fit if you need:",
+          "items": [
+            {
+              "icon": "link",
+              "title": "Booking portal connections",
+              "desc": "Womoplus lists connections to booking portals such as check24, CamperDays, Campstar and Campcruisers. CamperFlow imports bookings and syncs calendars by iCal, but has no direct portal connections."
+            },
+            {
+              "icon": "doc",
+              "title": "DATEV export",
+              "desc": "Womoplus offers a DATEV export. CamperFlow exports payments as a monthly CSV file for your accountant, but has no DATEV export."
+            },
+            {
+              "icon": "chart",
+              "title": "Prices that follow demand",
+              "desc": "Womoplus can raise daily prices automatically as your fleet fills up. In CamperFlow you set seasons, prices and minimum nights yourself."
+            },
+            {
+              "icon": "globe",
+              "title": "Italian or Dutch",
+              "desc": "Womoplus offers Italian and Dutch. CamperFlow's languages are English, German, Slovak, Polish and Czech."
+            },
+            {
+              "icon": "star",
+              "title": "A long track record",
+              "desc": "Womoplus says it has grown over 15 years and is used by more than 350 rental companies. CamperFlow is newer, built by a campervan rental operator."
+            }
+          ]
+        },
+        "faqHeadline": "Switching from Womoplus: common questions",
+        "faq": [
+          {
+            "q": "Can I try CamperFlow while I still use my current system?",
+            "a": "Yes. CamperFlow can run alongside a booking system, so you can use both during the {days}-day trial. No card needed."
+          },
+          {
+            "q": "Can I bring my existing bookings?",
+            "a": "Yes. CamperFlow imports bookings from a file or another system. If you can export your bookings from your current software, you can bring them in."
+          },
+          {
+            "q": "How much does CamperFlow cost?",
+            "a": "Plans start at {price} a month excl. VAT, depending on how many vehicles and staff you have. Online booking and Digital contracts are optional add-ons. Paid yearly, you pay {paidMonths} months instead of 12."
+          },
+          {
+            "q": "Is CamperFlow connected with Womoplus?",
+            "a": "No. CamperFlow is an independent product made by Epic Travel s. r. o. in Slovakia."
+          }
+        ],
+        "ctaHeadline": "Try CamperFlow alongside your current system",
+        "ctaBody": "{days} days free with everything included, no card needed. Or book a demo and we'll show you around."
       }
     }
   }
