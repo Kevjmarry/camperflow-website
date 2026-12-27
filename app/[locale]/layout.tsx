@@ -4,6 +4,9 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, getTranslations} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
 import SiteEffects from '@/components/SiteEffects';
+import Analytics from '@/components/Analytics';
+import CookieConsent from '@/components/CookieConsent';
+import {analyticsId} from '@/lib/analytics';
 import {SITE_URL} from '@/lib/seo';
 import '../globals.css';
 
@@ -44,6 +47,9 @@ export default async function LocaleLayout({
 }) {
   const {locale} = await params;
   const messages = await getMessages();
+  // Google Analytics and its cookie banner: live site only (lib/analytics.ts).
+  const gaId = analyticsId();
+  const tNav = await getTranslations({locale, namespace: 'nav'});
 
   return (
     <html
@@ -54,6 +60,12 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           {children}
           <SiteEffects />
+          {gaId && (
+            <>
+              <Analytics gaId={gaId} locale={locale} contactLabel={tNav('contact')} />
+              <CookieConsent />
+            </>
+          )}
         </NextIntlClientProvider>
       </body>
     </html>

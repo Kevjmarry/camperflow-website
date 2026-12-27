@@ -128,7 +128,7 @@ export default async function GuideArticle({guideKey, locale}: {guideKey: GuideK
           {g.blocks.map((block, i) => <Block key={i} block={block} tipLabel={ui.tip} />)}
 
           {/* Closing box */}
-          <div className="mt-12 rounded-3xl border p-8 text-center" style={{borderColor: 'var(--border-light)', backgroundColor: 'var(--surface-white)', boxShadow: '0 4px 32px rgba(15,23,42,0.06)'}}>
+          <div data-cta-location="guide" className="mt-12 rounded-3xl border p-8 text-center" style={{borderColor: 'var(--border-light)', backgroundColor: 'var(--surface-white)', boxShadow: '0 4px 32px rgba(15,23,42,0.06)'}}>
             <h2 className="text-[24px] font-bold tracking-tight mb-3" style={{color: 'var(--on-light-primary)'}}>{g.ctaTitle}</h2>
             <p className="text-[16px] leading-relaxed mb-6 max-w-xl mx-auto" style={textColor}>{fill(g.ctaBody)}</p>
             <div className="flex flex-wrap justify-center gap-3">

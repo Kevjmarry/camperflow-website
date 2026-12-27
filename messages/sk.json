@@ -1819,13 +1819,16 @@
             "Aby sme odpovedali na vašu požiadavku a dohodli ukážku (opatrenia pred uzavretím zmluvy alebo náš oprávnený záujem odpovedať na otázky).",
             "Aby sme vám poskytovali CamperFlow na základe našej zmluvy vrátane skúšobného obdobia, podpory a servisných e-mailov.",
             "Aby sme vám vystavovali faktúry a uchovávali účtovné záznamy, ako to vyžaduje zákon.",
-            "Aby CamperFlow zostal bezpečný a funkčný (náš oprávnený záujem)."
+            "Aby CamperFlow zostal bezpečný a funkčný (náš oprávnený záujem).",
+            "Aby sme pomocou Google Analytics merali, ako návštevníci používajú túto stránku, len ak súhlasíte s analytickými cookies (váš súhlas). Súhlas môžete kedykoľvek odvolať v „Nastaveniach cookies“ v pätičke stránky."
           ]
         },
         {
           "h": "Cookies",
           "p": [
-            "Webová stránka nastavuje jeden súbor cookie, NEXT_LOCALE, ktorý si pamätá váš jazyk. Nepoužíva analytické ani reklamné cookies.",
+            "Webová stránka nastavuje jeden súbor cookie, NEXT_LOCALE, ktorý si pamätá váš jazyk.",
+            "Len ak súhlasíte s analytickými cookies, Google Analytics nastaví cookies _ga a _ga_* (uchovávané až 2 roky), aby meral, ako sa stránka používa, napríklad ktoré stránky sa navštevujú, typ zariadenia a prehliadača a približnú polohu. Nepoužívame reklamné cookies a nedovoľujeme Googlu používať tieto údaje na reklamu.",
+            "Vaša voľba sa uloží vo vašom prehliadači (lokálne úložisko, nie cookie) na 6 mesiacov; potom sa opýtame znova. Môžete ju kedykoľvek zmeniť v „Nastaveniach cookies“ v pätičke stránky. Ak súhlas odvoláte, Analytics sa zastaví a cookies _ga sa vymažú.",
             "Aplikácia používa cookies, ktoré vás udržia prihlásených. Sú nevyhnutné na jej fungovanie."
           ]
         },
@@ -1842,10 +1845,11 @@
             "OpenAI – AI asistent pre obsah a automatický preklad (text, ktorý týmto funkciám pošlete)",
             "Push služby prehliadačov (napríklad Google, Apple alebo Mozilla) – doručovanie push notifikácií",
             "Sentry — hlásenia chýb, aby sme poruchy rýchlo opravili (nastavené tak, aby neposielalo osobné údaje)",
-            "Photon od komoot (Nemecko) — navrhuje adresy, keď hosť píše svoju adresu v rezervačnom formulári"
+            "Photon od komoot (Nemecko) — navrhuje adresy, keď hosť píše svoju adresu v rezervačnom formulári",
+            "Google Analytics (Google Ireland Limited, Írsko) — meranie používania webovej stránky, len s vaším súhlasom"
           ],
           "after": [
-            "Kde sa údaje ukladajú a spracúvajú: našu databázu a súbory ukladá Supabase v Londýne, Spojené kráľovstvo (región AWS eu-west-2). EÚ uznala, že Spojené kráľovstvo poskytuje primeranú úroveň ochrany (rozhodnutie o primeranosti platné do 27. decembra 2031). Aplikácia a webová stránka bežia na Verceli, ktorý spracúva požiadavky v USA, a aj Stripe, Resend, OpenAI a Sentry môžu spracúvať údaje v USA. Pri týchto prenosoch sa opierame o rámec ochrany údajov EÚ – USA (Data Privacy Framework) alebo o štandardné zmluvné doložky Európskej komisie podľa podmienok spracúvania údajov jednotlivých poskytovateľov.",
+            "Kde sa údaje ukladajú a spracúvajú: našu databázu a súbory ukladá Supabase v Londýne, Spojené kráľovstvo (región AWS eu-west-2). EÚ uznala, že Spojené kráľovstvo poskytuje primeranú úroveň ochrany (rozhodnutie o primeranosti platné do 27. decembra 2031). Aplikácia a webová stránka bežia na Verceli, ktorý spracúva požiadavky v USA, a aj Stripe, Resend, OpenAI, Sentry a Google (pre Google Analytics) môžu spracúvať údaje v USA. Pri týchto prenosoch sa opierame o rámec ochrany údajov EÚ – USA (Data Privacy Framework) alebo o štandardné zmluvné doložky Európskej komisie podľa podmienok spracúvania údajov jednotlivých poskytovateľov.",
             "Keď hosť v rezervačnom formulári hľadá svoju firmu, IČO alebo názov sa overí vo verejných registroch firiem Slovenska (RPO) a Českej republiky (ARES)."
           ]
         },
@@ -1857,7 +1861,8 @@
             "Fotografie dokladov totožnosti uložené požičovňami: automaticky sa vymažú 1 až 365 dní po prenájme podľa nastavenia požičovne (predvolene 30 dní).",
             "Faktúry a účtovné záznamy: 10 rokov, ako to vyžaduje zákon o účtovníctve (zákon č. 431/2002 Z. z.) a zákon o DPH (zákon č. 222/2004 Z. z.).",
             "Adresy pre push notifikácie: kým notifikácie nevypnete alebo adresa neprestane fungovať.",
-            "Záznamy servera: len krátko, ako ich uchováva náš poskytovateľ hostingu na účely bezpečnosti a riešenia problémov."
+            "Záznamy servera: len krátko, ako ich uchováva náš poskytovateľ hostingu na účely bezpečnosti a riešenia problémov.",
+            "Údaje Google Analytics: počas doby uchovávania nastavenej v našom účte Google Analytics, najviac 14 mesiacov."
           ]
         },
         {
@@ -2132,5 +2137,13 @@
         "ctaBody": "Vyskúšajte CamperFlow {days} dní zadarmo alebo si rezervujte demo a všetko vám ukážeme."
       }
     }
+  },
+  "consent": {
+    "label": "Výber cookies",
+    "text": "Radi by sme používali cookies Google Analytics, aby sme pochopili, ako návštevníci používajú túto stránku. Nastavia sa len vtedy, ak súhlasíte, a svoju voľbu môžete kedykoľvek zmeniť v Nastaveniach cookies.",
+    "accept": "Prijať",
+    "reject": "Odmietnuť",
+    "settings": "Nastavenia cookies",
+    "privacy": "Zásady ochrany osobných údajov"
   }
 }

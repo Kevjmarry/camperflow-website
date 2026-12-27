@@ -1,7 +1,8 @@
 'use client';
 
 import {useState} from 'react';
-import {useTranslations} from 'next-intl';
+import {useLocale, useTranslations} from 'next-intl';
+import {trackEvent} from '@/lib/consent';
 
 type State = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -20,6 +21,7 @@ const inputBase: React.CSSProperties = {
 
 export default function DemoRequestForm() {
   const t = useTranslations('contactForm');
+  const locale = useLocale();
   const [state, setState] = useState<State>('idle');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -37,6 +39,8 @@ export default function DemoRequestForm() {
       });
       if (!res.ok) throw new Error('Request failed');
       setState('success');
+      // Analytics (only with consent): the site language ("language" is reserved by gtag), never what was typed in the form.
+      trackEvent('generate_lead', {site_language: locale});
     } catch {
       setState('error');
     }

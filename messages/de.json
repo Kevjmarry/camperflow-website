@@ -1823,13 +1823,16 @@
             "Um Ihre Anfrage zu beantworten und eine Demo zu vereinbaren (vorvertragliche Maßnahmen bzw. unser berechtigtes Interesse, Anfragen zu beantworten).",
             "Um CamperFlow im Rahmen unseres Vertrags mit Ihnen bereitzustellen, einschließlich Testphase, Support und Service-E-Mails.",
             "Um Ihnen Rechnungen zu stellen und Buchhaltungsunterlagen aufzubewahren, wie es das Gesetz verlangt.",
-            "Um CamperFlow sicher und funktionsfähig zu halten (unser berechtigtes Interesse)."
+            "Um CamperFlow sicher und funktionsfähig zu halten (unser berechtigtes Interesse).",
+            "Um mit Google Analytics zu messen, wie Besucher diese Website nutzen, nur wenn Sie Analyse-Cookies zustimmen (Ihre Einwilligung). Sie können Ihre Einwilligung jederzeit unter „Cookie-Einstellungen“ in der Fußzeile der Website widerrufen."
           ]
         },
         {
           "h": "Cookies",
           "p": [
-            "Die Website setzt ein Cookie, NEXT_LOCALE, das sich Ihre Sprache merkt. Sie verwendet keine Analyse- oder Werbe-Cookies.",
+            "Die Website setzt ein Cookie, NEXT_LOCALE, das sich Ihre Sprache merkt.",
+            "Nur wenn Sie Analyse-Cookies zustimmen, setzt Google Analytics die Cookies _ga und _ga_* (Speicherdauer bis zu 2 Jahre), um zu messen, wie die Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden, Geräte- und Browsertyp sowie den ungefähren Standort. Wir verwenden keine Werbe-Cookies und erlauben Google nicht, diese Daten für Werbung zu nutzen.",
+            "Ihre Wahl wird in Ihrem Browser gespeichert (lokaler Speicher, kein Cookie), für 6 Monate; danach fragen wir erneut. Sie können sie jederzeit unter „Cookie-Einstellungen“ in der Fußzeile der Website ändern. Wenn Sie Ihre Einwilligung widerrufen, wird Analytics beendet und die _ga-Cookies werden gelöscht.",
             "Die App verwendet Cookies, die Sie angemeldet halten. Sie sind für die Funktion notwendig."
           ]
         },
@@ -1846,10 +1849,11 @@
             "OpenAI – KI-Inhaltsassistent und automatische Übersetzung (der Text, den Sie an diese Funktionen senden)",
             "Push-Dienste der Browser (zum Beispiel Google, Apple oder Mozilla) – Zustellung von Push-Benachrichtigungen",
             "Sentry — Fehlermeldungen, damit wir Fehler schnell beheben können (so eingerichtet, dass keine personenbezogenen Daten gesendet werden)",
-            "Photon von komoot (Deutschland) — schlägt Adressen vor, während ein Gast seine Adresse im Buchungsformular eingibt"
+            "Photon von komoot (Deutschland) — schlägt Adressen vor, während ein Gast seine Adresse im Buchungsformular eingibt",
+            "Google Analytics (Google Ireland Limited, Irland) — Messung der Website-Nutzung, nur mit Ihrer Einwilligung"
           ],
           "after": [
-            "Wo Daten gespeichert und verarbeitet werden: Unsere Datenbank und Dateien speichert Supabase in London, Vereinigtes Königreich (AWS-Region eu-west-2). Die EU hat das Vereinigte Königreich als Land mit angemessenem Datenschutzniveau anerkannt (Angemessenheitsbeschluss, gültig bis 27. Dezember 2031). Die App und die Website laufen bei Vercel, das Anfragen in den USA verarbeitet; auch Stripe, Resend, OpenAI und Sentry können Daten in den USA verarbeiten. Für diese Übermittlungen stützen wir uns auf das EU-US Data Privacy Framework oder die Standardvertragsklauseln der Europäischen Kommission, wie in den Datenverarbeitungsbedingungen des jeweiligen Anbieters festgelegt.",
+            "Wo Daten gespeichert und verarbeitet werden: Unsere Datenbank und Dateien speichert Supabase in London, Vereinigtes Königreich (AWS-Region eu-west-2). Die EU hat das Vereinigte Königreich als Land mit angemessenem Datenschutzniveau anerkannt (Angemessenheitsbeschluss, gültig bis 27. Dezember 2031). Die App und die Website laufen bei Vercel, das Anfragen in den USA verarbeitet; auch Stripe, Resend, OpenAI, Sentry und Google (für Google Analytics) können Daten in den USA verarbeiten. Für diese Übermittlungen stützen wir uns auf das EU-US Data Privacy Framework oder die Standardvertragsklauseln der Europäischen Kommission, wie in den Datenverarbeitungsbedingungen des jeweiligen Anbieters festgelegt.",
             "Wenn ein Gast im Buchungsformular seine Firma sucht, werden die Firmennummer (IČO) oder der Name in den öffentlichen Handelsregistern der Slowakei (RPO) und der Tschechischen Republik (ARES) abgefragt."
           ]
         },
@@ -1861,7 +1865,8 @@
             "Fotos von Ausweisdokumenten, die Vermietungsunternehmen speichern: automatisch gelöscht 1 bis 365 Tage nach der Miete, je nach Einstellung des Unternehmens (standardmäßig 30 Tage).",
             "Rechnungen und Buchhaltungsunterlagen: 10 Jahre, wie es das slowakische Rechnungslegungsgesetz (Gesetz Nr. 431/2002 Slg.) und das Mehrwertsteuergesetz (Gesetz Nr. 222/2004 Slg.) verlangen.",
             "Adressen für Push-Benachrichtigungen: bis Sie Benachrichtigungen ausschalten oder die Adresse nicht mehr funktioniert.",
-            "Server-Protokolle: nur kurz, wie sie unser Hosting-Anbieter für Sicherheit und Fehlerbehebung aufbewahrt."
+            "Server-Protokolle: nur kurz, wie sie unser Hosting-Anbieter für Sicherheit und Fehlerbehebung aufbewahrt.",
+            "Google-Analytics-Daten: für die in unserem Google-Analytics-Konto eingestellte Aufbewahrungsdauer, höchstens 14 Monate."
           ]
         },
         {
@@ -2325,5 +2330,13 @@
         "ctaBody": "{days} Tage kostenlos mit allem, keine Karte nötig. Oder buchen Sie eine Demo, und wir zeigen Ihnen alles."
       }
     }
+  },
+  "consent": {
+    "label": "Cookie-Auswahl",
+    "text": "Wir möchten Cookies von Google Analytics verwenden, um zu verstehen, wie Besucher diese Website nutzen. Sie werden nur gesetzt, wenn Sie zustimmen, und Sie können Ihre Wahl jederzeit unter Cookie-Einstellungen ändern.",
+    "accept": "Akzeptieren",
+    "reject": "Ablehnen",
+    "settings": "Cookie-Einstellungen",
+    "privacy": "Datenschutzerklärung"
   }
 }
