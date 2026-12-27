@@ -1,5 +1,4 @@
 import {getTranslations} from 'next-intl/server';
-import {Link} from '@/navigation';
 import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
@@ -8,8 +7,9 @@ import PageHero from '@/components/PageHero';
 import CapabilityGroups, {type CapabilityGroup} from '@/components/CapabilityGroups';
 import {LandingFaq, LandingPricing} from '@/components/LandingSections';
 import PageFinalCta from '@/components/PageFinalCta';
+import FleetLinks from '@/components/FleetLinks';
 import {TRIAL_DAYS, fillLandingTokens as fill} from '@/lib/pricing';
-import {vehicleKeysFor, landingSlug, type LandingKey} from '@/lib/seo';
+import {type LandingKey} from '@/lib/seo';
 
 /** One keyword landing page: shared layout, copy from messages `landing.pages.<key>`. */
 export default async function LandingPage({pageKey, locale}: {pageKey: LandingKey; locale: string}) {
@@ -17,7 +17,6 @@ export default async function LandingPage({pageKey, locale}: {pageKey: LandingKe
   const tShared = await getTranslations('landing.shared');
   const tPricing = await getTranslations('pricingPage');
   const tNav = await getTranslations('nav');
-  const tVehicles = await getTranslations('landing.vehicles');
 
   const trialHref = `https://app.camperflow.io/${locale}/signup?plan=core`;
   const trialLabel = tPricing('startTrial', {days: TRIAL_DAYS});
@@ -37,7 +36,6 @@ export default async function LandingPage({pageKey, locale}: {pageKey: LandingKe
   }));
 
   const faq = (t.raw('faq') as {q: string; a: string}[]).map((item) => ({q: fill(item.q), a: fill(item.a)}));
-  const others = vehicleKeysFor(locale).filter((key) => key !== pageKey);
 
   return (
     <div className="landing-page relative overflow-hidden" style={{background: '#eef4ff'}}>
@@ -64,27 +62,7 @@ export default async function LandingPage({pageKey, locale}: {pageKey: LandingKe
         <LandingFaq headline={t('faqHeadline')} items={faq} />
 
         {/* The other landing pages in this language */}
-        {others.length > 0 && (
-          <section className="pb-6">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <p className="text-[14px] font-semibold mb-3" style={{color: 'var(--on-light-primary)'}}>
-                {tShared('othersHeading')}
-              </p>
-              <div className="flex flex-wrap gap-3">
-                {others.map((key) => (
-                  <Link
-                    key={key}
-                    href={`/${landingSlug(key, locale)}`}
-                    className="inline-flex items-center px-4 py-2 rounded-full text-[14px] font-medium border transition-colors hover:border-[#2563eb]"
-                    style={{borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)', backgroundColor: 'var(--surface-white)'}}
-                  >
-                    {tVehicles(key)}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
+        <FleetLinks heading={tShared('othersHeading')} exclude={pageKey} className="pb-6" />
 
         <PageFinalCta
           badge={t('heroBadge')}

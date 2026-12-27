@@ -1930,6 +1930,7 @@
     "shared": {
       "footerHeading": "Software für",
       "othersHeading": "CamperFlow für andere Flotten",
+      "fleetsHeading": "CamperFlow für Ihre Flotte",
       "heroTrust": "{days} Tage alles kostenlos testen. Keine Karte nötig.",
       "core": {
         "badge": "Was es kann",

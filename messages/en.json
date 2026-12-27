@@ -1927,6 +1927,7 @@
     "shared": {
       "footerHeading": "Software for",
       "othersHeading": "CamperFlow for other fleets",
+      "fleetsHeading": "CamperFlow for your fleet",
       "heroTrust": "{days}-day free trial with everything included. No card needed.",
       "core": {
         "badge": "What it does",

@@ -5,6 +5,7 @@ import Navbar from '@/components/Navbar';
 import AnimatedRibbon from '@/components/AnimatedRibbon';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
+import FleetLinks from '@/components/FleetLinks';
 import CapabilityGroups, {type CapabilityGroup} from '@/components/CapabilityGroups';
 import {pageMetadata} from '@/lib/metadata';
 
@@ -170,6 +171,9 @@ export default async function FeaturesPage() {
           </div>
         </section>
 
+
+        {/* ── 7. Links to the landing page for each kind of fleet ────── */}
+        <FleetLinks className="pt-0 pb-16" />
 
       </main>
       <ScrollObserver />
