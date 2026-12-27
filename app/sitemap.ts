@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: {languages: landingAlternates(key)},
       })),
   );
-  // Guides: the overview and each guide, English and German only.
+  // Guides: the overview and each guide, in every guide language.
   const guides = GUIDE_LOCALES.flatMap((locale) => [
     {url: guidesIndexUrl(locale), changeFrequency: 'weekly' as const, priority: 0.6, alternates: {languages: guideAlternates()}},
     ...GUIDE_KEYS.map((key) => ({
