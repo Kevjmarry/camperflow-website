@@ -1,12 +1,14 @@
 import Image from 'next/image';
 import { Link } from '@/navigation';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import ScreenshotFrame from '@/components/ScreenshotFrame';
 import { TRIAL_DAYS } from '@/lib/pricing';
 
 export default function HeroSection() {
   const t = useTranslations('hero');
   const tCommon = useTranslations('common');
+  const tPricing = useTranslations('pricingPage');
+  const locale = useLocale();
   return (
     <section className="pt-20 pb-0 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -104,20 +106,28 @@ export default function HeroSection() {
             {t('heroBody')}
           </p>
 
-          <div className="flex flex-wrap gap-3 mb-6">
-            <Link
-              href="/contact"
+          <div className="flex flex-wrap items-center gap-3 mb-6">
+            {/* Sign-up in the app, Core preselected (the most chosen plan); the same link as the pricing page. */}
+            <a
+              href={`https://app.camperflow.io/${locale}/signup?plan=core`}
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
-              {t('ctaDemo')}
+              {tPricing('startTrial', { days: TRIAL_DAYS })}
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                 <path d="M3 8h10M8 3l5 5-5 5" />
               </svg>
+            </a>
+            <Link
+              href="/contact"
+              className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors hover:border-[#2563eb] hover:text-[#2563eb]"
+              style={{ borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)' }}
+            >
+              {t('ctaDemo')}
             </Link>
             <a
               href="#outcomes"
-              className="inline-flex items-center px-6 py-3.5 rounded-xl text-[15px] font-semibold border transition-colors"
-              style={{ borderColor: 'var(--border-light)', color: 'var(--on-light-secondary)' }}
+              className="inline-flex items-center px-2 py-3.5 text-[15px] font-semibold underline-offset-4 hover:underline"
+              style={{ color: 'var(--on-light-muted)' }}
             >
               {t('ctaSecondary')}
             </a>
