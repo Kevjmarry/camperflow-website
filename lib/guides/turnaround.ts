@@ -1,0 +1,150 @@
+import type {GuideEntry} from './types';
+
+// Practical advice only: no statistics, no legal requirements. Product claims match the live site.
+export const turnaround: GuideEntry = {
+  published: '2026-12-27',
+  updated: '2026-12-27',
+  landing: 'campervan',
+  en: {
+    title: 'Turning a campervan around between rentals: a cleaning and prep checklist',
+    metaTitle: 'Campervan turnaround checklist between rentals',
+    description: 'How to turn a rental campervan around between guests: cleaning, restocking, checks and repairs, in an order that works on a busy changeover day.',
+    intro: 'In high season, one van can come back in the morning and go out again the same afternoon. The turnaround in between decides whether the next guest finds a clean, complete, working van or spends the first evening of their trip on the phone to you. A fixed order of work makes it faster and keeps anything from being missed.',
+    blocks: [
+      {type: 'h2', text: 'Start with the return'},
+      {type: 'p', text: 'The turnaround starts before the cleaning does. A thorough return check tells the team what they are dealing with: damage to repair, items missing from the inventory, a heater the guest said stopped working. Anything found at return is far easier to sort out than something discovered by the next guest.'},
+      {type: 'checklist', items: [
+        'Return checklist completed with photos, before any cleaning starts',
+        'New damage and faults noted, with a decision on whether the van can still go out',
+        'Missing or broken items listed so they can be replaced',
+        'Anything the guest reported asked about while they are still there',
+      ]},
+      {type: 'tip', text: 'Ask returning guests one simple question: "Did anything not work?" Many small faults are never reported unless someone asks.'},
+
+      {type: 'h2', text: 'Empty and strip'},
+      {type: 'p', text: 'Get everything out first, so the cleaning can be done in one pass.'},
+      {type: 'checklist', items: [
+        'Bedding, towels and tea towels out for washing',
+        'Bins emptied, fridge and cupboards cleared of food left behind',
+        'Toilet cassette emptied, rinsed and refilled with the right chemical',
+        'Waste water tank emptied',
+        'Lost property bagged and labelled with the booking',
+        'Rugs and removable mats out',
+      ]},
+
+      {type: 'h2', text: 'Clean in a fixed order'},
+      {type: 'p', text: 'Work from top to bottom and from the back of the van to the door, so dust and dirt never land on a surface that is already clean. The same order every time also makes it easier to check the work afterwards.'},
+      {type: 'checklist', items: [
+        'Roof vents, light fittings and high cupboards',
+        'Kitchen: hob, sink, fridge inside and seals, cupboard insides',
+        'Washroom: toilet, basin, shower tray and drain',
+        'Table, worktops and every handle and switch',
+        'Upholstery checked for stains and vacuumed',
+        'Windows and mirrors inside',
+        'Cab: dashboard, steering wheel, footwells and door pockets',
+        'Floors vacuumed and mopped last',
+        'Exterior washed, with windows, mirrors and lights clean',
+      ]},
+
+      {type: 'h2', text: 'Restock and refill'},
+      {type: 'checklist', items: [
+        'Fresh bedding and towels, if you supply them',
+        'Kitchen kit complete against the inventory list',
+        'Consumables: toilet chemical, washing-up liquid, bin bags, toilet roll',
+        'Fresh water filled, if your terms promise it',
+        'Gas bottles checked, and a full spare fitted if you supply one',
+        'Fuel or charge level as your terms promise',
+        'Camping chairs, table, levelling ramps, hookup cable and hose back in place',
+        'Vehicle documents, breakdown number and your contact details in the van',
+      ]},
+
+      {type: 'h2', text: 'Check before you call it ready'},
+      {type: 'p', text: 'A quick final check by someone who did not do the cleaning catches most misses. It does not need to be long, just consistent.'},
+      {type: 'checklist', items: [
+        'Heating, hot water, fridge and water pump all work',
+        'Lights inside and out, including the indicators',
+        'Leisure battery charged',
+        'Tyres look right, with no warning lights on the dashboard',
+        'No smell of damp, smoke or old food',
+        'Faults from the return fixed, or recorded with a decision on them',
+      ]},
+
+      {type: 'h2', text: 'Know which vans are ready'},
+      {type: 'p', text: 'On a busy day the hardest part is often not the cleaning but knowing the status of every van: which ones are back, which are being cleaned, which have an open fault and which are ready to go. A whiteboard or a group chat works for two vans; with more, things get lost. Give every van a clear status and make sure only a checked van can be marked ready.'},
+      {type: 'p', text: 'In CamperFlow, completing the return checklist updates the van\'s readiness: queued for cleaning or cleared for the next rental. The operations board shows today\'s pickups and returns next to each van\'s readiness, and vans with open issues or incomplete prep checks are flagged before they reach a guest.'},
+    ],
+    ctaTitle: 'See every turnaround on one board',
+    ctaBody: 'CamperFlow shows today\'s pickups, returns and the readiness of every van on any phone. Try everything free for {days} days, no card needed.',
+  },
+  de: {
+    title: 'Das Wohnmobil zwischen zwei Vermietungen aufbereiten: Checkliste für Reinigung und Vorbereitung',
+    metaTitle: 'Wohnmobil-Aufbereitung zwischen Vermietungen',
+    description: 'So bereiten Sie einen Mietcamper zwischen zwei Gästen auf: Reinigung, Auffüllen, Prüfungen und Reparaturen in einer festen Reihenfolge für volle Wechseltage.',
+    intro: 'In der Hauptsaison kommt ein Fahrzeug morgens zurück und geht am Nachmittag wieder raus. Die Aufbereitung dazwischen entscheidet, ob der nächste Gast ein sauberes, vollständiges und funktionierendes Fahrzeug bekommt oder den ersten Abend seiner Reise mit Ihnen telefoniert. Eine feste Reihenfolge macht die Arbeit schneller und sorgt dafür, dass nichts vergessen wird.',
+    blocks: [
+      {type: 'h2', text: 'Mit der Rückgabe beginnen'},
+      {type: 'p', text: 'Die Aufbereitung beginnt vor der Reinigung. Eine gründliche Rückgabeprüfung zeigt dem Team, was zu tun ist: Schäden, die repariert werden müssen, fehlendes Inventar, eine Heizung, die laut Gast nicht mehr ging. Was bei der Rückgabe auffällt, lässt sich viel leichter klären als etwas, das erst der nächste Gast entdeckt.'},
+      {type: 'checklist', items: [
+        'Rückgabe-Checkliste mit Fotos abgeschlossen, bevor die Reinigung beginnt',
+        'Neue Schäden und Defekte notiert, mit einer Entscheidung, ob das Fahrzeug weiter vermietet werden kann',
+        'Fehlende oder defekte Teile aufgelistet, damit sie ersetzt werden',
+        'Gemeldete Probleme nachgefragt, solange der Gast noch da ist',
+      ]},
+      {type: 'tip', text: 'Stellen Sie jedem Gast bei der Rückgabe eine einfache Frage: „Hat etwas nicht funktioniert?“ Viele kleine Defekte werden nur gemeldet, wenn jemand fragt.'},
+
+      {type: 'h2', text: 'Ausräumen'},
+      {type: 'p', text: 'Räumen Sie zuerst alles aus, damit die Reinigung in einem Durchgang erledigt werden kann.'},
+      {type: 'checklist', items: [
+        'Bettwäsche, Handtücher und Geschirrtücher in die Wäsche',
+        'Mülleimer geleert, Kühlschrank und Schränke von Essensresten befreit',
+        'Toilettenkassette geleert, ausgespült und mit dem richtigen Zusatz befüllt',
+        'Abwassertank geleert',
+        'Fundsachen eingepackt und mit der Buchung beschriftet',
+        'Teppiche und lose Matten herausgenommen',
+      ]},
+
+      {type: 'h2', text: 'In fester Reihenfolge reinigen'},
+      {type: 'p', text: 'Arbeiten Sie von oben nach unten und von hinten zur Tür, damit Staub und Schmutz nie auf eine bereits saubere Fläche fallen. Dieselbe Reihenfolge macht es außerdem leichter, die Arbeit danach zu prüfen.'},
+      {type: 'checklist', items: [
+        'Dachlüfter, Leuchten und Oberschränke',
+        'Küche: Kocher, Spüle, Kühlschrank innen und Dichtungen, Schränke innen',
+        'Bad: Toilette, Waschbecken, Duschwanne und Abfluss',
+        'Tisch, Arbeitsflächen und alle Griffe und Schalter',
+        'Polster auf Flecken geprüft und abgesaugt',
+        'Fenster und Spiegel innen',
+        'Fahrerhaus: Armaturenbrett, Lenkrad, Fußräume und Türfächer',
+        'Boden zuletzt gesaugt und gewischt',
+        'Außenwäsche, Fenster, Spiegel und Leuchten sauber',
+      ]},
+
+      {type: 'h2', text: 'Auffüllen und ergänzen'},
+      {type: 'checklist', items: [
+        'Frische Bettwäsche und Handtücher, wenn Sie sie stellen',
+        'Küchenausstattung vollständig laut Inventarliste',
+        'Verbrauchsmaterial: Toilettenzusatz, Spülmittel, Müllbeutel, Toilettenpapier',
+        'Frischwasser aufgefüllt, wenn Ihre Bedingungen das zusagen',
+        'Gasflaschen geprüft, volle Ersatzflasche dabei, wenn Sie eine stellen',
+        'Tank- oder Ladestand wie in Ihren Bedingungen zugesagt',
+        'Campingstühle, Tisch, Auffahrkeile, Stromkabel und Schlauch an ihrem Platz',
+        'Fahrzeugpapiere, Pannennummer und Ihre Kontaktdaten im Fahrzeug',
+      ]},
+
+      {type: 'h2', text: 'Prüfen, bevor es „bereit“ heißt'},
+      {type: 'p', text: 'Eine kurze Endkontrolle durch jemanden, der nicht selbst gereinigt hat, findet die meisten Lücken. Sie muss nicht lang sein, nur jedes Mal gleich.'},
+      {type: 'checklist', items: [
+        'Heizung, Warmwasser, Kühlschrank und Wasserpumpe funktionieren',
+        'Beleuchtung innen und außen, auch die Blinker',
+        'Aufbaubatterie geladen',
+        'Reifen in Ordnung, keine Warnleuchten im Armaturenbrett',
+        'Kein Geruch nach Feuchtigkeit, Rauch oder alten Lebensmitteln',
+        'Defekte aus der Rückgabe behoben oder mit einer Entscheidung festgehalten',
+      ]},
+
+      {type: 'h2', text: 'Wissen, welche Fahrzeuge bereit sind'},
+      {type: 'p', text: 'An vollen Tagen ist oft nicht die Reinigung das Schwierigste, sondern der Überblick: Welche Fahrzeuge sind zurück, welche werden gereinigt, wo gibt es einen offenen Defekt, und welche können raus? Für zwei Fahrzeuge reichen ein Whiteboard oder ein Gruppenchat, bei mehr geht etwas verloren. Geben Sie jedem Fahrzeug einen klaren Status, und lassen Sie nur ein geprüftes Fahrzeug als bereit markieren.'},
+      {type: 'p', text: 'In CamperFlow aktualisiert die abgeschlossene Rückgabe-Checkliste den Status des Fahrzeugs: zur Reinigung vorgemerkt oder für die nächste Vermietung freigegeben. Das Operations-Board zeigt die heutigen Abholungen und Rückgaben neben dem Status jedes Fahrzeugs, und Fahrzeuge mit offenen Problemen oder unvollständigen Vorbereitungen werden markiert, bevor sie bei einem Gast ankommen.'},
+    ],
+    ctaTitle: 'Jeden Fahrzeugwechsel auf einem Board sehen',
+    ctaBody: 'CamperFlow zeigt die heutigen Abholungen, Rückgaben und den Status jedes Fahrzeugs auf jedem Smartphone. {days} Tage alles kostenlos testen, keine Karte nötig.',
+  },
+};

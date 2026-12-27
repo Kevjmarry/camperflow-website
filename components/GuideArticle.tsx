@@ -53,6 +53,17 @@ function Block({block, tipLabel}: {block: GuideBlock; tipLabel: string}) {
           {fill(block.text)}
         </aside>
       );
+    case 'link':
+      return (
+        <p className="mb-6">
+          <Link href={block.href} className="inline-flex items-center gap-1.5 text-[16px] font-semibold hover:underline" style={{color: 'var(--blue-brand)'}}>
+            {fill(block.text)}
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5">
+              <path d="M3 8h10M8 3l5 5-5 5" />
+            </svg>
+          </Link>
+        </p>
+      );
   }
 }
 
@@ -63,7 +74,9 @@ export default async function GuideArticle({guideKey, locale}: {guideKey: GuideK
   const ui = GUIDES_UI[locale];
   const tPricing = await getTranslations('pricingPage');
   const headings = g.blocks.filter((b): b is {type: 'h2'; text: string} => b.type === 'h2');
-  const others = GUIDE_KEYS.filter((k) => k !== guideKey);
+  // Up to four other guides, starting with the ones after this one, so each guide links to different neighbours.
+  const at = GUIDE_KEYS.indexOf(guideKey);
+  const others = [...GUIDE_KEYS.slice(at + 1), ...GUIDE_KEYS.slice(0, at)].slice(0, 4);
   const trialHref = `https://app.camperflow.io/${locale}/signup?plan=core`;
   const landing = landingSlug(entry.landing, locale);
 
@@ -106,7 +119,7 @@ export default async function GuideArticle({guideKey, locale}: {guideKey: GuideK
             <Link href="/guides" className="hover:underline">{ui.guides}</Link>
           </nav>
 
-          <h1 className="text-[32px] sm:text-[42px] font-bold leading-[1.12] tracking-tight mb-5" style={{color: 'var(--on-light-primary)'}}>
+          <h1 className="text-[32px] sm:text-[42px] font-bold leading-[1.12] tracking-tight mb-5 hyphens-auto break-words" style={{color: 'var(--on-light-primary)'}}>
             {g.title}
           </h1>
           <p className="text-[13px] mb-6" style={{color: 'var(--on-light-muted)'}}>

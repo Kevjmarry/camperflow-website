@@ -6,11 +6,17 @@ import type {GuideEntry} from './types';
 import {handoverChecklist} from './handover-checklist';
 import {damageEvidence} from './damage-evidence';
 import {guestPreparation} from './guest-preparation';
+import {turnaround} from './turnaround';
+import {seasonStart} from './season-start';
+import {directBookings} from './direct-bookings';
 
 export const GUIDES: Record<GuideKey, GuideEntry> = {
   handoverChecklist,
   damageEvidence,
   guestPreparation,
+  turnaround,
+  seasonStart,
+  directBookings,
 };
 
 /** Reading time from the word count, at about 200 words a minute. */
