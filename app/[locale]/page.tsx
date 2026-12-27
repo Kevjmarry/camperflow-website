@@ -11,6 +11,12 @@ import FounderSection from '@/components/FounderSection';
 import FinalCtaSection from '@/components/FinalCtaSection';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
+import HomeJsonLd from '@/components/HomeJsonLd';
+import {pageMetadata} from '@/lib/metadata';
+
+export function generateMetadata({params}: {params: Promise<{locale: string}>}) {
+  return pageMetadata(params, 'home');
+}
 
 export default function LocalePage() {
   return (
@@ -22,6 +28,7 @@ export default function LocalePage() {
         .homepage .ribbon-root { mix-blend-mode: multiply; }
         .homepage main, .homepage footer { position: relative; z-index: 25; }
       `}</style>
+      <HomeJsonLd />
       <AnimatedRibbon />
       <Navbar />
       <main>

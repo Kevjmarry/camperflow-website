@@ -4,6 +4,7 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, getTranslations} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
 import SiteEffects from '@/components/SiteEffects';
+import {SITE_URL} from '@/lib/seo';
 import '../globals.css';
 
 const geistSans = Geist({
@@ -24,6 +25,7 @@ export async function generateMetadata({
   const {locale} = await params;
   const t = await getTranslations({locale, namespace: 'meta'});
   return {
+    metadataBase: new URL(SITE_URL),
     title: {default: t('homeTitle'), template: '%s | CamperFlow'},
     description: t('homeDescription'),
   };
