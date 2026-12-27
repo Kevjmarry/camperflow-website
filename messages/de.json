@@ -2231,6 +2231,98 @@
         ],
         "ctaHeadline": "Testen Sie CamperFlow neben Ihrem jetzigen System",
         "ctaBody": "{days} Tage kostenlos mit allem, keine Karte nötig. Oder buchen Sie eine Demo, und wir zeigen Ihnen alles."
+      },
+      "rentsoft": {
+        "footerLabel": "Rentsoft-Alternative",
+        "metaTitle": "Rentsoft-Alternative",
+        "metaDescription": "Sie suchen eine Rentsoft-Alternative? CamperFlow ist nur für Camper- und Wohnmobilvermietungen gemacht, mit veröffentlichten Preisen ab {price} pro Monat und {days} Tagen kostenlosem Test.",
+        "heroBadge": "Rentsoft-Alternative",
+        "heroHeadline": "Eine Rentsoft-Alternative, nur für Camper- und Wohnmobilvermietungen gemacht",
+        "heroBody": "Rentsoft deckt Vermietungen aller Art ab. CamperFlow macht eine Sache: Es organisiert Camper-, Wohnmobil- und Wohnwagenvermietungen, mit einem Operations-Board, Übergabe-Checklisten mit Fotos und einem Gästeportal für jede Buchung, dazu optional Online-Buchung und digitale Verträge. Die Preise beginnen bei {price} pro Monat, und Sie können {days} Tage alles kostenlos testen.",
+        "tableBadge": "Im Vergleich",
+        "tableHeadline": "Rentsoft und CamperFlow auf einen Blick",
+        "themName": "Rentsoft",
+        "rows": [
+          {
+            "label": "Gemacht für",
+            "them": "Vermietungen aller Art: Autos, Wohnmobile, Anhänger, Werkzeug, Boote, E-Bikes und mehr.",
+            "us": "Camper-, Wohnmobil- und Wohnwagenvermietungen."
+          },
+          {
+            "label": "Preise",
+            "them": "Nicht veröffentlicht. Individuelles Angebot nach Anzahl der User und Mietobjekte.",
+            "us": "Veröffentlicht: ab {price} pro Monat zzgl. MwSt., Pläne für {minVehicles} bis {maxVehicles} Fahrzeuge."
+          },
+          {
+            "label": "Kostenloser Test",
+            "them": "14 Tage, keine Kreditkarte nötig.",
+            "us": "{days} Tage mit allem, keine Karte nötig."
+          },
+          {
+            "label": "Sprachen der Online-Buchung",
+            "them": "Deutsch und Englisch.",
+            "us": "Englisch, Deutsch, Slowakisch, Polnisch und Tschechisch."
+          },
+          {
+            "label": "Wie es läuft",
+            "them": "Im Browser auf Computer, Tablet und Smartphone.",
+            "us": "Im Browser auf jedem Smartphone, Tablet oder Computer. Kein App-Download."
+          },
+          {
+            "label": "Unternehmen",
+            "them": "Rentsoft GmbH, Königsdorf, Deutschland. Gegründet 2017.",
+            "us": "Epic Travel s. r. o., Slowakei."
+          }
+        ],
+        "tableNote": "Die Angaben zu Rentsoft stammen von rentsoft.de und wurden am 27. Dezember 2026 geprüft. Produkte ändern sich, prüfen Sie daher die Website für den aktuellen Stand. Rentsoft ist eine Marke ihres Inhabers; CamperFlow steht in keiner Verbindung dazu.",
+        "suitsThem": {
+          "badge": "Fair bleiben",
+          "headline": "Wann Rentsoft besser passen kann",
+          "body": "Jede Vermietung ist anders. Nach den Angaben auf der Rentsoft-Website kann Rentsoft besser passen, wenn Sie Folgendes brauchen:",
+          "items": [
+            {
+              "icon": "doc",
+              "title": "Rechnungen und E-Rechnung",
+              "desc": "Rentsoft erstellt Rechnungen und Mahnungen und unterstützt die E-Rechnung (ZUGFeRD). CamperFlow stellt keine Steuerrechnungen aus: Sie erstellen sie in Ihrer Buchhaltungssoftware, und CamperFlow exportiert Zahlungen als monatliche CSV-Datei."
+            },
+            {
+              "icon": "link",
+              "title": "DATEV, Lexware und mobile.de",
+              "desc": "Rentsoft nennt Schnittstellen zu DATEV, Lexware und mobile.de. CamperFlow hat keine davon."
+            },
+            {
+              "icon": "layers",
+              "title": "Mehr vermieten als Camper",
+              "desc": "Wenn Sie auch Autos, Anhänger, E-Bikes oder Geräte vermieten, deckt Rentsoft viele Mietarten in einem System ab. CamperFlow ist für Camper, Wohnmobile und Wohnwagen gemacht."
+            },
+            {
+              "icon": "star",
+              "title": "Lange Erfahrung am Markt",
+              "desc": "Rentsoft gibt an, 2017 gegründet worden zu sein und von mehr als 2.400 Vermietern genutzt zu werden. CamperFlow ist jünger, entwickelt von einem Campervermieter."
+            }
+          ]
+        },
+        "faqHeadline": "Wechsel von Rentsoft: häufige Fragen",
+        "faq": [
+          {
+            "q": "Kann ich CamperFlow testen, während ich mein jetziges System weiter nutze?",
+            "a": "Ja. CamperFlow kann neben einem Buchungssystem laufen, Sie können also während des {days}-tägigen Tests beides nutzen. Keine Karte nötig."
+          },
+          {
+            "q": "Kann ich meine bestehenden Buchungen übernehmen?",
+            "a": "Ja. CamperFlow importiert Buchungen aus einer Datei oder einem anderen System. Wenn Sie Ihre Buchungen aus Ihrer jetzigen Software exportieren können, können Sie sie übernehmen."
+          },
+          {
+            "q": "Was kostet CamperFlow?",
+            "a": "Die Pläne beginnen bei {price} pro Monat zzgl. MwSt., je nach Anzahl der Fahrzeuge und Mitarbeitenden. Online-Buchung und Digitale Verträge sind optionale Add-ons. Bei jährlicher Zahlung zahlen Sie {paidMonths} Monate statt 12."
+          },
+          {
+            "q": "Steht CamperFlow in Verbindung mit Rentsoft?",
+            "a": "Nein. CamperFlow ist ein unabhängiges Produkt der Epic Travel s. r. o. aus der Slowakei."
+          }
+        ],
+        "ctaHeadline": "Testen Sie CamperFlow neben Ihrem jetzigen System",
+        "ctaBody": "{days} Tage kostenlos mit allem, keine Karte nötig. Oder buchen Sie eine Demo, und wir zeigen Ihnen alles."
       }
     }
   }
