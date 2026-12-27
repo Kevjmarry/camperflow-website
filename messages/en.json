@@ -2277,6 +2277,200 @@
         ],
         "ctaHeadline": "Try CamperFlow alongside your current system",
         "ctaBody": "{days} days free with everything included, no card needed. Or book a demo and we'll show you around."
+      },
+      "rentsoft": {
+        "footerLabel": "Rentsoft alternative",
+        "metaTitle": "Rentsoft alternative",
+        "metaDescription": "Looking for a Rentsoft alternative? CamperFlow is built only for campervan and motorhome rentals, with published prices from {price} a month and a {days}-day free trial.",
+        "heroBadge": "Rentsoft alternative",
+        "heroHeadline": "A Rentsoft alternative built only for campervan and motorhome rentals",
+        "heroBody": "Rentsoft covers rental of all kinds. CamperFlow does one thing: it runs campervan, motorhome and caravan rentals, with an operations board, handover checklists with photos and a guest portal for every booking, plus optional online booking and digital contracts. Prices start at {price} a month, and you can try everything free for {days} days.",
+        "tableBadge": "Side by side",
+        "tableHeadline": "Rentsoft and CamperFlow at a glance",
+        "themName": "Rentsoft",
+        "rows": [
+          {
+            "label": "Built for",
+            "them": "Rental of all kinds: cars, motorhomes, trailers, tools, boats, e-bikes and more.",
+            "us": "Campervan, motorhome and caravan rental companies."
+          },
+          {
+            "label": "Prices",
+            "them": "Not published. Individual quote based on the number of users and rental objects.",
+            "us": "Published: from {price} a month excl. VAT, with plans for {minVehicles} to {maxVehicles} vehicles."
+          },
+          {
+            "label": "Free trial",
+            "them": "14 days, no card needed.",
+            "us": "{days} days with everything included, no card needed."
+          },
+          {
+            "label": "Guest booking languages",
+            "them": "German and English.",
+            "us": "English, German, Slovak, Polish and Czech."
+          },
+          {
+            "label": "How it runs",
+            "them": "In the browser on computer, tablet and phone.",
+            "us": "In the browser on any phone, tablet or computer. No app download."
+          },
+          {
+            "label": "Company",
+            "them": "Rentsoft GmbH, Königsdorf, Germany. Founded in 2017.",
+            "us": "Epic Travel s. r. o., Slovakia."
+          }
+        ],
+        "tableNote": "Rentsoft information is taken from rentsoft.de and was checked on 27 December 2026. Products change, so check their website for the latest details. Rentsoft is a brand of its owner; CamperFlow is not connected with it.",
+        "suitsThem": {
+          "badge": "Being fair",
+          "headline": "When Rentsoft may suit you better",
+          "body": "Every rental company is different. Based on what Rentsoft says on its website, it may be the better fit if you need:",
+          "items": [
+            {
+              "icon": "doc",
+              "title": "Invoices and e-invoicing",
+              "desc": "Rentsoft creates invoices and dunning letters and supports e-invoicing (ZUGFeRD). CamperFlow doesn't issue tax invoices: you issue them in your accounting software, and CamperFlow exports payments as a monthly CSV file."
+            },
+            {
+              "icon": "link",
+              "title": "DATEV, Lexware and mobile.de",
+              "desc": "Rentsoft lists interfaces to DATEV, Lexware and mobile.de. CamperFlow has none of these."
+            },
+            {
+              "icon": "layers",
+              "title": "Renting more than campers",
+              "desc": "If you also rent cars, trailers, e-bikes or equipment, Rentsoft covers many rental types in one system. CamperFlow is built for campervans, motorhomes and caravans."
+            },
+            {
+              "icon": "star",
+              "title": "A long track record",
+              "desc": "Rentsoft says it was founded in 2017 and is used by more than 2,400 rental companies. CamperFlow is newer, built by a campervan rental operator."
+            }
+          ]
+        },
+        "faqHeadline": "Switching from Rentsoft: common questions",
+        "faq": [
+          {
+            "q": "Can I try CamperFlow while I still use my current system?",
+            "a": "Yes. CamperFlow can run alongside a booking system, so you can use both during the {days}-day trial. No card needed."
+          },
+          {
+            "q": "Can I bring my existing bookings?",
+            "a": "Yes. CamperFlow imports bookings from a file or another system. If you can export your bookings from your current software, you can bring them in."
+          },
+          {
+            "q": "How much does CamperFlow cost?",
+            "a": "Plans start at {price} a month excl. VAT, depending on how many vehicles and staff you have. Online booking and Digital contracts are optional add-ons. Paid yearly, you pay {paidMonths} months instead of 12."
+          },
+          {
+            "q": "Is CamperFlow connected with Rentsoft?",
+            "a": "No. CamperFlow is an independent product made by Epic Travel s. r. o. in Slovakia."
+          }
+        ],
+        "ctaHeadline": "Try CamperFlow alongside your current system",
+        "ctaBody": "{days} days free with everything included, no card needed. Or book a demo and we'll show you around."
+      },
+      "wheelbase": {
+        "footerLabel": "Wheelbase alternative",
+        "metaTitle": "Wheelbase alternative",
+        "metaDescription": "Looking for a Wheelbase alternative in Europe? CamperFlow is campervan and motorhome rental software with prices in euros from {price} a month and a {days}-day free trial.",
+        "heroBadge": "Wheelbase alternative",
+        "heroHeadline": "A Wheelbase alternative for European campervan and motorhome rentals",
+        "heroBody": "CamperFlow is built in Europe for campervan and motorhome rental companies: prices in euros, English, German, Slovak, Polish and Czech for staff and guests, an operations board, handover checklists with photos and a guest portal for every booking. Plans start at {price} a month, and you can try everything free for {days} days.",
+        "tableBadge": "Side by side",
+        "tableHeadline": "Wheelbase and CamperFlow at a glance",
+        "themName": "Wheelbase",
+        "rows": [
+          {
+            "label": "Built for",
+            "them": "RV and car rental fleets of 5 to 500 vehicles. Prices in dollars; active in 11 countries and 48 US states, according to Wheelbase.",
+            "us": "Campervan, motorhome and caravan rental companies with {minVehicles} to {maxVehicles} vehicles. Prices in euros."
+          },
+          {
+            "label": "Prices",
+            "them": "Plans named Essentials, Growth and Pro. Per-plan prices are not shown on the pricing page.",
+            "us": "Published: from {price} a month excl. VAT."
+          },
+          {
+            "label": "Languages",
+            "them": "Not stated on their website.",
+            "us": "English, German, Slovak, Polish and Czech, for staff and guests."
+          },
+          {
+            "label": "Staff app",
+            "them": "Apps in the App Store and Google Play.",
+            "us": "Runs in the browser on any phone, tablet or computer. No app download."
+          },
+          {
+            "label": "Marketplace",
+            "them": "Syncs RV fleets with the Outdoorsy marketplace.",
+            "us": "Imports bookings and syncs calendars by iCal. No marketplace connection."
+          },
+          {
+            "label": "Company",
+            "them": "Wheelbase. Its CEO also leads the Outdoorsy Group.",
+            "us": "Epic Travel s. r. o., Slovakia."
+          }
+        ],
+        "tableNote": "Wheelbase information is taken from wheelbasepro.com and was checked on 27 December 2026. Products change, so check their website for the latest details. Wheelbase is a brand of its owner; CamperFlow is not connected with it.",
+        "suitsThem": {
+          "badge": "Being fair",
+          "headline": "When Wheelbase may suit you better",
+          "body": "Every rental company is different. Based on what Wheelbase says on its website, it may be the better fit if you need:",
+          "items": [
+            {
+              "icon": "van",
+              "title": "Bigger or mixed fleets",
+              "desc": "Wheelbase is built for fleets of 5 to 500 vehicles and can manage RVs and cars from one dashboard. CamperFlow's plans go up to {maxVehicles} vehicles."
+            },
+            {
+              "icon": "globe",
+              "title": "The Outdoorsy marketplace",
+              "desc": "Wheelbase syncs RV fleets with the Outdoorsy marketplace. CamperFlow has no marketplace connection."
+            },
+            {
+              "icon": "shield",
+              "title": "Insurance and driver checks",
+              "desc": "Wheelbase offers embedded insurance, roadside assistance and driver screening. CamperFlow doesn't sell insurance."
+            },
+            {
+              "icon": "compass",
+              "title": "Telematics and GPS",
+              "desc": "Wheelbase connects to telematics and GPS tracking providers. CamperFlow doesn't track vehicles."
+            },
+            {
+              "icon": "chart",
+              "title": "Dynamic pricing",
+              "desc": "Wheelbase offers dynamic pricing that adjusts for seasonality and demand. In CamperFlow you set seasons, prices and minimum nights yourself."
+            },
+            {
+              "icon": "phone",
+              "title": "Native phone apps",
+              "desc": "Wheelbase has apps in the App Store and Google Play. CamperFlow runs in the browser, with no app to install."
+            }
+          ]
+        },
+        "faqHeadline": "Switching from Wheelbase: common questions",
+        "faq": [
+          {
+            "q": "Can I try CamperFlow while I still use my current system?",
+            "a": "Yes. CamperFlow can run alongside a booking system, so you can use both during the {days}-day trial. No card needed."
+          },
+          {
+            "q": "Can I bring my existing bookings?",
+            "a": "Yes. CamperFlow imports bookings from a file or another system. If you can export your bookings from your current software, you can bring them in."
+          },
+          {
+            "q": "What currency are CamperFlow's prices in?",
+            "a": "Euros. Plans start at {price} a month excl. VAT, depending on how many vehicles and staff you have. Online booking and Digital contracts are optional add-ons."
+          },
+          {
+            "q": "Is CamperFlow connected with Wheelbase or Outdoorsy?",
+            "a": "No. CamperFlow is an independent product made by Epic Travel s. r. o. in Slovakia."
+          }
+        ],
+        "ctaHeadline": "Try CamperFlow alongside your current system",
+        "ctaBody": "{days} days free with everything included, no card needed. Or book a demo and we'll show you around."
       }
     }
   }

@@ -77,10 +77,18 @@ export const LANDING_PAGES = {
   rv: {
     en: 'rv-rental-software',
   },
-  // Comparison page: English and German only (Womoplus sells mainly in Germany).
+  // Comparison pages. Womoplus sells mainly in Germany: English and German.
   womoplus: {
     en: 'womoplus-alternative',
     de: 'womoplus-alternative',
+  },
+  // Rentsoft is German: English and German. Wheelbase is US-focused: English only.
+  rentsoft: {
+    en: 'rentsoft-alternative',
+    de: 'rentsoft-alternative',
+  },
+  wheelbase: {
+    en: 'wheelbase-alternative',
   },
 } as const satisfies Record<string, Partial<Record<string, string>>>;
 
@@ -92,7 +100,7 @@ export const LANDING_KEYS = Object.keys(LANDING_PAGES) as LandingKey[];
 export const VEHICLE_KEYS: LandingKey[] = ['campervan', 'motorhome', 'caravan', 'rv'];
 
 /** Comparison pages ("Womoplus alternative"). */
-export const COMPARE_KEYS: LandingKey[] = ['womoplus'];
+export const COMPARE_KEYS: LandingKey[] = ['womoplus', 'rentsoft', 'wheelbase'];
 
 /** Where the language switcher sends a page that has no version in the chosen language. */
 export const LANDING_FALLBACK: Partial<Record<LandingKey, LandingKey>> = {rv: 'motorhome'};
