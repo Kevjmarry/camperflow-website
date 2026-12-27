@@ -161,6 +161,18 @@ export const GUIDE_PAGES = {
     en: 'what-to-send-campervan-guests-before-pickup',
     de: 'was-mietgaeste-vor-der-abholung-brauchen',
   },
+  turnaround: {
+    en: 'campervan-turnaround-between-rentals',
+    de: 'wohnmobil-aufbereitung-zwischen-vermietungen',
+  },
+  seasonStart: {
+    en: 'campervan-rental-season-start-checklist',
+    de: 'saisonstart-checkliste-wohnmobilvermietung',
+  },
+  directBookings: {
+    en: 'direct-bookings-campervan-rental',
+    de: 'direktbuchungen-wohnmobilvermietung',
+  },
 } as const satisfies Record<string, Record<(typeof GUIDE_LOCALES)[number], string>>;
 
 export type GuideKey = keyof typeof GUIDE_PAGES;

@@ -9,7 +9,9 @@ export type GuideBlock =
   | {type: 'p'; text: string}
   | {type: 'list'; items: string[]}
   | {type: 'checklist'; items: string[]}
-  | {type: 'tip'; text: string};
+  | {type: 'tip'; text: string}
+  /** A link to another page of the site, shown as an arrow link. `href` without the language, e.g. '/online-booking'. */
+  | {type: 'link'; href: string; text: string};
 
 export type Guide = {
   /** The page's <h1>. */
