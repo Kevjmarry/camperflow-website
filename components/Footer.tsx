@@ -1,5 +1,6 @@
-import {useTranslations} from 'next-intl';
+import {useLocale, useTranslations} from 'next-intl';
 import {Link} from '@/navigation';
+import {landingKeysFor, landingSlug} from '@/lib/seo';
 
 const productLinks = [
   {key: 'operations', href: '/operations'},
@@ -21,6 +22,10 @@ const companyLinks = [
 export default function Footer() {
   const t = useTranslations('nav');
   const tCommon = useTranslations('common');
+  const tLanding = useTranslations('landing');
+  const locale = useLocale();
+  // The keyword landing pages that exist in this language (RV is English only).
+  const landingLinks = landingKeysFor(locale).map((key) => ({key, href: `/${landingSlug(key, locale)}`}));
   return (
     <footer
       style={{
@@ -32,7 +37,7 @@ export default function Footer() {
     >
       {/* Main columns */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
           {/* Brand + positioning line */}
           <div>
@@ -67,6 +72,29 @@ export default function Footer() {
                     style={{color: '#475569'}}
                   >
                     {t(key)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Keyword landing pages */}
+          <div>
+            <p
+              className="text-[10px] font-semibold uppercase tracking-widest mb-3.5"
+              style={{color: '#94a3b8'}}
+            >
+              {tLanding('shared.footerHeading')}
+            </p>
+            <ul className="space-y-2.5">
+              {landingLinks.map(({key, href}) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    className="text-[13px] hover:text-[#0f172a] transition-colors"
+                    style={{color: '#475569'}}
+                  >
+                    {tLanding(`vehicles.${key}`)}
                   </Link>
                 </li>
               ))}

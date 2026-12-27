@@ -1911,5 +1911,226 @@
     "srSummary": "Prowizja {commission} rocznie. CamperFlow {camperflow} rocznie. Zostaje Ci {keep} rocznie.",
     "srNegative": "Prowizja {commission} rocznie. CamperFlow {camperflow} rocznie. Przy tej wielkości prowizja kosztuje mniej niż CamperFlow.",
     "srContact": "Prowizja {commission} rocznie. Przy więcej niż {max} pojazdach skontaktuj się z nami w sprawie planu."
+  },
+  "landing": {
+    "vehicles": {
+      "campervan": "Wypożyczalnie campervanów",
+      "motorhome": "Wypożyczalnie kamperów",
+      "caravan": "Wypożyczalnie przyczep kempingowych"
+    },
+    "shared": {
+      "footerHeading": "Oprogramowanie dla",
+      "othersHeading": "CamperFlow dla innych flot",
+      "heroTrust": "Wypróbuj wszystko za darmo przez {days} dni. Bez karty płatniczej.",
+      "core": {
+        "badge": "Co robi",
+        "headline": "Wszystko między rezerwacją a zwrotem",
+        "items": [
+          {
+            "icon": "board",
+            "title": "Tablica operacyjna",
+            "desc": "Dzisiejsze wydania i zwroty, otwarte problemy i wszystko, co się opóźnia, na jednym ekranie dla całego zespołu."
+          },
+          {
+            "icon": "timeline",
+            "title": "Oś czasu rezerwacji",
+            "desc": "Każda rezerwacja według pojazdu na jednej osi czasu. Importuj rezerwacje z pliku lub innego systemu i synchronizuj kalendarze przez iCal."
+          },
+          {
+            "icon": "checklist",
+            "title": "Listy kontrolne ze zdjęciami",
+            "desc": "Zespół przechodzi przy każdym wydaniu i zwrocie tę samą listę kontrolną na dowolnym telefonie. Ukończone listy są blokowane, więc każdy zapis zostaje taki, jaki był."
+          },
+          {
+            "icon": "shield",
+            "title": "Terminy przeglądów i ubezpieczeń",
+            "desc": "Terminy przeglądów, serwisu i ubezpieczenia każdego pojazdu, oznaczane przed upływem."
+          },
+          {
+            "icon": "portal",
+            "title": "Portal gościa",
+            "desc": "Każda rezerwacja dostaje bezpieczny link dla gościa: odprawa online, godziny wydania i zwrotu, informacje o podróży i instrukcje. Bez aplikacji, bez konta."
+          },
+          {
+            "icon": "phone",
+            "title": "Działa bez zasięgu",
+            "desc": "Tablica operacyjna i dzisiejsze listy kontrolne otwierają się na tablecie nawet bez połączenia."
+          }
+        ]
+      },
+      "coreLink": "Zobacz wszystkie funkcje",
+      "addOns": {
+        "badge": "Dodatki",
+        "headline": "Przyjmuj rezerwacje i pracuj bez papieru, gdy będziesz gotowy",
+        "body": "Oba dodatki są zawarte w bezpłatnym okresie próbnym.",
+        "items": [
+          {
+            "icon": "widget",
+            "title": "Rezerwacje online",
+            "desc": "Widżet rezerwacji na Twojej stronie z Twoimi cenami, sezonami i dodatkami. Potwierdzaj zapytania ze skrzynki albo, z własnym kontem Stripe, włącz rezerwację natychmiastową z zaliczką kartą."
+          },
+          {
+            "icon": "pen",
+            "title": "Umowy cyfrowe",
+            "desc": "Umowy z Twoich własnych szablonów, wypełnione danymi z rezerwacji i podpisane przez gościa przy wydaniu. Treść umowy dostarczasz Ty; CamperFlow zapewnia podpis i dowody."
+          }
+        ]
+      },
+      "addOnsLink": "Porównaj plany i dodatki",
+      "pricingBadge": "Cennik",
+      "pricingHeadline": "Od {price} miesięcznie",
+      "pricingBody": "Plany dla {minVehicles}–{maxVehicles} pojazdów, ceny netto (bez VAT). Wypróbuj wszystko za darmo przez {days} dni, Twój plan plus oba dodatki. Bez karty płatniczej.",
+      "pricingLink": "Zobacz cennik",
+      "faqBadge": "Pytania"
+    },
+    "pages": {
+      "campervan": {
+        "metaTitle": "Oprogramowanie dla wypożyczalni campervanów",
+        "metaDescription": "Oprogramowanie dla wypożyczalni campervanów i busów kempingowych: tablica operacyjna, listy kontrolne ze zdjęciami, portal gościa, rezerwacje online i umowy cyfrowe. {days} dni za darmo.",
+        "heroBadge": "Oprogramowanie dla wypożyczalni campervanów",
+        "heroHeadline": "Oprogramowanie dla wypożyczalni campervanów",
+        "heroBody": "CamperFlow prowadzi codzienną pracę wypożyczalni campervanów: wydania i zwroty, listy kontrolne przy wydaniu ze zdjęciami, terminy przeglądów i portal gościa do każdej rezerwacji. Stworzony przez założyciela Epic Vans, wypożyczalni campervanów.",
+        "problems": {
+          "badge": "Dla campervanów",
+          "headline": "Krótkie wyjazdy, szybkie zmiany, goście bez doświadczenia",
+          "items": [
+            {
+              "icon": "repeat",
+              "title": "Szybkie zmiany",
+              "desc": "Gdy bus wraca rano, a po południu znowu wyjeżdża, tablica pokazuje dzisiejsze zwroty i wydania obok siebie. Zespół wie, od czego zacząć."
+            },
+            {
+              "icon": "camera",
+              "title": "Zdjęcia przy każdym wydaniu",
+              "desc": "Zdjęcia stanu przy wydaniu i zwrocie, zapisane w zablokowanej liście kontrolnej. Sporną szkodę wyjaśniasz dowodami, a nie z pamięci."
+            },
+            {
+              "icon": "compass",
+              "title": "Przygotowani goście",
+              "desc": "Goście w pierwszej podróży campervanem czytają Twoją instrukcję pojazdu i listę rzeczy w portalu gościa przed odbiorem."
+            }
+          ]
+        },
+        "faqHeadline": "Oprogramowanie dla wypożyczalni campervanów: najczęstsze pytania",
+        "faq": [
+          {
+            "q": "Czy muszę zastąpić swój system rezerwacji?",
+            "a": "Nie. CamperFlow działa obok systemu rezerwacji, którego już używasz: importuj rezerwacje lub synchronizuj kalendarze przez iCal. Jeśli chcesz przyjmować rezerwacje na własnej stronie, zrobi to dodatek Rezerwacje online."
+          },
+          {
+            "q": "Dla jakiej wielkości floty?",
+            "a": "Plany obejmują od {minVehicles} do {maxVehicles} pojazdów, więc pasuje do małej wypożyczalni i do rosnącej."
+          },
+          {
+            "q": "Czy zespół może korzystać z telefonu?",
+            "a": "Tak. Działa na każdym telefonie i tablecie, bez pobierania aplikacji. Tablica operacyjna i dzisiejsze listy kontrolne otwierają się nawet bez połączenia."
+          },
+          {
+            "q": "Czy jest darmowy okres próbny?",
+            "a": "Tak. {days} dni ze wszystkim, Twój plan plus oba dodatki. Bez karty płatniczej."
+          }
+        ],
+        "ctaHeadline": "Cała wypożyczalnia w jednym miejscu",
+        "ctaBody": "Wypróbuj CamperFlow za darmo przez {days} dni albo zarezerwuj demo, a wszystko Ci pokażemy."
+      },
+      "motorhome": {
+        "metaTitle": "Oprogramowanie dla wypożyczalni kamperów",
+        "metaDescription": "Oprogramowanie dla wypożyczalni kamperów: listy kontrolne ze zdjęciami, terminy przeglądów i ubezpieczeń, portal gościa, rezerwacje online i umowy cyfrowe. {days} dni za darmo.",
+        "heroBadge": "Oprogramowanie dla wypożyczalni kamperów",
+        "heroHeadline": "Oprogramowanie dla wypożyczalni kamperów",
+        "heroBody": "Przy wydaniu kampera jest dużo do sprawdzenia. CamperFlow daje zespołowi listę kontrolną ze zdjęciami dla każdego kroku, pilnuje terminów przeglądów i ubezpieczeń, a każdemu gościowi daje portal z odprawą online i Twoimi instrukcjami pojazdu.",
+        "problems": {
+          "badge": "Dla kamperów",
+          "headline": "Większy pojazd, więcej do sprawdzenia",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Twoja lista, Twoje pojazdy",
+              "desc": "Zbuduj listę kontrolną wydania i zwrotu pod swoje kampery: część mieszkalna, gaz, woda, markiza, bagażnik na rowery. Zespół za każdym razem przechodzi te same kroki."
+            },
+            {
+              "icon": "camera",
+              "title": "Dowody przy każdym zwrocie",
+              "desc": "Poziom paliwa, przebieg, stan i zdjęcia są zapisywane przy zwrocie i blokowane po ukończeniu listy."
+            },
+            {
+              "icon": "scale",
+              "title": "Zasady kilometrów i kaucji",
+              "desc": "Z dodatkiem Rezerwacje online ustawisz limit kilometrów dla każdego pojazdu i sezonu albo kilometry bez limitu oraz kaucję zależną od kraju gościa."
+            }
+          ]
+        },
+        "faqHeadline": "Oprogramowanie dla wypożyczalni kamperów: najczęstsze pytania",
+        "faq": [
+          {
+            "q": "Czy CamperFlow działa z moim systemem rezerwacji?",
+            "a": "Tak. Zachowaj swój system rezerwacji i importuj rezerwacje lub synchronizuj kalendarze przez iCal. Albo przyjmuj rezerwacje na własnej stronie z dodatkiem Rezerwacje online."
+          },
+          {
+            "q": "Czy obsługuje ceny sezonowe?",
+            "a": "Tak, z dodatkiem Rezerwacje online: sezony z kalendarzem sezonów, minimalna liczba nocy, ceny za noc lub za dzień, dodatki i rabaty dla powracających gości."
+          },
+          {
+            "q": "Czy pilnuje przeglądów i ubezpieczeń?",
+            "a": "Tak. Każdy pojazd ma swoje terminy przeglądu, serwisu i ubezpieczenia, a CamperFlow oznacza je przed upływem."
+          },
+          {
+            "q": "Czy jest darmowy okres próbny?",
+            "a": "Tak. {days} dni ze wszystkim, Twój plan plus oba dodatki. Bez karty płatniczej."
+          }
+        ],
+        "ctaHeadline": "Każde wydanie kampera według tej samej procedury",
+        "ctaBody": "Wypróbuj CamperFlow za darmo przez {days} dni albo zarezerwuj demo, a wszystko Ci pokażemy."
+      },
+      "caravan": {
+        "metaTitle": "Oprogramowanie dla wypożyczalni przyczep kempingowych",
+        "metaDescription": "Oprogramowanie dla wypożyczalni przyczep kempingowych: listy kontrolne ze zdjęciami, terminy przeglądów i ubezpieczeń, portal gościa i rezerwacje online. {days} dni za darmo.",
+        "heroBadge": "Oprogramowanie dla wypożyczalni przyczep kempingowych",
+        "heroHeadline": "Oprogramowanie dla wypożyczalni przyczep kempingowych",
+        "heroBody": "Gdy gość sam holuje przyczepę, wydanie ma znaczenie. CamperFlow daje zespołowi listę kontrolną wydania ze zdjęciami, pilnuje terminów przeglądów i ubezpieczeń każdej przyczepy, a każdemu gościowi daje portal z odprawą online i Twoimi instrukcjami.",
+        "problems": {
+          "badge": "Dla przyczep kempingowych",
+          "headline": "Wydania, przy których holuje gość",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Lista kontrolna do holowania",
+              "desc": "Napisz własną listę: zaczep, światła, opony, kółko podporowe, gaz i woda. Zespół przy każdym wydaniu przechodzi te same kroki."
+            },
+            {
+              "icon": "camera",
+              "title": "Zdjęcia, zanim opuści plac",
+              "desc": "Zdjęcia stanu przy wydaniu i zwrocie, zapisane w zablokowanej liście kontrolnej. Możesz pokazać, jak wyglądała przyczepa."
+            },
+            {
+              "icon": "compass",
+              "title": "Goście wiedzą, czego się spodziewać",
+              "desc": "Umieść instrukcję holowania i listę rzeczy w portalu gościa, żeby goście przeczytali je przed przyjazdem."
+            }
+          ]
+        },
+        "faqHeadline": "Oprogramowanie dla wypożyczalni przyczep kempingowych: najczęstsze pytania",
+        "faq": [
+          {
+            "q": "Czy CamperFlow jest tylko dla kamperów?",
+            "a": "Nie. Przyczepy dodajesz do floty jak każdy inny pojazd, każdą z własnymi terminami przeglądów i ubezpieczeń, i piszesz listy kontrolne pasujące do przyczep."
+          },
+          {
+            "q": "Czy muszę zastąpić swój system rezerwacji?",
+            "a": "Nie. CamperFlow działa obok systemu rezerwacji, którego już używasz: importuj rezerwacje lub synchronizuj kalendarze przez iCal. Jeśli chcesz przyjmować rezerwacje na własnej stronie, zrobi to dodatek Rezerwacje online."
+          },
+          {
+            "q": "Czy goście mogą rezerwować moje przyczepy na mojej stronie?",
+            "a": "Tak, z dodatkiem Rezerwacje online: ceny za noc lub za dzień, sezony, dodatki i kaucja, na Twojej własnej stronie."
+          },
+          {
+            "q": "Czy jest darmowy okres próbny?",
+            "a": "Tak. {days} dni ze wszystkim, Twój plan plus oba dodatki. Bez karty płatniczej."
+          }
+        ],
+        "ctaHeadline": "Wydanie przyczepy za każdym razem porządnie",
+        "ctaBody": "Wypróbuj CamperFlow za darmo przez {days} dni albo zarezerwuj demo, a wszystko Ci pokażemy."
+      }
+    }
   }
 }

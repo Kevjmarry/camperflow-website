@@ -1915,5 +1915,226 @@
     "srSummary": "Provision {commission} pro Jahr. CamperFlow {camperflow} pro Jahr. Ihnen bleiben {keep} pro Jahr.",
     "srNegative": "Provision {commission} pro Jahr. CamperFlow {camperflow} pro Jahr. Bei dieser Größe kostet die Provision weniger als CamperFlow.",
     "srContact": "Provision {commission} pro Jahr. Für mehr als {max} Fahrzeuge kontaktieren Sie uns für einen Plan."
+  },
+  "landing": {
+    "vehicles": {
+      "campervan": "Campervermietung",
+      "motorhome": "Wohnmobilvermietung",
+      "caravan": "Wohnwagenvermietung"
+    },
+    "shared": {
+      "footerHeading": "Software für",
+      "othersHeading": "CamperFlow für andere Flotten",
+      "heroTrust": "{days} Tage alles kostenlos testen. Keine Karte nötig.",
+      "core": {
+        "badge": "Was es kann",
+        "headline": "Alles zwischen Buchung und Rückgabe",
+        "items": [
+          {
+            "icon": "board",
+            "title": "Operations-Board",
+            "desc": "Heutige Abholungen und Rückgaben, offene Probleme und alles, was verspätet ist, auf einem Bildschirm für das ganze Team."
+          },
+          {
+            "icon": "timeline",
+            "title": "Buchungs-Zeitleiste",
+            "desc": "Jede Buchung pro Fahrzeug auf einer Zeitleiste. Buchungen aus einer Datei oder einem anderen System importieren und Kalender per iCal synchronisieren."
+          },
+          {
+            "icon": "checklist",
+            "title": "Checklisten mit Fotos",
+            "desc": "Ihr Team arbeitet bei jeder Übergabe und Rückgabe dieselbe Checkliste ab, auf jedem Smartphone. Abgeschlossene Checklisten werden gesperrt, damit jeder Nachweis so bleibt, wie er war."
+          },
+          {
+            "icon": "shield",
+            "title": "Prüf- und Versicherungstermine",
+            "desc": "Prüf-, Service- und Versicherungstermine pro Fahrzeug, markiert, bevor sie ablaufen."
+          },
+          {
+            "icon": "portal",
+            "title": "Gästeportal",
+            "desc": "Jede Buchung bekommt einen sicheren Gästelink: Online-Check-in, Abhol- und Rückgabe-Zeitfenster, Reiseinfos und Anleitungen. Keine App, kein Konto."
+          },
+          {
+            "icon": "phone",
+            "title": "Funktioniert ohne Netz",
+            "desc": "Das Operations-Board und die heutigen Checklisten öffnen sich auf dem Tablet auch ohne Verbindung."
+          }
+        ]
+      },
+      "coreLink": "Alle Funktionen ansehen",
+      "addOns": {
+        "badge": "Add-ons",
+        "headline": "Buchungen annehmen und papierlos arbeiten, wenn Sie so weit sind",
+        "body": "Beide Add-ons sind im kostenlosen Test enthalten.",
+        "items": [
+          {
+            "icon": "widget",
+            "title": "Online-Buchung",
+            "desc": "Ein Buchungs-Widget auf Ihrer eigenen Website mit Ihren Preisen, Saisons und Extras. Anfragen im Postfach bestätigen oder, mit Ihrem eigenen Stripe-Konto, die Sofortbuchung mit Anzahlung per Karte einschalten."
+          },
+          {
+            "icon": "pen",
+            "title": "Digitale Verträge",
+            "desc": "Verträge aus Ihren eigenen Vorlagen, mit den Buchungsdaten ausgefüllt und vom Gast bei der Übergabe unterschrieben. Den Vertragstext liefern Sie; CamperFlow sorgt für die Unterschrift und den Nachweis."
+          }
+        ]
+      },
+      "addOnsLink": "Pläne und Add-ons vergleichen",
+      "pricingBadge": "Preise",
+      "pricingHeadline": "Ab {price} pro Monat",
+      "pricingBody": "Pläne für {minVehicles} bis {maxVehicles} Fahrzeuge, Preise zzgl. MwSt. {days} Tage alles kostenlos testen, Ihr Plan plus beide Add-ons. Keine Karte nötig.",
+      "pricingLink": "Preise ansehen",
+      "faqBadge": "Fragen"
+    },
+    "pages": {
+      "campervan": {
+        "metaTitle": "Software für Campervermietung",
+        "metaDescription": "Software für Campervermietungen: Operations-Board, Übergabe-Checklisten mit Fotos, Gästeportal, Online-Buchung und digitale Verträge. {days} Tage kostenlos testen.",
+        "heroBadge": "Software für Campervermietung",
+        "heroHeadline": "Software für Campervermietungen",
+        "heroBody": "CamperFlow organisiert den Alltag einer Campervermietung: Abholungen und Rückgaben, Übergabe-Checklisten mit Fotos, Prüftermine und ein Gästeportal für jede Buchung. Entwickelt vom Gründer von Epic Vans, einer Campervermietung.",
+        "problems": {
+          "badge": "Für Camper gemacht",
+          "headline": "Kurze Reisen, schnelle Wechsel, Gäste ohne Camper-Erfahrung",
+          "items": [
+            {
+              "icon": "repeat",
+              "title": "Schnelle Wechsel",
+              "desc": "Kommt ein Camper morgens zurück und fährt nachmittags wieder los, zeigt das Board die Rückgaben und Abholungen des Tages nebeneinander. So weiß das Team, was zuerst dran ist."
+            },
+            {
+              "icon": "camera",
+              "title": "Fotos bei jeder Übergabe",
+              "desc": "Zustandsfotos bei Abholung und Rückgabe, gespeichert in einer gesperrten Checkliste. Eine Schadensfrage klären Sie mit Nachweisen statt aus dem Gedächtnis."
+            },
+            {
+              "icon": "compass",
+              "title": "Gut vorbereitete Gäste",
+              "desc": "Gäste auf ihrer ersten Camper-Reise lesen Ihre Fahrzeuganleitung und Packliste vorab im Gästeportal."
+            }
+          ]
+        },
+        "faqHeadline": "Software für Campervermietung: häufige Fragen",
+        "faq": [
+          {
+            "q": "Muss ich mein Buchungssystem ersetzen?",
+            "a": "Nein. CamperFlow läuft neben Ihrem bestehenden Buchungssystem: Buchungen importieren oder Kalender per iCal synchronisieren. Wenn Sie Buchungen auf Ihrer eigenen Website annehmen möchten, übernimmt das das Add-on Online-Buchung."
+          },
+          {
+            "q": "Für welche Flottengröße ist es gedacht?",
+            "a": "Die Pläne decken {minVehicles} bis {maxVehicles} Fahrzeuge ab, für die kleine Campervermietung genauso wie für eine wachsende."
+          },
+          {
+            "q": "Kann das Team es auf dem Smartphone nutzen?",
+            "a": "Ja. Es funktioniert auf jedem Smartphone oder Tablet, ohne App-Download. Das Operations-Board und die heutigen Checklisten öffnen sich auch ohne Verbindung."
+          },
+          {
+            "q": "Gibt es einen kostenlosen Test?",
+            "a": "Ja. {days} Tage mit allem, Ihr Plan plus beide Add-ons. Keine Karte nötig."
+          }
+        ],
+        "ctaHeadline": "Ihre Campervermietung an einem Ort",
+        "ctaBody": "Testen Sie CamperFlow {days} Tage kostenlos oder buchen Sie eine Demo, und wir zeigen Ihnen alles."
+      },
+      "motorhome": {
+        "metaTitle": "Software für Wohnmobilvermietung",
+        "metaDescription": "Software für Wohnmobilvermietungen: Übergabe-Checklisten mit Fotos, Prüf- und Versicherungstermine, Gästeportal, Online-Buchung und digitale Verträge. {days} Tage kostenlos testen.",
+        "heroBadge": "Software für Wohnmobilvermietung",
+        "heroHeadline": "Software für Wohnmobilvermietungen",
+        "heroBody": "Bei der Übergabe eines Wohnmobils gibt es viel zu prüfen. CamperFlow gibt Ihrem Team eine Checkliste mit Fotos für jeden Schritt, behält Prüf- und Versicherungstermine im Blick und gibt jedem Gast ein Portal mit Online-Check-in und Ihren Fahrzeuganleitungen.",
+        "problems": {
+          "badge": "Für Wohnmobile gemacht",
+          "headline": "Mehr Fahrzeug, mehr zu prüfen",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Ihre Checkliste, Ihre Fahrzeuge",
+              "desc": "Bauen Sie die Übergabe- und Rückgabe-Checkliste um Ihre Wohnmobile herum: Wohnraum, Gas, Wasser, Markise, Fahrradträger. Ihr Team arbeitet jedes Mal dieselben Schritte ab."
+            },
+            {
+              "icon": "camera",
+              "title": "Nachweis bei jeder Rückgabe",
+              "desc": "Tankstand, Kilometerstand, Zustand und Fotos werden bei der Rückgabe erfasst und mit dem Abschluss der Checkliste gesperrt."
+            },
+            {
+              "icon": "scale",
+              "title": "Kilometer- und Kautionsregeln",
+              "desc": "Mit der Online-Buchung legen Sie Freikilometer pro Fahrzeug und Saison fest, oder unbegrenzte Kilometer, und eine Kaution, die vom Herkunftsland des Gastes abhängen kann."
+            }
+          ]
+        },
+        "faqHeadline": "Software für Wohnmobilvermietung: häufige Fragen",
+        "faq": [
+          {
+            "q": "Funktioniert CamperFlow mit meinem Buchungssystem?",
+            "a": "Ja. Behalten Sie Ihr Buchungssystem und importieren Sie Buchungen oder synchronisieren Sie Kalender per iCal. Oder nehmen Sie mit dem Add-on Online-Buchung Buchungen auf Ihrer eigenen Website an."
+          },
+          {
+            "q": "Kann es Saisonpreise?",
+            "a": "Ja, mit dem Add-on Online-Buchung: Saisons mit Saisonkalender, Mindestnächte, Preise pro Nacht oder pro Tag, Extras und Rabatte für wiederkehrende Gäste."
+          },
+          {
+            "q": "Behält es Prüftermine und Versicherungen im Blick?",
+            "a": "Ja. Jedes Fahrzeug hat seine Prüf-, Service- und Versicherungstermine, und CamperFlow markiert sie, bevor sie ablaufen."
+          },
+          {
+            "q": "Gibt es einen kostenlosen Test?",
+            "a": "Ja. {days} Tage mit allem, Ihr Plan plus beide Add-ons. Keine Karte nötig."
+          }
+        ],
+        "ctaHeadline": "Jede Wohnmobil-Übergabe nach demselben Ablauf",
+        "ctaBody": "Testen Sie CamperFlow {days} Tage kostenlos oder buchen Sie eine Demo, und wir zeigen Ihnen alles."
+      },
+      "caravan": {
+        "metaTitle": "Software für Wohnwagenvermietung",
+        "metaDescription": "Software für Wohnwagenvermietungen: Übergabe-Checklisten mit Fotos, Prüf- und Versicherungstermine, Gästeportal und Online-Buchung. {days} Tage kostenlos testen.",
+        "heroBadge": "Software für Wohnwagenvermietung",
+        "heroHeadline": "Software für Wohnwagenvermietungen",
+        "heroBody": "Wenn Ihre Gäste den Wohnwagen selbst ziehen, zählt die Übergabe. CamperFlow gibt Ihrem Team eine Übergabe-Checkliste mit Fotos, behält Prüf- und Versicherungstermine für jeden Wohnwagen im Blick und gibt jedem Gast ein Portal mit Online-Check-in und Ihren Anleitungen.",
+        "problems": {
+          "badge": "Für Wohnwagen gemacht",
+          "headline": "Übergaben, bei denen der Gast zieht",
+          "items": [
+            {
+              "icon": "checklist",
+              "title": "Eine Übergabe-Checkliste fürs Ziehen",
+              "desc": "Schreiben Sie Ihre eigene Checkliste: Kupplung, Beleuchtung, Reifen, Stützrad, Gas und Wasser. Ihr Team geht bei jeder Übergabe dieselben Schritte durch."
+            },
+            {
+              "icon": "camera",
+              "title": "Fotos, bevor er den Hof verlässt",
+              "desc": "Zustandsfotos bei Abholung und Rückgabe, gespeichert in einer gesperrten Checkliste. So können Sie zeigen, wie der Wohnwagen aussah."
+            },
+            {
+              "icon": "compass",
+              "title": "Gäste, die wissen, was sie erwartet",
+              "desc": "Legen Sie Ihre Anleitung zum Ziehen und die Packliste ins Gästeportal, damit Gäste sie vor der Ankunft lesen."
+            }
+          ]
+        },
+        "faqHeadline": "Software für Wohnwagenvermietung: häufige Fragen",
+        "faq": [
+          {
+            "q": "Ist CamperFlow nur für Wohnmobile und Camper?",
+            "a": "Nein. Sie legen Wohnwagen wie jedes andere Fahrzeug an, jeweils mit eigenen Prüf- und Versicherungsterminen, und schreiben Checklisten, die zu Wohnwagen passen."
+          },
+          {
+            "q": "Muss ich mein Buchungssystem ersetzen?",
+            "a": "Nein. CamperFlow läuft neben Ihrem bestehenden Buchungssystem: Buchungen importieren oder Kalender per iCal synchronisieren. Wenn Sie Buchungen auf Ihrer eigenen Website annehmen möchten, übernimmt das das Add-on Online-Buchung."
+          },
+          {
+            "q": "Können Gäste meine Wohnwagen auf meiner Website buchen?",
+            "a": "Ja, mit dem Add-on Online-Buchung: Preise pro Nacht oder pro Tag, Saisons, Extras und Kaution, auf Ihrer eigenen Website."
+          },
+          {
+            "q": "Gibt es einen kostenlosen Test?",
+            "a": "Ja. {days} Tage mit allem, Ihr Plan plus beide Add-ons. Keine Karte nötig."
+          }
+        ],
+        "ctaHeadline": "Wohnwagen-Übergaben, jedes Mal sauber erledigt",
+        "ctaBody": "Testen Sie CamperFlow {days} Tage kostenlos oder buchen Sie eine Demo, und wir zeigen Ihnen alles."
+      }
+    }
   }
 }

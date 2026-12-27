@@ -46,3 +46,78 @@ export function languageAlternates(key: PageKey): Record<string, string> {
   languages['x-default'] = pageUrl(routing.defaultLocale, key);
   return languages;
 }
+
+/**
+ * Keyword landing pages ("motorhome rental software" and so on). Each language has its own address,
+ * in the words people search for in that language. A page missing from a language (RV is English
+ * only) is simply left out: no link, no sitemap entry, no hreflang.
+ */
+export const LANDING_PAGES = {
+  campervan: {
+    en: 'campervan-rental-software',
+    de: 'software-campervermietung',
+    sk: 'softver-pre-pozicovne-obytnych-dodavok',
+    pl: 'oprogramowanie-dla-wypozyczalni-campervanow',
+    cs: 'software-pro-pujcovny-obytnych-dodavek',
+  },
+  motorhome: {
+    en: 'motorhome-rental-software',
+    de: 'software-wohnmobilvermietung',
+    sk: 'softver-pre-pozicovne-obytnych-aut',
+    pl: 'oprogramowanie-dla-wypozyczalni-kamperow',
+    cs: 'software-pro-pujcovny-obytnych-vozu',
+  },
+  caravan: {
+    en: 'caravan-rental-software',
+    de: 'software-wohnwagenvermietung',
+    sk: 'softver-pre-pozicovne-obytnych-privesov',
+    pl: 'oprogramowanie-dla-wypozyczalni-przyczep-kempingowych',
+    cs: 'software-pro-pujcovny-obytnych-privesu',
+  },
+  rv: {
+    en: 'rv-rental-software',
+  },
+} as const satisfies Record<string, Partial<Record<string, string>>>;
+
+export type LandingKey = keyof typeof LANDING_PAGES;
+
+export const LANDING_KEYS = Object.keys(LANDING_PAGES) as LandingKey[];
+
+/** Where the language switcher sends a page that has no version in the chosen language. */
+export const LANDING_FALLBACK: Partial<Record<LandingKey, LandingKey>> = {rv: 'motorhome'};
+
+export function landingSlug(key: LandingKey, locale: string): string | undefined {
+  return (LANDING_PAGES[key] as Partial<Record<string, string>>)[locale];
+}
+
+/** The landing pages that exist in a language, in display order. */
+export function landingKeysFor(locale: string): LandingKey[] {
+  return LANDING_KEYS.filter((key) => landingSlug(key, locale));
+}
+
+export function findLanding(locale: string, slug: string): LandingKey | undefined {
+  return LANDING_KEYS.find((key) => landingSlug(key, locale) === slug);
+}
+
+export function landingUrl(locale: string, key: LandingKey): string {
+  return `${SITE_URL}/${locale}/${landingSlug(key, locale)}`;
+}
+
+/** hreflang links for a landing page: only the languages it exists in; x-default is English. */
+export function landingAlternates(key: LandingKey): Record<string, string> {
+  const languages: Record<string, string> = {};
+  for (const locale of routing.locales) {
+    if (landingSlug(key, locale)) languages[locale] = landingUrl(locale, key);
+  }
+  if (landingSlug(key, routing.defaultLocale)) languages['x-default'] = landingUrl(routing.defaultLocale, key);
+  return languages;
+}
+
+/** The same landing page in another language (or its fallback), as a path without the language. */
+export function landingPathIn(pathname: string, from: string, to: string): string | undefined {
+  const key = findLanding(from, pathname.replace(/^\//, ''));
+  if (!key) return undefined;
+  const target = landingSlug(key, to) ? key : LANDING_FALLBACK[key];
+  const slug = target && landingSlug(target, to);
+  return slug ? `/${slug}` : '/';
+}

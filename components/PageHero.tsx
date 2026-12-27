@@ -1,4 +1,4 @@
-import {Link} from '@/navigation';
+import CtaLink from '@/components/CtaLink';
 
 type Props = {
   badge: string;
@@ -50,7 +50,7 @@ export default function PageHero({badge, headline, subheadline, primary, seconda
           </p>
 
           <div className="flex flex-wrap gap-3 mb-5">
-            <Link
+            <CtaLink
               href={primary.href}
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-[15px] font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors"
             >
@@ -58,7 +58,7 @@ export default function PageHero({badge, headline, subheadline, primary, seconda
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
                 <path d="M3 8h10M8 3l5 5-5 5" />
               </svg>
-            </Link>
+            </CtaLink>
             {secondary && (
               <a
                 href={secondary.href}
