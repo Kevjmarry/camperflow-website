@@ -23,6 +23,8 @@ export default async function HomeJsonLd() {
         logo: `${SITE_URL}/screenshots/logo.png`,
         email: LEGAL_DETAILS.email,
         parentOrganization: {'@type': 'Organization', name: LEGAL_DETAILS.company},
+        // CamperFlow's own profiles elsewhere, so search engines connect them to the brand.
+        sameAs: ['https://www.linkedin.com/company/camperflow'],
       },
       {
         '@type': 'WebSite',
