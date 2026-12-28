@@ -9,6 +9,7 @@ import PricingFAQAccordion from '@/components/PricingFAQAccordion';
 import AddOnPricing, {type AddOnPricingLabels} from '@/components/AddOnPricing';
 import CapIcon from '@/components/CapIcon';
 import CommissionCalculator from '@/components/CommissionCalculator';
+import FreeSetupSection from '@/components/FreeSetupSection';
 import {TRIAL_DAYS, COMPLETE_SAVING_PERCENT, fillFaq} from '@/lib/pricing';
 import {pageMetadata} from '@/lib/metadata';
 
@@ -26,6 +27,7 @@ function TickIcon() {
 
 export default async function PricingPage() {
   const t = await getTranslations('pricingPage');
+  const tSetup = await getTranslations('freeSetup');
   const tc = await getTranslations('calculator');
 
   const labels: AddOnPricingLabels = {
@@ -52,6 +54,7 @@ export default async function PricingPage() {
     staffIncluded: t('staffIncluded'),
     startTrial: t('startTrial', {days: TRIAL_DAYS}),
     trialNote: t('trialNote'),
+    freeSetup: tSetup('cardBadge'),
     plans: {
       starter: {name: t('starterName'), desc: t('starterDesc')},
       core:    {name: t('coreName'),    desc: t('coreDesc')},
@@ -476,33 +479,9 @@ export default async function PricingPage() {
           </div>
         </section>
 
-        {/* ── 5. Setup / Onboarding ─────────────────────────────────── */}
-        <section className="py-16 lg:py-24">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <div data-reveal="" className="max-w-2xl mb-8">
-              <div
-                className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest mb-4 border"
-                style={{
-                  backgroundColor: 'var(--surface-blue-pale)',
-                  borderColor: 'var(--border-blue-light)',
-                  color: 'var(--blue-brand)',
-                }}
-              >
-                {t('setupBadge')}
-              </div>
-              <h2
-                className="text-[24px] sm:text-[30px] font-bold tracking-tight leading-tight mb-3"
-                style={{color: 'var(--on-light-primary)'}}
-              >
-                {t('setupHeadline')}
-              </h2>
-              <p className="text-[16px] leading-relaxed" style={{color: 'var(--on-light-secondary)'}}>
-                {t('setupSubheadline')}
-              </p>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-4">
+        {/* ── 5. Free setup service + other ways to get started ─────── */}
+        <FreeSetupSection location="pricing_setup" className="py-16 lg:py-24">
+            <div className="grid sm:grid-cols-2 gap-4 mt-6">
               {setupItems.map((item, i) => (
                 <div
                   key={i}
@@ -529,9 +508,7 @@ export default async function PricingPage() {
                 </div>
               ))}
             </div>
-
-          </div>
-        </section>
+        </FreeSetupSection>
 
         {/* ── 6. FAQ ───────────────────────────────────────────────── */}
         <section id="faq" className="py-14 lg:py-20">

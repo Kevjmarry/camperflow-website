@@ -321,6 +321,21 @@
     "viewPricing": "Zobacz cennik",
     "homeNote": "{days} dni wszystkiego za darmo · Działa na każdym urządzeniu · Rezygnacja w dowolnym momencie"
   },
+  "freeSetup": {
+    "badge": "Darmowa konfiguracja",
+    "headline": "Darmowa konfiguracja: skonfigurujemy konto za Ciebie.",
+    "body": "Wyślij nam swoją stronę, cennik i regulamin. Dodamy Twoje pojazdy, zdjęcia, sezony, ceny, dodatki i dokumenty, a potem zadzwonimy, żeby uzupełnić braki. Ty wszystko sprawdzasz i możesz przyjmować rezerwacje.",
+    "note": "W cenie każdego planu. Zaczynamy już w trakcie darmowego okresu próbnego.",
+    "cardBadge": "Darmowa konfiguracja w cenie",
+    "items": [
+      "Pojazdy",
+      "Zdjęcia",
+      "Sezony",
+      "Ceny",
+      "Dodatki",
+      "Dokumenty"
+    ]
+  },
   "featuresPage": {
     "heroBadge": "Pełny przegląd możliwości",
     "heroHeadline": "Wszystko, co potrafi CamperFlow, w jednym miejscu.",
@@ -590,11 +605,8 @@
     "growthDesc": "Dla ugruntowanych flot wielopojazdowych.",
     "proName": "Pro",
     "proDesc": "Dla dużych profesjonalnych operacji.",
-    "setupBadge": "Jak zacząć",
-    "setupHeadline": "Uruchomiony w dni, nie miesiące.",
-    "setupSubheadline": "Przewodnik konfiguracji prowadzi Cię krok po kroku — a jeśli utkniesz, wystarczy napisać do nas e-mail.",
-    "setup0Title": "Przewodnik konfiguracji krok po kroku",
-    "setup0Desc": "CamperFlow prowadzi nową firmę przez konfigurację: pojazdy, zespół, listy kontrolne i informacje dla gości. Nie zaczynasz od zera.",
+    "setup0Title": "Wolisz zrobić to sam?",
+    "setup0Desc": "Przewodnik konfiguracji krok po kroku przeprowadzi Cię przez pojazdy, zespół, listy kontrolne i informacje dla gości. Nie zaczynasz od zera.",
     "setup1Title": "Zabierz swoje rezerwacje ze sobą",
     "setup1Desc": "Importuj rezerwacje z pliku lub innego systemu albo synchronizuj kalendarz każdego pojazdu przez iCal. Bez przepisywania.",
     "setup2Title": "Twój zespół jest operacyjny w ciągu dni",
@@ -738,7 +750,7 @@
     "faq": [
       {
         "q": "Co zawiera pakiet Standard?",
-        "a": "Wszystko, czego potrzebujesz do prowadzenia floty: tablicę operacyjną, oś czasu rezerwacji z rezerwacjami ręcznymi i importem, dane pojazdów, listy kontrolne wydania i zwrotu ze zdjęciami (w tym wydanie ekspresowe i uzupełniające), portal gościa z odprawą online, profile klientów, powiadomienia push, role w zespole, stronę przychodów, widżet dostępności, prośby o opinię, eksport iCal, wiadomości WhatsApp jednym dotknięciem, 5 języków i przewodnik konfiguracji. Każdy plan zawiera to wszystko."
+        "a": "Wszystko, czego potrzebujesz do prowadzenia floty: tablicę operacyjną, oś czasu rezerwacji z rezerwacjami ręcznymi i importem, dane pojazdów, listy kontrolne wydania i zwrotu ze zdjęciami (w tym wydanie ekspresowe i uzupełniające), portal gościa z odprawą online, profile klientów, powiadomienia push, role w zespole, stronę przychodów, widżet dostępności, prośby o opinię, eksport iCal, wiadomości WhatsApp jednym dotknięciem, 5 języków, przewodnik konfiguracji i darmowa konfiguracja. Każdy plan zawiera to wszystko."
       },
       {
         "q": "Co dodaje dodatek Rezerwacje online?",
@@ -796,7 +808,7 @@
         "items": [
           {
             "q": "Co zawiera każdy plan?",
-            "a": "Pełny pakiet Standard: tablicę operacyjną, oś czasu rezerwacji, listy kontrolne przy wydaniu ze zdjęciami, portal gościa z odprawą online, profile klientów, powiadomienia push, role w zespole, przychody, narzędzia na stronę, wiadomości WhatsApp jednym dotknięciem, 5 języków i przewodnik konfiguracji. Plany różnią się tylko liczbą pojazdów i pracowników."
+            "a": "Pełny pakiet Standard: tablicę operacyjną, oś czasu rezerwacji, listy kontrolne przy wydaniu ze zdjęciami, portal gościa z odprawą online, profile klientów, powiadomienia push, role w zespole, przychody, narzędzia na stronę, wiadomości WhatsApp jednym dotknięciem, 5 języków, przewodnik konfiguracji i darmowa konfiguracja. Plany różnią się tylko liczbą pojazdów i pracowników."
           },
           {
             "q": "Ile kosztują dodatki?",
@@ -830,7 +842,7 @@
         "items": [
           {
             "q": "Jak wygląda konfiguracja?",
-            "a": "Przewodnik konfiguracji prowadzi Cię krok po kroku — pojazdy, zespół, listy kontrolne i informacje dla gości — więc nie stoisz przed pustym narzędziem. Jeśli utkniesz, napisz do nas e-mail. Przewodniki na głównych stronach pokazują nowym pracownikom, gdzie co jest."
+            "a": "Każdy plan obejmuje darmową konfigurację, a zaczynamy już w okresie próbnym. Wyślij nam swoją stronę, cennik i regulamin: dodamy Twoje pojazdy, zdjęcia, sezony, ceny, dodatki i dokumenty, a potem zadzwonimy, żeby uzupełnić braki. Wolisz zrobić to sam? Przewodnik konfiguracji krok po kroku przeprowadzi Cię przez pojazdy, zespół, listy kontrolne i informacje dla gości, a przewodniki na głównych stronach pokażą nowym pracownikom, gdzie co jest."
           },
           {
             "q": "Czy mogę przenieść istniejące rezerwacje?",
@@ -955,8 +967,8 @@
     "for3Desc": "Wiesz, czego chcesz, i chcesz tylko zobaczyć konfigurację? Przejdziemy przez nią w tej samej rozmowie.",
     "setupBadge": "Konfiguracja z asystą",
     "setupHeadline": "Konfigurujemy to razem z Tobą — nie jest to kreator samoobsługowy.",
-    "setup0Title": "Przewodnik konfiguracji krok po kroku",
-    "setup0Desc": "CamperFlow przeprowadzi Cię przez pojazdy, zespół, listy kontrolne i informacje dla gości. Nie zaczynasz od zera.",
+    "setup0Title": "Darmowa konfiguracja",
+    "setup0Desc": "Wyślij nam stronę, cennik i regulamin. Dodamy pojazdy, ceny i dokumenty, a potem zadzwonimy, żeby uzupełnić braki.",
     "setup1Title": "Działa obok Twojego systemu rezerwacji",
     "setup1Desc": "Importuj rezerwacje z pliku lub innego systemu albo synchronizuj kalendarze przez iCal. Bez zakłóceń.",
     "setup2Title": "Operacyjny w ciągu dni",
@@ -984,8 +996,8 @@
     "faqTeaserHeadline": "Szybkie odpowiedzi na częste pytania.",
     "faqTeaser0Q": "Czy CamperFlow zastępuje moją platformę rezerwacyjną?",
     "faqTeaser0A": "Nie musi. CamperFlow działa obok tego, czego już używasz. Jeśli wolisz przyjmować rezerwacje bezpośrednio, dodatek Rezerwacje online umieści widżet rezerwacji na Twojej stronie.",
-    "faqTeaser1Q": "Jak długo trwa konfiguracja?",
-    "faqTeaser1A": "Przewodnik konfiguracji krok po kroku prowadzi Cię przez flotę, listy kontrolne i informacje dla gości, więc nie zaczynasz od zera. Jeśli utkniesz, napisz do nas e-mail.",
+    "faqTeaser1Q": "Jak wygląda konfiguracja?",
+    "faqTeaser1A": "W ramach darmowej konfiguracji skonfigurujemy konto za Ciebie: wyślij nam stronę, cennik i regulamin, a zadzwonimy, żeby uzupełnić braki. Wolisz zrobić to sam? Przeprowadzi Cię przewodnik konfiguracji krok po kroku.",
     "faqTeaser2Q": "Czy jest długoterminowa umowa?",
     "faqTeaser2A": "Nie. Płacisz miesięcznie lub rocznie. Anuluj w dowolnym momencie, bez opłat za wyjście.",
     "faqTeaserCta": "Zobacz wszystkie częste pytania"

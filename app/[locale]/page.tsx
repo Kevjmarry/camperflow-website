@@ -10,6 +10,7 @@ import GuestExperienceMomentSection from '@/components/GuestExperienceMomentSect
 import FounderSection from '@/components/FounderSection';
 import FinalCtaSection from '@/components/FinalCtaSection';
 import FleetLinks from '@/components/FleetLinks';
+import FreeSetupSection from '@/components/FreeSetupSection';
 import Footer from '@/components/Footer';
 import ScrollObserver from '@/components/ScrollObserver';
 import HomeJsonLd from '@/components/HomeJsonLd';
@@ -63,10 +64,13 @@ export default function LocalePage() {
         {/* TODO(screenshot): contract signing on a tablet — pass src/width/height when ready */}
         <AddOnMomentSection which="contracts" href="/contracts" url="contracts" reverse />
 
-        {/* ── 10. Links to the landing page for each kind of fleet ───── */}
+        {/* ── 10. Free setup service ─────────────────────────────────── */}
+        <FreeSetupSection location="home_free_setup" />
+
+        {/* ── 11. Links to the landing page for each kind of fleet ───── */}
         <FleetLinks className="pt-4 pb-10" />
 
-        {/* ── 11. Final CTA ──────────────────────────────────────────── */}
+        {/* ── 12. Final CTA ──────────────────────────────────────────── */}
         <FinalCtaSection />
 
       </main>

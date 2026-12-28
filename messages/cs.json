@@ -321,6 +321,21 @@
     "viewPricing": "Zobrazit ceník",
     "homeNote": "{days} dní všeho zdarma · Funguje na každém zařízení · Zrušení kdykoli"
   },
+  "freeSetup": {
+    "badge": "Nastavení zdarma",
+    "headline": "Nastavení zdarma: váš účet nastavíme za vás.",
+    "body": "Pošlete nám svůj web, ceník a obchodní podmínky. Přidáme vaše vozidla, fotky, sezóny, ceny, doplňky a dokumenty a pak vám zavoláme, abychom doplnili, co chybí. Vše si zkontrolujete a můžete přijímat rezervace.",
+    "note": "V ceně každého plánu. Začneme už během zkušebního období zdarma.",
+    "cardBadge": "Nastavení zdarma v ceně",
+    "items": [
+      "Vozidla",
+      "Fotky",
+      "Sezóny",
+      "Ceny",
+      "Doplňky",
+      "Dokumenty"
+    ]
+  },
   "featuresPage": {
     "heroBadge": "Úplný přehled možností",
     "heroHeadline": "Vše, co CamperFlow umí, na jednom místě.",
@@ -590,11 +605,8 @@
     "growthDesc": "Pro zavedené víceautomobilové flotily.",
     "proName": "Pro",
     "proDesc": "Pro velké profesionální provozovatele.",
-    "setupBadge": "Začínáme",
-    "setupHeadline": "Spuštěno ve dnech, ne měsících.",
-    "setupSubheadline": "Průvodce nastavením vás provede krok za krokem — a když se zaseknete, stačí nám napsat e-mail.",
-    "setup0Title": "Průvodce nastavením krok za krokem",
-    "setup0Desc": "CamperFlow provede novou firmu nastavením: vozidla, tým, kontrolní seznamy a informace pro hosty. Nezačínáte od nuly.",
+    "setup0Title": "Raději si to nastavíte sami?",
+    "setup0Desc": "Průvodce nastavením vás krok za krokem provede vozidly, týmem, kontrolními seznamy a informacemi pro hosty. Nezačínáte od nuly.",
     "setup1Title": "Přineste si své rezervace",
     "setup1Desc": "Importujte rezervace ze souboru nebo jiného systému, nebo synchronizujte kalendář každého vozidla přes iCal. Nic nepřepisujete.",
     "setup2Title": "Váš tým je v provozu za dny",
@@ -738,7 +750,7 @@
     "faq": [
       {
         "q": "Co obsahuje balíček Standard?",
-        "a": "Vše, co potřebujete k řízení flotily: provozní tabuli, časovou osu rezervací s ručními rezervacemi a importy, údaje o vozidlech, kontrolní seznamy při předání a vrácení s fotkami (včetně expresního a dodatečného předání), portál pro hosty s online check-inem, profily klientů, push notifikace, role v týmu, stránku tržeb, widget dostupnosti, žádosti o recenzi, export iCal, zprávy přes WhatsApp jedním klepnutím, 5 jazyků a průvodce nastavením. Každý plán obsahuje vše."
+        "a": "Vše, co potřebujete k řízení flotily: provozní tabuli, časovou osu rezervací s ručními rezervacemi a importy, údaje o vozidlech, kontrolní seznamy při předání a vrácení s fotkami (včetně expresního a dodatečného předání), portál pro hosty s online check-inem, profily klientů, push notifikace, role v týmu, stránku tržeb, widget dostupnosti, žádosti o recenzi, export iCal, zprávy přes WhatsApp jedním klepnutím, 5 jazyků, průvodce nastavením a nastavení zdarma. Každý plán obsahuje vše."
       },
       {
         "q": "Co přidává doplněk Online rezervace?",
@@ -796,7 +808,7 @@
         "items": [
           {
             "q": "Co obsahuje každý plán?",
-            "a": "Kompletní balíček Standard: provozní tabuli, časovou osu rezervací, kontrolní seznamy při předání s fotkami, portál pro hosty s online check-inem, profily klientů, push notifikace, role v týmu, tržby, nástroje pro web, zprávy přes WhatsApp jedním klepnutím, 5 jazyků a průvodce nastavením. Plány se liší jen počtem vozidel a pracovníků."
+            "a": "Kompletní balíček Standard: provozní tabuli, časovou osu rezervací, kontrolní seznamy při předání s fotkami, portál pro hosty s online check-inem, profily klientů, push notifikace, role v týmu, tržby, nástroje pro web, zprávy přes WhatsApp jedním klepnutím, 5 jazyků, průvodce nastavením a nastavení zdarma. Plány se liší jen počtem vozidel a pracovníků."
           },
           {
             "q": "Kolik stojí doplňky?",
@@ -830,7 +842,7 @@
         "items": [
           {
             "q": "Jak probíhá nastavení?",
-            "a": "Průvodce nastavením vás provede krok za krokem — vozidla, tým, kontrolní seznamy a informace pro hosty — takže nestojíte před prázdným nástrojem. Když se zaseknete, napište nám e-mail. Průvodci na hlavních stránkách ukážou novým zaměstnancům, kde co najdou."
+            "a": "Každý plán zahrnuje nastavení zdarma a začneme už během zkušebního období. Pošlete nám svůj web, ceník a obchodní podmínky: přidáme vaše vozidla, fotky, sezóny, ceny, doplňky a dokumenty a pak vám zavoláme, abychom doplnili, co chybí. Raději si to nastavíte sami? Průvodce nastavením vás krok za krokem provede vozidly, týmem, kontrolními seznamy a informacemi pro hosty a průvodci na hlavních stránkách ukážou novým zaměstnancům, kde co najdou."
           },
           {
             "q": "Můžu si převést stávající rezervace?",
@@ -955,8 +967,8 @@
     "for3Desc": "Víte, co chcete, a potřebujete jen vidět nastavení? Projdeme ho ve stejném hovoru.",
     "setupBadge": "Asistované nastavení",
     "setupHeadline": "Nastavujeme to s vámi — není to samoobslužný průvodce.",
-    "setup0Title": "Průvodce nastavením krok za krokem",
-    "setup0Desc": "CamperFlow vás provede vozidly, týmem, kontrolními seznamy a informacemi pro hosty. Nezačínáte od nuly.",
+    "setup0Title": "Nastavení zdarma",
+    "setup0Desc": "Pošlete nám web, ceník a obchodní podmínky. Přidáme vozidla, ceny a dokumenty a pak vám zavoláme, abychom doplnili, co chybí.",
     "setup1Title": "Funguje vedle vašeho rezervačního systému",
     "setup1Desc": "Importujte rezervace ze souboru nebo jiného systému, nebo synchronizujte kalendáře přes iCal. Bez narušení provozu.",
     "setup2Title": "V provozu za dny",
@@ -984,8 +996,8 @@
     "faqTeaserHeadline": "Rychlé odpovědi na časté dotazy.",
     "faqTeaser0Q": "Nahrazuje CamperFlow moji rezervační platformu?",
     "faqTeaser0A": "Nemusí. CamperFlow funguje vedle toho, co už používáte. Pokud raději přijímáte rezervace přímo, doplněk Online rezervace vám dá rezervační widget na vlastní web.",
-    "faqTeaser1Q": "Jak dlouho trvá nastavení?",
-    "faqTeaser1A": "Průvodce nastavením krok za krokem vás provede flotilou, kontrolními seznamy a informacemi pro hosty, takže nezačínáte od nuly. Když se zaseknete, napište nám e-mail.",
+    "faqTeaser1Q": "Jak probíhá nastavení?",
+    "faqTeaser1A": "Se službou nastavení zdarma váš účet nastavíme za vás: pošlete nám web, ceník a obchodní podmínky a zavoláme vám, abychom doplnili, co chybí. Raději si to nastavíte sami? Provede vás průvodce nastavením krok za krokem.",
     "faqTeaser2Q": "Je tu dlouhodobá smlouva?",
     "faqTeaser2A": "Ne. Platíte měsíčně nebo ročně. Zrušte kdykoli, bez poplatků za odchod.",
     "faqTeaserCta": "Zobrazit všechny časté dotazy"

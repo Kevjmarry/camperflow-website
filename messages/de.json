@@ -321,6 +321,21 @@
     "viewPricing": "Preise ansehen",
     "homeNote": "{days} Tage alles kostenlos testen · Läuft auf jedem Gerät · Jederzeit kündbar"
   },
+  "freeSetup": {
+    "badge": "Kostenlose Einrichtung",
+    "headline": "Kostenloser Einrichtungsservice: Wir richten Ihr Konto für Sie ein.",
+    "body": "Schicken Sie uns Ihre Website, Preisliste und Geschäftsbedingungen. Wir legen Ihre Fahrzeuge, Fotos, Saisons, Preise, Extras und Dokumente an und rufen Sie dann an, um offene Punkte zu klären. Sie prüfen alles – und sind bereit für Buchungen.",
+    "note": "In jedem Tarif enthalten. Wir legen schon während Ihrer kostenlosen Testphase los.",
+    "cardBadge": "Kostenlose Einrichtung inklusive",
+    "items": [
+      "Fahrzeuge",
+      "Fotos",
+      "Saisons",
+      "Preise",
+      "Extras",
+      "Dokumente"
+    ]
+  },
   "featuresPage": {
     "heroBadge": "Vollständige Funktionsübersicht",
     "heroHeadline": "Alles, was CamperFlow kann, an einem Ort.",
@@ -594,11 +609,8 @@
     "growthDesc": "Für etablierte Mehrfahrzeugflotten.",
     "proName": "Pro",
     "proDesc": "Für große professionelle Betriebe.",
-    "setupBadge": "Einstieg",
-    "setupHeadline": "In Tagen betriebsbereit, nicht in Monaten.",
-    "setupSubheadline": "Ein Einrichtungsassistent führt Sie Schritt für Schritt — und wenn Sie nicht weiterkommen, sind wir eine E-Mail entfernt.",
-    "setup0Title": "Schritt-für-Schritt-Einrichtung",
-    "setup0Desc": "CamperFlow führt ein neues Unternehmen durch die Einrichtung: Fahrzeuge, Team, Checklisten und Gästeinformationen. Sie starten nicht bei null.",
+    "setup0Title": "Lieber selbst einrichten?",
+    "setup0Desc": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch Fahrzeuge, Team, Checklisten und Gästeinformationen. Sie starten nicht bei null.",
     "setup1Title": "Bringen Sie Ihre Buchungen mit",
     "setup1Desc": "Buchungen aus einer Datei oder einem anderen System importieren oder den Kalender jedes Fahrzeugs per iCal synchronisieren. Kein Abtippen.",
     "setup2Title": "Ihr Team ist in Tagen betriebsbereit",
@@ -742,7 +754,7 @@
     "faq": [
       {
         "q": "Was ist im Standard-Paket enthalten?",
-        "a": "Alles, was Sie für den Flottenbetrieb brauchen: das Operations-Board, die Buchungs-Zeitleiste mit manuellen Buchungen und Importen, Fahrzeugdaten, Übergabe- und Rückgabe-Checklisten mit Fotos (inklusive Express- und Nachhol-Übergaben), das Gästeportal mit Online-Check-in, Kundenprofile, Push-Benachrichtigungen, Teamrollen, die Umsatzseite, das Verfügbarkeits-Widget, Bewertungsanfragen, iCal-Export, WhatsApp-Nachrichten mit einem Tipp, 5 Sprachen und den Einrichtungsassistenten. Jeder Plan enthält alles davon."
+        "a": "Alles, was Sie für den Flottenbetrieb brauchen: das Operations-Board, die Buchungs-Zeitleiste mit manuellen Buchungen und Importen, Fahrzeugdaten, Übergabe- und Rückgabe-Checklisten mit Fotos (inklusive Express- und Nachhol-Übergaben), das Gästeportal mit Online-Check-in, Kundenprofile, Push-Benachrichtigungen, Teamrollen, die Umsatzseite, das Verfügbarkeits-Widget, Bewertungsanfragen, iCal-Export, WhatsApp-Nachrichten mit einem Tipp, 5 Sprachen, den Einrichtungsassistenten und den kostenlosen Einrichtungsservice. Jeder Plan enthält alles davon."
       },
       {
         "q": "Was bringt das Add-on Online-Buchung?",
@@ -800,7 +812,7 @@
         "items": [
           {
             "q": "Was ist in jedem Plan enthalten?",
-            "a": "Das komplette Standard-Paket: Operations-Board, Buchungs-Zeitleiste, Übergabe-Checklisten mit Fotos, Gästeportal mit Online-Check-in, Kundenprofile, Push-Benachrichtigungen, Teamrollen, Umsätze, Website-Werkzeuge, WhatsApp-Nachrichten mit einem Tipp, 5 Sprachen und der Einrichtungsassistent. Die Pläne unterscheiden sich nur darin, wie viele Fahrzeuge und Mitarbeiter Sie verwalten."
+            "a": "Das komplette Standard-Paket: Operations-Board, Buchungs-Zeitleiste, Übergabe-Checklisten mit Fotos, Gästeportal mit Online-Check-in, Kundenprofile, Push-Benachrichtigungen, Teamrollen, Umsätze, Website-Werkzeuge, WhatsApp-Nachrichten mit einem Tipp, 5 Sprachen, der Einrichtungsassistent und der kostenlose Einrichtungsservice. Die Pläne unterscheiden sich nur darin, wie viele Fahrzeuge und Mitarbeiter Sie verwalten."
           },
           {
             "q": "Was kosten die Add-ons?",
@@ -834,7 +846,7 @@
         "items": [
           {
             "q": "Wie funktioniert die Einrichtung?",
-            "a": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch alles — Fahrzeuge, Team, Checklisten und Gästeinformationen —, sodass Sie nicht vor einem leeren Werkzeug sitzen. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail. Geführte Touren auf den wichtigsten Seiten zeigen neuen Mitarbeitern, wo alles ist."
+            "a": "Jeder Tarif enthält unseren kostenlosen Einrichtungsservice, und er beginnt schon während Ihrer Testphase. Schicken Sie uns Ihre Website, Preisliste und Geschäftsbedingungen: Wir legen Ihre Fahrzeuge, Fotos, Saisons, Preise, Extras und Dokumente an und rufen Sie dann an, um offene Punkte zu klären. Lieber selbst einrichten? Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch Fahrzeuge, Team, Checklisten und Gästeinformationen, und geführte Touren auf den wichtigsten Seiten zeigen neuen Mitarbeitern, wo alles ist."
           },
           {
             "q": "Kann ich meine bestehenden Buchungen mitnehmen?",
@@ -959,8 +971,8 @@
     "for3Desc": "Sie wissen, was Sie wollen, und möchten nur die Einrichtung sehen? Die gehen wir im selben Gespräch durch.",
     "setupBadge": "Unterstützte Einrichtung",
     "setupHeadline": "Wir richten es gemeinsam ein — kein Self-Serve-Assistent.",
-    "setup0Title": "Ein Schritt-für-Schritt-Einrichtungsassistent",
-    "setup0Desc": "CamperFlow führt Sie durch Fahrzeuge, Team, Checklisten und Gästeinformationen. Sie starten nicht bei null.",
+    "setup0Title": "Kostenloser Einrichtungsservice",
+    "setup0Desc": "Schicken Sie uns Website, Preisliste und Geschäftsbedingungen. Wir legen Fahrzeuge, Preise und Dokumente an und rufen Sie dann an, um offene Punkte zu klären.",
     "setup1Title": "Läuft neben Ihrem Buchungssystem",
     "setup1Desc": "Buchungen aus einer Datei oder einem anderen System importieren oder Kalender per iCal synchronisieren. Ohne Unterbrechung.",
     "setup2Title": "In Tagen betriebsbereit",
@@ -988,8 +1000,8 @@
     "faqTeaserHeadline": "Schnelle Antworten auf häufige Fragen.",
     "faqTeaser0Q": "Ersetzt CamperFlow meine Buchungsplattform?",
     "faqTeaser0A": "Das muss es nicht. CamperFlow läuft neben dem, was Sie bereits nutzen. Wenn Sie lieber direkt Buchungen annehmen, bringt das Add-on Online-Buchung ein Buchungswidget auf Ihre eigene Website.",
-    "faqTeaser1Q": "Wie lange dauert die Einrichtung?",
-    "faqTeaser1A": "Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch Flotte, Checklisten und Gästeinformationen, sodass Sie nicht bei null starten. Wenn Sie nicht weiterkommen, schreiben Sie uns eine E-Mail.",
+    "faqTeaser1Q": "Wie funktioniert die Einrichtung?",
+    "faqTeaser1A": "Mit unserem kostenlosen Einrichtungsservice richten wir Ihr Konto für Sie ein: Schicken Sie uns Website, Preisliste und Geschäftsbedingungen, und wir rufen Sie an, um offene Punkte zu klären. Lieber selbst einrichten? Ein Schritt-für-Schritt-Einrichtungsassistent führt Sie durch.",
     "faqTeaser2Q": "Gibt es einen Langzeitvertrag?",
     "faqTeaser2A": "Nein. Monatlich oder jährlich zahlen. Jederzeit kündbar, ohne Austrittsgebühren.",
     "faqTeaserCta": "Alle häufigen Fragen ansehen"
@@ -2165,7 +2177,7 @@
           {
             "label": "Start",
             "them": "Startklar in 1 bis 4 Wochen, laut Womoplus.",
-            "us": "Online registrieren und der Einrichtungshilfe folgen."
+            "us": "Online registrieren. Wir richten Ihr Konto kostenlos ein, oder Sie folgen der Einrichtungshilfe."
           },
           {
             "label": "Sprachen",

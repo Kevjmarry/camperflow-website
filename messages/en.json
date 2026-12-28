@@ -321,6 +321,21 @@
     "viewPricing": "View pricing",
     "homeNote": "{days}-day free trial of everything · Works on any device · Cancel any time"
   },
+  "freeSetup": {
+    "badge": "Free setup service",
+    "headline": "Free setup service: we set up your account for you.",
+    "body": "Send us your website, price list and terms. We'll add your vans, photos, seasons, prices, extras and documents, then call you to fill any gaps. You check everything, and you're ready to take bookings.",
+    "note": "Included with every plan. We start during your free trial.",
+    "cardBadge": "Free setup included",
+    "items": [
+      "Vans",
+      "Photos",
+      "Seasons",
+      "Prices",
+      "Extras",
+      "Documents"
+    ]
+  },
   "featuresPage": {
     "heroBadge": "Full capability overview",
     "heroHeadline": "Everything CamperFlow does, in one place.",
@@ -590,11 +605,8 @@
     "growthDesc": "For established multi-vehicle fleets.",
     "proName": "Pro",
     "proDesc": "For large professional operations.",
-    "setupBadge": "Getting started",
-    "setupHeadline": "Up and running in days, not months.",
-    "setupSubheadline": "A setup guide walks you through it step by step — and we're an email away if you get stuck.",
-    "setup0Title": "Step-by-step setup guide",
-    "setup0Desc": "CamperFlow walks a new company through setup: vans, team, checklists and guest information. You don't start from a blank page.",
+    "setup0Title": "Prefer to do it yourself?",
+    "setup0Desc": "A step-by-step setup guide walks you through vans, team, checklists and guest information. You don't start from a blank page.",
     "setup1Title": "Bring your bookings with you",
     "setup1Desc": "Import bookings from a file or another system, or sync each van's calendar by iCal. No retyping.",
     "setup2Title": "Your team is operational in days",
@@ -738,7 +750,7 @@
     "faq": [
       {
         "q": "What's included in Standard?",
-        "a": "Everything you need to run the fleet: the operations board, the bookings timeline with manual bookings and imports, van records, handover and return checklists with photos (including express and catch-up handovers), the guest portal with online check-in, client profiles, push notifications, team roles, the earnings page, the availability widget, review requests, iCal export, one-tap WhatsApp messages, 5 languages and the setup guide. Every plan includes all of it."
+        "a": "Everything you need to run the fleet: the operations board, the bookings timeline with manual bookings and imports, van records, handover and return checklists with photos (including express and catch-up handovers), the guest portal with online check-in, client profiles, push notifications, team roles, the earnings page, the availability widget, review requests, iCal export, one-tap WhatsApp messages, 5 languages, the setup guide and the free setup service. Every plan includes all of it."
       },
       {
         "q": "What does Online booking add?",
@@ -796,7 +808,7 @@
         "items": [
           {
             "q": "What's included in every plan?",
-            "a": "The full Standard package: operations board, bookings timeline, handover checklists with photos, guest portal with online check-in, client profiles, push notifications, team roles, earnings, website tools, one-tap WhatsApp messages, 5 languages and the setup guide. Plans differ only in how many vans and staff you manage."
+            "a": "The full Standard package: operations board, bookings timeline, handover checklists with photos, guest portal with online check-in, client profiles, push notifications, team roles, earnings, website tools, one-tap WhatsApp messages, 5 languages, the setup guide and the free setup service. Plans differ only in how many vans and staff you manage."
           },
           {
             "q": "What do the add-ons cost?",
@@ -830,7 +842,7 @@
         "items": [
           {
             "q": "How does setup work?",
-            "a": "A step-by-step setup guide walks you through it — vans, team, checklists and guest information — so you're not facing a blank tool. If you get stuck, email us. Guided tours on the main pages show new staff where everything is."
+            "a": "Every plan includes our free setup service, and it starts during your free trial. Send us your website, price list and terms: we add your vans, photos, seasons, prices, extras and documents, then call you to fill any gaps. Prefer to do it yourself? A step-by-step setup guide walks you through vans, team, checklists and guest information, and guided tours on the main pages show new staff where everything is."
           },
           {
             "q": "Can I bring my existing bookings?",
@@ -955,8 +967,8 @@
     "for3Desc": "Know what you want and just need to see setup? We can walk through it in the same call.",
     "setupBadge": "Assisted setup",
     "setupHeadline": "We set it up with you — not a self-serve wizard.",
-    "setup0Title": "A step-by-step setup guide",
-    "setup0Desc": "CamperFlow walks you through your vans, team, checklists and guest information. You don't start from a blank page.",
+    "setup0Title": "Free setup service",
+    "setup0Desc": "Send us your website, price list and terms. We add your vans, prices and documents, then call you to fill any gaps.",
     "setup1Title": "Works alongside your booking system",
     "setup1Desc": "Import bookings from a file or another system, or sync calendars by iCal. No disruption.",
     "setup2Title": "Operational in days",
@@ -984,8 +996,8 @@
     "faqTeaserHeadline": "Quick answers to common questions.",
     "faqTeaser0Q": "Does CamperFlow replace my booking platform?",
     "faqTeaser0A": "It doesn't have to. CamperFlow runs alongside whatever you already have. If you'd rather take bookings directly, the Online booking add-on puts a booking widget on your own website.",
-    "faqTeaser1Q": "How long does setup take?",
-    "faqTeaser1A": "A step-by-step setup guide walks you through your fleet, checklists and guest information, so you don't start from a blank page. If you get stuck, email us.",
+    "faqTeaser1Q": "How does setup work?",
+    "faqTeaser1A": "With our free setup service, we set up your account for you: send us your website, price list and terms, and we'll call you to fill any gaps. Prefer to do it yourself? A step-by-step setup guide walks you through it.",
     "faqTeaser2Q": "Is there a long-term contract?",
     "faqTeaser2A": "No. Pay monthly or yearly. Cancel any time, no exit fees.",
     "faqTeaserCta": "See all common questions"
@@ -2211,7 +2223,7 @@
           {
             "label": "Getting started",
             "them": "Ready in 1 to 4 weeks, according to Womoplus.",
-            "us": "Sign up online and follow the setup guide."
+            "us": "Sign up online. We set up your account for free, or you follow the setup guide."
           },
           {
             "label": "Languages",

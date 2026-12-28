@@ -30,6 +30,8 @@ export type AddOnPricingLabels = {
   staffIncluded: string;
   startTrial: string;
   trialNote: string;
+  /** Card line linking to the free setup section (#free-setup). */
+  freeSetup: string;
   plans: Record<PlanKey, {name: string; desc: string}>;
   standardIncluded: string[];
   addOnIncluded: {booking: string; contracts: string};
@@ -243,6 +245,14 @@ export default function AddOnPricing({labels}: {labels: AddOnPricingLabels}) {
                   <Check bright={dark} />
                   {plan.staff} {labels.staffIncluded}
                 </div>
+                <a
+                  href="#free-setup"
+                  className="mt-1.5 flex items-start gap-2 text-[13px] font-semibold underline-offset-4 hover:underline"
+                  style={{color: dark ? 'var(--text-primary)' : 'var(--on-light-primary)'}}
+                >
+                  <Check bright={dark} accent />
+                  {labels.freeSetup}
+                </a>
               </div>
 
               <ul className="flex-1 space-y-1.5 mb-5">
