@@ -31,6 +31,8 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title: {default: t('homeTitle'), template: '%s | CamperFlow'},
     description: t('homeDescription'),
+    // Asks AI tools not to train on the pages. Search engines ignore it; see app/robots.ts.
+    other: {robots: 'noai, noimageai'},
   };
 }
 
