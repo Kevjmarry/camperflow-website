@@ -41,8 +41,15 @@ export default function FreeSetupSection({location, className = 'py-14 lg:py-20'
             >
               {t('headline')}
             </h2>
-            <p className="text-[16px] leading-relaxed mb-6" style={{color: 'var(--on-light-secondary)'}}>
+            <p className="text-[16px] leading-relaxed mb-3" style={{color: 'var(--on-light-secondary)'}}>
               {t('body')}
+            </p>
+            <p className="flex items-start gap-2 text-[14px] leading-relaxed mb-6" style={{color: 'var(--on-light-secondary)'}}>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 mt-[3px] shrink-0" style={{color: 'var(--blue-brand)'}} aria-hidden="true">
+                <path d="M8 1.5 3 3.5v4c0 3.2 2.1 5.4 5 6.5 2.9-1.1 5-3.3 5-6.5v-4L8 1.5z" />
+                <path d="m5.8 8 1.6 1.6L10.4 6.5" />
+              </svg>
+              <span>{t('access')}</span>
             </p>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
               <Link
