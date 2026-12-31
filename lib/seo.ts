@@ -193,6 +193,27 @@ export const GUIDE_PAGES = {
     pl: 'rezerwacje-bezposrednie-wypozyczalnia-kamperow',
     cs: 'prime-rezervace-pujcovna-obytnych-dodavek',
   },
+  doubleBookings: {
+    en: 'avoid-double-bookings-campervan-rental',
+    de: 'doppelbuchungen-vermeiden-wohnmobilvermietung',
+    sk: 'dvojite-rezervacie-pozicovna-obytnych-dodavok',
+    pl: 'podwojne-rezerwacje-wypozyczalnia-kamperow',
+    cs: 'dvojite-rezervace-pujcovna-obytnych-dodavek',
+  },
+  pricing: {
+    en: 'how-to-price-campervan-rental',
+    de: 'preise-wohnmobilvermietung-festlegen',
+    sk: 'ceny-prenajmu-obytnej-dodavky',
+    pl: 'jak-ustalic-cene-wynajmu-kampera',
+    cs: 'jak-nastavit-ceny-pronajmu-obytne-dodavky',
+  },
+  depositMileage: {
+    en: 'campervan-rental-deposit-and-mileage-rules',
+    de: 'kaution-freikilometer-wohnmobilvermietung',
+    sk: 'kaucia-a-kilometre-prenajom-obytnej-dodavky',
+    pl: 'kaucja-i-limit-kilometrow-wynajem-kampera',
+    cs: 'kauce-a-kilometry-pronajem-obytne-dodavky',
+  },
 } as const satisfies Record<string, Record<(typeof GUIDE_LOCALES)[number], string>>;
 
 export type GuideKey = keyof typeof GUIDE_PAGES;

@@ -12,6 +12,9 @@ import {guestPreparation} from './guest-preparation';
 import {turnaround} from './turnaround';
 import {seasonStart} from './season-start';
 import {directBookings} from './direct-bookings';
+import {doubleBookings} from './double-bookings';
+import {pricing} from './pricing';
+import {depositMileage} from './deposit-mileage';
 
 const SOURCES: Record<GuideKey, GuideEntry> = {
   handoverChecklist,
@@ -20,6 +23,9 @@ const SOURCES: Record<GuideKey, GuideEntry> = {
   turnaround,
   seasonStart,
   directBookings,
+  doubleBookings,
+  pricing,
+  depositMileage,
 };
 
 /** Slovak, Polish and Czech text, one file per language, translated from the English. */

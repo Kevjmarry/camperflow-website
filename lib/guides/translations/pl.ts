@@ -404,4 +404,173 @@ export const pl: Record<GuideKey, Guide> = {
     ctaTitle: 'Przyjmuj zapytania o rezerwację na własnej stronie',
     ctaBody: 'Wypróbuj CamperFlow z dodatkiem Rezerwacje online za darmo przez {days} dni, bez karty płatniczej.',
   },
+  doubleBookings: {
+    title: 'Jak uniknąć podwójnych rezerwacji, gdy wynajmujesz campervany na kilku platformach',
+    metaTitle: 'Jak uniknąć podwójnych rezerwacji campervanów',
+    description: 'Jak wypożyczalnie campervanów unikają podwójnych rezerwacji z platform, własnej strony i telefonu: jeden kalendarz na pojazd, synchronizacja, bufory i kontrole.',
+    intro: 'Podwójna rezerwacja to jeden z najgorszych telefonów, jakie wypożyczalnia może wykonać: dwóch gości, jeden pojazd i czyjeś wakacje, które zaraz się posypią. Rzadko zdarza się dlatego, że ktoś był nieuważny. Zdarza się, bo rezerwacje przychodzą z kilku miejsc, a żaden kalendarz nie pokazuje ich wszystkich. Rozwiązaniem jest nie tyle większy wysiłek, ile jedno miejsce, które zawsze się zgadza.',
+    blocks: [
+      {type: 'h2', text: 'Skąd biorą się podwójne rezerwacje'},
+      {type: 'list', items: [
+        'Rezerwacje przychodzą z kilku platform, z Twojej własnej strony, telefonicznie i e-mailem',
+        'Każda platforma wie tylko o swoich rezerwacjach',
+        'Kalendarze są aktualizowane ręcznie, a ktoś zapomni albo jest na urlopie',
+        'Synchronizacja kalendarzy między systemami nie jest natychmiastowa, więc w tej luce dwóch gości może zarezerwować te same terminy',
+        'Rezerwacja zostaje zmieniona lub przedłużona w jednym miejscu, ale nie w pozostałych',
+      ]},
+
+      {type: 'h2', text: 'Jeden kalendarz, który zawsze się zgadza'},
+      {type: 'p', text: 'Wybierz dla każdego pojazdu jeden kalendarz główny: ten, któremu ufa Twój zespół i do którego trafia każda rezerwacja, niezależnie od źródła. Wszystko inne, łącznie z kalendarzami platform, dostosowuje się do niego. Jeśli pracownicy muszą sprawdzić trzy miejsca, zanim przyjmą rezerwację przez telefon, prędzej czy później ktoś sprawdzi tylko jedno.'},
+      {type: 'checklist', items: [
+        'Każdy pojazd ma dokładnie jeden kalendarz główny',
+        'Trafia do niego każda rezerwacja, niezależnie od tego, czy przyszła z platformy, ze strony, czy przez telefon',
+        'Zmiany, przedłużenia i anulowania wprowadzasz najpierw w kalendarzu głównym',
+        'Przed potwierdzeniem pracownicy sprawdzają kalendarz główny i tylko kalendarz główny',
+      ]},
+
+      {type: 'h2', text: 'Połącz platformy przez synchronizację kalendarzy'},
+      {type: 'p', text: 'Wiele platform rezerwacyjnych potrafi udostępnić kalendarz pojazdu jako link iCal i w ten sam sposób odczytywać inne kalendarze. Połącz każdą platformę w obie strony: jej rezerwacje trafiają do Twojego kalendarza głównego, a Twój kalendarz główny trafia na platformę, więc terminy zarezerwowane gdzie indziej są tam widoczne jako niedostępne.'},
+      {type: 'p', text: 'Synchronizacja iCal nie jest natychmiastowa. Każdy system co jakiś czas pobiera kalendarz drugiego, a to, jak często, zależy od platformy. Przy większości rezerwacji to wystarcza, ale zostaje okno, w którym te same terminy można zarezerwować dwa razy.'},
+      {type: 'tip', text: 'Po połączeniu kalendarza zrób testową rezerwację lub blokadę po jednej stronie i sprawdź, czy pojawia się po drugiej. Link wklejony do niewłaściwego pojazdu łatwo przeoczyć, dopóki nie spowoduje podwójnej rezerwacji.'},
+
+      {type: 'h2', text: 'Zamknij luki'},
+      {type: 'list', items: [
+        'Przy terminach na ostatnią chwilę zablokuj pojazd ręcznie wszędzie, gdy tylko przyjdzie rezerwacja, zamiast czekać na synchronizację',
+        'Na kanałach z wolną synchronizacją rozważ zapytanie o rezerwację zamiast rezerwacji natychmiastowej, żeby móc wszystko sprawdzić przed potwierdzeniem',
+        'Serwis, naprawy i korzystanie z pojazdu na własne potrzeby blokuj w kalendarzu głównym, żeby także trafiały na każdą platformę',
+        'Zostaw między zwrotem a kolejnym odbiorem dość czasu na sprzątanie i kontrole',
+        'Raz w tygodniu porównaj kalendarz każdej platformy z kalendarzem głównym na najbliższe tygodnie',
+      ]},
+
+      {type: 'h2', text: 'Jeśli mimo wszystko dojdzie do podwójnej rezerwacji'},
+      {type: 'p', text: 'Zadzwoń do gościa, który zarezerwował jako drugi, gdy tylko to zauważysz, a nie tuż przed odbiorem. Zaproponuj, co możesz: inny pojazd, inne terminy albo pełny zwrot pieniędzy, i powiedz wprost, co się stało. Potem ustal, który link lub krok zawiódł, i napraw go, żeby sytuacja się nie powtórzyła.'},
+
+      {type: 'h2', text: 'Wszystkie rezerwacje na jednej osi czasu'},
+      {type: 'p', text: 'W CamperFlow każda rezerwacja pojazdu jest na jednej osi czasu, niezależnie od tego, czy wpisałeś ją ręcznie, zaimportowałeś z pliku lub innego systemu, czy zsynchronizowałeś przez iCal. Kalendarz każdego pojazdu można wyeksportować przez iCal, więc platformy widzą, kiedy pojazd jest zajęty, a widżet dostępności pokazuje gościom na Twojej własnej stronie, które terminy są wolne.'},
+      {type: 'link', href: '/features', text: 'Zobacz wszystkie funkcje CamperFlow'},
+    ],
+    ctaTitle: 'Wszystkie rezerwacje każdego pojazdu w jednym miejscu',
+    ctaBody: 'Wypróbuj CamperFlow za darmo przez {days} dni, bez karty płatniczej.',
+  },
+  pricing: {
+    title: 'Jak wycenić wynajem campervana: sezony, minimalna długość wynajmu i dodatki',
+    metaTitle: 'Jak ustalić cenę wynajmu campervana',
+    description: 'Jak ustalać ceny wynajmu campervanów i kamperów: poznaj swoje koszty, ustal sezony i minimalną długość wynajmu, wyceń dodatki i spisz zasady w jednym miejscu.',
+    intro: 'Wiele wypożyczalni ustala pierwsze ceny, patrząc na to, ile biorą inni, a potem koryguje je na wyczucie. To rozsądny początek, ale w najbardziej obleganych tygodniach zarabiasz mniej, niż mógłbyś, a w spokojnych pojazdy stoją puste. Jasna struktura cen, spisana raz, jest łatwiejsza w prowadzeniu, łatwiejsza do zrozumienia dla gości i łatwiejsza do zmiany, gdy dowiesz się więcej.',
+    blocks: [
+      {type: 'h2', text: 'Zacznij od kosztów'},
+      {type: 'p', text: 'Zanim spojrzysz na ceny innych, policz, ile kosztuje Cię pojazd w skali roku i przez ile nocy realnie możesz go wynajmować. Cena za noc musi to pokryć, z marżą, w ramach nocy, które faktycznie spodziewasz się sprzedać, a nie wszystkich nocy w kalendarzu.'},
+      {type: 'checklist', items: [
+        'Finansowanie lub amortyzacja pojazdu',
+        'Ubezpieczenie, przeglądy i rejestracja',
+        'Serwis, opony, naprawy i części, które się zużywają',
+        'Sprzątanie, pranie i materiały eksploatacyjne przy każdym wynajmie',
+        'Opłaty za płatności i prowizje platform, jeśli występują',
+        'Twój czas i czas Twoich pracowników na wydania i sprawy administracyjne',
+        'Parking lub przechowywanie, także poza sezonem',
+      ]},
+
+      {type: 'h2', text: 'Za noc czy za dzień'},
+      {type: 'p', text: 'Wybierz jedno i stosuj je wszędzie: na stronie, w regulaminie i w każdej wycenie. Cenę za noc większość gości zna z hoteli i platform rezerwacyjnych. Cena za dzień może lepiej się sprawdzić, jeśli godziny odbioru i zwrotu bardzo się różnią. Najważniejsze, żeby goście mogli sami policzyć łączną cenę za swoje terminy, bez pytania.'},
+
+      {type: 'h2', text: 'Ustal sezony'},
+      {type: 'p', text: 'Popyt na campervany rozkłada się w ciągu roku bardzo nierówno, więc jedna cena przez cały rok albo odstrasza gości w spokojnych miesiącach, albo sprzedaje Twoje najlepsze tygodnie za tanio. Na początek zwykle wystarczą trzy lub cztery sezony.'},
+      {type: 'list', items: [
+        'Sezon wysoki: wakacje i ferie szkolne oraz tygodnie, które zawsze wyprzedajesz',
+        'Sezon średni: tygodnie wokół sezonu wysokiego, gdy popyt jest dobry, ale nie gwarantowany',
+        'Sezon niski: spokojne miesiące, jeśli w ogóle wtedy wynajmujesz',
+        'Szczególne terminy, takie jak święta czy lokalne wydarzenia, mogą być osobnym sezonem',
+      ]},
+      {type: 'tip', text: 'Sprawdź zeszłoroczne rezerwacje: które tygodnie zeszły najszybciej, a które zostały puste? Twoje sezony powinny wynikać z Twoich rezerwacji, a nie tylko z kalendarza.'},
+
+      {type: 'h2', text: 'Minimalna długość wynajmu'},
+      {type: 'p', text: 'Każdy wynajem, niezależnie od długości, to dla Ciebie wydanie, zwrot i sprzątanie. Minimalna długość wynajmu sprawia, że każdy z nich się opłaca. Wiele firm stosuje dłuższe minimum w sezonie wysokim, gdy każdy tydzień da się sprzedać w całości, i krótsze w spokojnych miesiącach, gdy wynajem na weekend jest lepszy niż pusty pojazd. Dopilnuj, żeby minimalna długość wynajmu pasowała do Twoich dni odbioru i zwrotu, bo inaczej zostaną Ci luki, których nikt nie zarezerwuje.'},
+
+      {type: 'h2', text: 'Dodatki i pakiety'},
+      {type: 'p', text: 'Dzięki dodatkom goście płacą za to, z czego faktycznie korzystają, a Twoja cena podstawowa pozostaje konkurencyjna. Wyceń każdy dodatek według tego, ile kosztuje Cię jego zapewnienie, czyszczenie i wymiana, i zdecyduj, czy naliczasz go za wynajem, czy za noc.'},
+      {type: 'list', items: [
+        'Pościel i ręczniki',
+        'Meble kempingowe i wyposażenie kuchni',
+        'Bagażnik na rowery lub rowery',
+        'Podróż ze zwierzęciem',
+        'Sprzątanie końcowe',
+        'Dodatkowy kierowca',
+      ]},
+      {type: 'p', text: 'Jeśli większość gości zamawia te same kilka dodatków, połącz je w pakiet w jednej cenie. Gościom łatwiej wybrać, a Tobie szybciej go przygotować.'},
+
+      {type: 'h2', text: 'Rabaty i warunki płatności'},
+      {type: 'list', items: [
+        'Powracający goście: niewielki rabat to powód, by następnym razem zarezerwować u Ciebie bezpośrednio',
+        'Długie wynajmy: niższa cena za noc przy dłuższym wynajmie może wypełnić spokojne tygodnie',
+        'Płatność: pełna płatność przy rezerwacji albo zaliczka i reszta przed odbiorem',
+        'Anulowanie: ile gość odzyskuje i do kiedy',
+      ]},
+
+      {type: 'h2', text: 'Spisz zasady raz'},
+      {type: 'p', text: 'Zbierz sezony, minimalne długości wynajmu, dodatki, rabaty i warunki płatności w jednym miejscu i dopilnuj, żeby Twoja strona, platformy i zespół korzystali z tej samej wersji. Wtedy każda wycena wygląda tak samo, niezależnie od tego, kto ją przygotowuje, a cenę zmieniasz tylko raz.'},
+
+      {type: 'h2', text: 'Twoje zasady cenowe w widżecie rezerwacji'},
+      {type: 'p', text: 'Z dodatkiem Rezerwacje online od CamperFlow ustawiasz ceny za noc lub za dzień, sezony w kalendarzu sezonów, minimalną liczbę nocy, dodatki, pakiety i rabaty dla powracających gości oraz wybierasz pełną płatność lub zaliczkę. Widżet na Twojej własnej stronie od razu pokazuje gościom łączną cenę za ich terminy, wyliczoną według Twoich zasad.'},
+      {type: 'link', href: '/online-booking', text: 'Zobacz, jak działa dodatek Rezerwacje online'},
+    ],
+    ctaTitle: 'Pokazuj gościom właściwą cenę, za każdym razem',
+    ctaBody: 'Wypróbuj CamperFlow z dodatkiem Rezerwacje online za darmo przez {days} dni, bez karty płatniczej.',
+  },
+  depositMileage: {
+    title: 'Kaucja i zasady dotyczące kilometrów przy wynajmie campervana',
+    metaTitle: 'Kaucja i limit kilometrów przy wynajmie campervana',
+    description: 'Jak wypożyczalnie campervanów i kamperów ustalają kaucję i limit kilometrów, wyjaśniają je gościom i uczciwie rozliczają przy zwrocie.',
+    intro: 'Kaucja i zasady dotyczące kilometrów to tematy, przy których goście i wypożyczalnie najczęściej się nie zgadzają, zwykle przy zwrocie, gdy wszyscy są zmęczeni, a następny gość już czeka. Większości takich sporów można uniknąć dzięki zasadom, które są jasne przed rezerwacją, zapisane przy wydaniu i stosowane za każdym razem tak samo.',
+    blocks: [
+      {type: 'h2', text: 'Do czego służy kaucja'},
+      {type: 'p', text: 'Kaucja pokrywa to, czego nie pokrywa cena wynajmu: szkody poniżej udziału własnego w ubezpieczeniu, brakujące wyposażenie, pojazd zwrócony brudny lub z pustym bakiem, dodatkowe kilometry i mandaty, które przychodzą później. Zdecyduj, co obejmuje, zapisz to i dopilnuj, żeby kwota była proporcjonalna do tych ryzyk i do udziału własnego w Twoim ubezpieczeniu.'},
+      {type: 'checklist', items: [
+        'Kwota i to, czy różni się w zależności od pojazdu, sezonu lub gościa',
+        'Co obejmuje, punkt po punkcie',
+        'Jak jest wpłacana: blokada na karcie, płatność kartą, przelew lub gotówka',
+        'Kiedy jest pobierana: przy rezerwacji, przed odbiorem czy przy odbiorze',
+        'Kiedy i jak jest zwracana oraz ile to trwa',
+        'Co się dzieje z mandatami lub szkodami wykrytymi po zwrocie',
+      ]},
+      {type: 'tip', text: 'Niektóre firmy pobierają wyższą kaucję od gości z dalszych stron, bo odzyskanie kosztów po podróży jest wtedy trudniejsze. Jeśli tak robisz, powiedz o tym jasno przed rezerwacją, a nie przy odbiorze.'},
+
+      {type: 'h2', text: 'Kilometry: bez limitu czy z limitem'},
+      {type: 'p', text: 'Kilometry bez limitu łatwo wyjaśnić i są atrakcyjne dla gości, ale długie trasy oznaczają większe zużycie, częstszy serwis i szybszą utratę wartości pojazdu. Limit kilometrów z ceną za każdy dodatkowy kilometr pozwala to kontrolować. Wiele firm stosuje limit na dzień lub na wynajem, a niektóre są hojniejsze w spokojnych miesiącach albo przy dłuższych wynajmach.'},
+      {type: 'list', items: [
+        'Limit: na dzień lub na wynajem i czy zmienia się w zależności od sezonu',
+        'Cena za każdy kilometr ponad limit',
+        'Czy niewykorzystane kilometry przechodzą na kolejne dni',
+        'Ewentualny opcjonalny pakiet dla gości planujących długą trasę',
+      ]},
+
+      {type: 'h2', text: 'Poinformuj gości przed rezerwacją'},
+      {type: 'p', text: 'Kaucja lub zasada dotycząca kilometrów, o której gość pierwszy raz słyszy przy odbiorze, wygląda jak ukryty koszt, nawet jeśli jest uczciwa. Pokaż jedno i drugie na swojej stronie obok ceny, umieść w potwierdzeniu rezerwacji i w regulaminie, i powtórz w wiadomości przed odbiorem. Daj swój regulamin do sprawdzenia prawnikowi, który zna przepisy dotyczące najmu w Twoim kraju.'},
+
+      {type: 'h2', text: 'Zapisz wszystko przy wydaniu'},
+      {type: 'p', text: 'Kaucję można rozliczyć uczciwie tylko wtedy, gdy wiesz dokładnie, w jakim stanie pojazd wyjechał. Przy każdym wydaniu zapisuj te same rzeczy, ze zdjęciami, i pozwól gościowi zobaczyć, co zapisujesz.'},
+      {type: 'checklist', items: [
+        'Stan licznika, sfotografowany',
+        'Poziom paliwa lub naładowania, sfotografowany',
+        'Istniejące uszkodzenia, sfotografowane z bliska',
+        'Wyposażenie, które należy do pojazdu',
+        'Podpis gościa na protokole wydania, razem z odczytami',
+      ]},
+
+      {type: 'h2', text: 'Rozliczaj za każdym razem tak samo'},
+      {type: 'p', text: 'Przy zwrocie ponownie zapisz te same odczyty i zrób te same zdjęcia. Porównaj je ze stanem przy wydaniu, wyjaśnij każde potrącenie punkt po punkcie na podstawie zdjęć i niezwłocznie zwróć resztę kaucji. Gdy każdego gościa rozliczasz w ten sam sposób, emocje schodzą na dalszy plan: pokazujesz, co wynika z zapisów, zamiast kogokolwiek oskarżać.'},
+      {type: 'list', items: [
+        'Przejechane kilometry, z dwóch zdjęć licznika',
+        'Paliwo lub naładowanie: uzupełnienie po podanej przez Ciebie cenie albo brak opłaty',
+        'Nowe uszkodzenia: w porównaniu ze zdjęciami z wydania',
+        'Brakujące wyposażenie: na podstawie listy wyposażenia',
+        'Sprzątanie: tylko jeśli Twój regulamin określa, kiedy jest płatne',
+      ]},
+
+      {type: 'h2', text: 'Zasady kilometrów i kaucji w CamperFlow'},
+      {type: 'p', text: 'Z dodatkiem Rezerwacje online od CamperFlow ustawiasz limit kilometrów dla każdego pojazdu i sezonu albo kilometry bez limitu oraz kaucję zależną od kraju gościa, więc goście widzą Twoje zasady przed rezerwacją. Listy kontrolne wydania i zwrotu ze zdjęciami są w każdym planie. Z dodatkiem Umowy cyfrowe goście podpisują Twoją własną umowę i regulamin przy wydaniu lub zdalnie.'},
+      {type: 'link', href: '/online-booking', text: 'Zobacz, jak działa dodatek Rezerwacje online'},
+    ],
+    ctaTitle: 'Jasne zasady przed rezerwacją, zapisy przy każdym przekazaniu pojazdu',
+    ctaBody: 'Wypróbuj CamperFlow za darmo przez {days} dni, bez karty płatniczej.',
+  },
 };
