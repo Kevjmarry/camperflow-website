@@ -404,4 +404,173 @@ export const cs: Record<GuideKey, Guide> = {
     ctaTitle: 'Přijímejte žádosti o rezervaci na vlastním webu',
     ctaBody: 'Vyzkoušejte CamperFlow s doplňkem Online rezervace {days} dní zdarma, bez platební karty.',
   },
+  doubleBookings: {
+    title: 'Jak předejít dvojitým rezervacím, když pronajímáte obytné dodávky na více platformách',
+    metaTitle: 'Jak předejít dvojitým rezervacím obytných dodávek',
+    description: 'Jak půjčovny obytných dodávek předcházejí dvojitým rezervacím z platforem, webu i telefonu: jeden kalendář na dodávku, synchronizace, časové rezervy a kontroly.',
+    intro: 'Dvojitá rezervace znamená jeden z nejhorších telefonátů, jaké musí půjčovna udělat: dva hosté, jedna dodávka a něčí dovolená, která se právě rozpadá. Málokdy k ní dojde proto, že by byl někdo nepozorný. Dochází k ní proto, že rezervace přicházejí z více míst a žádný kalendář neukazuje všechny. Řešením není víc úsilí, ale jedno místo, které vždy platí.',
+    blocks: [
+      {type: 'h2', text: 'Proč dvojité rezervace vznikají'},
+      {type: 'list', items: [
+        'Rezervace přicházejí z několika platforem, z vlastního webu, po telefonu i e-mailem',
+        'Každá platforma ví jen o svých vlastních rezervacích',
+        'Kalendáře se aktualizují ručně a někdo zapomene nebo je zrovna na dovolené',
+        'Synchronizace kalendářů mezi systémy není okamžitá, takže si v mezičase mohou stejné termíny zarezervovat dva hosté',
+        'Rezervace se změní nebo prodlouží na jednom místě, ale na ostatních ne',
+      ]},
+
+      {type: 'h2', text: 'Jeden kalendář, který vždy platí'},
+      {type: 'p', text: 'Pro každou dodávku zvolte jeden hlavní kalendář: ten, kterému váš tým věří a kam se dostane každá rezervace bez ohledu na to, odkud přišla. Všechno ostatní, včetně kalendářů na platformách, se řídí jím. Pokud musí personál před potvrzením telefonické rezervace kontrolovat tři místa, dřív nebo později někdo zkontroluje jen jedno.'},
+      {type: 'checklist', items: [
+        'Každá dodávka má právě jeden hlavní kalendář',
+        'Patří do něj každá rezervace, ať přišla z platformy, z webu, nebo po telefonu',
+        'Změny, prodloužení a storna se nejdřív provádějí v hlavním kalendáři',
+        'Personál před potvrzením kontroluje hlavní kalendář, a jedině hlavní kalendář',
+      ]},
+
+      {type: 'h2', text: 'Propojte platformy synchronizací kalendářů'},
+      {type: 'p', text: 'Mnoho rezervačních platforem umí sdílet kalendář dodávky jako odkaz iCal a stejným způsobem načítat jiné kalendáře. Každou platformu propojte oběma směry: její rezervace se přenášejí do vašeho hlavního kalendáře a váš hlavní kalendář se přenáší na platformu, takže termíny zarezervované jinde se tam zobrazí jako obsazené.'},
+      {type: 'p', text: 'Synchronizace přes iCal není okamžitá. Každý systém si kalendář toho druhého stahuje jednou za čas a jak často, záleží na platformě. U většiny rezervací to nevadí, ale zůstává okno, ve kterém se stejné termíny dají zarezervovat dvakrát.'},
+      {type: 'tip', text: 'Po propojení kalendáře vytvořte na jedné straně zkušební rezervaci nebo blokaci a zkontrolujte, že se objeví na druhé. Odkaz vložený k nesprávné dodávce se snadno přehlédne, dokud nezpůsobí dvojitou rezervaci.'},
+
+      {type: 'h2', text: 'Zavřete mezery'},
+      {type: 'list', items: [
+        'U termínů na poslední chvíli zablokujte dodávku ručně všude hned, jak rezervace přijde, a nečekejte na synchronizaci',
+        'Na kanálech s pomalou synchronizací zvažte místo okamžité rezervace žádost o rezervaci, abyste mohli termín před potvrzením ověřit',
+        'Údržbu, opravy a vlastní použití blokujte v hlavním kalendáři, aby se dostaly i na všechny platformy',
+        'Mezi vrácením a dalším vyzvednutím nechte dost času na úklid a kontroly',
+        'Jednou týdně porovnejte kalendář každé platformy s hlavním kalendářem na nadcházející týdny',
+      ]},
+
+      {type: 'h2', text: 'Když k dvojité rezervaci přesto dojde'},
+      {type: 'p', text: 'Zavolejte hostovi, který rezervoval jako druhý, hned jak to zjistíte, ne až těsně před vyzvednutím. Nabídněte, co můžete: jinou dodávku, jiné termíny nebo vrácení celé částky, a řekněte na rovinu, co se stalo. Pak zjistěte, který odkaz nebo krok selhal, a opravte ho, aby se to už neopakovalo.'},
+
+      {type: 'h2', text: 'Všechny rezervace na jedné časové ose'},
+      {type: 'p', text: 'V CamperFlow je každá rezervace dodávky na jedné časové ose, ať jste ji zadali ručně, importovali ze souboru nebo jiného systému, nebo synchronizovali přes iCal. Kalendář každé dodávky lze exportovat přes iCal, takže platformy vidí, kdy je obsazená, a widget dostupnosti ukazuje hostům na vašem vlastním webu, které termíny jsou volné.'},
+      {type: 'link', href: '/features', text: 'Prohlédněte si všechny funkce CamperFlow'},
+    ],
+    ctaTitle: 'Všechny rezervace všech dodávek na jednom místě',
+    ctaBody: 'Vyzkoušejte CamperFlow {days} dní zdarma, bez platební karty.',
+  },
+  pricing: {
+    title: 'Jak nastavit ceny pronájmu obytné dodávky: sezóny, minimální délka pronájmu a doplňky',
+    metaTitle: 'Jak nastavit ceny pronájmu obytné dodávky',
+    description: 'Praktický postup, jak nastavit ceny pronájmu obytných dodávek a vozů: znát své náklady, určit sezóny a minimální délku pronájmu, ocenit doplňky a vše sepsat.',
+    intro: 'Mnoho půjčoven nastaví první ceny podle toho, kolik si účtují ostatní, a pak je upravuje podle pocitu. Jako začátek je to rozumné, ale v rušných týdnech tak přicházíte o peníze a v klidných vám dodávky stojí. Jasná cenová struktura, jednou sepsaná, se snáz spravuje, hosté jí snáz rozumějí a snáz se mění, když zjistíte víc.',
+    blocks: [
+      {type: 'h2', text: 'Začněte u svých nákladů'},
+      {type: 'p', text: 'Než se podíváte na ceny kohokoli jiného, spočítejte si, kolik vás dodávka stojí za rok a kolik nocí ji můžete reálně pronajmout. Vaše cena za noc to musí pokrýt i s marží, a to v nocích, které opravdu očekáváte prodat, ne ve všech nocích v kalendáři.'},
+      {type: 'checklist', items: [
+        'Financování nebo odpisy dodávky',
+        'Pojištění, silniční daň, technické kontroly a registrace',
+        'Servis, pneumatiky, opravy a díly, které se opotřebují',
+        'Úklid, praní a spotřební materiál při každém pronájmu',
+        'Poplatky za platby a provize platforem, pokud se vás týkají',
+        'Váš čas a čas vašeho personálu na předání a administrativu',
+        'Parkování nebo uskladnění, včetně mimo sezónu',
+      ]},
+
+      {type: 'h2', text: 'Za noc, nebo za den'},
+      {type: 'p', text: 'Vyberte si jedno a používejte to všude: na webu, v podmínkách i v každé cenové nabídce. Cenu za noc zná většina hostů z hotelů a rezervačních platforem. Cena za den vám může vyhovovat víc, pokud se časy vyzvednutí a vrácení hodně liší. Nejdůležitější je, aby si hosté dokázali spočítat celkovou cenu za své termíny, aniž by se museli ptát.'},
+
+      {type: 'h2', text: 'Nastavte sezóny'},
+      {type: 'p', text: 'Poptávka po obytných dodávkách je během roku velmi nerovnoměrná, takže jedna cena po celý rok buď v klidných měsících hosty odradí, nebo vaše nejlepší týdny prodá příliš levně. Na začátek obvykle stačí tři nebo čtyři sezóny.'},
+      {type: 'list', items: [
+        'Hlavní sezóna: školní prázdniny a týdny, které máte vždy vyprodané',
+        'Vedlejší sezóna: týdny kolem hlavní sezóny, kdy je poptávka dobrá, ale ne zaručená',
+        'Mimosezóna: klidné měsíce, pokud v nich vůbec pronajímáte',
+        'Zvláštní termíny, například státní svátky nebo místní akce, mohou tvořit vlastní sezónu',
+      ]},
+      {type: 'tip', text: 'Podívejte se na loňské rezervace: které týdny se prodaly první a které zůstaly prázdné? Vaše sezóny by se měly řídit vašimi vlastními rezervacemi, ne jen kalendářem.'},
+
+      {type: 'h2', text: 'Minimální délka pronájmu'},
+      {type: 'p', text: 'Každý pronájem vás stojí předání, vrácení a úklid, ať je jakkoli krátký. Minimální délka pronájmu zajistí, že se každý vyplatí. Mnoho půjčoven používá delší minimum v hlavní sezóně, kdy se dá každý týden prodat celý, a kratší v klidných měsících, kdy je víkendový pronájem lepší než stojící dodávka. Dbejte na to, aby minimální délka pronájmu ladila s vašimi dny vyzvednutí a vrácení, jinak vám zůstanou mezery, které si nikdo nemůže zarezervovat.'},
+
+      {type: 'h2', text: 'Doplňky a balíčky'},
+      {type: 'p', text: 'Díky doplňkům hosté platí za to, co opravdu využijí, a vaše základní cena zůstává konkurenceschopná. Každý doplněk oceňte podle toho, kolik vás stojí jeho poskytnutí, vyčištění a náhrada, a rozhodněte, zda se účtuje za pronájem, nebo za noc.'},
+      {type: 'list', items: [
+        'Ložní prádlo a ručníky',
+        'Kempingový nábytek a kuchyňské vybavení',
+        'Nosič kol nebo kola',
+        'Domácí zvíře s sebou',
+        'Závěrečný úklid',
+        'Další řidič',
+      ]},
+      {type: 'p', text: 'Pokud si většina hostů objednává stejných pár doplňků, spojte je do balíčku za jednu cenu. Hosté si snáz vyberou a vy ho rychleji připravíte.'},
+
+      {type: 'h2', text: 'Slevy a platební podmínky'},
+      {type: 'list', items: [
+        'Vracející se hosté: malá sleva je důvodem rezervovat si příště přímo u vás',
+        'Delší pronájmy: nižší cena za noc u delších pronájmů může zaplnit klidné týdny',
+        'Platba: platba v plné výši při rezervaci, nebo záloha a doplatek před vyzvednutím',
+        'Storno: co hosté dostanou zpět a do kdy',
+      ]},
+
+      {type: 'h2', text: 'Sepište pravidla jednou'},
+      {type: 'p', text: 'Sezóny, minimální délku pronájmu, doplňky, slevy a platební podmínky mějte na jednom místě a zajistěte, aby váš web, platformy i tým používali stejnou verzi. Pak je každá cenová nabídka stejná, ať ji píše kdokoli, a změna ceny znamená změnit ji jednou.'},
+
+      {type: 'h2', text: 'Vaše cenová pravidla v rezervačním widgetu'},
+      {type: 'p', text: 'S doplňkem Online rezervace od CamperFlow nastavíte ceny za noc nebo za den, sezóny v sezónním kalendáři, minimální počet nocí, doplňky, balíčky a slevy pro vracející se hosty a můžete požadovat platbu v plné výši, nebo zálohu. Widget na vašem vlastním webu hostům hned ukáže celkovou cenu za jejich termíny, spočítanou podle vašich pravidel.'},
+      {type: 'link', href: '/online-booking', text: 'Podívejte se, jak funguje doplněk Online rezervace'},
+    ],
+    ctaTitle: 'Ukažte hostům pokaždé správnou cenu',
+    ctaBody: 'Vyzkoušejte CamperFlow s doplňkem Online rezervace {days} dní zdarma, bez platební karty.',
+  },
+  depositMileage: {
+    title: 'Kauce a pravidla pro kilometry při pronájmu obytných dodávek',
+    metaTitle: 'Kauce a kilometry při pronájmu obytné dodávky',
+    description: 'Jak půjčovny obytných dodávek a vozů nastavují kauci a limit kilometrů, jak je vysvětlují hostům a jak je při vrácení férově vyúčtují.',
+    intro: 'Kauce a pravidla pro kilometry jsou to, na čem se hosté a půjčovny nejčastěji neshodnou, obvykle při vrácení, kdy jsou všichni unavení a další host už čeká. Většině těchto sporů se dá předejít pravidly, která jsou jasná už před rezervací, zaznamenaná při vyzvednutí a pokaždé uplatněná stejně.',
+    blocks: [
+      {type: 'h2', text: 'K čemu kauce slouží'},
+      {type: 'p', text: 'Kauce kryje to, co nekryje cena pronájmu: poškození do výše spoluúčasti pojištění, chybějící vybavení, dodávku vrácenou špinavou nebo s prázdnou nádrží, kilometry navíc a pokuty, které přijdou později. Rozhodněte, co kryje, sepište to a dbejte na to, aby výše kauce odpovídala těmto rizikům i spoluúčasti vašeho pojištění.'},
+      {type: 'checklist', items: [
+        'Výše kauce a zda se liší podle dodávky, sezóny nebo hosta',
+        'Co kryje, položku po položce',
+        'Jak se skládá: blokace na kartě, platba kartou, bankovní převod nebo hotovost',
+        'Kdy se vybírá: při rezervaci, před vyzvednutím, nebo při vyzvednutí',
+        'Kdy a jak se vrací a jak dlouho to trvá',
+        'Co se stane s pokutami nebo poškozením zjištěným až po vrácení',
+      ]},
+      {type: 'tip', text: 'Některé půjčovny požadují vyšší kauci od hostů ze vzdálenějších míst, protože vymáhat náklady po cestě je těžší. Pokud to děláte, řekněte to jasně před rezervací, ne až při vyzvednutí.'},
+
+      {type: 'h2', text: 'Kilometry: neomezené, nebo limit'},
+      {type: 'p', text: 'Neomezené kilometry se snadno vysvětlují a hosty lákají, ale dlouhé cesty znamenají větší opotřebení, víc servisu a dodávku, která rychleji ztrácí hodnotu. Limit kilometrů s cenou za každý kilometr navíc to udrží pod kontrolou. Mnoho půjčoven používá limit na den nebo na pronájem a některé ho v klidných měsících nebo u delších pronájmů navyšují.'},
+      {type: 'list', items: [
+        'Limit: na den, nebo na pronájem, a zda se mění podle sezóny',
+        'Cena za každý kilometr nad limit',
+        'Zda se nevyužité kilometry převádějí mezi dny',
+        'Případný volitelný balíček pro hosty, kteří plánují dlouhou cestu',
+      ]},
+
+      {type: 'h2', text: 'Řekněte to hostům před rezervací'},
+      {type: 'p', text: 'Kauce nebo pravidlo pro kilometry, o kterém se host poprvé dozví až při vyzvednutí, působí jako skrytý poplatek, i když je férové. Uveďte obojí na webu vedle ceny, zahrňte to do potvrzení rezervace i do podmínek a zopakujte to ve zprávě před vyzvednutím. Nechte si podmínky zkontrolovat právníkem, který zná právo v oblasti pronájmu ve vaší zemi.'},
+
+      {type: 'h2', text: 'Při vyzvednutí zaznamenejte všechno'},
+      {type: 'p', text: 'Kauci můžete férově vyúčtovat, jen když přesně víte, v jakém stavu dodávka odjížděla. Při každém vyzvednutí zaznamenejte stejné věci, s fotkami, a dejte hostovi možnost vidět, co zaznamenáváte.'},
+      {type: 'checklist', items: [
+        'Stav kilometrů, vyfocený',
+        'Stav paliva nebo nabití, vyfocený',
+        'Stávající poškození, vyfocené zblízka',
+        'Vybavení, které k dodávce patří',
+        'Podpis hosta na předávacím protokolu i s hodnotami',
+      ]},
+
+      {type: 'h2', text: 'Vyúčtujte to pokaždé stejně'},
+      {type: 'p', text: 'Při vrácení znovu zaznamenejte stejné hodnoty a pořiďte stejné fotky. Porovnejte je se stavem při vyzvednutí, každou srážku vysvětlete položku po položce s fotkami a zbytek kauce vraťte bez zbytečného odkladu. Když vyúčtováváte všem stejně, ubere to celé věci na emocích: ukazujete, co říkají záznamy, nikoho z ničeho neobviňujete.'},
+      {type: 'list', items: [
+        'Ujeté kilometry, podle dvou fotek tachometru',
+        'Palivo nebo nabití: dotankování za vámi uvedenou cenu, nebo nic',
+        'Nové poškození: porovnané s fotkami z vyzvednutí',
+        'Chybějící vybavení: podle seznamu vybavení',
+        'Úklid: jen pokud vaše podmínky říkají, kdy se účtuje',
+      ]},
+
+      {type: 'h2', text: 'Pravidla pro kilometry a kauci v CamperFlow'},
+      {type: 'p', text: 'S doplňkem Online rezervace od CamperFlow nastavíte limit kilometrů pro každou dodávku a sezónu, nebo neomezené km, a kauci, která může záviset na zemi hosta, takže hosté vidí vaše pravidla ještě před rezervací. Kontrolní seznamy při vyzvednutí a vrácení s fotkami jsou součástí každého plánu. S doplňkem Digitální smlouvy hosté podepíší vaši vlastní smlouvu a podmínky při předání, nebo na dálku.'},
+      {type: 'link', href: '/online-booking', text: 'Podívejte se, jak funguje doplněk Online rezervace'},
+    ],
+    ctaTitle: 'Jasná pravidla před rezervací, záznamy při každém předání',
+    ctaBody: 'Vyzkoušejte CamperFlow {days} dní zdarma, bez platební karty.',
+  },
 };
