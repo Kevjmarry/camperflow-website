@@ -32,7 +32,10 @@ export async function generateMetadata({
     title: {default: t('homeTitle'), template: '%s | CamperFlow'},
     description: t('homeDescription'),
     // Asks AI tools not to train on the pages. Search engines ignore it; see app/robots.ts.
-    other: {robots: 'noai, noimageai'},
+    other: {
+      robots: 'noai, noimageai',
+      'business-profile-verification': 'shc8b2MM_8wk91FDWPjkDErgdktSrHkkTm2yvN07CzI',
+    },
   };
 }
 
