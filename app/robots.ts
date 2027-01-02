@@ -11,7 +11,6 @@ const AI_TRAINING_BOTS = [
   'ClaudeBot',
   'Claude-Web',
   'anthropic-ai',
-  'Google-Extended',
   'GoogleOther',
   'Applebot-Extended',
   'CCBot',
